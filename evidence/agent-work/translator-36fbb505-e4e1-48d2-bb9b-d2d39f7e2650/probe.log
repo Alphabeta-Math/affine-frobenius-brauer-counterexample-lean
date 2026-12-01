@@ -1,0 +1,19 @@
+Probe.lean:26:59: error: Application type mismatch: The argument
+  shift
+has type
+  {a b c d : ℕ} → a = c → b = d → Hom (a, b) → Hom (c, d)
+but is expected to have type
+  ?m.270 K A F
+in the application
+  (?m.271, shift)
+@Module.End.eigenspace : {R : Type u_1} →
+  {M : Type u_2} →
+    [inst : CommRing R] → [inst_1 : AddCommGroup M] → [inst_2 : Module R M] → Module.End R M → R → Submodule R M
+@Fin.castAdd : {n : ℕ} → (m : ℕ) → Fin n → Fin (n + m)
+@Fin.natAdd : {m : ℕ} → (n : ℕ) → Fin m → Fin (n + m)
+List.finRange : (n : ℕ) → List (Fin n)
+@List.rec : {α : Type u_2} →
+  {motive : List α → Sort u_1} →
+    motive [] → ((head : α) → (tail : List α) → motive tail → motive (head :: tail)) → (t : List α) → motive t
+@List.countP : {α : Type u_1} → (α → Bool) → List α → ℕ
+Probe.lean:34:14: error(lean.unknownIdentifier): Unknown constant `probe`

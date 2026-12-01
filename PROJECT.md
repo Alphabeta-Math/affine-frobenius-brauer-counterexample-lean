@@ -651,8 +651,89 @@ The dot power is above the token. Diagrammatically,
 
 ### Lean statement
 
+Translation source: portal. Alphabeta item RightTokenClosure, Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture, p. 2, §2, setup and equation (4). This planned item has article set to null. The exact portal excerpt includes the purely even hypothesis and ends after the complete closure formula at “Diagrammatically,”. It cites the token and cap equations in (3.2), the cup equation in Lemma 3.2, (3.4), and dot–token commutation in (3.12) of arXiv:2403.09103v2. The closure stacks the token below the dot power on the right leg between the cup and cap. The power starts at the identity, so degree zero inserts zero dots. https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/5c9b16a774da4c99a5cc34b7aa69845ccbd6bd89/english/affine-frobenius-brauer-counterexample.tex#L127-L147
+
+The owner clarification in input.request places the equality in the unspecialized source category. The construction takes the hom types and operations directly from AffineFrobeniusBrauerPresentation. The shared-slot Lean check reused the exact compiled prerequisite saved in the interrupted draft and checked the definition with the displayed theorem as a section parameter. RightTokenClosure_sourceRelations is the remaining Step 4 proof obligation for the equations, evenness and sign-free interchange of these actual operations. 
+
+The defect report confirms an admissible two-dot zero member of D(1,1) for Conjecture 4.4 and leaves a corrected cocenter-based basis theorem open. Its confirmed finding is scoped to the conjecture. The new manuscript uses an undotted witness later. https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+
 ```lean
--- pending
+def RightTokenClosure : ∀ (K : Type*) (A : Type*) [Field K] [Ring A] [Algebra K A]
+  (F : _root_.SymmetricInvolutiveFrobeniusData K A)
+  (_purelyEven : F.1 1 = ⊥),
+  let presentation := _root_.AffineFrobeniusBrauerPresentation K A F
+  let apply := presentation.1
+  let zero (b : Nat × Nat) := apply (.inr (.inl (.inl b))) (fun j => Fin.elim0 j)
+  let Hom : Nat × Nat → Type _ := fun b => type_of% (zero b)
+  let identity (n : Nat) : Hom (n, n) :=
+    apply (.inl (.inl n)) (fun j => Fin.elim0 j)
+  let cup : Hom (0, 2) :=
+    apply (.inl (.inr (.inl 0))) (fun j => Fin.elim0 j)
+  let cap : Hom (2, 0) :=
+    apply (.inl (.inr (.inl 1))) (fun j => Fin.elim0 j)
+  let dot : Hom (1, 1) :=
+    apply (.inl (.inr (.inl 3))) (fun j => Fin.elim0 j)
+  let token (a : A) : Hom (1, 1) :=
+    apply (.inl (.inr (.inr a))) (fun j => Fin.elim0 j)
+  let add {b : Nat × Nat} (f g : Hom b) : Hom b :=
+    apply (.inr (.inl (.inr (.inr (.inl b)))))
+      (Fin.cases f (Fin.cases g (fun j => Fin.elim0 j)))
+  let scale {b : Nat × Nat} (k : K) (f : Hom b) : Hom b :=
+    apply (.inr (.inl (.inr (.inl (b, k))))) (Fin.cases f (fun j => Fin.elim0 j))
+  let odd {b : Nat × Nat} (f : Hom b) : Hom b :=
+    apply (.inr (.inl (.inr (.inr (.inr b))))) (Fin.cases f (fun j => Fin.elim0 j))
+  let stack {a b c : Nat} (lower : Hom (a, b)) (upper : Hom (b, c)) : Hom (a, c) :=
+    apply (.inr (.inr (.inl (a, b, c))))
+      (Fin.cases lower (Fin.cases upper (fun j => Fin.elim0 j)))
+  let tensor {a b c d : Nat} (left : Hom (a, b)) (right : Hom (c, d)) : Hom (a + c, b + d) :=
+    apply (.inr (.inr (.inr ((a, b), (c, d)))))
+      (Fin.cases left (Fin.cases right (fun j => Fin.elim0 j)))
+  let dotPower (n : Nat) : Hom (1, 1) :=
+    Nat.rec (identity 1) (fun _ previous => stack previous dot) n
+  let diagramClosure (n : Nat) (a : A) : Hom (0, 0) :=
+    stack (stack cup (tensor (identity 1) (stack (token a) (dotPower n)))) cap
+  { closure : Nat → A → Hom (0, 0) //
+    (∀ (n : Nat) (a : A), closure n a = diagramClosure n a) ∧
+      (∀ (k l : K) (a b : A), token (k • a + l • b) = add (scale k (token a)) (scale l (token b))) ∧
+      token 1 = identity 1 ∧
+      (∀ a b : A, stack (token b) (token a) = token (a * b)) ∧
+      (∀ a : A, stack (tensor (token a) (identity 1)) cap =
+        stack (tensor (identity 1) (token (F.2.2.1 a))) cap) ∧
+      (∀ a : A, stack cup (tensor (token a) (identity 1)) =
+        stack cup (tensor (identity 1) (token (F.2.2.1 a)))) ∧
+      (∀ a : A, stack (token a) dot = stack dot (token a)) ∧
+      (∀ n : Nat, odd (identity n) = zero (n, n)) ∧
+      odd cup = zero (0, 2) ∧ odd cap = zero (2, 0) ∧ odd dot = zero (1, 1) ∧
+      (∀ a : A, odd (token a) = zero (1, 1)) ∧
+      (∀ n : Nat, odd (dotPower n) = zero (1, 1)) ∧
+      (∀ (n : Nat) (a : A), odd (closure n a) = zero (0, 0)) ∧
+      (∀ (a b c d e f : Nat) (x : Hom (a, b)) (y : Hom (b, c))
+        (u : Hom (d, e)) (v : Hom (e, f)),
+        odd x = zero (a, b) → odd y = zero (b, c) →
+        odd u = zero (d, e) → odd v = zero (e, f) →
+        stack (tensor x u) (tensor y v) = tensor (stack x y) (stack u v)) } := fun K A _ _ _ F purelyEven => by
+  intro presentation apply zero Hom identity cup cap dot token add scale odd stack tensor dotPower diagramClosure
+  refine ⟨diagramClosure, fun _ _ => rfl, ?_⟩
+  exact (show
+      (∀ (k l : K) (a b : A), token (k • a + l • b) = add (scale k (token a)) (scale l (token b))) ∧
+      token 1 = identity 1 ∧
+      (∀ a b : A, stack (token b) (token a) = token (a * b)) ∧
+      (∀ a : A, stack (tensor (token a) (identity 1)) cap =
+        stack (tensor (identity 1) (token (F.2.2.1 a))) cap) ∧
+      (∀ a : A, stack cup (tensor (token a) (identity 1)) =
+        stack cup (tensor (identity 1) (token (F.2.2.1 a)))) ∧
+      (∀ a : A, stack (token a) dot = stack dot (token a)) ∧
+      (∀ n : Nat, odd (identity n) = zero (n, n)) ∧
+      odd cup = zero (0, 2) ∧ odd cap = zero (2, 0) ∧ odd dot = zero (1, 1) ∧
+      (∀ a : A, odd (token a) = zero (1, 1)) ∧
+      (∀ n : Nat, odd (dotPower n) = zero (1, 1)) ∧
+      (∀ (n : Nat) (a : A), odd (diagramClosure n a) = zero (0, 0)) ∧
+      (∀ (a b c d e f : Nat) (x : Hom (a, b)) (y : Hom (b, c))
+        (u : Hom (d, e)) (v : Hom (e, f)),
+        odd x = zero (a, b) → odd y = zero (b, c) →
+        odd u = zero (d, e) → odd v = zero (e, f) →
+        stack (tensor x u) (tensor y v) = tensor (stack x y) (stack u v)) from
+    _root_.RightTokenClosure_sourceRelations K A F purelyEven)
 ```
 
 Immediate internal dependencies: AffineFrobeniusBrauerPresentation.
@@ -661,7 +742,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](BrauerCounterexample/RightTokenClosure.lean), [compilation evidence](evidence/RightTokenClosure-compile.json).
+Files: [reviewed translation](translations/RightTokenClosure.json), [proof](BrauerCounterexample/RightTokenClosure.lean), [compilation evidence](evidence/RightTokenClosure-compile.json).
 
 ## DecoratedBrauerMatchingSet: Definition 4.3 set of decorated Brauer matching morphisms
 
@@ -698,8 +779,226 @@ bubbles lie between any cups and caps of the underlying matching.
 
 ### Lean statement
 
+Translation source: portal. The exact source is Alphabeta item DecoratedBrauerMatchingSet, Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture, §1, pp. 1–2, lines 92–111 of the pinned manuscript. The item has article null and its portal text matches those lines. Definition 4.3 and the enclosing text on pp. 20–21 of arXiv:2403.09103v2 supply the referenced endpoint, height, and bubble-order conventions. The definition chooses one certified word for each matching, with a distinguished cut above all caps and below all cups. It allows all eligible cuts in that word. A proof field admits every decoration and chain at the distinguished cut, including for a matching with both bottom and top pairs. Lean verified the required cut for the cap-then-cup drawing of the disjoint pairs at (2,2). The cup-then-cap drawing of those same disjoint pairs is related by even interchange. Step 4 must supply the local combinatorial lemma decoratedBrauerMatchingSet_existsBand at its displayed obligation. One construction removes bottom pairs in order of earliest surviving right endpoint, sliding that endpoint next to its partner before capping. The interval between the partners contains at most one endpoint of each surviving pair. Repeat this construction from the top, then join the through strings by adjacent inversion swaps. This gives at most one crossing per pair of strings and supplies the common band. The owner request requires homogeneous bases of the full involution eigenspaces and actual members of the morphism set in the unspecialized presented category. The renderer uses the quotient operations of AffineFrobeniusBrauerPresentation, includes every left-to-right ordering of a bubble chain, and retains the presentation’s superinterchange signs. Lean checked the definition against the compiled presentation with the exact local existence obligation supplied as a parameter of the check harness. The check reports only propext, Classical.choice, and Quot.sound. The linked defect report was accessible and matched the repository copy. It records an admissible two-dot zero member of D(1,1) refuting printed Conjecture 4.4. The manuscript uses an undotted witness. Definition 4.3 is used as printed. The report leaves a corrected cocenter-based statement open. https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/5c9b16a774da4c99a5cc34b7aa69845ccbd6bd89/english/affine-frobenius-brauer-counterexample.tex#L92-L111 https://arxiv.org/pdf/2403.09103v2#page=20 https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+
 ```lean
--- pending
+def DecoratedBrauerMatchingSet : ∀ (K : Type*) (A : Type*) [_root_.Field K] [_root_.Ring A] [_root_.Algebra K A]
+  (F : _root_.SymmetricInvolutiveFrobeniusData K A) (JPlus JMinus : Type*),
+  let Eigenspace (eigenvalue : K) : _root_.Submodule K A :=
+    _root_.Module.End.eigenspace F.2.2.1 eigenvalue
+  ∀ (BPlus : _root_.Module.Basis JPlus K (Eigenspace 1))
+    (BMinus : _root_.Module.Basis JMinus K (Eigenspace (-1)))
+    (plusHomogeneous : ∀ i : JPlus, ∃ p : _root_.ZMod 2, (BPlus i : A) ∈ F.1 p)
+    (minusHomogeneous : ∀ i : JMinus, ∃ p : _root_.ZMod 2, (BMinus i : A) ∈ F.1 p)
+    (r s : _root_.Nat),
+  let Endpoint := _root_.Fin (r + s)
+  let Matching := {p : _root_.Equiv.Perm Endpoint //
+    _root_.Function.Involutive p ∧ ∀ i : Endpoint, p i ≠ i}
+  let StringOf (m : Matching) := {i : Endpoint // i < m.1 i}
+  let component (m : Matching) (i : Endpoint) : StringOf m :=
+    ⟨_root_.Min.min i (m.1 i), by
+      rcases _root_.lt_or_gt_of_ne (_root_.Ne.symm (m.2.2 i)) with h | h
+      · rw [_root_.min_eq_left (_root_.le_of_lt h)]
+        exact h
+      · rw [_root_.min_eq_right (_root_.le_of_lt h), m.2.1 i]
+        exact h⟩
+  let bottom (m : Matching) : _root_.List Endpoint :=
+    (_root_.List.finRange r).map (fun i => (component m (_root_.Fin.castAdd s i)).1)
+  let top (m : Matching) : _root_.List Endpoint :=
+    (_root_.List.finRange s).map (fun i => (component m (_root_.Fin.natAdd r i)).1)
+  -- A horizontal cut records the component of each wire, in left-to-right order.
+  -- A tile swaps adjacent wires, caps adjacent wires, or creates a cup.
+  let Move := (Endpoint × Endpoint) ⊕ Endpoint ⊕ Endpoint
+  let Tile := _root_.List Endpoint × _root_.List Endpoint × Move
+  let inputWires : Move → _root_.List Endpoint :=
+    fun
+    | .inl (a, b) => [a, b]
+    | .inr (.inl a) => [a, a]
+    | .inr (.inr _) => []
+  let outputWires : Move → _root_.List Endpoint :=
+    fun
+    | .inl (a, b) => [b, a]
+    | .inr (.inl _) => []
+    | .inr (.inr a) => [a, a]
+  let beforeTile (tile : Tile) : _root_.List Endpoint :=
+    (tile.1 ++ inputWires tile.2.2) ++ tile.2.1
+  let afterTile (tile : Tile) : _root_.List Endpoint :=
+    (tile.1 ++ outputWires tile.2.2) ++ tile.2.1
+  let connects (first last : _root_.List Endpoint) (word : _root_.List Tile) : Prop :=
+    (_root_.List.rec (motive := fun _ => _root_.List Endpoint → Prop)
+      (fun here => here = last)
+      (fun tile _ rest here => here = beforeTile tile ∧ rest (afterTile tile)) word) first
+  let bendOn (a : Endpoint) (tile : Tile) : Prop :=
+    match tile.2.2 with
+    | .inl _ => False
+    | .inr (.inl b) => b = a
+    | .inr (.inr b) => b = a
+  let crossingOf (a b : Endpoint) (tile : Tile) : Prop :=
+    match tile.2.2 with
+    | .inl (x, y) => (x = a ∧ y = b) ∨ (x = b ∧ y = a)
+    | .inr _ => False
+  let allowedTile (m : Matching) (tile : Tile) : Prop :=
+    match tile.2.2 with
+    | .inl (a, b) => a ≠ b
+    | .inr (.inl a) => a < m.1 a ∧ a.val < r ∧ (m.1 a).val < r
+    | .inr (.inr a) => a < m.1 a ∧ r ≤ a.val ∧ r ≤ (m.1 a).val
+  let NormalWord (m : Matching) (word : _root_.List Tile) : Prop :=
+    (∀ tile ∈ word, allowedTile m tile) ∧
+    (∀ a : Endpoint, (word.filter (fun tile =>
+      @_root_.Decidable.decide (bendOn a tile) (_root_.Classical.propDecidable _))).length ≤ 1) ∧
+    (∀ a b : Endpoint, (word.filter (fun tile =>
+      @_root_.Decidable.decide (crossingOf a b tile) (_root_.Classical.propDecidable _))).length ≤ 1)
+  let Label := JPlus ⊕ JMinus
+  let labelValue : Label → A := fun
+    | .inl i => BPlus i
+    | .inr i => BMinus i
+  let Mark := Label × _root_.Nat
+  let Bubble := {mark : Mark //
+    match mark.1 with
+    | .inl _ => _root_.Even mark.2
+    | .inr _ => _root_.Odd mark.2}
+  let isCup (tile : Tile) : Prop :=
+    match tile.2.2 with
+    | .inr (.inr _) => True
+    | _ => False
+  let isCap (tile : Tile) : Prop :=
+    match tile.2.2 with
+    | .inr (.inl _) => True
+    | _ => False
+  let InBand (lower upper : _root_.List Tile) : Prop :=
+    (∀ tile ∈ lower, ¬ isCup tile) ∧ (∀ tile ∈ upper, ¬ isCap tile)
+  -- The chosen representative includes a cut with all caps below and all cups above.
+  let Representative (m : Matching) :=
+    Σ middle : _root_.List Endpoint,
+      {halves : _root_.List Tile × _root_.List Tile //
+        connects (bottom m) middle halves.1 ∧ connects middle (top m) halves.2 ∧
+        NormalWord m (halves.1 ++ halves.2) ∧ InBand halves.1 halves.2}
+  -- Decorations allow every source cut in the chosen word.
+  let Decorations (m : Matching) (rep : Representative m) :=
+    Σ marks : StringOf m → Mark, Σ bubbles : _root_.List Bubble, Σ middle : _root_.List Endpoint,
+      {halves : _root_.List Tile × _root_.List Tile //
+        rep.2.1.1 ++ rep.2.1.2 = halves.1 ++ halves.2 ∧
+        connects (bottom m) middle halves.1 ∧ connects middle (top m) halves.2 ∧
+        (bubbles ≠ [] → InBand halves.1 halves.2)}
+  let atBand (m : Matching) (rep : Representative m)
+      (marks : StringOf m → Mark) (bubbles : _root_.List Bubble) : Decorations m rep :=
+    ⟨marks, bubbles, rep.1, rep.2.1,
+      rfl, rep.2.2.1, rep.2.2.2.1, fun _ => rep.2.2.2.2.2⟩
+  let Diagram (representative : ∀ m : Matching, Representative m) :=
+    Σ m : Matching, Decorations m (representative m)
+  let renderIn {H : _root_.Nat × _root_.Nat → Type _}
+      (identity : ∀ n : _root_.Nat, H (n, n))
+      (cup : H (0, 2)) (cap : H (2, 0)) (cross : H (2, 2)) (dot : H (1, 1))
+      (token : A → H (1, 1))
+      (stack : ∀ {a b c : _root_.Nat}, H (a, b) → H (b, c) → H (a, c))
+      (tensor : ∀ {a b c d : _root_.Nat}, H (a, b) → H (c, d) → H (a + c, b + d))
+      (representative : ∀ m : Matching, Representative m)
+      (d : Diagram representative) : H (r, s) :=
+    let shift {a b c d : _root_.Nat} (h : a = c) (k : b = d) (f : H (a, b)) : H (c, d) :=
+      _root_.Eq.mp (_root_.congrArg (fun n => H (n, d)) h)
+        (_root_.Eq.mp (_root_.congrArg (fun n => H (a, n)) k) f)
+    let frame {a b : _root_.Nat} (left right : _root_.List Endpoint) (f : H (a, b)) :
+        H (left.length + a + right.length, left.length + b + right.length) :=
+      tensor (tensor (identity left.length) f) (identity right.length)
+    let width (left wires right : _root_.List Endpoint) :
+        left.length + wires.length + right.length = ((left ++ wires) ++ right).length := by
+      simp only [_root_.List.length_append]
+    let drawTile (tile : Tile) : H ((beforeTile tile).length, (afterTile tile).length) :=
+      match tile with
+      | (left, right, .inl (a, b)) =>
+        shift (width left [a, b] right) (width left [b, a] right) (frame left right cross)
+      | (left, right, .inr (.inl a)) =>
+        shift (width left [a, a] right) (width left [] right) (frame left right cap)
+      | (left, right, .inr (.inr a)) =>
+        shift (width left [] right) (width left [a, a] right) (frame left right cup)
+    let drawWord (last : _root_.List Endpoint) (word : _root_.List Tile) :
+        ∀ first : _root_.List Endpoint, connects first last word → H (first.length, last.length) :=
+      _root_.List.rec (motive := fun word =>
+        ∀ first : _root_.List Endpoint, connects first last word → H (first.length, last.length))
+        (fun first h => shift (_root_.congrArg _root_.List.length h.symm) rfl (identity last.length))
+        (fun tile _ drawRest first h =>
+          stack (shift (_root_.congrArg _root_.List.length h.1.symm) rfl (drawTile tile))
+            (drawRest (afterTile tile) h.2)) word
+    let dotPower : _root_.Nat → H (1, 1) :=
+      _root_.Nat.rec (identity 1) (fun _ power => stack power dot)
+    let tokenWithDots (mark : Mark) : H (1, 1) :=
+      stack (token (labelValue mark.1)) (dotPower mark.2)
+    let row : ∀ n : _root_.Nat, (_root_.Fin n → H (1, 1)) → H (n, n) :=
+      _root_.Nat.rec (fun _ => identity 0)
+        (fun n preceding atPosition =>
+          tensor (preceding (fun i => atPosition i.castSucc)) (atPosition (_root_.Fin.last n)))
+    let bubbleMorphism (b : Bubble) : H (0, 0) :=
+      stack (stack cup (tensor (identity 1) (tokenWithDots b.1))) cap
+    let bubbleRow (bubbles : _root_.List Bubble) : H (0, 0) :=
+      bubbles.foldr (fun b rest => tensor (bubbleMorphism b) rest) (identity 0)
+    let m := d.1
+    let marks := d.2.1
+    let bubbles := d.2.2.1
+    let middle := d.2.2.2.1
+    let halves := d.2.2.2.2
+    let lowerMarks : H (r, r) := row r (fun i =>
+      let j := _root_.Fin.castAdd s i
+      let partner := m.1 j
+      if r ≤ partner.val ∨ partner < j then tokenWithDots (marks (component m j))
+      else identity 1)
+    let upperMarks : H (s, s) := row s (fun i =>
+      let j := _root_.Fin.natAdd r i
+      let partner := m.1 j
+      if r ≤ partner.val ∧ j < partner then tokenWithDots (marks (component m j))
+      else identity 1)
+    let lowerWord : H (r, middle.length) :=
+      shift (by simp [bottom]) rfl (drawWord middle halves.1.1 (bottom m) halves.2.2.1)
+    let upperWord : H (middle.length, s) :=
+      shift rfl (by simp [top]) (drawWord (top m) halves.1.2 middle halves.2.2.2.1)
+    stack (stack (stack (stack lowerMarks lowerWord)
+      (tensor (identity middle.length) (bubbleRow bubbles))) upperWord) upperMarks
+  let P := _root_.AffineFrobeniusBrauerPresentation K A F
+  let typeOf {T : Type _} (_ : T) : Type _ := T
+  let Hom (b : _root_.Nat × _root_.Nat) := typeOf (P.1 (.inr (.inl (.inl b))) (fun i => _root_.Fin.elim0 i))
+  let identity (n : _root_.Nat) : Hom (n, n) := P.1 (.inl (.inl n)) (fun i => _root_.Fin.elim0 i)
+  let cup : Hom (0, 2) := P.1 (.inl (.inr (.inl 0))) (fun i => _root_.Fin.elim0 i)
+  let cap : Hom (2, 0) := P.1 (.inl (.inr (.inl 1))) (fun i => _root_.Fin.elim0 i)
+  let cross : Hom (2, 2) := P.1 (.inl (.inr (.inl 2))) (fun i => _root_.Fin.elim0 i)
+  let dot : Hom (1, 1) := P.1 (.inl (.inr (.inl 3))) (fun i => _root_.Fin.elim0 i)
+  let token (a : A) : Hom (1, 1) := P.1 (.inl (.inr (.inr a))) (fun i => _root_.Fin.elim0 i)
+  let stack {a b c : _root_.Nat} (lower : Hom (a, b)) (upper : Hom (b, c)) : Hom (a, c) :=
+    P.1 (.inr (.inr (.inl (a, b, c))))
+      (fun i => _root_.Fin.cases lower (fun j => _root_.Fin.cases upper (fun k => _root_.Fin.elim0 k) j) i)
+  let tensor {a b c d : _root_.Nat} (left : Hom (a, b)) (right : Hom (c, d)) : Hom (a + c, b + d) :=
+    P.1 (.inr (.inr (.inr ((a, b), (c, d)))))
+      (fun i => _root_.Fin.cases left (fun j => _root_.Fin.cases right (fun k => _root_.Fin.elim0 k) j) i)
+  let evaluate (representative : ∀ m : Matching, Representative m) :
+      Diagram representative → Hom (r, s) :=
+    renderIn (H := Hom) identity cup cap cross dot token (@stack) (@tensor) representative
+  Σ representative : (∀ m : Matching, Representative m),
+    Σ render : Diagram representative → Hom (r, s),
+      {D : _root_.Set (Hom (r, s)) //
+        (∀ d : Diagram representative, render d = evaluate representative d) ∧
+        (∀ f : Hom (r, s), f ∈ D ↔ ∃ d : Diagram representative, render d = f) ∧
+        (∀ (m : Matching) (marks : StringOf m → Mark) (bubbles : _root_.List Bubble),
+          render ⟨m, atBand m (representative m) marks bubbles⟩ ∈ D)} := fun K A _ _ _ F JPlus JMinus => by
+  intro Eigenspace BPlus BMinus plusHomogeneous minusHomogeneous r s
+  intro Endpoint Matching StringOf component bottom top Move Tile inputWires outputWires
+  intro beforeTile afterTile connects bendOn crossingOf allowedTile NormalWord
+  intro Label labelValue Mark Bubble isCup isCap InBand Representative Decorations atBand Diagram renderIn
+  intro P typeOf Hom identity cup cap cross dot token stack tensor evaluate
+  let representative (m : Matching) : Representative m :=
+    _root_.Classical.choice (by
+      obtain ⟨middle, lower, upper, certified⟩ :=
+        (show ∃ (middle : _root_.List Endpoint) (lower upper : _root_.List Tile),
+        connects (bottom m) middle lower ∧ connects middle (top m) upper ∧
+        NormalWord m (lower ++ upper) ∧ InBand lower upper from
+          _root_.decoratedBrauerMatchingSet_existsBand r s m)
+      exact ⟨⟨middle, ⟨(lower, upper), certified⟩⟩⟩)
+  exact ⟨representative, evaluate representative, _root_.Set.range (evaluate representative), ⟨
+    (show ∀ d : Diagram representative, evaluate representative d = evaluate representative d
+      from fun _ => rfl),
+    (show ∀ f : Hom (r, s), f ∈ _root_.Set.range (evaluate representative) ↔
+      ∃ d : Diagram representative, evaluate representative d = f from fun _ => _root_.Iff.rfl),
+    (show ∀ (m : Matching) (marks : StringOf m → Mark) (bubbles : _root_.List Bubble),
+      evaluate representative ⟨m, atBand m (representative m) marks bubbles⟩ ∈
+        _root_.Set.range (evaluate representative)
+      from fun m marks bubbles => ⟨⟨m, atBand m (representative m) marks bubbles⟩, rfl⟩)⟩⟩
 ```
 
 Immediate internal dependencies: AffineFrobeniusBrauerPresentation.
@@ -708,7 +1007,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](BrauerCounterexample/DecoratedBrauerMatchingSet.lean), [compilation evidence](evidence/DecoratedBrauerMatchingSet-compile.json).
+Files: [reviewed translation](translations/DecoratedBrauerMatchingSet.json), [proof](BrauerCounterexample/DecoratedBrauerMatchingSet.lean), [compilation evidence](evidence/DecoratedBrauerMatchingSet-compile.json).
 
 ## CyclicTokenClosure: Cyclic token closure
 
@@ -748,8 +1047,31 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture, p. 2, §2, Lemma 2.1 and equation (4). The theorem uses the purely even grading, all natural dot powers, and the right-leg token below the dots. It asserts linearity, cyclicity on products, and vanishing on the linear span of all associative commutators. The owner clarification in input.request places the equations in the unspecialized presented category. RightTokenClosure supplies the closure in that category and the linear operations are those of its presentation. https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=2
+
+The defect report applies cyclicity to the zero-member counterexample to Conjecture 4.4 and leaves a corrected basis theorem open. The selected Lemma 2.1 retains its article statement. https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md
+
+The shared-slot Lean check used the compiled presentation checkpoint and the exact accepted RightTokenClosure signature as a section parameter because its proof is pending. [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+
 ```lean
--- pending
+theorem CyclicTokenClosure : ∀ (K : Type*) (A : Type*) [Field K] [Ring A] [Algebra K A]
+  (F : _root_.SymmetricInvolutiveFrobeniusData K A)
+  (purelyEven : F.1 1 = ⊥),
+  let β := (_root_.RightTokenClosure K A F purelyEven).1
+  let apply := (_root_.AffineFrobeniusBrauerPresentation K A F).1
+  let zero := apply (.inr (.inl (.inl (0, 0)))) (fun j => Fin.elim0 j)
+  let EndUnit := type_of% zero
+  let add (f g : EndUnit) : EndUnit :=
+    apply (.inr (.inl (.inr (.inr (.inl (0, 0))))))
+      (Fin.cases f (Fin.cases g (fun j => Fin.elim0 j)))
+  let scale (k : K) (f : EndUnit) : EndUnit :=
+    apply (.inr (.inl (.inr (.inl ((0, 0), k)))))
+      (Fin.cases f (fun j => Fin.elim0 j))
+  let commutators := Submodule.span K {c : A | ∃ a b : A, c = a * b - b * a}
+  ∀ n : Nat,
+    (∀ (k l : K) (a b : A), β n (k • a + l • b) = add (scale k (β n a)) (scale l (β n b))) ∧
+    (∀ a b : A, β n (a * b) = β n (b * a)) ∧
+    (∀ c : A, c ∈ commutators → β n c = zero)
 ```
 
 Immediate internal dependencies: RightTokenClosure.
@@ -758,7 +1080,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: MathlibSpanInclusion (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](BrauerCounterexample/CyclicTokenClosure.lean), [compilation evidence](evidence/CyclicTokenClosure-compile.json).
+Files: [reviewed translation](translations/CyclicTokenClosure.json), [proof](BrauerCounterexample/CyclicTokenClosure.lean), [compilation evidence](evidence/CyclicTokenClosure-compile.json).
 
 ## AllAlgebraAndBasisHypotheses: All algebra and basis hypotheses
 
@@ -1011,8 +1333,38 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. Ian Xiao’s English manuscript, §4, setup and Theorem 4.1 proof step 1, with the closure in (4) and the concrete data and bases in (5)–(7). AllAlgebraAndBasisHypotheses supplies the permitted Frobenius data and the full specified eigenbases, whose labels are homogeneous in the purely even grading. The positive-basis label and even dot count give the admissibility conditions in Definition 4.3. The owner clarification in input.request places the equality in the unspecialized presented category. Its monoidal unit has boundary (0, 0), and the zero is the zero morphism at that boundary. https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=4 https://arxiv.org/pdf/2403.09103v2#page=20
+
+The checked defect report identifies an admissible two-dot zero member for the original Conjecture 4.4 and leaves a corrected basis theorem open. The report records no defect or replacement for the selected undotted identity. https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md
+
+The endpoint type elaborated successfully through the shared compilation slot using the compiled presentation checkpoint and the exact accepted RightTokenClosure signature as a parameter because its defining proof is pending. [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+
 ```lean
--- pending
+theorem AdmissibleUndottedBubbleVanishes : let bubbleVanishes (K : Type) (A : Type) [Field K] [Ring A] [Algebra K A]
+    (F : _root_.SymmetricInvolutiveFrobeniusData K A) (purelyEven : F.1 1 = ⊥) (a : A) : Prop :=
+  let β := (_root_.RightTokenClosure K A F purelyEven).1
+  let apply := (_root_.AffineFrobeniusBrauerPresentation K A F).1
+  let zero := apply (.inr (.inl (.inl (0, 0)))) (fun j => Fin.elim0 j)
+  β 0 a = zero
+let G := Equiv.Perm (Fin 3)
+let A := MonoidAlgebra Complex G
+let data := _root_.ComplexS3GroupAlgebraData
+let basis : Module.Basis G Complex A := data.2.1
+let u : G := data.1.2.1
+let v : G := data.1.2.2.1
+let h : G := data.1.2.2.2
+let a : A := data.2.2.1.1
+let trace : LinearMap (RingHom.id Complex) A Complex := data.2.2.2.1.1
+let star : Module.End Complex A := LinearEquiv.toLinearMap data.2.2.2.2.1.1
+let grading : ZMod 2 → Submodule Complex A := data.2.2.2.2.2.1
+∀ (F : _root_.SymmetricInvolutiveFrobeniusData Complex A)
+  (hF : F.1 = grading ∧ F.2.1 = trace ∧ F.2.2.1 = star)
+  (positive : Module.Basis (Fin 5) Complex (Module.End.eigenspace star (1 : Complex)))
+  (negative : Module.Basis (Fin 1) Complex (Module.End.eigenspace star (-1 : Complex))),
+  Set.range (fun i => (positive i : A)) = {basis 1, basis u, basis v, a, basis h + basis h⁻¹} →
+  Set.range (fun i => (negative i : A)) = {basis h - basis h⁻¹} →
+  let purelyEven : F.1 1 = ⊥ := Eq.trans (congrFun hF.1 (1 : ZMod 2)) data.2.2.2.2.2.2.2
+  (a ∈ Set.range (fun i => (positive i : A)) ∧ Even (0 : Nat)) ∧ bubbleVanishes Complex A F purelyEven a
 ```
 
 Immediate internal dependencies: AllAlgebraAndBasisHypotheses, CyclicTokenClosure, RightTokenClosure, ComplexS3GroupAlgebraData.
@@ -1021,7 +1373,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](BrauerCounterexample/AdmissibleUndottedBubbleVanishes.lean), [compilation evidence](evidence/AdmissibleUndottedBubbleVanishes-compile.json).
+Files: [reviewed translation](translations/AdmissibleUndottedBubbleVanishes.json), [proof](BrauerCounterexample/AdmissibleUndottedBubbleVanishes.lean), [compilation evidence](evidence/AdmissibleUndottedBubbleVanishes-compile.json).
 
 ## DecoratedThroughStringWithZeroBubble: Admitted decorated through-string with a zero bubble
 
@@ -1145,8 +1497,33 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture, p. 5, §6, opening sentence, with p. 2, §2, equation (4) and Lemma 2.1. For every natural dot power in the purely even case, the statement gives a unique linear descent through the vector-space quotient by the span of associative commutators. RightTokenClosure implements right-to-left composition with the token below the dot power on the right leg, including zero dots in degree zero. The linearity equation uses the addition and scalar action on the unit endomorphisms of AffineFrobeniusBrauerPresentation. The owner clarification in input.request requires the unspecialized presented category as codomain, consistent with the manuscript. https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=5
+
+The defect report confirms a defect in the printed Conjecture 4.4 and leaves a corrected cocenter-based basis theorem open. It records no defect or correction for this factorization statement. https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md
+
+The shared-slot Lean check used the retained compiled presentation and the exact accepted RightTokenClosure signature as a local parameter because its proof is pending. The declaration checked here is the endpoint type. [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+
 ```lean
--- pending
+theorem TokenClosureFactorsThroughCommutatorQuotient : ∀ (K : Type*) (A : Type*) [_root_.Field K] [_root_.Ring A] [_root_.Algebra K A]
+  (F : _root_.SymmetricInvolutiveFrobeniusData K A)
+  (purelyEven : F.1 1 = ⊥),
+  let β := (_root_.RightTokenClosure K A F purelyEven).1
+  let apply := (_root_.AffineFrobeniusBrauerPresentation K A F).1
+  let zero := apply (.inr (.inl (.inl (0, 0)))) (fun j => _root_.Fin.elim0 j)
+  let EndUnit := type_of% zero
+  let add (f g : EndUnit) : EndUnit :=
+    apply (.inr (.inl (.inr (.inr (.inl (0, 0))))))
+      (_root_.Fin.cases f (_root_.Fin.cases g (fun j => _root_.Fin.elim0 j)))
+  let scale (k : K) (f : EndUnit) : EndUnit :=
+    apply (.inr (.inl (.inr (.inl ((0, 0), k)))))
+      (_root_.Fin.cases f (fun j => _root_.Fin.elim0 j))
+  let commutators := _root_.Submodule.span K {c : A | ∃ a b : A, c = a * b - b * a}
+  let Cocenter := _root_.HasQuotient.Quotient A commutators
+  ∀ n : _root_.Nat,
+    ∃! descend : Cocenter → EndUnit,
+      (∀ a : A, descend (_root_.Submodule.mkQ commutators a) = β n a) ∧
+      (∀ (k l : K) (x y : Cocenter),
+        descend (k • x + l • y) = add (scale k (descend x)) (scale l (descend y)))
 ```
 
 Immediate internal dependencies: CyclicTokenClosure, RightTokenClosure.
@@ -1155,4 +1532,4 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: MathlibQuotientLift (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](BrauerCounterexample/TokenClosureFactorsThroughCommutatorQuotient.lean), [compilation evidence](evidence/TokenClosureFactorsThroughCommutatorQuotient-compile.json).
+Files: [reviewed translation](translations/TokenClosureFactorsThroughCommutatorQuotient.json), [proof](BrauerCounterexample/TokenClosureFactorsThroughCommutatorQuotient.lean), [compilation evidence](evidence/TokenClosureFactorsThroughCommutatorQuotient-compile.json).
