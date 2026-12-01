@@ -1,0 +1,754 @@
+# Project
+
+## SymmetricInvolutiveFrobeniusData: Permitted symmetric involutive Frobenius superalgebra data
+
+Prerequisite; pending.
+
+### Article
+
+No original article statement.
+
+### Alphabeta Math
+
+We use the published revision of \cite{SS}, arXiv:2403.09103v2,
+18~September 2025. Its conventions are a field $\Bbbk$ of characteristic
+different from two and a finite-dimensional associative unital superalgebra
+$A$ with an even functional $\tau:A\to\Bbbk$. The pairing
+$(a,b)\mapsto\tau(ab)$ is nondegenerate and satisfies
+$\tau(ab)=(-1)^{\bar a\bar b}\tau(ba)$ on homogeneous elements.
+An involution is an even \emph{$\Bbbk$-linear} map $\star$ with
+\[
+ (a^\star)^\star=a,\qquad
+ (ab)^\star=(-1)^{\bar a\bar b}b^\star a^\star,\qquad
+ \tau(a^\star)=\tau(a).
+\]
+These are Definitions~2.1--2.2 of \cite[pp.~4--5]{SS}. In particular
+commutativity of $A$ is not a hypothesis.
+
+[Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture, p. 1, §1, base field, graded algebra, Frobenius form and involution; comparator arXiv:2403.09103v2, §2.1 and Definitions 2.1–2.2, pp. 4–5. Verbatim LaTeX from the Alphabeta project source.](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/5c9b16a774da4c99a5cc34b7aa69845ccbd6bd89/english/affine-frobenius-brauer-counterexample.tex#L77-L90)
+
+### Lean statement
+
+Translation source: portal. Alphabeta item SymmetricInvolutiveFrobeniusData is the new manuscript’s §1 definition of the permitted data, with arXiv:2403.09103v2, Definitions 2.1–2.2, as context. The owner’s request specifies coefficient-preserving linear inversion for the later complex group-algebra example. Here the involution is linear over the arbitrary base field, and the grading allows odd elements. The defect report records a two-dot zero-bubble counterexample to Conjecture 4.4, while the new manuscript uses a zero-dot witness. The report identifies no defect in the permitted-data conventions. Portal item (https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/5c9b16a774da4c99a5cc34b7aa69845ccbd6bd89/english/affine-frobenius-brauer-counterexample.tex#L77-L90). Defect report (https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md). [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+
+```lean
+def SymmetricInvolutiveFrobeniusData : ∀ (K : Type*) (A : Type*) [Field K] [Ring A] [Algebra K A], Type _ := fun K A _ _ _ =>
+  let sign (i j : ZMod 2) : K := (-1 : K) ^ (ZMod.val i * ZMod.val j)
+  Σ grading : ZMod 2 → Submodule K A,
+    Σ trace : LinearMap (RingHom.id K) A K,
+      { involution : LinearMap (RingHom.id K) A A //
+        (2 : K) ≠ 0 ∧
+        Module.Finite K A ∧
+        DirectSum.IsInternal grading ∧
+        SetLike.GradedMonoid grading ∧
+        (∀ a : A, a ∈ grading 1 → trace a = 0) ∧
+        LinearMap.Nondegenerate (LinearMap.compr₂ (LinearMap.mul K A) trace) ∧
+        (∀ (i j : ZMod 2) (a b : A), a ∈ grading i → b ∈ grading j →
+          trace (a * b) = sign i j * trace (b * a)) ∧
+        (∀ (i : ZMod 2) (a : A), a ∈ grading i → involution a ∈ grading i) ∧
+        Function.Involutive (fun a : A => involution a) ∧
+        (∀ (i j : ZMod 2) (a b : A), a ∈ grading i → b ∈ grading j →
+          involution (a * b) = sign i j • (involution b * involution a)) ∧
+        (∀ a : A, trace (involution a) = trace a) }
+```
+
+Immediate internal dependencies: none.
+
+Existing repository dependencies: none.
+
+Immediate external dependencies: MathlibBilinearProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+
+Files: [reviewed translation](translations/SymmetricInvolutiveFrobeniusData.json), [proof](BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean), [compilation evidence](evidence/SymmetricInvolutiveFrobeniusData-compile.json).
+
+## ComplexS3GroupAlgebraData: Complex S3 group algebra, identity trace and linear inversion
+
+Prerequisite; pending.
+
+### Article
+
+No original article statement.
+
+### Alphabeta Math
+
+Let $G=S_3$, with permutations composed right to left, and set
+\[
+ t=(12),\quad u=(23),\quad v=(13),\quad h=(123),\qquad a=t-u.
+\]
+We write the same symbol for a permutation and its standard basis
+element in $A=\C[G]$. Define
+\begin{equation}\label{eq:example}
+ \tau\Bigl(\sum_{g\in G}c_g g\Bigr)=c_1,\qquad
+ \Bigl(\sum_{g\in G}c_g g\Bigr)^\star=\sum_{g\in G}c_g g^{-1}.
+\end{equation}
+All elements are even. In particular \eqref{eq:example} does not
+conjugate complex coefficients.
+
+[Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture, p. 3, §3, setup through equation (5). Verbatim LaTeX from the Alphabeta project source.](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/5c9b16a774da4c99a5cc34b7aa69845ccbd6bd89/english/affine-frobenius-brauer-counterexample.tex#L198-L209)
+
+### Lean statement
+
+Translation source: portal. Alphabeta project item ComplexS3GroupAlgebraData, Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture, p. 3, §3, setup through equation (5). The pinned portal passage is the sole endpoint source. The owner request specifies the identity-coefficient trace and complex-linear inversion, implemented by reindexing group coefficients. Labels 1, 2 and 3 are encoded as 0, 1 and 2 in Fin 3, so right-to-left multiplication gives h = t * u. The grading is concentrated in degree zero. The checked defect report concerns the printed Conjecture 4.4 and records a zero proposed basis member using an admissible two-dot bubble. The manuscript uses an admissible undotted bubble with the same algebra setup. The report leaves a corrected cocenter-based basis theorem open. https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/5c9b16a774da4c99a5cc34b7aa69845ccbd6bd89/english/affine-frobenius-brauer-counterexample.tex#L198-L209 https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+
+```lean
+def ComplexS3GroupAlgebraData : let G := Equiv.Perm (Fin 3)
+let A := MonoidAlgebra Complex G
+Σ permutations : G × G × G × G,
+  Σ basis : Module.Basis G Complex A,
+    {a : A // a = basis permutations.1 - basis permutations.2.1} ×
+    {τ : A →ₗ[Complex] Complex // ∀ z : A, τ z = MonoidAlgebra.coeff z (1 : G)} ×
+    {star : A ≃ₗ[Complex] A // ∀ (z : A) (g : G),
+      MonoidAlgebra.coeff (star z) g = MonoidAlgebra.coeff z g⁻¹} ×
+    {grading : ZMod 2 → Submodule Complex A // grading 0 = ⊤ ∧ grading 1 = ⊥} := let G := Equiv.Perm (Fin 3)
+let A := MonoidAlgebra Complex G
+let t : G := Equiv.swap 0 1
+let u : G := Equiv.swap 1 2
+let v : G := Equiv.swap 0 2
+let h : G := t * u
+let basis : Module.Basis G Complex A := MonoidAlgebra.basis G Complex
+let a : A := basis t - basis u
+let τ : A →ₗ[Complex] Complex :=
+  (Finsupp.lapply (R := Complex) (1 : G)).comp
+    (MonoidAlgebra.coeffLinearEquiv Complex).toLinearMap
+let star : A ≃ₗ[Complex] A :=
+  MonoidAlgebra.mapDomainLinearEquiv Complex Complex (Equiv.inv G)
+let grading : ZMod 2 → Submodule Complex A := fun degree =>
+  if degree = 0 then ⊤ else ⊥
+⟨(t, u, v, h), basis,
+  ⟨a, show a = basis t - basis u from rfl⟩,
+  ⟨τ, show ∀ z : A, τ z = MonoidAlgebra.coeff z (1 : G) from fun _ => rfl⟩,
+  ⟨star, show ∀ (z : A) (g : G),
+    MonoidAlgebra.coeff (star z) g = MonoidAlgebra.coeff z g⁻¹ from
+      fun z g => Finsupp.equivMapDomain_apply (Equiv.inv G) (MonoidAlgebra.coeff z) g⟩,
+  ⟨grading, show grading 0 = ⊤ ∧ grading 1 = ⊥ from by
+    constructor
+    · exact ite_eq_left rfl
+    · exact ite_eq_right (by decide)⟩⟩
+```
+
+Immediate internal dependencies: none.
+
+Existing repository dependencies: none.
+
+Immediate external dependencies: MathlibMonoidAlgebra, MathlibGroupBasis, MathlibGroupCoordinateEquivalence, MathlibFinitelySupportedCoefficient, MathlibGroupRelabeling, MathlibGroupInversionEquivalence (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+
+Files: [reviewed translation](translations/ComplexS3GroupAlgebraData.json), [proof](BrauerCounterexample/ComplexS3GroupAlgebraData.lean), [compilation evidence](evidence/ComplexS3GroupAlgebraData-compile.json).
+
+## FiniteGroupAlgebraIdentityTrace: Identity-coefficient Frobenius pairing of a finite group algebra
+
+Prerequisite; pending.
+
+### Article
+
+No original article statement.
+
+### Alphabeta Math
+
+Let $G$ be a finite group and $k$ a field. The bilinear form
+
+$$ \langle x,y\rangle:=\text{the coefficient of }[e]\text{ in }xy $$
+
+on the group algebra $k[G]$ is associative, symmetric, and nondegenerate.
+Hence $k[G]$ is a symmetric Frobenius algebra.
+
+[Alphabeta Math item prop-group-algebra-in-defining-characteristic-is-a-symmetric-frobenius-algebra, Statement. Its actual field hypothesis is arbitrary characteristic.](https://github.com/Alphabeta-Math/alphabetamath/blob/363e86f797eea4a7200d9ba311d75b4099d494e4/items/prop-group-algebra-in-defining-characteristic-is-a-symmetric-frobenius-algebra.md#L24-L29)
+
+### Lean statement
+
+Translation source: portal. The plan supplies this endpoint through the Statement of Alphabeta Math item prop-group-algebra-in-defining-characteristic-is-a-symmetric-frobenius-algebra. The Statement quantifies over fields of arbitrary characteristic. Finite dimensionality and the associative, symmetric, nondegenerate identity-coefficient pairing express the symmetric Frobenius conclusion. The owner specifies this trace for the complex S3 example and requires internal vanishing in the presented category for the diagrammatic endpoints. The checked literature report confines its confirmed finding to the zero member in the proposed basis of Definition 4.3 and Conjecture 4.4. https://github.com/Alphabeta-Math/alphabetamath/blob/363e86f797eea4a7200d9ba311d75b4099d494e4/items/prop-group-algebra-in-defining-characteristic-is-a-symmetric-frobenius-algebra.md#L24-L29 [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+
+```lean
+theorem FiniteGroupAlgebraIdentityTrace : ∀ (k : Type*) (G : Type*) [Field k] [Group G] [Finite G],
+  let trace : LinearMap (RingHom.id k) (MonoidAlgebra k G) k :=
+    LinearMap.comp (Finsupp.lapply (R := k) (M := k) (1 : G))
+      (LinearEquiv.toLinearMap (MonoidAlgebra.coeffLinearEquiv k))
+  let pairing : LinearMap.BilinForm k (MonoidAlgebra k G) :=
+    LinearMap.compr₂ (LinearMap.mul k (MonoidAlgebra k G)) trace
+  Module.Finite k (MonoidAlgebra k G) ∧
+    (∀ x y z : MonoidAlgebra k G, pairing (x * y) z = pairing x (y * z)) ∧
+    LinearMap.BilinForm.IsSymm pairing ∧
+    LinearMap.BilinForm.Nondegenerate pairing
+```
+
+Immediate internal dependencies: none.
+
+Existing repository dependencies: none.
+
+Immediate external dependencies: MathlibMonoidAlgebra, MathlibGroupBasis, MathlibInverseCoefficientRecovery, MathlibGroupCoordinateEquivalence, MathlibFinitelySupportedCoefficient, MathlibBilinearProduct, MathlibGroupLinearMapExt (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+
+Files: [reviewed translation](translations/FiniteGroupAlgebraIdentityTrace.json), [proof](BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean), [compilation evidence](evidence/FiniteGroupAlgebraIdentityTrace-compile.json).
+
+## AffineFrobeniusBrauerPresentation: Unspecialized affine Frobenius–Brauer presentation
+
+Prerequisite; pending.
+
+### Article
+
+No original article statement.
+
+### Alphabeta Math
+
+of these spaces. The category $\AB(A,\star)$ is the unspecialized,
+strict $\Bbbk$-linear monoidal supercategory of
+\cite[Definitions~3.1 and 3.7, pp.~8 and 11]{SS}. It has one generating
+object $I$, even cup and cap, a crossing, a linear family of tokens
+$\tok_a:I\to I$, and an even affine dot $z:I\to I$.
+We impose no bubble specialization parameter $d$ and do not pass to an
+incarnation functor.
+
+[Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture, p. 1, §1; exact defining equations and teleporter conventions referenced there are arXiv:2403.09103v2, Definitions 3.1 and 3.7, pp. 8 and 11, with §3.2, pp. 9–11. Verbatim LaTeX from the Alphabeta project source.](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/5c9b16a774da4c99a5cc34b7aa69845ccbd6bd89/english/affine-frobenius-brauer-counterexample.tex#L93-L99)
+
+### Lean statement
+
+```lean
+-- pending
+```
+
+Immediate internal dependencies: SymmetricInvolutiveFrobeniusData.
+
+Existing repository dependencies: none.
+
+Immediate external dependencies: MathlibBasisCoordinate, MathlibNondegenerateToDual, MathlibFreeLinearExtension, MathlibQuotientProjection, MathlibQuotientEquality, MathlibQuotientLift (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+
+Files: [proof](BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean), [compilation evidence](evidence/AffineFrobeniusBrauerPresentation-compile.json).
+
+## RightTokenClosure: Actual dotted right-token closure in the presented category
+
+Prerequisite; pending.
+
+### Article
+
+No original article statement.
+
+### Alphabeta Math
+
+For this section suppose $A$ is purely even. Write
+$\eta:\one\to I\otimes I$ for the cup and
+$\epsilon:I\otimes I\to\one$ for the cap; composition is read right
+to left. The source relations give
+\begin{align}
+ \tok_{\lambda a+\mu b}&=\lambda\tok_a+\mu\tok_b,&
+ \tok_1&=\Id_I,& \tok_a\tok_b&=\tok_{ab},\label{eq:tokens}\\
+ \epsilon(\tok_a\otimes1)&=\epsilon(1\otimes\tok_{a^\star}),&
+ (\tok_a\otimes1)\eta&=(1\otimes\tok_{a^\star})\eta,\label{eq:bends}\\
+ z\tok_a&=\tok_a z.\label{eq:dot}
+\end{align}
+Here \eqref{eq:tokens} and the cap identity are \cite[(3.2), p.~8]{SS};
+the cup identity is \cite[Lemma~3.2, (3.4), p.~9]{SS}; and
+\eqref{eq:dot} is \cite[(3.12), p.~11]{SS}. All maps involved are even,
+so interchange has no super sign. For $n\in\N$ define the actual
+right-token closure
+\begin{equation}\label{eq:closure}
+ \beta_n(a)=\epsilon(1\otimes z^n\tok_a)\eta
+       \ \in\End_{\AB(A,\star)}(\one).
+\end{equation}
+The dot power is above the token. Diagrammatically,
+
+[Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture, p. 2, §2, setup and equation (4) with the purely even hypothesis. Verbatim LaTeX from the Alphabeta project source.](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/5c9b16a774da4c99a5cc34b7aa69845ccbd6bd89/english/affine-frobenius-brauer-counterexample.tex#L127-L147)
+
+### Lean statement
+
+```lean
+-- pending
+```
+
+Immediate internal dependencies: AffineFrobeniusBrauerPresentation.
+
+Existing repository dependencies: none.
+
+Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+
+Files: [proof](BrauerCounterexample/RightTokenClosure.lean), [compilation evidence](evidence/RightTokenClosure-compile.json).
+
+## DecoratedBrauerMatchingSet: Definition 4.3 set of decorated Brauer matching morphisms
+
+Prerequisite; pending.
+
+### Article
+
+No original article statement.
+
+### Alphabeta Math
+
+Let $E_\pm=\{a:a^\star=\pm a\}$ and fix homogeneous bases $B_\pm$
+of these spaces. The category $\AB(A,\star)$ is the unspecialized,
+strict $\Bbbk$-linear monoidal supercategory of
+\cite[Definitions~3.1 and 3.7, pp.~8 and 11]{SS}. It has one generating
+object $I$, even cup and cap, a crossing, a linear family of tokens
+$\tok_a:I\to I$, and an even affine dot $z:I\to I$.
+We impose no bubble specialization parameter $d$ and do not pass to an
+incarnation functor.
+
+The proposed normal forms start with one representative of each Brauer
+matching. The representative has no closed components, tokens or dots;
+each string has at most one critical point, no self-intersection, and
+crosses another string at most once. Each open string is then decorated
+with one token from $B_+\cup B_-$ and a nonnegative number of affine dots,
+at the endpoint prescribed in \cite[Definition~4.3, pp.~20--21]{SS}.
+A bubble chain is added on the right. Its constituent bubbles have
+an even number of dots and a token from $B_+$, or an odd number of dots
+and a token from $B_-$. Zero dots are allowed. Dots lie just above
+their token; tokens near the same boundary are at the same height;
+bubbles lie between any cups and caps of the underlying matching.
+
+[Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture, pp. 1–2, §1; exact endpoint, bubble-chain and height conventions in arXiv:2403.09103v2, Definition 4.3 and enclosing text, pp. 20–21. Verbatim LaTeX from the Alphabeta project source.](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/5c9b16a774da4c99a5cc34b7aa69845ccbd6bd89/english/affine-frobenius-brauer-counterexample.tex#L92-L111)
+
+### Lean statement
+
+```lean
+-- pending
+```
+
+Immediate internal dependencies: AffineFrobeniusBrauerPresentation.
+
+Existing repository dependencies: none.
+
+Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+
+Files: [proof](BrauerCounterexample/DecoratedBrauerMatchingSet.lean), [compilation evidence](evidence/DecoratedBrauerMatchingSet-compile.json).
+
+## CyclicTokenClosure: Cyclic token closure
+
+Main result; pending.
+
+### Article
+
+For this section suppose $A$ is purely even. Write $\eta:\mathbf{1}\to I\otimes I$ for the cup and $\epsilon:I\otimes I\to\mathbf{1}$ for the cap; composition is read right to left.
+
+
+The source relations give
+\begin{align}
+ \theta_{\lambda a+\mu b}&=\lambda\theta_a+\mu\theta_b,&
+ \theta_1&=\operatorname{id}_I,& \theta_a\theta_b&=\theta_{ab},\tag{1}\\
+ \epsilon(\theta_a\otimes1)&=\epsilon(1\otimes\theta_{a^\star}),&
+ (\theta_a\otimes1)\eta&=(1\otimes\theta_{a^\star})\eta,\tag{2}\\
+ z\theta_a&=\theta_a z.\tag{3}
+\end{align}
+Here (1) and the cap identity are [1, (3.2), p. 8]; the cup identity is [1, Lemma 3.2, (3.4), p. 9]; and (3) is [1, (3.12), p. 11]. All maps involved are even, so interchange has no super sign. For $n\in\mathbb N$ define the actual right-token closure
+\[
+ \beta_n(a)=\epsilon(1\otimes z^n\theta_a)\eta\ \in\operatorname{End}_{\mathcal{AB}(A,\star)}(\mathbf{1}).\tag{4}
+\]
+The dot power is above the token.
+
+
+Lemma 2.1 (Cyclic token closure). For every $n\in\mathbb N$, the map $a\mapsto\beta_n(a)$ is $\Bbbk$-linear and
+\[
+ \beta_n(ab)=\beta_n(ba)\qquad(a,b\in A).
+\]
+In particular it vanishes on the vector subspace $[A,A]$ spanned by associative commutators.
+
+[Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture (2 December 2026), p. 2, §2, relations (1)–(3), closure (4), and Lemma 2.1 (lem:cyclic).](https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=2)
+
+### Alphabeta Math
+
+No Alphabeta Math source recorded.
+
+### Lean statement
+
+```lean
+-- pending
+```
+
+Immediate internal dependencies: RightTokenClosure.
+
+Existing repository dependencies: none.
+
+Immediate external dependencies: MathlibSpanInclusion (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+
+Files: [proof](BrauerCounterexample/CyclicTokenClosure.lean), [compilation evidence](evidence/CyclicTokenClosure-compile.json).
+
+## AllAlgebraAndBasisHypotheses: All algebra and basis hypotheses
+
+Main result; pending.
+
+### Article
+
+Let $G=S_3$, with permutations composed right to left, and set
+\[
+ t=(12),\quad u=(23),\quad v=(13),\quad h=(123),\qquad a=t-u.
+\]
+We write the same symbol for a permutation and its standard basis element in $A=\mathbb C[G]$. Define
+\[
+ \tau\Bigl(\sum_{g\in G}c_g g\Bigr)=c_1,\qquad
+ \Bigl(\sum_{g\in G}c_g g\Bigr)^\star=\sum_{g\in G}c_g g^{-1}.\tag{5}
+\]
+All elements are even. In particular (5) does not conjugate complex coefficients.
+
+
+Proposition 3.1 (All algebra and basis hypotheses). The triple $(A,\tau,\star)$ is a symmetric involutive Frobenius superalgebra permitted by [1]. Valid homogeneous involution eigenbases are
+\[
+ B_+=\{1,u,v,a,h+h^{-1}\},\qquad B_-=\{h-h^{-1}\}.\tag{6}
+\]
+Moreover $a\ne0$, $a^\star=a$, and, for $x=th^{-1}$ and $y=h$,
+\[
+ xy=t,\qquad yx=u,\qquad a=xy-yx.\tag{7}
+\]
+
+[Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture (2 December 2026), p. 3, §3, setup (5) and Proposition 3.1 (prop:example), including (6) and (7). See p. 1, §1, for the algebra and involution conventions from [1, Definitions 2.1–2.2, pp. 4–5].](https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=3)
+
+### Alphabeta Math
+
+No Alphabeta Math source recorded.
+
+### Lean statement
+
+Translation source: article. Ian Xiao’s English manuscript, p. 3, §3, Proposition 3.1 and equations (5)–(7), uses the permitted-data conventions in §1 and Samchuck-Schnarch’s Definitions 2.1–2.2. The owner’s request confirms the identity-coefficient trace, complex-linear inversion and full involution eigenspace bases. The existing S3 data indexes labels 1, 2 and 3 by 0, 1 and 2 in Fin 3, with multiplication composed right to left and grading concentrated in degree zero. The ranges of the two bases give the label sets in (6). The defect report identifies the zero member of the proposed basis in the original Conjecture 4.4 and records no defect or correction for Proposition 3.1. https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=3 https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+
+```lean
+theorem AllAlgebraAndBasisHypotheses : let G := Equiv.Perm (Fin 3)
+let A := MonoidAlgebra Complex G
+let data := _root_.ComplexS3GroupAlgebraData
+let t : G := data.1.1
+let u : G := data.1.2.1
+let v : G := data.1.2.2.1
+let h : G := data.1.2.2.2
+let basis : Module.Basis G Complex A := data.2.1
+let a : A := data.2.2.1.1
+let trace : LinearMap (RingHom.id Complex) A Complex := data.2.2.2.1.1
+let star : Module.End Complex A := LinearEquiv.toLinearMap data.2.2.2.2.1.1
+let grading : ZMod 2 → Submodule Complex A := data.2.2.2.2.2.1
+let x : A := basis t * basis h⁻¹
+let y : A := basis h
+(∃ frobenius : _root_.SymmetricInvolutiveFrobeniusData Complex A,
+  frobenius.1 = grading ∧ frobenius.2.1 = trace ∧ frobenius.2.2.1 = star) ∧
+(∃ (positive : Module.Basis (Fin 5) Complex (Module.End.eigenspace star (1 : Complex)))
+   (negative : Module.Basis (Fin 1) Complex (Module.End.eigenspace star (-1 : Complex))),
+  Set.range (fun i => (positive i : A)) = {basis 1, basis u, basis v, a, basis h + basis h⁻¹} ∧
+  Set.range (fun i => (negative i : A)) = {basis h - basis h⁻¹} ∧
+  (∀ i, (positive i : A) ∈ grading 0) ∧
+  (∀ i, (negative i : A) ∈ grading 0)) ∧
+a ≠ 0 ∧ star a = a ∧ x * y = basis t ∧ y * x = basis u ∧ a = x * y - y * x
+```
+
+Immediate internal dependencies: SymmetricInvolutiveFrobeniusData, ComplexS3GroupAlgebraData, GroupBasisTraceDuality, InversionEigenspaceDescription, FiniteGroupAlgebraIdentityTrace.
+
+Existing repository dependencies: none.
+
+Immediate external dependencies: MathlibGroupBasis, MathlibGroupBasisProduct, MathlibGroupCoefficient, MathlibGroupRelabeling, MathlibGroupLinearMapExt, MathlibPermutationCardinality, MathlibBasisDimension, MathlibSwapConjugation, MathlibCoordinateBasis (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+
+Files: [reviewed translation](translations/AllAlgebraAndBasisHypotheses.json), [proof](BrauerCounterexample/AllAlgebraAndBasisHypotheses.lean), [compilation evidence](evidence/AllAlgebraAndBasisHypotheses-compile.json).
+
+## GroupBasisTraceDuality: Trace duality of the group basis and its inverse basis
+
+Main result; pending.
+
+### Article
+
+Let $G=S_3$, with permutations composed right to left, and set
+\[
+ t=(12),\quad u=(23),\quad v=(13),\quad h=(123),\qquad a=t-u.
+\]
+We write the same symbol for a permutation and its standard basis element in $A=\mathbb C[G]$. Define
+\[
+ \tau\Bigl(\sum_{g\in G}c_g g\Bigr)=c_1,\qquad
+ \Bigl(\sum_{g\in G}c_g g\Bigr)^\star=\sum_{g\in G}c_g g^{-1}.\tag{5}
+\]
+All elements are even. In particular (5) does not conjugate complex coefficients.
+
+
+The usual group algebra is associative, unital and six-dimensional. On its standard basis, $\tau(g^{-1}k)=\delta_{g,k}$. Thus the group basis and its inverse basis are trace dual, proving nondegeneracy. Equivalently, if $c_g\ne0$ then $\tau((\sum c_k k)g^{-1})=c_g\ne0$.
+
+[Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture (2 December 2026), p. 3, §3, setup (5) and proof of Proposition 3.1, step 1.](https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=3)
+
+### Alphabeta Math
+
+1.1 On basis elements one has $\langle [g],[h]\rangle=\begin{cases}1,&h=g^{-1},\\ 0,&h\ne g^{-1}.\end{cases}$ Thus the matrix of the form in the basis from [F1] is a permutation matrix, so the form is nondegenerate. [F1, L1, given, algebra]
+
+[Alphabeta Math item prop-group-algebra-in-defining-characteristic-is-a-symmetric-frobenius-algebra, Proof step 1.1. The displayed equation with g replaced by g⁻¹ and G=S3 is the article’s dual-basis equation.](https://github.com/Alphabeta-Math/alphabetamath/blob/363e86f797eea4a7200d9ba311d75b4099d494e4/items/prop-group-algebra-in-defining-characteristic-is-a-symmetric-frobenius-algebra.md#L43)
+
+### Lean statement
+
+Translation source: article. The endpoint is §3 of Ian Xiao’s A zero bubble in the affine Frobenius–Brauer basis conjecture, equation (5) and the trace-duality result in Proposition 3.1. The owner identifies the new English manuscript as authoritative and specifies the identity-coefficient trace and complex-linear inversion on the purely even group algebra. The statement uses the standard basis and trace from ComplexS3GroupAlgebraData, which also fixes the right-to-left permutation convention and the grading. The literature report’s confirmed defect concerns the proposed basis in Definition 4.3 and Conjecture 4.4 of the original Samchuck-Schnarch article. It records no defect or correction for this trace-duality endpoint. https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=3 https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+
+```lean
+theorem GroupBasisTraceDuality : let G := Equiv.Perm (Fin 3)
+let A := MonoidAlgebra Complex G
+let basis : Module.Basis G Complex A := ComplexS3GroupAlgebraData.2.1
+let trace : LinearMap (RingHom.id Complex) A Complex :=
+  ComplexS3GroupAlgebraData.2.2.2.1.1
+let pairing : LinearMap.BilinForm Complex A :=
+  LinearMap.compr₂ (LinearMap.mul Complex A) trace
+(∀ x y z : A, (x * y) * z = x * (y * z)) ∧
+  (∀ x : A, 1 * x = x ∧ x * 1 = x) ∧
+  Module.finrank Complex A = 6 ∧
+  (∀ g k : G, trace (basis g⁻¹ * basis k) = (if g = k then 1 else 0)) ∧
+  LinearMap.BilinForm.Nondegenerate pairing ∧
+  (∀ (z : A) (g : G), MonoidAlgebra.coeff z g ≠ 0 →
+    trace (z * basis g⁻¹) = MonoidAlgebra.coeff z g ∧
+    trace (z * basis g⁻¹) ≠ 0)
+```
+
+Immediate internal dependencies: ComplexS3GroupAlgebraData.
+
+Existing repository dependencies: none.
+
+Immediate external dependencies: MathlibGroupBasis, MathlibGroupBasisProduct, MathlibGroupCoefficient, MathlibInverseCoefficientRecovery (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+
+Files: [reviewed translation](translations/GroupBasisTraceDuality.json), [proof](BrauerCounterexample/GroupBasisTraceDuality.lean), [compilation evidence](evidence/GroupBasisTraceDuality-compile.json).
+
+## InversionEigenspaceDescription: Explicit description of the inversion eigenspaces
+
+Main result; pending.
+
+### Article
+
+Let $G=S_3$, with permutations composed right to left, and set
+\[
+ t=(12),\quad u=(23),\quad v=(13),\quad h=(123),\qquad a=t-u.
+\]
+We write the same symbol for a permutation and its standard basis element in $A=\mathbb C[G]$. Define
+\[
+ \tau\Bigl(\sum_{g\in G}c_g g\Bigr)=c_1,\qquad
+ \Bigl(\sum_{g\in G}c_g g\Bigr)^\star=\sum_{g\in G}c_g g^{-1}.\tag{5}
+\]
+All elements are even. In particular (5) does not conjugate complex coefficients.
+
+
+The basis elements $1,t,u,v$ are fixed by inversion, whereas $h$ and $h^{-1}$ are exchanged. Hence an arbitrary element is fixed precisely when its coefficients at $h,h^{-1}$ agree. It is negated precisely when its other four coefficients vanish and those two coefficients are opposite. Since $2$ is invertible in $\mathbb C$, this proves
+\[
+ E_+=\operatorname{span}\{1,t,u,v,h+h^{-1}\},\qquad
+ E_-=\mathbb C(h-h^{-1}).
+\]
+
+[Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture (2 December 2026), p. 3, §3, setup (5) and proof of Proposition 3.1, step 3, before the change of positive basis in (6).](https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=3)
+
+### Alphabeta Math
+
+No Alphabeta Math source recorded.
+
+### Lean statement
+
+Translation source: article. Ian Xiao’s manuscript, p. 3, §3, equation (5) and Proposition 3.1, step 3 before the change of basis in (6). ComplexS3GroupAlgebraData supplies the right-to-left permutation convention, the pure-even grading, and the owner-specified identity-coefficient trace and complex-linear inversion. The defect report’s finding concerns the printed Conjecture 4.4 and leaves a corrected basis theorem open. [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+
+```lean
+theorem InversionEigenspaceDescription : let data := _root_.ComplexS3GroupAlgebraData
+let t := data.1.1
+let u := data.1.2.1
+let v := data.1.2.2.1
+let h := data.1.2.2.2
+let basis := data.2.1
+let star := LinearEquiv.toLinearMap data.2.2.2.2.1.1
+Module.End.eigenspace star (1 : Complex) =
+  Submodule.span Complex {basis 1, basis t, basis u, basis v, basis h + basis (h⁻¹)} ∧
+Module.End.eigenspace star (-1 : Complex) =
+  Submodule.span Complex {basis h - basis (h⁻¹)}
+```
+
+Immediate internal dependencies: ComplexS3GroupAlgebraData.
+
+Existing repository dependencies: none.
+
+Immediate external dependencies: MathlibGroupBasis, MathlibGroupCoefficient, MathlibGroupRelabeling, MathlibPermutationCardinality (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+
+Files: [reviewed translation](translations/InversionEigenspaceDescription.json), [proof](BrauerCounterexample/InversionEigenspaceDescription.lean), [compilation evidence](evidence/InversionEigenspaceDescription-compile.json).
+
+## RefutationOfThePrintedUniversalConjecture: Refutation of the printed universal conjecture
+
+Main result; pending.
+
+### Article
+
+We use the published revision of [1], arXiv:2403.09103v2, 18 September 2025. Its conventions are a field $\Bbbk$ of characteristic different from two and a finite-dimensional associative unital superalgebra $A$ with an even functional $\tau:A\to\Bbbk$. The pairing $(a,b)\mapsto\tau(ab)$ is nondegenerate and satisfies $\tau(ab)=(-1)^{\bar a\bar b}\tau(ba)$ on homogeneous elements. An involution is an even $\Bbbk$-linear map $\star$ with
+\[
+ (a^\star)^\star=a,\qquad (ab)^\star=(-1)^{\bar a\bar b}b^\star a^\star,\qquad \tau(a^\star)=\tau(a).
+\]
+These are Definitions 2.1–2.2 of [1, pp. 4–5]. In particular commutativity of $A$ is not a hypothesis.
+
+Let $E_\pm=\{a:a^\star=\pm a\}$ and fix homogeneous bases $B_\pm$ of these spaces. The category $\mathcal{AB}(A,\star)$ is the unspecialized, strict $\Bbbk$-linear monoidal supercategory of [1, Definitions 3.1 and 3.7, pp. 8 and 11]. It has one generating object $I$, even cup and cap, a crossing, a linear family of tokens $\theta_a:I\to I$, and an even affine dot $z:I\to I$. We impose no bubble specialization parameter $d$ and do not pass to an incarnation functor.
+
+The proposed normal forms start with one representative of each Brauer matching. The representative has no closed components, tokens or dots; each string has at most one critical point, no self-intersection, and crosses another string at most once. Each open string is then decorated with one token from $B_+\cup B_-$ and a nonnegative number of affine dots, at the endpoint prescribed in [1, Definition 4.3, pp. 20–21]. A bubble chain is added on the right. Its constituent bubbles have an even number of dots and a token from $B_+$, or an odd number of dots and a token from $B_-$. Zero dots are allowed. Dots lie just above their token; tokens near the same boundary are at the same height; bubbles lie between any cups and caps of the underlying matching.
+
+Conjecture 4.4 of [1, p. 21]. For all the permitted data above and all $r,s\in\mathbb N$, the resulting set $D^{\bullet\circ}(r,s)$ is a $\Bbbk$-basis of $\operatorname{Hom}_{\mathcal{AB}(A,\star)}(I^{\otimes r},I^{\otimes s})$.
+
+In $\mathcal{AB}(\mathbb C[S_3],\star)$ choose the bases (6) and put $b=\beta_0(a)$. The claimed basis allows this bubble: its label $a$ is in $B_+$ and its number of affine dots is the even integer zero.
+
+
+Theorem 4.1 (Refutation of the printed universal conjecture). For the permitted data (5)–(6),
+\[
+ 0\in D^{\bullet\circ}(1,1).
+\]
+Thus $D^{\bullet\circ}(1,1)$ is not linearly independent and is not a basis of $\operatorname{Hom}_{\mathcal{AB}(\mathbb C[S_3],\star)}(I,I)$. In particular Conjecture 4.4 of [1], with its full stated universal scope, is false.
+
+[Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture (2 December 2026), p. 3, §4, Theorem 4.1 (thm:counterexample), with proof on p. 4, data (5)–(6) on p. 3, and conjecture and conventions on pp. 1–2, §1. Source [1] is S. Samchuck-Schnarch, Affine Frobenius Brauer categories, arXiv:2403.09103v2, pp. 20–21 (Definition 4.3) and p. 21 (Conjecture 4.4), https://arxiv.org/pdf/2403.09103v2#page=21.](https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=3)
+
+### Alphabeta Math
+
+No Alphabeta Math source recorded.
+
+### Lean statement
+
+```lean
+-- pending
+```
+
+Immediate internal dependencies: AllAlgebraAndBasisHypotheses, DecoratedThroughStringWithZeroBubble, DecoratedBrauerMatchingSet, ComplexS3GroupAlgebraData.
+
+Existing repository dependencies: none.
+
+Immediate external dependencies: MathlibZeroPrecludesSetIndependence (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+
+Files: [proof](BrauerCounterexample/RefutationOfThePrintedUniversalConjecture.lean), [compilation evidence](evidence/RefutationOfThePrintedUniversalConjecture-compile.json).
+
+## AdmissibleUndottedBubbleVanishes: Internal vanishing of the admissible undotted bubble
+
+Main result; pending.
+
+### Article
+
+In $\mathcal{AB}(\mathbb C[S_3],\star)$ choose the bases (6) and put $b=\beta_0(a)$. The claimed basis allows this bubble: its label $a$ is in $B_+$ and its number of affine dots is the even integer zero.
+
+
+By Proposition 3.1, $a=xy-yx$ for two even group-algebra elements. Lemma 2.1 therefore gives the internal identity $b=\beta_0(xy)-\beta_0(yx)=0$.
+
+[Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture (2 December 2026), pp. 3–4, §4, setup before Theorem 4.1 and proof step 1. Closure is (4) on p. 2, and the label and basis data are (5)–(7) on p. 3.](https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=4)
+
+### Alphabeta Math
+
+No Alphabeta Math source recorded.
+
+### Lean statement
+
+```lean
+-- pending
+```
+
+Immediate internal dependencies: AllAlgebraAndBasisHypotheses, CyclicTokenClosure, RightTokenClosure, ComplexS3GroupAlgebraData.
+
+Existing repository dependencies: none.
+
+Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+
+Files: [proof](BrauerCounterexample/AdmissibleUndottedBubbleVanishes.lean), [compilation evidence](evidence/AdmissibleUndottedBubbleVanishes-compile.json).
+
+## DecoratedThroughStringWithZeroBubble: Admitted decorated through-string with a zero bubble
+
+Main result; pending.
+
+### Article
+
+In $\mathcal{AB}(\mathbb C[S_3],\star)$ choose the bases (6) and put $b=\beta_0(a)$. The claimed basis allows this bubble: its label $a$ is in $B_+$ and its number of affine dots is the even integer zero.
+
+
+Choose the vertical representative of the $(1,1)$ matching. Decorate its through-string near the bottom with the allowed token $1\in B_+$ and zero affine dots. Add the single admissible bubble $b$ to its right. There are no crossings, cups or caps in the underlying matching, so all its endpoint and vertical-position conditions are satisfied. A singleton bubble chain has no ordering issue. This is one of the morphisms admitted by Definition 4.3.
+
+By $\theta_1=\operatorname{id}_I$ the resulting morphism is $f=\operatorname{id}_I\otimes b$. Tensor product is bilinear, so step 1 implies $f=\operatorname{id}_I\otimes0=0$.
+
+[Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture (2 December 2026), pp. 3–4, §4, setup and proof of Theorem 4.1, steps 2–3. The diagram on p. 4 displays the equality in Hom(I,I). The admission conditions are [1, Definition 4.3, pp. 20–21], https://arxiv.org/pdf/2403.09103v2#page=20.](https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=4)
+
+### Alphabeta Math
+
+No Alphabeta Math source recorded.
+
+### Lean statement
+
+```lean
+-- pending
+```
+
+Immediate internal dependencies: AllAlgebraAndBasisHypotheses, AdmissibleUndottedBubbleVanishes, DecoratedBrauerMatchingSet, RightTokenClosure, ComplexS3GroupAlgebraData.
+
+Existing repository dependencies: none.
+
+Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+
+Files: [proof](BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean), [compilation evidence](evidence/DecoratedThroughStringWithZeroBubble-compile.json).
+
+## RegularInductionGroupDotAndInverseBend: Finite linear group-dot action and inverse-bend label
+
+Main result; pending.
+
+### Article
+
+On a regular induction strand $\mathsf I^{G,1}_{\overline1}$, every $g\in G$ is eligible, because the source group is trivial. A dot with the finite label $a=t-u$ acts on $\mathbb C[G]$ by $z\mapsto za$. Its inverse-bend label replaces each supported group element by its inverse, preserving the complex coefficients. This is precisely the linear involution in (5).
+
+The left drawing is an oriented induction bimodule with a finite eligible linear group label. The right drawing is the target category’s generating token. They are different typed constructions. We use no comparison functor or faithfulness assertion between them.
+
+[Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture (2 December 2026), p. 4, §5, opening paragraph and paragraph after the two drawings. The group labels and involution are defined on p. 3, §3, (5). Attribution in §5 is to Xiao’s group-bimodule calculus [2].](https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=4)
+
+### Alphabeta Math
+
+For an eligible linear label, put
+\[
+z=\sum_{d\in S}c_d d,\qquad z^\vee=\sum_{d\in S}c_d d^{-1},\qquad
+S\subseteq G\cap\alpha C_U(H)\beta^{-1}\text{ finite}.
+\]
+Then $z^\vee$ is eligible for the reversed pair of labels. This operation is complex-linear: it neither conjugates coefficients nor takes the multiplicative inverse of $z$. Write $r_z(x)=xz$ and $\ell_z(x)=zx$.
+
+[Ian Xiao, Bimodule String Diagrams and the Generalized Mackey Decomposition, §3.1, paragraph immediately before Proposition 3.1, with §1.2 Linear dot labels. The manuscript instance sets H=1 and α=β=1.](https://getcurious.cc/articles/math-bimodule-string-diagrams#sec:cup-cap-dots)
+
+### Lean statement
+
+Translation source: article. The English manuscript states this regular induction strand endpoint in §5, p. 4, using equation (5) in §3, p. 3. The checked literature defect report concerns the zero member admitted by Definition 4.3 and the resulting failure of Conjecture 4.4. It records no defect or replacement statement for this endpoint. The owner request specifies complex-linear inversion and the use of the oriented group-bimodule calculus here. The Lean statement uses the owner’s eligible dots, upward drawing evaluation, and termwise inverse relabeling, with the top subgroup reindexed to S₃. The evaluated drawing belongs to the induction bimodule. The target Brauer token belongs to the presented category described separately in the manuscript. https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/5c9b16a774da4c99a5cc34b7aa69845ccbd6bd89/english/affine-frobenius-brauer-counterexample.pdf#page=4 https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/DotLabels.lean#L12-L79 [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+
+```lean
+theorem RegularInductionGroupDotAndInverseBend : let G := Equiv.Perm (Fin 3)
+let A := MonoidAlgebra Complex G
+let a : A := ComplexS3GroupAlgebraData.2.2.1.1
+let star : A ≃ₗ[Complex] A := ComplexS3GroupAlgebraData.2.2.2.2.1.1
+let H : Subgroup G := ⊥
+let K : Subgroup G := ⊤
+let strand : MackeyDiagrams.ConjEmbedding H K :=
+  MackeyDiagrams.ConjEmbedding.ofConjugator (1 : G) (fun _ => Subgroup.mem_top _)
+let reindex : MonoidAlgebra Complex K ≃+* A :=
+  MonoidAlgebra.mapDomainRingEquiv Complex (Subgroup.topEquiv (G := G))
+∃ index : MackeyDiagrams.Dot strand strand ≃ G,
+  let coords : MackeyDiagrams.DotLabel Complex strand strand ≃ₗ[Complex] G →₀ Complex :=
+    Finsupp.domLCongr index
+  let label : MackeyDiagrams.DotLabel Complex strand strand :=
+    LinearEquiv.symm coords (MonoidAlgebra.coeff a)
+  let drawing := MackeyDiagrams.DotLabel.upDrawing label
+  let action := MackeyDiagrams.Biset.Hom.toLinearMap
+    (MackeyDiagrams.ScopedDiagram.eval (MackeyDiagrams.LabelledDrawing.interpret drawing))
+  (∀ d : MackeyDiagrams.Dot strand strand,
+    index d = Subgroup.topEquiv (MackeyDiagrams.Dot.element d)) ∧
+  (∀ z : A,
+    reindex (MonoidAlgebra.ofCoeff (action (MonoidAlgebra.coeff (RingEquiv.symm reindex z)))) =
+      z * a) ∧
+  (∀ c : MackeyDiagrams.DotLabel Complex strand strand,
+    coords (Finsupp.mapDomain MackeyDiagrams.Dot.inverse c) =
+      MonoidAlgebra.coeff (star (MonoidAlgebra.ofCoeff (coords c))))
+```
+
+Immediate internal dependencies: ComplexS3GroupAlgebraData.
+
+Existing repository dependencies: none.
+
+Immediate external dependencies: OwnerConjugationEmbedding, OwnerEligibleGroupDot, OwnerInverseDot, OwnerFiniteLinearDot, OwnerLinearDotDrawingAction, OwnerFiniteCupCapSlides, MathlibFinsuppPushforward, MathlibGroupBasisProduct, MathlibGroupCoordinateEquivalence, MathlibTopSubgroup, MathlibGroupAlgebraReindexing, MathlibFiniteGroupIndex (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+
+Files: [reviewed translation](translations/RegularInductionGroupDotAndInverseBend.json), [proof](BrauerCounterexample/RegularInductionGroupDotAndInverseBend.lean), [compilation evidence](evidence/RegularInductionGroupDotAndInverseBend-compile.json).
+
+## TokenClosureFactorsThroughCommutatorQuotient: Closure factors through the commutator quotient
+
+Main result; pending.
+
+### Article
+
+For this section suppose $A$ is purely even. Write $\eta:\mathbf{1}\to I\otimes I$ for the cup and $\epsilon:I\otimes I\to\mathbf{1}$ for the cap; composition is read right to left.
+
+For $n\in\mathbb N$ define the actual right-token closure
+\[
+ \beta_n(a)=\epsilon(1\otimes z^n\theta_a)\eta\ \in\operatorname{End}_{\mathcal{AB}(A,\star)}(\mathbf{1}).\tag{4}
+\]
+The dot power is above the token.
+
+
+Closed token labels are subject to commutator relations: already Lemma 2.1 factors closure through the vector-space quotient $A/[A,A]$ in the purely even case.
+
+[Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture (2 December 2026), p. 5, §6, opening sentence, with the closure convention and (4) from p. 2, §2.](https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=5)
+
+### Alphabeta Math
+
+No Alphabeta Math source recorded.
+
+### Lean statement
+
+```lean
+-- pending
+```
+
+Immediate internal dependencies: CyclicTokenClosure, RightTokenClosure.
+
+Existing repository dependencies: none.
+
+Immediate external dependencies: MathlibQuotientLift (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+
+Files: [proof](BrauerCounterexample/TokenClosureFactorsThroughCommutatorQuotient.lean), [compilation evidence](evidence/TokenClosureFactorsThroughCommutatorQuotient-compile.json).

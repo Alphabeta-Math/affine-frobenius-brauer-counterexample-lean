@@ -1,0 +1,6 @@
+'CategoryTheory.RawMonoidal.cup_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CategoryTheory.RawMonoidal.bubble_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CategoryTheory.RawMonoidal.linearized_commutator_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CategoryTheory.RawMonoidal.commutator_zero_in_every_further_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

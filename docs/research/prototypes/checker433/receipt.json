@@ -1,0 +1,147 @@
+{
+  "checked_utc": "2026-12-01T19:25:17.835394+00:00",
+  "scope": "helper-only compatibility evidence, not native proof credit or complete counterexample",
+  "command": [
+    "lake",
+    "env",
+    "bash",
+    "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "lean",
+    "-j1",
+    "--root=/tmp/brauer-quantum-route/checker433",
+    "-o",
+    "/tmp/brauer-quantum-route/checker433/PresentedCore.olean",
+    "/tmp/brauer-quantum-route/checker433/PresentedCore.lean"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker",
+  "exit_code": 0,
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_exact_git_head": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_manifest_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "compiler_environment": {
+    "lean": "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "LEAN_PATH": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/Cli/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/batteries/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/Qq/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/aesop/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/importGraph/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/plausible/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/mathlib/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/build/lib/lean:/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+    "LEAN_SYSROOT": "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1"
+  },
+  "recursive_axiom_audit": {
+    "mechanism": "Lean #print axioms recursively traverses declaration dependencies",
+    "checks": [
+      {
+        "declaration": "CategoryTheory.RawMonoidal.cup_slide",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "CategoryTheory.RawMonoidal.bubble_cyclic",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "CategoryTheory.RawMonoidal.linearized_commutator_zero",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "CategoryTheory.RawMonoidal.commutator_zero_in_every_further_quotient",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  "source_adaptation": "Only Mathlib.Basic.Complex.Basic import changed to Mathlib.Data.Complex.Basic; four theorem statements and proofs unchanged.",
+  "original_436_source": {
+    "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/PresentedCore.lean",
+    "bytes": 13923,
+    "sha256": "6dbe97f9c4fb74460d97b8cf8a59a5a0bec03083aa897bb0a74f6cce1aa1efdb"
+  },
+  "files": [
+    {
+      "path": "/tmp/brauer-quantum-route/checker433/PresentedCore.lean",
+      "bytes": 13922,
+      "sha256": "ff5cd30ec67bed3796ebc1d9365700c91b4ca05f28fe6385effc2669ab0f407d"
+    },
+    {
+      "path": "/tmp/brauer-quantum-route/checker433/PresentedCore.olean",
+      "bytes": 1487624,
+      "sha256": "c7abd15db546e41b7050b0ef0d413b201425c1748163034bc4317250888ecaab"
+    },
+    {
+      "path": "/tmp/brauer-quantum-route/checker433/compiler.log",
+      "bytes": 824,
+      "sha256": "3de4c87ad33dccdf75a385f6afa071a74d774597dc0630dfb9bec83b757b47d9"
+    },
+    {
+      "path": "/tmp/brauer-quantum-route/checker433/recursive-axioms.log",
+      "bytes": 447,
+      "sha256": "181c167c81dcba15e61a49b8e0cf2a9ae28d0e715dd87e3176c643f2a0d6908f"
+    },
+    {
+      "path": "/tmp/brauer-quantum-route/checker433/source-adaptation.diff",
+      "bytes": 340,
+      "sha256": "e4b60fb318a110ca3ea9f98d9d7d0847886c7225e1df36814a6581b92568c27c"
+    },
+    {
+      "path": "/tmp/brauer-quantum-route/checker433/environment.json",
+      "bytes": 1603,
+      "sha256": "3aee667f99bd704c9567e1f0d956a5dd80ce53d454c96892a92b25cac7cd0de7"
+    }
+  ],
+  "direct_import_sources_and_cached_artifacts": [
+    {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/mathlib/Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
+      "bytes": 34356,
+      "sha256": "f9f3722d87d98e8594e9b044091b0a0f1df69728ab74f0e0d4b7bb9e513b5b7e"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Rigid/Basic.olean",
+      "bytes": 674072,
+      "sha256": "896b7b473f454ed16fd8c6cc3d1192494e83b63bc8201c5ac3ce24567828d2b8"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/mathlib/Mathlib/LinearAlgebra/Finsupp/VectorSpace.lean",
+      "bytes": 9318,
+      "sha256": "a458460bceaaff09c252157cee75c1c908890c067880266afb1a565412d0cce9"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Finsupp/VectorSpace.olean",
+      "bytes": 173640,
+      "sha256": "080c74b28d84c0ba8a9f0aa484d7003115d9fc5af378671f53a3e686412bab0f"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/mathlib/Mathlib/Data/Complex/Basic.lean",
+      "bytes": 30091,
+      "sha256": "e279bd6369e83ebf6716e17a8f38c81c812020753472cac5e7ae2a501790b760"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Complex/Basic.olean",
+      "bytes": 518616,
+      "sha256": "69be9817d4b73030a99d7fbbb29d2ea213ed5a40a838def6594639d24c882462"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/mathlib/Mathlib/LinearAlgebra/Quotient/Basic.lean",
+      "bytes": 17997,
+      "sha256": "6aeb8997201b309ea0409493e446acf748688865db89096dcdd5cdf1fae0eca5"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean",
+      "bytes": 682840,
+      "sha256": "8775eb506bf0e690333f02966abba345e2a9877578df53e5a9ac59ca216eeeb6"
+    }
+  ],
+  "native_state_changed": false,
+  "upstream_built": false
+}

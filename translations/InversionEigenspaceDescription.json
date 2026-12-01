@@ -1,0 +1,9 @@
+{
+  "type": "let data := _root_.ComplexS3GroupAlgebraData\nlet t := data.1.1\nlet u := data.1.2.1\nlet v := data.1.2.2.1\nlet h := data.1.2.2.2\nlet basis := data.2.1\nlet star := LinearEquiv.toLinearMap data.2.2.2.2.1.1\nModule.End.eigenspace star (1 : Complex) =\n  Submodule.span Complex {basis 1, basis t, basis u, basis v, basis h + basis (h⁻¹)} ∧\nModule.End.eigenspace star (-1 : Complex) =\n  Submodule.span Complex {basis h - basis (h⁻¹)}",
+  "value": null,
+  "source": "article",
+  "sourceReason": "Ian Xiao’s manuscript, p. 3, §3, equation (5) and Proposition 3.1, step 3 before the change of basis in (6). ComplexS3GroupAlgebraData supplies the right-to-left permutation convention, the pure-even grading, and the owner-specified identity-coefficient trace and complex-linear inversion. The defect report’s finding concerns the printed Conjecture 4.4 and leaves a corrected basis theorem open.",
+  "artifacts": [
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/translator-fda593ef-96d1-4006-84f4-530ddaddd766/EndpointCheck.lean"
+  ]
+}

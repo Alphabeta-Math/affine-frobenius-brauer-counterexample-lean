@@ -1,0 +1,24 @@
+{
+  "scope": "Generated Lean translation only; not a defect in the original article or the reviewed English manuscript.",
+  "item": "AffineFrobeniusBrauerPresentation",
+  "finding": "Equation3.11 repeated the left-leg dot on its RHS rather than using the right-leg dot. Both native reviewers rejected this alteration. Native repair/review is in progress; no proof credit or endpoint acceptance has been granted for the rejected definition.",
+  "records": [
+    {
+      "receipt": "evidence/reviewer-2-d98e693a-01f8-4fbc-88ef-8d0e268074fc.json",
+      "verdict": {
+        "accept": false,
+        "reasons": "The endpoint source is the portal statement in Xiao, \u00a71, p. 1. It specifies the unspecialized strict linear monoidal supercategory and incorporates Definitions 3.1 and 3.7 of arXiv:2403.09103v2. The owner's request clarifies that the relations must hold internally in the presented category, before applying any representation functor.\n\nThe translation changes equation (3.11) on p. 11. The printed equation is cap \u2218 (z \u2297 id) = \u2212cap \u2218 (id \u2297 z). The right-hand side in `rules` repeats `tensor op (dot op) (identity op 1)`, so the quotient instead imposes cap \u2218 (z \u2297 id) = \u2212cap \u2218 (z \u2297 id). In characteristic different from two this forces the left-leg dotted cap to vanish. Swap the tensor factors on the right-hand side of that rule.\n\nThe proof fields concern the constructed objects. They cover operation descent on representatives, equality for catalogued relations, the least-congruence equality criterion, surjectivity of the diagram projection, basis homogeneity, and trace left-duality. The quotient obligations depend on the chosen rule list, while the basis obligations depend on the grading and nondegenerate trace pairing. In particular, `\u2200 e \u2208 definingRelations, diagram e.2.1 = diagram e.2.2` certifies the mistranscribed equation as written. Step 4 must prove and compile the fields for the corrected presentation.\n\nThe checked defect report records a zero member in the proposed basis of Conjecture 4.4 and leaves a corrected cocenter-based theorem open. The cap-slide mismatch is in the Lean translation."
+      }
+    },
+    {
+      "receipt": "evidence/reviewer-1-e0938090-8c75-4ed2-ab73-1d5863a997a6.json",
+      "verdict": {
+        "accept": false,
+        "reasons": "The endpoint source is the portal manuscript, \u00a71, p. 1. Its reference to Definition 3.7 of arXiv:2403.09103v2 fixes equation (3.11) as cap \u2218 (z \u2297 id) = \u2212cap \u2218 (id \u2297 z). The Lean rule puts the dot on the left leg on both sides, forcing the left-dotted cap to vanish in characteristic different from two. The six proof-field types elaborate against the exact Frobenius prerequisite, but the defining-relations and equality-criterion fields certify the altered presentation. The owner requires the exact unspecialized presented category itself, with equalities derived internally. The defect report concerns the separate admissible two-dot zero member of Conjecture 4.4. The cap-slide discrepancy is in the translation.",
+        "artifacts": [
+          "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/reviewer-1-60cff637-76bc-436d-a567-ba1991595e83/EndpointType.lean"
+        ]
+      }
+    }
+  ]
+}
