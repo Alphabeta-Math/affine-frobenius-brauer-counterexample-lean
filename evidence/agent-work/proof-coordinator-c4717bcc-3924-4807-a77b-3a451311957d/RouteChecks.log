@@ -1,0 +1,84 @@
+MonoidAlgebra.coeff_mul_apply_left.{u_1, u_3} {R : Type u_1} {G : Type u_3} [Semiring R] [Group G]
+  (x y : MonoidAlgebra R G) (g : G) : (x * y).coeff g = x.coeff.sum fun h r => r * y.coeff (h⁻¹ * g)
+MonoidAlgebra.coeff_mul_apply_right.{u_1, u_3} {R : Type u_1} {G : Type u_3} [Semiring R] [Group G]
+  (x y : MonoidAlgebra R G) (g : G) : (x * y).coeff g = y.coeff.sum fun h r => x.coeff (g * h⁻¹) * r
+MonoidAlgebra.coeff_mul_single_apply.{u_1, u_3} {R : Type u_1} {G : Type u_3} [Semiring R] [Group G]
+  (x : MonoidAlgebra R G) (r : R) (g h : G) : (x * MonoidAlgebra.single g r).coeff h = x.coeff (h * g⁻¹) * r
+MonoidAlgebra.coeff_single_mul_apply.{u_1, u_3} {R : Type u_1} {G : Type u_3} [Semiring R] [Group G]
+  (x : MonoidAlgebra R G) (r : R) (g h : G) : (MonoidAlgebra.single g r * x).coeff h = r * x.coeff (g⁻¹ * h)
+MonoidAlgebra.coeff_mapDomainRingEquiv.{u_3, u_6, u_7} {R : Type u_3} {M : Type u_6} {N : Type u_7} [Semiring R]
+  [Monoid M] [Monoid N] (e : M ≃* N) (x : MonoidAlgebra R M) :
+  ((MonoidAlgebra.mapDomainRingEquiv R e) x).coeff = Finsupp.equivMapDomain (↑e) x.coeff
+MonoidAlgebra.mapDomainRingEquiv_single.{u_3, u_6, u_7} {R : Type u_3} {M : Type u_6} {N : Type u_7} [Semiring R]
+  [Monoid M] [Monoid N] (e : M ≃* N) (r : R) (m : M) :
+  (MonoidAlgebra.mapDomainRingEquiv R e) (MonoidAlgebra.single m r) = MonoidAlgebra.single (e m) r
+MonoidAlgebra.basis_apply.{u_1, u_7} {R : Type u_1} (k : Type u_7) [Semiring k] (r : R) :
+  (MonoidAlgebra.basis R k) r = MonoidAlgebra.single r 1
+Module.Finite.of_basis.{u_1, u_2, u_3} {R : Type u_1} {M : Type u_2} {ι : Type u_3} [Semiring R] [AddCommMonoid M]
+  [Module R M] [Finite ι] (b : Module.Basis ι R M) : Module.Finite R M
+Module.finrank_eq_card_basis.{u, v, w} {R : Type u} {M : Type v} [Semiring R] [AddCommMonoid M] [Module R M]
+  [StrongRankCondition R] {ι : Type w} [Fintype ι] (h : Module.Basis ι R M) : Module.finrank R M = Fintype.card ι
+Module.Basis.ext.{u_7, u_8, u_9, u_10, u_11} {ι : Type u_7} {R : Type u_8} {M : Type u_9} [Semiring R] [AddCommMonoid M]
+  [Module R M] (b : Module.Basis ι R M) {R₁ : Type u_10} [Semiring R₁] {σ : R →+* R₁} {M₁ : Type u_11}
+  [AddCommMonoid M₁] [Module R₁ M₁] {f₁ f₂ : M →ₛₗ[σ] M₁} (h : ∀ (i : ι), f₁ (b i) = f₂ (b i)) : f₁ = f₂
+Module.Basis.coord_apply.{u_7, u_8, u_9} {ι : Type u_7} {R : Type u_8} {M : Type u_9} [Semiring R] [AddCommMonoid M]
+  [Module R M] (b : Module.Basis ι R M) (i : ι) (x : M) : (b.coord i) x = (b.repr x) i
+Module.Basis.ofEquivFun.{u_1, u_3, u_4} {ι : Type u_1} {R : Type u_3} {M : Type u_4} [Semiring R] [AddCommMonoid M]
+  [Module R M] [Finite ι] (e : M ≃ₗ[R] ι → R) : Module.Basis ι R M
+Module.Basis.coe_ofEquivFun.{u_1, u_3, u_4} {ι : Type u_1} {R : Type u_3} {M : Type u_4} [Semiring R] [AddCommMonoid M]
+  [Module R M] [Finite ι] [DecidableEq ι] (e : M ≃ₗ[R] ι → R) :
+  ⇑(Module.Basis.ofEquivFun e) = fun i => e.symm (Pi.single i 1)
+DirectSum.isInternal_submodule_iff_isCompl.{u, v, u_1} {R : Type u} [Ring R] {ι : Type v} [dec_ι : DecidableEq ι]
+  {M : Type u_1} [AddCommGroup M] [Module R M] (A : ι → Submodule R M) {i j : ι} (hij : i ≠ j) (h : Set.univ = {i, j}) :
+  DirectSum.IsInternal A ↔ IsCompl (A i) (A j)
+DirectSum.IsInternal.submodule_iSup_eq_top.{u, v, u_1} {R : Type u} [Semiring R] {ι : Type v} [dec_ι : DecidableEq ι]
+  {M : Type u_1} [AddCommMonoid M] [Module R M] {A : ι → Submodule R M} (h : DirectSum.IsInternal A) : iSup A = ⊤
+SetLike.GradedMonoid.{u_1, u_2, u_3} {ι : Type u_1} {R : Type u_2} {S : Type u_3} [SetLike S R] [Monoid R] [AddMonoid ι]
+  (A : ι → S) : Prop
+LinearMap.BilinForm.toDual_def.{u_5, u_6} {V : Type u_5} {K : Type u_6} [Field K] [AddCommGroup V] [Module K V]
+  [FiniteDimensional K V] {B : LinearMap.BilinForm K V} (b : B.Nondegenerate) {m n : V} : ((B.toDual b) m) n = (B m) n
+Module.End.mem_eigenspace_iff.{v, w} {R : Type v} {M : Type w} [CommRing R] [AddCommGroup M] [Module R M]
+  {f : Module.End R M} {μ : R} {x : M} : x ∈ f.eigenspace μ ↔ f x = μ • x
+Submodule.span_le.{u_1, u_2} {R : Type u_1} {M : Type u_2} [Semiring R] [AddCommMonoid M] [Module R M] {s : Set M}
+  {p : Submodule R M} : Submodule.span R s ≤ p ↔ s ⊆ ↑p
+Submodule.liftQ_mkQ.{u_1, u_2, u_3, u_4} {R : Type u_1} {M : Type u_2} [Ring R] [AddCommGroup M] [Module R M]
+  (p : Submodule R M) {R₂ : Type u_3} {M₂ : Type u_4} [Ring R₂] [AddCommGroup M₂] [Module R₂ M₂] {τ₁₂ : R →+* R₂}
+  (f : M →ₛₗ[τ₁₂] M₂) (h : p ≤ f.ker) : p.liftQ f h ∘ₛₗ p.mkQ = f
+Submodule.mkQ_surjective.{u_1, u_2} {R : Type u_1} {M : Type u_2} [Ring R] [AddCommGroup M] [Module R M]
+  (p : Submodule R M) : Function.Surjective ⇑p.mkQ
+LinearIndepOn.ne_zero.{u', u_2, u_4} {ι : Type u'} {R : Type u_2} {s : Set ι} {M : Type u_4} {v : ι → M} [Semiring R]
+  [AddCommMonoid M] [Module R M] [Nontrivial R] {i : ι} (hv : LinearIndepOn R v s) (hi : i ∈ s) : v i ≠ 0
+Multiset.toList_singleton.{u_1} {α : Type u_1} (a : α) : {a}.toList = [a]
+Finsupp.domLCongr_single.{u_2, u_4, u_7, u_8} {M : Type u_2} {R : Type u_4} [Semiring R] [AddCommMonoid M] [Module R M]
+  {α₁ : Type u_7} {α₂ : Type u_8} (e : α₁ ≃ α₂) (i : α₁) (m : M) :
+  (Finsupp.domLCongr e) (Finsupp.single i m) = Finsupp.single (e i) m
+Finsupp.mapDomain_comp.{u_1, u_2, u_3, u_5} {α : Type u_1} {β : Type u_2} {γ : Type u_3} {M : Type u_5}
+  [AddCommMonoid M] {v : α →₀ M} {f : α → β} {g : β → γ} :
+  Finsupp.mapDomain (g ∘ f) v = Finsupp.mapDomain g (Finsupp.mapDomain f v)
+Finsupp.mapDomain_equiv_apply.{u_1, u_2, u_5} {α : Type u_1} {β : Type u_2} {M : Type u_5} [AddCommMonoid M] {f : α ≃ β}
+  (x : α →₀ M) (a : β) : (Finsupp.mapDomain (⇑f) x) a = x (f.symm a)
+Finsupp.lhom_ext'.{u_1, u_2, u_3, u_5, u_6} {α : Type u_1} {M : Type u_2} {N : Type u_3} {R : Type u_5} {R₂ : Type u_6}
+  [Semiring R] [Semiring R₂] [AddCommMonoid M] [Module R M] [AddCommMonoid N] [Module R₂ N] {σ₁₂ : R →+* R₂}
+  ⦃φ ψ : (α →₀ M) →ₛₗ[σ₁₂] N⦄ (h : ∀ (a : α), φ ∘ₛₗ Finsupp.lsingle a = ψ ∘ₛₗ Finsupp.lsingle a) : φ = ψ
+Subgroup.finiteIndex_of_finite.{u_1} {G : Type u_1} [Group G] {H : Subgroup G} [Finite G] : H.FiniteIndex
+MackeyDiagrams.Dot.ext.{u_1} {U : Type u_1} [Group U] {H G : Subgroup U} {a b : MackeyDiagrams.ConjEmbedding H G}
+  {d e : MackeyDiagrams.Dot a b} (h : d.element = e.element) : d = e
+MackeyDiagrams.DotLabel.upDrawing_basis.{u, v} {U : Type u} [Group U] {H G : Subgroup U} {R : Type v} [CommSemiring R]
+  {a b : MackeyDiagrams.ConjEmbedding H G} (label : MackeyDiagrams.DotLabel R a b) (x : ↥G) :
+  label.upDrawing.interpret.eval.toLinearMap (Finsupp.single x 1) =
+    (List.map (fun d => label d • Finsupp.single (x * d.element) 1) label.support.toList).sum
+MackeyDiagrams.AlgebraUpDot.eval_apply.{u, v} {U : Type u} [Group U] {H G : Subgroup U} {R : Type v} [CommSemiring R]
+  {a b : MackeyDiagrams.ConjEmbedding H G} (d : MackeyDiagrams.AlgebraUpDot R a b) (x : ↥G →₀ R) :
+  d.eval.toLinearMap x = (MonoidAlgebra.ofCoeff x * d.label).coeff
+BrauerPrototype.cup_slide_of_cap_slide.{u, v} {C : Type u} [CategoryTheory.Category.{v, u} C]
+  [CategoryTheory.MonoidalCategory C] (X : C) [CategoryTheory.ExactPairing X X] (a b : X ⟶ X)
+  (h :
+    CategoryTheory.CategoryStruct.comp (CategoryTheory.MonoidalCategoryStruct.whiskerRight b X) (ε_ X X) =
+      CategoryTheory.CategoryStruct.comp (CategoryTheory.MonoidalCategoryStruct.whiskerLeft X a) (ε_ X X)) :
+  CategoryTheory.CategoryStruct.comp (η_ X X) (CategoryTheory.MonoidalCategoryStruct.whiskerRight a X) =
+    CategoryTheory.CategoryStruct.comp (η_ X X) (CategoryTheory.MonoidalCategoryStruct.whiskerLeft X b)
+'BrauerPrototype.cup_slide_of_cap_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CategoryTheory.RawMonoidal.cup_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InversionEigenspaceDescription_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineFrobeniusBrauerPresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CupCapDotSlides' depends on axioms: [propext, Classical.choice, Quot.sound]

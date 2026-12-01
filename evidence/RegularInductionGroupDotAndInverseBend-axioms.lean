@@ -1,0 +1,2 @@
+import BrauerCounterexample.RegularInductionGroupDotAndInverseBend
+#print axioms RegularInductionGroupDotAndInverseBend

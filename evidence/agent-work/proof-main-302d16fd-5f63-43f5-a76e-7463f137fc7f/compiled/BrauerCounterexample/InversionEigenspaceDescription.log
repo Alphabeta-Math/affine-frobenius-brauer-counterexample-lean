@@ -1,0 +1,15 @@
+Lean leanprover/lean4:v4.36.0-rc2
+mathlib 65d730f7150f21fdfa32f3e73a3f549c1f96a0e9
+Native proof build exit code 0
+Imported artifact axiom audit exit code 0
+ComplexS3GroupAlgebraData :
+  let G := Equiv.Perm (Fin 3);
+  let A := MonoidAlgebra ℂ G;
+  (permutations : G × G × G × G) ×
+    (basis : Module.Basis G ℂ A) ×
+      { a // a = basis permutations.1 - basis permutations.2.1 } ×
+        { τ // ∀ (z : A), τ z = z.coeff 1 } ×
+          { star // ∀ (z : A) (g : G), (star z).coeff g = z.coeff g⁻¹ } × { grading // grading 0 = ⊤ ∧ grading 1 = ⊥ }
+'ComplexS3GroupAlgebraData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3Eigenspaces.inversion_eigenspaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InversionEigenspaceDescription' depends on axioms: [propext, Classical.choice, Quot.sound]

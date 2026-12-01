@@ -1,0 +1,3 @@
+import BrauerCounterexample.GroupBasisTraceDuality
+
+#print axioms GroupBasisTraceDuality

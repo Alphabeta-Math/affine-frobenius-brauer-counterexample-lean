@@ -1,0 +1,18 @@
+{
+  "prepared_at_utc": "2026-12-01T21:26:50.559297+00:00",
+  "workspace": ".lake/lefttosolve-formal-conjectures",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "tracked_source_clean_at_preparation": true,
+  "dependency_revisions_match_existing_clean_checker_cache": true,
+  "upstream_rebuilt": false,
+  "source_fetch": "Pinned public Google DeepMind checkout. Attempted shared clone of prior local checkout failed because its partial-object promisor cache could not supply objects; no cache corruption or modified source is inferred.",
+  "scope": "Prepared exact upstream checkout for official checker scripts; no statement/proof submission or acceptance claimed.",
+  "version_check": {
+    "command": "systemd-run --user --scope --quiet --slice=leanworkflow-f8952ffa841e1be6.slice flock /run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock lake env lean --version",
+    "exit_code": 0,
+    "output": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "proof_credit": false
+  }
+}

@@ -1,0 +1,76 @@
+fun label =>
+  let slides := CupCapDotSlides H K 1 1 inclusion inclusion label;
+  let index := Subgroup.finiteIndex_of_finite;
+  ⟨slides.left,
+    ⟨slides.right.left,
+      ⟨slides.right.right.left,
+        slides.right.right.right index index⟩⟩⟩ : ∀ (label : MackeyDiagrams.DotLabel ℂ strand strand),
+  let index := ⋯;
+  ((label.upDrawing.horizontal
+                (MackeyDiagrams.LabelledDrawing.ordinary
+                  (MackeyDiagrams.Diagram.id
+                    (MackeyDiagrams.Word.down (MackeyDiagrams.ConjEmbedding.ofConjugator 1 inclusion))))).vertical
+            (MackeyDiagrams.LabelledDrawing.ordinary
+              (MackeyDiagrams.Diagram.multiplicationCap
+                (MackeyDiagrams.ConjEmbedding.ofConjugator 1 inclusion)))).interpret.eval =
+      (((MackeyDiagrams.LabelledDrawing.ordinary
+                    (MackeyDiagrams.Diagram.id
+                      (MackeyDiagrams.Word.up (MackeyDiagrams.ConjEmbedding.ofConjugator 1 inclusion)))).horizontal
+                (MackeyDiagrams.DotLabel.downDrawing (Finsupp.mapDomain MackeyDiagrams.Dot.inverse label))).vertical
+            (MackeyDiagrams.LabelledDrawing.ordinary
+              (MackeyDiagrams.Diagram.multiplicationCap
+                (MackeyDiagrams.ConjEmbedding.ofConjugator 1 inclusion)))).interpret.eval ∧
+    ((label.downDrawing.horizontal
+                  (MackeyDiagrams.LabelledDrawing.ordinary
+                    (MackeyDiagrams.Diagram.id
+                      (MackeyDiagrams.Word.up (MackeyDiagrams.ConjEmbedding.ofConjugator 1 inclusion))))).vertical
+              (MackeyDiagrams.LabelledDrawing.ordinary
+                (MackeyDiagrams.Diagram.traceCap
+                  (MackeyDiagrams.ConjEmbedding.ofConjugator 1 inclusion)))).interpret.eval =
+        (((MackeyDiagrams.LabelledDrawing.ordinary
+                      (MackeyDiagrams.Diagram.id
+                        (MackeyDiagrams.Word.down (MackeyDiagrams.ConjEmbedding.ofConjugator 1 inclusion)))).horizontal
+                  (MackeyDiagrams.DotLabel.upDrawing (Finsupp.mapDomain MackeyDiagrams.Dot.inverse label))).vertical
+              (MackeyDiagrams.LabelledDrawing.ordinary
+                (MackeyDiagrams.Diagram.traceCap
+                  (MackeyDiagrams.ConjEmbedding.ofConjugator 1 inclusion)))).interpret.eval ∧
+      ((MackeyDiagrams.LabelledDrawing.ordinary
+                    (MackeyDiagrams.Diagram.ordinaryCup
+                      (MackeyDiagrams.ConjEmbedding.ofConjugator 1 inclusion))).vertical
+                (label.downDrawing.horizontal
+                  (MackeyDiagrams.LabelledDrawing.ordinary
+                    (MackeyDiagrams.Diagram.id
+                      (MackeyDiagrams.Word.up
+                        (MackeyDiagrams.ConjEmbedding.ofConjugator 1 inclusion)))))).interpret.eval =
+          ((MackeyDiagrams.LabelledDrawing.ordinary
+                    (MackeyDiagrams.Diagram.ordinaryCup
+                      (MackeyDiagrams.ConjEmbedding.ofConjugator 1 inclusion))).vertical
+                ((MackeyDiagrams.LabelledDrawing.ordinary
+                      (MackeyDiagrams.Diagram.id
+                        (MackeyDiagrams.Word.down (MackeyDiagrams.ConjEmbedding.ofConjugator 1 inclusion)))).horizontal
+                  (MackeyDiagrams.DotLabel.upDrawing
+                    (Finsupp.mapDomain MackeyDiagrams.Dot.inverse label)))).interpret.eval ∧
+        have reverseLeft :=
+          (MackeyDiagrams.LabelledDrawing.ordinary
+                (MackeyDiagrams.Diagram.reverseCup (MackeyDiagrams.ConjEmbedding.ofConjugator 1 inclusion)
+                  index)).vertical
+            (label.upDrawing.horizontal
+              (MackeyDiagrams.LabelledDrawing.ordinary
+                (MackeyDiagrams.Diagram.id
+                  (MackeyDiagrams.Word.down (MackeyDiagrams.ConjEmbedding.ofConjugator 1 inclusion)))));
+        have reverseRight :=
+          (MackeyDiagrams.LabelledDrawing.ordinary
+                (MackeyDiagrams.Diagram.reverseCup (MackeyDiagrams.ConjEmbedding.ofConjugator 1 inclusion)
+                  index)).vertical
+            ((MackeyDiagrams.LabelledDrawing.ordinary
+                  (MackeyDiagrams.Diagram.id
+                    (MackeyDiagrams.Word.up (MackeyDiagrams.ConjEmbedding.ofConjugator 1 inclusion)))).horizontal
+              (MackeyDiagrams.DotLabel.downDrawing (Finsupp.mapDomain MackeyDiagrams.Dot.inverse label)));
+        reverseLeft.interpret.eval = reverseRight.interpret.eval
+'MackeyDiagrams.DotLabel.eval_upDrawing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.Diagram.eval_linearUpDot_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.freeLift_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.AlgebraUpDot.eval_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.AlgebraUpDot.eval_ofGroupDot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.Dot.inverse' depends on axioms: [propext]
+'CupCapDotSlides' depends on axioms: [propext, Classical.choice, Quot.sound]

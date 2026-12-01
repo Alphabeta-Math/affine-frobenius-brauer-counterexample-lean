@@ -1,6 +1,6 @@
 # A zero bubble in the affine Frobenius–Brauer basis conjecture
 
-The complete five-page [English counterexample](english/affine-frobenius-brauer-counterexample.pdf), [LaTeX source](english/affine-frobenius-brauer-counterexample.tex), and [independent English review](docs/research/manuscript-independent-review.md) are available. Native Lean Steps 2–4 are in progress; no completed Lean refutation or official LeftToSolve acceptance is claimed yet.
+The complete five-page [English counterexample](english/affine-frobenius-brauer-counterexample.pdf), [LaTeX source](english/affine-frobenius-brauer-counterexample.tex), and [independent English review](docs/research/manuscript-independent-review.md) are available. Native Step 3 is complete: all fifteen endpoints passed two independent reviews. Step 4 proof construction and dependency verification are in progress; no completed native Lean refutation or official LeftToSolve acceptance is claimed yet.
 
 The target is the full printed Conjecture 4.4 of [arXiv:2403.09103v2](https://arxiv.org/abs/2403.09103v2). The explicit C[S3] eigenspace basis admits a commutator-labelled bubble that is internally zero, so the proposed set of morphisms contains zero.
 
@@ -38,10 +38,10 @@ graph TD
   AffineFrobeniusBrauerPresentation --> DecoratedBrauerMatchingSet
   RightTokenClosure --> CyclicTokenClosure
   SymmetricInvolutiveFrobeniusData --> AllAlgebraAndBasisHypotheses
-  FiniteGroupAlgebraIdentityTrace --> AllAlgebraAndBasisHypotheses
   GroupBasisTraceDuality --> AllAlgebraAndBasisHypotheses
   InversionEigenspaceDescription --> AllAlgebraAndBasisHypotheses
   ComplexS3GroupAlgebraData --> GroupBasisTraceDuality
+  FiniteGroupAlgebraIdentityTrace --> GroupBasisTraceDuality
   ComplexS3GroupAlgebraData --> InversionEigenspaceDescription
   DecoratedThroughStringWithZeroBubble --> RefutationOfThePrintedUniversalConjecture
   CyclicTokenClosure --> AdmissibleUndottedBubbleVanishes
@@ -51,6 +51,8 @@ graph TD
   ComplexS3GroupAlgebraData --> RegularInductionGroupDotAndInverseBend
   CyclicTokenClosure --> TokenClosureFactorsThroughCommutatorQuotient
 ```
+
+[Proof dependency graph](proof-graph.json) includes exact Lean suppliers and coverage.
 
 ## External proofs
 

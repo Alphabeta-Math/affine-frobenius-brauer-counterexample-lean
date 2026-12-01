@@ -1,0 +1,6 @@
+import BrauerCounterexample.InversionEigenspaceDescription
+
+#check ComplexS3GroupAlgebraData
+#print axioms ComplexS3GroupAlgebraData
+#print axioms S3Eigenspaces.inversion_eigenspaces
+#print axioms InversionEigenspaceDescription

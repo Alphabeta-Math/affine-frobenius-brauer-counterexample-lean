@@ -1,0 +1,2 @@
+import BrauerCounterexample.ComplexS3GroupAlgebraData
+#print axioms ComplexS3GroupAlgebraData

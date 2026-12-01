@@ -2,7 +2,7 @@
 
 ## SymmetricInvolutiveFrobeniusData: Permitted symmetric involutive Frobenius superalgebra data
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 
@@ -62,7 +62,7 @@ Files: [reviewed translation](translations/SymmetricInvolutiveFrobeniusData.json
 
 ## ComplexS3GroupAlgebraData: Complex S3 group algebra, identity trace and linear inversion
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 
@@ -129,13 +129,13 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibMonoidAlgebra, MathlibGroupBasis, MathlibGroupCoordinateEquivalence, MathlibFinitelySupportedCoefficient, MathlibGroupRelabeling, MathlibGroupInversionEquivalence (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibMonoidAlgebra, MathlibGroupBasis, MathlibGroupCoordinateEquivalence, MathlibFinitelySupportedCoefficient, MathlibGroupRelabeling, MathlibGroupInversionEquivalence, MathlibReindexedFinsuppCoefficient (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/ComplexS3GroupAlgebraData.json), [proof](BrauerCounterexample/ComplexS3GroupAlgebraData.lean), [compilation evidence](evidence/ComplexS3GroupAlgebraData-compile.json).
 
 ## FiniteGroupAlgebraIdentityTrace: Identity-coefficient Frobenius pairing of a finite group algebra
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 
@@ -173,7 +173,7 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibMonoidAlgebra, MathlibGroupBasis, MathlibInverseCoefficientRecovery, MathlibGroupCoordinateEquivalence, MathlibFinitelySupportedCoefficient, MathlibBilinearProduct, MathlibGroupLinearMapExt (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibMonoidAlgebra, MathlibGroupBasis, MathlibInverseCoefficientRecovery, MathlibGroupCoordinateEquivalence, MathlibFinitelySupportedCoefficient, MathlibBilinearProduct, MathlibGroupLinearMapExt, MathlibFiniteOfBasis, MathlibGroupCoefficientProductLeft, MathlibGroupCoefficientProductRight, MathlibLeftInverseCoefficientRecovery (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/FiniteGroupAlgebraIdentityTrace.json), [proof](BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean), [compilation evidence](evidence/FiniteGroupAlgebraIdentityTrace-compile.json).
 
@@ -1077,7 +1077,7 @@ theorem CyclicTokenClosure : ∀ (K : Type*) (A : Type*) [Field K] [Ring A] [Alg
     (∀ c : A, c ∈ commutators → β n c = zero)
 ```
 
-Immediate internal dependencies: RightTokenClosure.
+Immediate internal dependencies: RightTokenClosure, AffineFrobeniusBrauerPresentation.
 
 Existing repository dependencies: none.
 
@@ -1152,13 +1152,13 @@ Immediate internal dependencies: SymmetricInvolutiveFrobeniusData, ComplexS3Grou
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibGroupBasis, MathlibGroupBasisProduct, MathlibGroupCoefficient, MathlibGroupRelabeling, MathlibGroupLinearMapExt, MathlibPermutationCardinality, MathlibBasisDimension, MathlibSwapConjugation, MathlibCoordinateBasis (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibGroupBasis, MathlibGroupBasisProduct, MathlibGroupCoefficient, MathlibGroupRelabeling, MathlibGroupLinearMapExt, MathlibPermutationCardinality, MathlibBasisDimension, MathlibSwapConjugation, MathlibCoordinateBasis, MathlibBilinearProduct, VerifiedS3InversionEigenspaces, MathlibDirectSumTwoSubmodules, MathlibBasisLinearMapExt (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/AllAlgebraAndBasisHypotheses.json), [proof](BrauerCounterexample/AllAlgebraAndBasisHypotheses.lean), [compilation evidence](evidence/AllAlgebraAndBasisHypotheses-compile.json).
 
 ## GroupBasisTraceDuality: Trace duality of the group basis and its inverse basis
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1206,17 +1206,17 @@ let pairing : LinearMap.BilinForm Complex A :=
     trace (z * basis g⁻¹) ≠ 0)
 ```
 
-Immediate internal dependencies: ComplexS3GroupAlgebraData.
+Immediate internal dependencies: ComplexS3GroupAlgebraData, FiniteGroupAlgebraIdentityTrace.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibGroupBasis, MathlibGroupBasisProduct, MathlibGroupCoefficient, MathlibInverseCoefficientRecovery (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibGroupBasis, MathlibGroupBasisProduct, MathlibGroupCoefficient, MathlibInverseCoefficientRecovery, MathlibPermutationCardinality, MathlibBasisDimension (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/GroupBasisTraceDuality.json), [proof](BrauerCounterexample/GroupBasisTraceDuality.lean), [compilation evidence](evidence/GroupBasisTraceDuality-compile.json).
 
 ## InversionEigenspaceDescription: Explicit description of the inversion eigenspaces
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1266,7 +1266,7 @@ Immediate internal dependencies: ComplexS3GroupAlgebraData.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibGroupBasis, MathlibGroupCoefficient, MathlibGroupRelabeling, MathlibPermutationCardinality (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibGroupBasis, MathlibGroupCoefficient, MathlibGroupRelabeling, MathlibPermutationCardinality, VerifiedS3InversionEigenspaces (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/InversionEigenspaceDescription.json), [proof](BrauerCounterexample/InversionEigenspaceDescription.lean), [compilation evidence](evidence/InversionEigenspaceDescription-compile.json).
 
@@ -1393,7 +1393,7 @@ let grading : _root_.ZMod 2 → _root_.Submodule _root_.Complex A := data.2.2.2.
 ¬ smallUniverseInstance
 ```
 
-Immediate internal dependencies: AllAlgebraAndBasisHypotheses, DecoratedThroughStringWithZeroBubble, DecoratedBrauerMatchingSet, ComplexS3GroupAlgebraData.
+Immediate internal dependencies: AllAlgebraAndBasisHypotheses, DecoratedThroughStringWithZeroBubble, DecoratedBrauerMatchingSet, ComplexS3GroupAlgebraData, AffineFrobeniusBrauerPresentation.
 
 Existing repository dependencies: none.
 
@@ -1550,7 +1550,7 @@ let grading : _root_.ZMod 2 → _root_.Submodule _root_.Complex A := data.2.2.2.
   witnessStatement _root_.Complex A F degreeZero purelyEven positive negative a
 ```
 
-Immediate internal dependencies: AllAlgebraAndBasisHypotheses, AdmissibleUndottedBubbleVanishes, DecoratedBrauerMatchingSet, RightTokenClosure, ComplexS3GroupAlgebraData.
+Immediate internal dependencies: AllAlgebraAndBasisHypotheses, AdmissibleUndottedBubbleVanishes, DecoratedBrauerMatchingSet, RightTokenClosure, ComplexS3GroupAlgebraData, AffineFrobeniusBrauerPresentation.
 
 Existing repository dependencies: none.
 
@@ -1560,7 +1560,7 @@ Files: [reviewed translation](translations/DecoratedThroughStringWithZeroBubble.
 
 ## RegularInductionGroupDotAndInverseBend: Finite linear group-dot action and inverse-bend label
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1618,7 +1618,7 @@ Immediate internal dependencies: ComplexS3GroupAlgebraData.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: OwnerConjugationEmbedding, OwnerEligibleGroupDot, OwnerInverseDot, OwnerFiniteLinearDot, OwnerLinearDotDrawingAction, OwnerFiniteCupCapSlides, MathlibFinsuppPushforward, MathlibGroupBasisProduct, MathlibGroupCoordinateEquivalence, MathlibTopSubgroup, MathlibGroupAlgebraReindexing, MathlibFiniteGroupIndex (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: OwnerConjugationEmbedding, OwnerEligibleGroupDot, OwnerInverseDot, OwnerFiniteLinearDot, OwnerLinearDotDrawingAction, OwnerFiniteCupCapSlides, MathlibFinsuppPushforward, MathlibGroupBasisProduct, MathlibGroupCoordinateEquivalence, MathlibTopSubgroup, MathlibGroupAlgebraReindexing, MathlibFiniteGroupIndex, OwnerUpDrawingEvaluation, OwnerLinearUpDotExpansion, OwnerFreeLiftSingleton, OwnerGroupDotRightMultiplication, MathlibFinsuppInverseReindexing (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/RegularInductionGroupDotAndInverseBend.json), [proof](BrauerCounterexample/RegularInductionGroupDotAndInverseBend.lean), [compilation evidence](evidence/RegularInductionGroupDotAndInverseBend-compile.json).
 
@@ -1676,7 +1676,7 @@ theorem TokenClosureFactorsThroughCommutatorQuotient : ∀ (K : Type*) (A : Type
         descend (k • x + l • y) = add (scale k (descend x)) (scale l (descend y)))
 ```
 
-Immediate internal dependencies: CyclicTokenClosure, RightTokenClosure.
+Immediate internal dependencies: CyclicTokenClosure, RightTokenClosure, AffineFrobeniusBrauerPresentation.
 
 Existing repository dependencies: none.
 

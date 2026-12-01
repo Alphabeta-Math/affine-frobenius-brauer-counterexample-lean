@@ -1,0 +1,81 @@
+{
+  "decision": "accept-for-further-proof-integration",
+  "scope": "Independent prototype source review only; not official human statement acceptance, native Step3 verdict, proof credit, or publication authorization",
+  "candidate": {
+    "path": "submission/checker/prototype/statements/arxiv-2403.09103.lean",
+    "sha256": "955bfcafd952e2e750e9f1892fbd4f379a951cc9fa00bbb393f37c36f536a9fa",
+    "matches_recorded_receipt": true
+  },
+  "review_sequence": "Formed direct source/code view before reading submission-statement-prototype.md, then inspected canonical connection and receipts",
+  "sources": [
+    {
+      "path": "source/2403.09103v2.pdf",
+      "sha256": "ce3f4d1b6e943fe75c2a9afc9d4fce56846d7bbe5e40e31f922d3866695c86f7"
+    },
+    {
+      "path": "source/UnorientedFrobenius-v2.tex",
+      "sha256": "ec8e31ccf9342aa98b304bf6eafd1dc84cd93ed42437286f782b42ad8386dc2e"
+    },
+    {
+      "path": "english/affine-frobenius-brauer-counterexample.tex",
+      "sha256": "4ec3c94a125bc62d1dcf3381b055a3d8adeb106cb950917d711199aa3ba0bd5a"
+    },
+    {
+      "path": "docs/research/submission-statement-prototype.md",
+      "sha256": "2e889204743c5fe0666002f728a63f41d35677365584aa0446f3fe775f2629b4"
+    },
+    {
+      "path": "docs/research/universe-scope-adjudication.md",
+      "sha256": "c7cf4eb472d662ecc29c4e67bf882b153b838cfc97c4092aab249928e6524475"
+    }
+  ],
+  "exact_copy_checks": {
+    "SymmetricInvolutiveFrobeniusData_exact_snapshot_copy_modulo_namespace_universes": true,
+    "AffineFrobeniusBrauerPresentation_exact_snapshot_copy_modulo_namespace_universes": true,
+    "decorated_prefix_exact_snapshot_copy_modulo_namespace_universes": true,
+    "SymmetricInvolutiveFrobeniusData_snapshot_matches_current_accepted_type_value": true,
+    "AffineFrobeniusBrauerPresentation_snapshot_matches_current_accepted_type_value": true,
+    "DecoratedBrauerMatchingSet_snapshot_matches_current_accepted_type_value": true
+  },
+  "verified_receipt_hashes": {
+    "candidate": {
+      "path": "submission/checker/prototype/statements/arxiv-2403.09103.lean",
+      "sha256": "955bfcafd952e2e750e9f1892fbd4f379a951cc9fa00bbb393f37c36f536a9fa",
+      "matches_recorded_receipt": true
+    },
+    "artifact": {
+      "path": "submission/checker/prototype/Statement.olean",
+      "sha256": "952167eb86c921a4b9d641781598736992e0b674a59d2187100c5a8ec4c8be87",
+      "matches_recorded_receipt": true
+    },
+    "compile_log": {
+      "path": "submission/checker/prototype/compile-attempt-2.log",
+      "sha256": "fd77ed89dc0c5077585e482c7aa59850110152f95525570855a0cb23fd7d6cc8",
+      "matches_recorded_receipt": true
+    },
+    "axiom_log": {
+      "path": "submission/checker/prototype/axiom-audit-imported.log",
+      "sha256": "c33f7915d9178ef8a02f22cfa4c2f9dabd03cb8a14157ca99ba4919823e856db",
+      "matches_recorded_receipt": true
+    },
+    "accepted_snapshot": {
+      "path": "submission/checker/prototype/accepted-endpoints-snapshot.json",
+      "sha256": "f9ddff5dc1c8992a12620b03d7eed57e0c2ac91a89a3bbc526ef71767f37cfd0",
+      "matches_recorded_receipt": true
+    }
+  },
+  "compile_repeated": false,
+  "definition_audit": "Six complete definitions report only standard axioms; main alone has expected statement-registration sorryAx",
+  "concrete_repairs_required": [],
+  "remaining_integration_obligations": [
+    "Instantiate the representative parameter at an actually constructed certified normal family; retain non-vacuity and source re-layering interpretation.",
+    "Prove nativeD = Set.range (evaluate nativeRepresentative) in the checker version and port the actual internal zero witness.",
+    "Run real official catalogue/checker and obtain independent human statement acceptance; existing fixture lint/elaboration are not that approval."
+  ],
+  "source_issue_separation": "The printed full-eigenspace bubble conjecture is the problem being registered. Its cocenter obstruction is not repaired or assumed away by the definitions.",
+  "native_state_modified": false,
+  "review_report": {
+    "path": "docs/research/submission-statement-independent-review.md",
+    "sha256": "6fbcfb935db2dadebab3aa6d4cc7cc4186cfe1587a8e613e12d91951ddb7fa9d"
+  }
+}

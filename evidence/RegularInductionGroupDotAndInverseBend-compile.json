@@ -1,0 +1,34 @@
+{
+  "source_sha256": "3986dcc6f41b9d3cfbb4538124828a266cb03ffb0193412abc7ad1ce41c0548e",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/BrauerCounterexample/RegularInductionGroupDotAndInverseBend.olean",
+      "BrauerCounterexample/RegularInductionGroupDotAndInverseBend.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/RegularInductionGroupDotAndInverseBend-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'RegularInductionGroupDotAndInverseBend' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "80fbdabd46488d049d2752a9801b80e95ae2dc7f5f5b7c2acf3446c3629d7fe3",
+  "olean_sha256": "cabc92bc532b5628adbdef538af915add6853ba0a9d0fad8e58ff410c651e654"
+}

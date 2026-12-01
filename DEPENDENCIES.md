@@ -15,6 +15,7 @@ graph TD
   AffineFrobeniusBrauerPresentation --> DecoratedBrauerMatchingSet
   CyclicTokenClosure["CyclicTokenClosure"]
   RightTokenClosure --> CyclicTokenClosure
+  AffineFrobeniusBrauerPresentation --> CyclicTokenClosure
   AllAlgebraAndBasisHypotheses["AllAlgebraAndBasisHypotheses"]
   SymmetricInvolutiveFrobeniusData --> AllAlgebraAndBasisHypotheses
   ComplexS3GroupAlgebraData --> AllAlgebraAndBasisHypotheses
@@ -23,6 +24,7 @@ graph TD
   FiniteGroupAlgebraIdentityTrace --> AllAlgebraAndBasisHypotheses
   GroupBasisTraceDuality["GroupBasisTraceDuality"]
   ComplexS3GroupAlgebraData --> GroupBasisTraceDuality
+  FiniteGroupAlgebraIdentityTrace --> GroupBasisTraceDuality
   InversionEigenspaceDescription["InversionEigenspaceDescription"]
   ComplexS3GroupAlgebraData --> InversionEigenspaceDescription
   RefutationOfThePrintedUniversalConjecture["RefutationOfThePrintedUniversalConjecture"]
@@ -30,6 +32,7 @@ graph TD
   DecoratedThroughStringWithZeroBubble --> RefutationOfThePrintedUniversalConjecture
   DecoratedBrauerMatchingSet --> RefutationOfThePrintedUniversalConjecture
   ComplexS3GroupAlgebraData --> RefutationOfThePrintedUniversalConjecture
+  AffineFrobeniusBrauerPresentation --> RefutationOfThePrintedUniversalConjecture
   AdmissibleUndottedBubbleVanishes["AdmissibleUndottedBubbleVanishes"]
   AllAlgebraAndBasisHypotheses --> AdmissibleUndottedBubbleVanishes
   CyclicTokenClosure --> AdmissibleUndottedBubbleVanishes
@@ -41,9 +44,11 @@ graph TD
   DecoratedBrauerMatchingSet --> DecoratedThroughStringWithZeroBubble
   RightTokenClosure --> DecoratedThroughStringWithZeroBubble
   ComplexS3GroupAlgebraData --> DecoratedThroughStringWithZeroBubble
+  AffineFrobeniusBrauerPresentation --> DecoratedThroughStringWithZeroBubble
   RegularInductionGroupDotAndInverseBend["RegularInductionGroupDotAndInverseBend"]
   ComplexS3GroupAlgebraData --> RegularInductionGroupDotAndInverseBend
   TokenClosureFactorsThroughCommutatorQuotient["TokenClosureFactorsThroughCommutatorQuotient"]
   CyclicTokenClosure --> TokenClosureFactorsThroughCommutatorQuotient
   RightTokenClosure --> TokenClosureFactorsThroughCommutatorQuotient
+  AffineFrobeniusBrauerPresentation --> TokenClosureFactorsThroughCommutatorQuotient
 ```

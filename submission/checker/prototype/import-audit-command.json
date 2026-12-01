@@ -1,0 +1,23 @@
+[
+  "systemd-run",
+  "--user",
+  "--wait",
+  "--pipe",
+  "--quiet",
+  "--unit=brauer-registration-import-audit-2",
+  "--slice=leanworkflow-f8952ffa841e1be6.slice",
+  "--property=MemoryMax=6G",
+  "--property=MemorySwapMax=0",
+  "--working-directory=/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker",
+  "--setenv=LEAN_PATH=/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/prototype:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/Cli/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/batteries/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/Qq/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/aesop/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/importGraph/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/plausible/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/mathlib/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/build/lib/lean:/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+  "--setenv=LEAN_SYSROOT=/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1",
+  "flock",
+  "-n",
+  "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+  "timeout",
+  "--kill-after=5s",
+  "45s",
+  "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+  "-j1",
+  "prototype/AuditImported.lean"
+]

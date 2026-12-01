@@ -1,0 +1,2 @@
+import BrauerCounterexample.InversionEigenspaceDescription
+#print axioms InversionEigenspaceDescription
