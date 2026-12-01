@@ -1,0 +1,65 @@
+{
+  "utc": "2026-12-01T19:01:46.466618+00:00",
+  "paper_title": "A zero bubble in the affine Frobenius\u2013Brauer basis conjecture",
+  "pages": 5,
+  "build_exit_code": 0,
+  "normal_command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=english/build english/affine-frobenius-brauer-counterexample.tex",
+  "actual_command": "TEXINPUTS=\"$PWD/english/build/texpackages/usr/share/texlive/texmf-dist/tex//:\" latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=english/build english/affine-frobenius-brauer-counterexample.tex",
+  "engine": "pdfTeX 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian)",
+  "latexmk": "4.87",
+  "required_tex_packages": [
+    "article",
+    "fontenc",
+    "lmodern",
+    "geometry",
+    "amsmath",
+    "amssymb",
+    "amsthm",
+    "microtype",
+    "tikz/pgf arrows.meta",
+    "hyperref"
+  ],
+  "local_package_scaffolding": "Ignored english/build/texpackages; standard Ubuntu texlive-latex-recommended and texlive-pictures 2025.20260124-1 extracted locally, no system install.",
+  "hashes": {
+    "english/affine-frobenius-brauer-counterexample.tex": "4ec3c94a125bc62d1dcf3381b055a3d8adeb106cb950917d711199aa3ba0bd5a",
+    "english/affine-frobenius-brauer-counterexample.pdf": "84ae6ffca8e1a3a4fd4d8ac83e057efdb99e1b38d4596032401a050e47cfdc67",
+    "evidence/english-build/latexmk-output.log": "1e71c1d7c48d28afb2ec615298a567dbc0555507fa22628b871b9b286fe0316f",
+    "evidence/english-build/pdflatex.log": "2204f55b6139b34022e719a6264a14660f415f73195b425df02ff2bc4072eba2",
+    "evidence/english-build/pdf-text.txt": "5c500b42c2d6d90b0f76d602ec56e858e073a1461d978c49e7a4f2bc8637ca39"
+  },
+  "page_inspection": [
+    {
+      "page": 1,
+      "characters": 3144,
+      "outside_page_text_blocks": []
+    },
+    {
+      "page": 2,
+      "characters": 2362,
+      "outside_page_text_blocks": []
+    },
+    {
+      "page": 3,
+      "characters": 2516,
+      "outside_page_text_blocks": []
+    },
+    {
+      "page": 4,
+      "characters": 2577,
+      "outside_page_text_blocks": []
+    },
+    {
+      "page": 5,
+      "characters": 2260,
+      "outside_page_text_blocks": []
+    }
+  ],
+  "external_pdf_uris": [
+    "https://arxiv.org/abs/2403.09103v2",
+    "https://arxiv.org/abs/2609.25159",
+    "https://doi.org/10.1080/00927872.2025.2522901",
+    "https://getcurious.cc/downloads/mackey-bimodules.pdf",
+    "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean"
+  ],
+  "claims": "English proof only; no Lean compilation, publishing, commit or push performed by manuscript author."
+}

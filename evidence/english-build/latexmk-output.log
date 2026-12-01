@@ -1,0 +1,327 @@
+Rc files read:
+  /etc/LatexMk
+Latexmk: This is Latexmk, John Collins, 15 June 2025. Version 4.87.
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  english/affine-frobenius-brauer-counterexample.tex
+Category 'changed_user':
+  english/affine-frobenius-brauer-counterexample.tex
+
+------------
+Run number 1 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -recorder -output-directory="english/build"  "english/affine-frobenius-brauer-counterexample.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./english/affine-frobenius-brauer-counterexample.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size11.clo))
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/share/texmf/tex/latex/lm/lmodern.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.
+sty (/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-
+pdftex.def)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.
+cfg))
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/pgf/frontendlayer/ti
+kz.sty
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgf.s
+ty
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs
+.sty
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfu
+til-common.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfu
+til-latex.def)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfr
+cs.code.tex
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/pgf.revision.t
+ex)))
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgfco
+re.sty (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/pgf/systemlayer/pgfs
+ys.sty
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pg
+fsys.code.tex
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfk
+eys.code.tex
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfk
+eyslibraryfiltered.code.tex))
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pg
+f.cfg)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pg
+fsys-pdftex.def
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pg
+fsys-common-pdf.def)))
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pg
+fsyssoftpath.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pg
+fsysprotocol.code.tex))
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+core.code.tex
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.c
+ode.tex
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathut
+il.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathpa
+rser.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfu
+nctions.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfu
+nctions.basic.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfu
+nctions.trigonometric.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfu
+nctions.random.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfu
+nctions.comparison.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfu
+nctions.base.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfu
+nctions.round.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfu
+nctions.misc.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfu
+nctions.integerarithmetics.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathca
+lc.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfl
+oat.code.tex))
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfint.co
+de.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+corepoints.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+corepathconstruct.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+corepathusage.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+corescopes.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+coregraphicstate.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+coretransformations.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+corequick.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+coreobjects.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+corepathprocessing.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+corearrows.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+coreshade.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+coreimage.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+coreexternal.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+corelayers.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+coretransparency.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+corepatterns.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgf
+corerdf.code.tex)))
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmod
+uleshapes.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmod
+uleplot.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pg
+fcomp-version-0-65.sty)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pg
+fcomp-version-1-18.sty))
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgffor
+.sty
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfkey
+s.sty
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfk
+eys.code.tex))
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.c
+ode.tex))
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgff
+or.code.tex))
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/
+tikz/tikz.code.tex
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgfl
+ibraryplothandlers.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmod
+ulematrix.code.tex)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/
+tikz/libraries/tikzlibrarytopaths.code.tex)))
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgfl
+ibraryarrows.meta.code.tex)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texmf/tex/latex/lm/t1lmr.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(english/build/affine-frobenius-brauer-counterexample.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg
+) (/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(english/build/affine-frobenius-brauer-counterexample.out)
+(english/build/affine-frobenius-brauer-counterexample.out)
+(/usr/share/texmf/tex/latex/lm/ot1lmr.fd)
+(/usr/share/texmf/tex/latex/lm/omllmm.fd)
+(/usr/share/texmf/tex/latex/lm/omslmsy.fd)
+(/usr/share/texmf/tex/latex/lm/omxlmex.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg
+) (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/englis
+h/build/texpackages/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg
+) [1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/
+enc/dvips/lm/lm-ec.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathit.enc}{/usr
+/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/share/texmf/fonts/enc/dvips
+/lm/lm-rm.enc}] [2] [3{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc}]
+(/usr/share/texmf/tex/latex/lm/ot1lmss.fd) [4] [5]
+(english/build/affine-frobenius-brauer-counterexample.aux) )</usr/share/texmf/f
+onts/type1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/type1/public/lm/lmbx12.
+pfb></usr/share/texmf/fonts/type1/public/lm/lmex10.pfb></usr/share/texmf/fonts/
+type1/public/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi6.pfb></
+usr/share/texmf/fonts/type1/public/lm/lmmi8.pfb></usr/share/texmf/fonts/type1/p
+ublic/lm/lmr10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pfb></usr/shar
+e/texmf/fonts/type1/public/lm/lmr6.pfb></usr/share/texmf/fonts/type1/public/lm/
+lmr7.pfb></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fon
+ts/type1/public/lm/lmri10.pfb></usr/share/texmf/fonts/type1/public/lm/lmss10.pf
+b></usr/share/texmf/fonts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/ty
+pe1/public/lm/lmsy6.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy7.pfb></usr
+/share/texmf/fonts/type1/public/lm/lmsy8.pfb></usr/share/texlive/texmf-dist/fon
+ts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on english/build/affine-frobenius-brauer-counterexample.pdf (5 p
+ages, 286067 bytes).
+Transcript written on english/build/affine-frobenius-brauer-counterexample.log.
+
+Latexmk: Getting log file 'english/build/affine-frobenius-brauer-counterexample.log'
+Latexmk: Examining 'english/build/affine-frobenius-brauer-counterexample.fls'
+Latexmk: Examining 'english/build/affine-frobenius-brauer-counterexample.log'
+Latexmk: Log file says output to 'english/build/affine-frobenius-brauer-counterexample.pdf'
+Latexmk: Using bibtex to make bibliography file(s).
+Latexmk: All targets (english/build/affine-frobenius-brauer-counterexample.pdf) are up-to-date
+

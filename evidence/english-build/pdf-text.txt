@@ -1,0 +1,251 @@
+A zero bubble in the affine Frobenius–Brauer
+basis conjecture
+Ian Xiao (Alphabeta-Math)
+Prepared with assistance from Codex and GPT-6.1 Sol
+2 December 2026
+Abstract
+Samchuck-Schnarch’s Conjecture 4.4 proposes that, for every permitted symmetric in-
+volutive Frobenius superalgebra, arbitrary specified homogeneous bases of its involution
+eigenspaces, and all boundary sizes r, s, the set D•◦(r, s) of decorated Brauer matching mor-
+phisms with admissible bubble chains is a basis of the corresponding affine Frobenius–Brauer
+hom-space. We refute this printed universal claim. Take A = C[S3], with identity-coefficient
+trace and the complex-linear inversion involution. We give valid eigenspace bases containing
+a = (12) −(23) in the positive eigenspace. The defining token and cup/cap relations imply,
+internally in the presented category, that closure kills commutators. Consequently the ad-
+missible undotted a-bubble is zero. The proposed set D•◦(1, 1) therefore contains an actual
+zero morphism, even when it is regarded as a set rather than an indexed family. Ian Xiao’s
+bimodule string-diagram language organizes the calculation through finite linear group-dot
+labels and cup/cap adjunction slides. The target equality is then checked from the category’s
+own defining relations. No faithful representation or generalized parabolic Mackey theorem is
+used, and no corrected basis theorem is asserted.
+1
+The printed conjecture and its scope
+We use the published revision of [1], arXiv:2403.09103v2, 18 September 2025. Its conventions
+are a field k of characteristic different from two and a finite-dimensional associative unital
+superalgebra A with an even functional τ : A →k. The pairing (a, b) 7→τ(ab) is nondegenerate
+and satisfies τ(ab) = (−1)¯a¯bτ(ba) on homogeneous elements. An involution is an even k-linear
+map ⋆with
+(a⋆)⋆= a,
+(ab)⋆= (−1)¯a¯bb⋆a⋆,
+τ(a⋆) = τ(a).
+These are Definitions 2.1–2.2 of [1, pp. 4–5]. In particular commutativity of A is not a hypothesis.
+Let E± = {a : a⋆= ±a} and fix homogeneous bases B± of these spaces. The category AB(A, ⋆)
+is the unspecialized, strict k-linear monoidal supercategory of [1, Definitions 3.1 and 3.7, pp. 8
+and 11]. It has one generating object I, even cup and cap, a crossing, a linear family of tokens
+θa : I →I, and an even affine dot z : I →I. We impose no bubble specialization parameter d
+and do not pass to an incarnation functor.
+The proposed normal forms start with one representative of each Brauer matching.
+The
+representative has no closed components, tokens or dots; each string has at most one critical
+point, no self-intersection, and crosses another string at most once. Each open string is then
+decorated with one token from B+ ∪B−and a nonnegative number of affine dots, at the endpoint
+prescribed in [1, Definition 4.3, pp. 20–21]. A bubble chain is added on the right. Its constituent
+bubbles have an even number of dots and a token from B+, or an odd number of dots and a token
+from B−. Zero dots are allowed. Dots lie just above their token; tokens near the same boundary
+are at the same height; bubbles lie between any cups and caps of the underlying matching.
+1
+
+
+Conjecture 4.4 of [1, p. 21]. For all the permitted data above and all r, s ∈N, the resulting
+set D•◦(r, s) is a k-basis of HomAB(A,⋆)(I⊗r, I⊗s).
+The word set matters: the source defines a set of morphisms, so different drawings with the same
+value may coalesce. Our obstruction survives that identification: one of the admitted morphisms
+is zero. It occurs at the positive boundary r = s = 1.
+2
+The internal closure identity
+For this section suppose A is purely even. Write η : 1 →I ⊗I for the cup and ϵ : I ⊗I →1 for
+the cap; composition is read right to left. The source relations give
+θλa+µb = λθa + µθb,
+θ1 = idI,
+θaθb = θab,
+(1)
+ϵ(θa ⊗1) = ϵ(1 ⊗θa⋆),
+(θa ⊗1)η = (1 ⊗θa⋆)η,
+(2)
+zθa = θaz.
+(3)
+Here (1) and the cap identity are [1, (3.2), p. 8]; the cup identity is [1, Lemma 3.2, (3.4), p. 9];
+and (3) is [1, (3.12), p. 11]. All maps involved are even, so interchange has no super sign. For
+n ∈N define the actual right-token closure
+βn(a) = ϵ(1 ⊗znθa)η ∈EndAB(A,⋆)(1).
+(4)
+The dot power is above the token. Diagrammatically,
+βn(a) =
+an ,
+β0(a) =
+a .
+The label n abbreviates a stack of n affine dots; for n = 0 that stack is absent. The blue mark is
+a Frobenius token, not an affine dot.
+Lemma 2.1 (Cyclic token closure). For every n ∈N, the map a 7→βn(a) is k-linear and
+βn(ab) = βn(ba)
+(a, b ∈A).
+In particular it vanishes on the vector subspace [A, A] spanned by associative commutators.
+Proof.
+1. Linearity follows from (1) and the bilinearity of tensor product and composition.
+Equation (3) also implies znθa = θazn, by induction on n.
+2. Apply the cap identity in (2) to a⋆. Since ⋆2 = 1, it yields ϵ(1 ⊗θa) = ϵ(θa⋆⊗1). Similarly
+the cup identity applied to a⋆gives (θa⋆⊗1)η = (1 ⊗θa)η.
+3. Move only the token a, leaving the affine dots on their original leg. The identities from
+steps 1–2 and interchange give
+βn(ab) = ϵ(1 ⊗θaznθb)η
+= ϵ(θa⋆⊗znθb)η
+= ϵ(1 ⊗znθb)(θa⋆⊗1)η
+= ϵ(1 ⊗znθb)(1 ⊗θa)η = βn(ba).
+No affine dot is moved through a bend, so no affine correction term is being discarded.
+4. Thus βn(ab −ba) = 0 by step 1. Linearity proves the assertion for the span [A, A].
+This is an equality in the presented category, deduced from its own relations. Vanishing under
+one representation would not suffice, since that representation need not be faithful. Nor is βn
+the numerical Frobenius functional τ: its values are morphisms of the unit object.
+2
+
+
+3
+A finite group algebra and its permitted eigenbases
+Let G = S3, with permutations composed right to left, and set
+t = (12),
+u = (23),
+v = (13),
+h = (123),
+a = t −u.
+We write the same symbol for a permutation and its standard basis element in A = C[G]. Define
+τ
+X
+g∈G
+cgg
+
+= c1,
+X
+g∈G
+cgg
+⋆
+=
+X
+g∈G
+cgg−1.
+(5)
+All elements are even. In particular (5) does not conjugate complex coefficients.
+Proposition 3.1 (All algebra and basis hypotheses). The triple (A, τ, ⋆) is a symmetric involutive
+Frobenius superalgebra permitted by [1]. Valid homogeneous involution eigenbases are
+B+ = {1, u, v, a, h + h−1},
+B−= {h −h−1}.
+(6)
+Moreover a ̸= 0, a⋆= a, and, for x = th−1 and y = h,
+xy = t,
+yx = u,
+a = xy −yx.
+(7)
+Proof.
+1. The usual group algebra is associative, unital and six-dimensional. On its standard
+basis, τ(g−1k) = δg,k. Thus the group basis and its inverse basis are trace dual, proving
+nondegeneracy. Equivalently, if cg ̸= 0 then τ((P ckk)g−1) = cg ̸= 0.
+2. For b = P bgg and c = P cgg, τ(bc) = P
+g bgcg−1 = τ(cb). Inversion reverses multiplication
+and squares to the identity; linear extension gives (bc)⋆= c⋆b⋆and τ(b⋆) = τ(b). Pure
+evenness makes the trace and involution even, and every required super sign equals one.
+3. The basis elements 1, t, u, v are fixed by inversion, whereas h and h−1 are exchanged. Hence
+an arbitrary element is fixed precisely when its coefficients at h, h−1 agree. It is negated
+precisely when its other four coefficients vanish and those two coefficients are opposite.
+Since 2 is invertible in C, this proves
+E+ = span{1, t, u, v, h + h−1},
+E−= C(h −h−1).
+Replacing t in the displayed positive basis by t −u is an invertible change of basis: its
+inverse is t = a + u. This proves (6). All its labels are homogeneous.
+4. The coefficients of a at the distinct permutations t, u are 1, −1, so a ̸= 0. Both transpositions
+are fixed by inversion, so a⋆= a.
+5. Conjugation relabels transpositions: h(12)h−1 = (h(1) h(2)) = (23).
+Consequently
+(th−1)h = t and h(th−1) = u, which prove (7).
+4
+A zero member of the proposed set
+In AB(C[S3], ⋆) choose the bases (6) and put b = β0(a). The claimed basis allows this bubble:
+its label a is in B+ and its number of affine dots is the even integer zero.
+Theorem 4.1 (Refutation of the printed universal conjecture). For the permitted data (5)–(6),
+0 ∈D•◦(1, 1).
+Thus D•◦(1, 1) is not linearly independent and is not a basis of HomAB(C[S3],⋆)(I, I). In particular
+Conjecture 4.4 of [1], with its full stated universal scope, is false.
+3
+
+
+Proof.
+1. By Proposition 3.1, a = xy −yx for two even group-algebra elements. Lemma 2.1
+therefore gives the internal identity b = β0(xy) −β0(yx) = 0.
+2. Choose the vertical representative of the (1, 1) matching. Decorate its through-string near
+the bottom with the allowed token 1 ∈B+ and zero affine dots. Add the single admissible
+bubble b to its right. There are no crossings, cups or caps in the underlying matching, so
+all its endpoint and vertical-position conditions are satisfied. A singleton bubble chain has
+no ordering issue. This is one of the morphisms admitted by Definition 4.3.
+3. By θ1 = idI the resulting morphism is f = idI ⊗b. Tensor product is bilinear, so step 1
+implies f = idI ⊗0 = 0. In diagrams,
+1
+I
+I
+a
+=
+0 ∈Hom(I, I).
+4. Although equal-valued diagrams may be deduplicated in the source’s set of morphisms,
+step 2 still places the value f = 0 in that set. The singleton coefficient function taking
+value 1 at this member is nonzero over C and has zero linear combination. Thus the set is
+not linearly independent. The data satisfy every original algebra and basis hypothesis by
+Proposition 3.1, so this one instance disproves the universal conjecture.
+The proof uses (1, 1) to make clear that the failure is not restricted to an empty boundary.
+5
+The exact role of the group-bimodule calculus
+The calculation was organized using Xiao’s finite linear group-dot and cup/cap adjunction
+language [2]. It is a concrete group algebra calculation. On a regular induction strand IG,1
+1
+, every
+g ∈G is eligible, because the source group is trivial. A dot with the finite label a = t −u acts on
+C[G] by z 7→za. Its inverse-bend label replaces each supported group element by its inverse,
+preserving the complex coefficients. This is precisely the linear involution in (5).
+Group-bimodule language
+t −u
+G
+1
+1
+Target Brauer category
+a
+I
+I
+The left drawing is an oriented induction bimodule with a finite eligible linear group label. The
+right drawing is the target category’s generating token. They are different typed constructions.
+We use no comparison functor or faithfulness assertion between them. The group-dot composition
+and cup/cap slides suggest the closure calculation; Lemma 2.1 then verifies it from the target
+presentation’s explicit equations.
+The generalized parabolic Mackey decomposition is not needed here. In particular an evaluation
+in a group-bimodule model, even if zero, would not replace the internal calculation. The proof
+needs only linear labels, their multiplication and inversion, and the two token slides through cups
+and caps.
+4
+
+
+6
+Scope and verification limits
+Closed token labels are subject to commutator relations: already Lemma 2.1 factors closure
+through the vector-space quotient A/[A, A] in the purely even case. Conjecture 4.4 instead
+permits arbitrary bases of the involution eigenspaces of A as bubble labels. The chosen nonzero
+vector a is in their kernel under closure. A proposed repair would have to account for these
+closed-label relations; replacing the conjecture by such an amended theorem is a separate problem.
+We do not claim a basis or a faithful realization for that amended problem, nor do we challenge
+the known A = k case.
+The latest original source directly checked for this argument is the published arXiv v2, including
+its revised Section 4. A bounded search also inspected the introduction and stated scope of the
+later Gröbner-system paper [3]; it did not locate a resolution of this general Frobenius-token
+conjecture. This is not an exhaustive worldwide-priority guarantee. The result above is an
+English proof. Lean compilation and independent endpoint review are separate evidence, not
+claims supplied by this manuscript. Finite permutation and basis calculations may be replayed
+as diagnostics; they do not substitute for the internal categorical equality.
+Ian Xiao is the author and owner of this agent-assisted work. Codex and GPT-6.1 Sol assisted
+with exploration, source checking and manuscript preparation. Prior authors retain credit for
+the categories, conjecture and diagrammatic tools cited below.
+References
+[1] S. Samchuck-Schnarch, Affine Frobenius Brauer categories, Communications in Algebra
+54 (2026), no. 1, 226–248. DOI; arXiv:2403.09103v2 (18 September 2025). Exact locators:
+Definitions 2.1–2.2, pp. 4–5; (3.2), p. 8; Lemma 3.2 and (3.4), p. 9; (3.12), p. 11; Definition 4.3,
+pp. 20–21; Conjecture 4.4, p. 21.
+[2] I. Xiao, Bimodule String Diagrams and the Generalized Mackey Decomposition. Author’s
+PDF; source and Lean repository. See the finite linear dot conventions and cup/cap dot-slide
+and straightening identities.
+[3] S. Barbier and L. Schelstraete, Monoidal Gröbner systems and categories of affine Brauer
+type, arXiv:2609.25159 (2026). Consulted for its stated scope; no general Frobenius-token
+basis theorem is imported.
+5
