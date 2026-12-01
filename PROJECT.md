@@ -746,7 +746,7 @@ Files: [reviewed translation](translations/RightTokenClosure.json), [proof](Brau
 
 ## DecoratedBrauerMatchingSet: Definition 4.3 set of decorated Brauer matching morphisms
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 
@@ -1033,13 +1033,13 @@ Immediate internal dependencies: AffineFrobeniusBrauerPresentation.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: RetainedDecoratedBrauerMatchingSetCheck, MathlibFixedBubbleMultisetOrder (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/DecoratedBrauerMatchingSet.json), [proof](BrauerCounterexample/DecoratedBrauerMatchingSet.lean), [compilation evidence](evidence/DecoratedBrauerMatchingSet-compile.json).
 
 ## CyclicTokenClosure: Cyclic token closure
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1106,7 +1106,7 @@ Immediate internal dependencies: RightTokenClosure, AffineFrobeniusBrauerPresent
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibSpanInclusion (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibSpanInclusion, PresentedCoreBubbleCyclic (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/CyclicTokenClosure.json), [proof](BrauerCounterexample/CyclicTokenClosure.lean), [compilation evidence](evidence/CyclicTokenClosure-compile.json).
 
@@ -1433,7 +1433,7 @@ Files: [reviewed translation](translations/RefutationOfThePrintedUniversalConjec
 
 ## AdmissibleUndottedBubbleVanishes: Internal vanishing of the admissible undotted bubble
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 

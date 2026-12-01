@@ -1,0 +1,2 @@
+import BrauerCounterexample.AdmissibleUndottedBubbleVanishes
+#print axioms AdmissibleUndottedBubbleVanishes
