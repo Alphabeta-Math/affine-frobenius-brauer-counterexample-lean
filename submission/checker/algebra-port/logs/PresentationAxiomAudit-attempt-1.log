@@ -1,0 +1,69 @@
+'AffineFrobeniusBrauerPresentation.DiagramOperations' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.shift' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.DiagramOperations.part' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.map_shift' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.map_part' depends on axioms: [propext]
+'AffineFrobeniusBrauerPresentation.RuleProjection.map_sum' depends on axioms: [propext]
+'AffineFrobeniusBrauerPresentation.RuleProjection.mem_rule' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.DiagramOperations.addCommGroup' depends on axioms: [propext]
+'AffineFrobeniusBrauerPresentation.DiagramOperations.module' depends on axioms: [propext, Quot.sound]
+'AffineFrobeniusBrauerPresentation.DiagramOperations.ordinaryTeleporter' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.DiagramOperations.bentTeleporter' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.add_assoc' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.add_comm' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.add_zero' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.add_neg' depends on axioms: [propext, Quot.sound]
+'AffineFrobeniusBrauerPresentation.RuleProjection.one_scale' depends on axioms: [propext, Quot.sound]
+'AffineFrobeniusBrauerPresentation.RuleProjection.zero_scale' depends on axioms: [propext, Quot.sound]
+'AffineFrobeniusBrauerPresentation.RuleProjection.scale_zero' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.mul_scale' depends on axioms: [propext, Quot.sound]
+'AffineFrobeniusBrauerPresentation.RuleProjection.add_scale' depends on axioms: [propext, Quot.sound]
+'AffineFrobeniusBrauerPresentation.RuleProjection.scale_add' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.odd_zero' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.odd_add' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.odd_scale' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.odd_odd' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.identity_stack' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.stack_identity' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.stack_assoc' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.tensor_identity_identity' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.identity_tensor' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.tensor_identity' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.tensor_assoc' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.zero_stack' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.stack_zero' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.add_stack' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.stack_add' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.scale_stack' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.stack_scale' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.odd_stack_parts' depends on axioms: [propext, Quot.sound]
+'AffineFrobeniusBrauerPresentation.RuleProjection.zero_tensor' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.tensor_zero' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.add_tensor' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.tensor_add' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.scale_tensor' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.tensor_scale' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.odd_tensor_parts' depends on axioms: [propext, Quot.sound]
+'AffineFrobeniusBrauerPresentation.RuleProjection.odd_identity' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.superinterchange' depends on axioms: [propext, Quot.sound]
+'AffineFrobeniusBrauerPresentation.RuleProjection.odd_cup' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.odd_cap' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.odd_cross' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.odd_dot' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.odd_token' depends on axioms: [propext, Quot.sound]
+'AffineFrobeniusBrauerPresentation.RuleProjection.cross_involutive' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.cross_braid' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.snake_left' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.snake_right' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.cross_cap' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.cross_cap_slide' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.token_one' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.token_linear' depends on axioms: [propext, Quot.sound]
+'AffineFrobeniusBrauerPresentation.RuleProjection.token_mul' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.token_cross' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.token_cap' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.dot_cross' depends on axioms: [propext, Quot.sound]
+'AffineFrobeniusBrauerPresentation.RuleProjection.dot_cap' depends on axioms: [propext, Quot.sound]
+'AffineFrobeniusBrauerPresentation.RuleProjection.dot_token' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation' depends on axioms: [propext, Classical.choice, Quot.sound]

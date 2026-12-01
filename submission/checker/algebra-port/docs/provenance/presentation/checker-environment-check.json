@@ -1,0 +1,27 @@
+[
+  {
+    "command": [
+      "git",
+      "-C",
+      "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/mathlib",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit_code": 0,
+    "stdout": "0df444a360eaa60ab8c11dca51a86af692955474\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "git",
+      "-C",
+      "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/mathlib",
+      "status",
+      "--porcelain",
+      "--untracked-files=no"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

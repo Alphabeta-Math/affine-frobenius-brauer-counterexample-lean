@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-01T22:29:01.689371+00:00",
+  "endpoint": "AffineFrobeniusBrauerPresentation",
+  "native_source_sha256": "6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+  "native_state_proved_sha256": "6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+  "native_successful_receipt_sha256": "aa4c2e970aab4117fda3daec79d25b4522dd53b35beeb3cc3553afd7c67f746a",
+  "native_axiom_script_sha256": "c351ffe90abe07d0727682b3e20e0dcaf36bad2f209b09a1f6cc3b279206e406",
+  "native_recursive_axiom_output_sha256": "48185fb9d637db9bf14a2dd5231fda5a054b6f2f6d9c3845c1bfc76ea53a900d",
+  "native_olean_sha256": "cc3ad06c8ecc1e4b5dc5db4d8225b205dc9c2cd9c5774776b18faa575730021b",
+  "original_six_module_receipt_sha256": "e1d47b05be0606f5e266e6210b8c2195144f683c8aa30a5b1055e53c1cadc808",
+  "original_six_module_hash_manifest_sha256": "77a84c69b9ccd99979352fbafece606953ecd2f57f763e52e529f5c4c496c9bf",
+  "ported_supplier_source_sha256": "b39b1452fe5f58004dab073bb9d2923512b93bb78bda465391f4065706f457df",
+  "ported_supplier_olean_sha256": "84a467384e54a20a69511eb9d20e4c3268e12c50c665d65988729dc3b9166338"
+}

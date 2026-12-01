@@ -1,0 +1,5 @@
+{
+  "attempt": 1,
+  "busy_nonblocking_acquisitions": 10,
+  "no_compiler_launched_when_busy": true
+}

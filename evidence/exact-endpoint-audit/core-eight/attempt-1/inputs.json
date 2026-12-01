@@ -1,0 +1,54 @@
+{
+  "prepared_at_utc": "2026-12-01T22:35:30.479066+00:00",
+  "scope": "Exact reviewed types and definition values for eight existing native suppliers; no new native proof credit",
+  "bindings": [
+    {
+      "id": "ComplexS3GroupAlgebraData",
+      "native_source_sha256": "5dc7447f49485c1be1d5746fda484d55953e1c1e8a95059201222c91835477bb",
+      "translation_sha256": "bb3a57ff769fcf2ca9a3c9b7a52c20114eca209b16114a1ae7d2d533d8536f09",
+      "definition_value_checked": true
+    },
+    {
+      "id": "SymmetricInvolutiveFrobeniusData",
+      "native_source_sha256": "b39b1452fe5f58004dab073bb9d2923512b93bb78bda465391f4065706f457df",
+      "translation_sha256": "5ac70f4d9756d8d06964574c88a4e277fd743c88213ecd60f83b10d978fa01ec",
+      "definition_value_checked": true
+    },
+    {
+      "id": "FiniteGroupAlgebraIdentityTrace",
+      "native_source_sha256": "748138469e564bfe34ab88e725e51404ffd6fe274fe89cebc96574b09ab7de45",
+      "translation_sha256": "3cda3cc9368fc81da9f3fb3558e903932df5175f1b6fa07ae9383c528837e839",
+      "definition_value_checked": false
+    },
+    {
+      "id": "InversionEigenspaceDescription",
+      "native_source_sha256": "8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037",
+      "translation_sha256": "a223d9ab8cea09dea81e5db2cb347726a93303385b227e811808f67f665cad59",
+      "definition_value_checked": false
+    },
+    {
+      "id": "GroupBasisTraceDuality",
+      "native_source_sha256": "c36d8b2729b3158ba7090e1e6b0223e79c3884f53d820b5177693c66a55ada52",
+      "translation_sha256": "c7c4066910450c23239e6b13a6a2aa4e733454f31c31f397a31ad62257906dcf",
+      "definition_value_checked": false
+    },
+    {
+      "id": "RegularInductionGroupDotAndInverseBend",
+      "native_source_sha256": "3986dcc6f41b9d3cfbb4538124828a266cb03ffb0193412abc7ad1ce41c0548e",
+      "translation_sha256": "54dc9e0ae1efae4e0b011eef6b2434c28e4f1b4422d1b4d7d70713fad1f6217c",
+      "definition_value_checked": false
+    },
+    {
+      "id": "AllAlgebraAndBasisHypotheses",
+      "native_source_sha256": "4438624f51fb3e0844e33ad81f7b17c40b3546d31838d6e66154d3061917b3ad",
+      "translation_sha256": "36475499414b532ee89fcf38be5c984ea7e3b284ab8641a3e15082aff5a193c9",
+      "definition_value_checked": false
+    },
+    {
+      "id": "AffineFrobeniusBrauerPresentation",
+      "native_source_sha256": "6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+      "translation_sha256": "881b88b0ef3300f81ec25bdf6faaa83062213833e86b5122b668a29b5438398a",
+      "definition_value_checked": true
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+evidence/exact-endpoint-audit/core-eight/Audit.lean:16:0: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'ComplexS3GroupAlgebraData', which is 'noncomputable'
+'ComplexS3GroupAlgebraData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricInvolutiveFrobeniusData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteGroupAlgebraIdentityTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InversionEigenspaceDescription' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupBasisTraceDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularInductionGroupDotAndInverseBend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllAlgebraAndBasisHypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+evidence/exact-endpoint-audit/core-eight/Audit.lean:192:0: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'AffineFrobeniusBrauerPresentation', which is 'noncomputable'
+evidence/exact-endpoint-audit/core-eight/Audit.lean:552:10: error: failed to synthesize
+  CoeT
+    ((K : Type u_1) →
+      (A : Type u_2) →
+        [inst : Field K] →
+          [inst_1 : Ring A] →
+            [inst_2 : Algebra K A] →
+              (F : SymmetricInvolutiveFrobeniusData K A) →
+                let grading := F.fst;
+                let trace := F.snd.fst;
+                let star := ↑F.snd.snd;
+                let internal := ⋯;
+                let pairing := (LinearMap.mul K A).compr₂ trace;
+                let nondegenerate := ⋯;
+                let componentBasis := fun p => Module.finBasis K ↥(grading p);
+                let Index := (p : ZMod 2) × Fin (Module.finrank K ↥(grading p));
+                let basis := internal.collectedBasis componentBasis;
+                let dual := fun i => (LinearMap.BilinForm.toDual pairing nondegenerate).symm (basis.coord i);
+                let indices := Finset.univ.toList;
+                let Boundary := ℕ × ℕ;
+                let GeneratingArrow := ℕ ⊕ Fin 4 ⊕ A;
+                let LinearOperation := Boundary ⊕ Boundary × K ⊕ Boundary ⊕ Boundary;
+                let GluingOperation := ℕ × ℕ × ℕ ⊕ Boundary × Boundary;
+                let Operation := GeneratingArrow ⊕ LinearOperation ⊕ GluingOperation;
+                let shape := fun x =>
+                  match x with
+                  | Sum.inl (Sum.inl n) => ((n, n), [])
+                  | Sum.inl (Sum.inr (Sum.inl i)) =>
+                    (if i = 0 then (0, 2) else if i = 1 then (2, 0) else if i = 2 then (2, 2) else (1, 1), [])
+                  | Sum.inl (Sum.inr (Sum.inr val)) => ((1, 1), [])
+                  | Sum.inr (Sum.inl (Sum.inl b)) => (b, [])
+                  | Sum.inr (Sum.inl (Sum.inr (Sum.inl (b, snd)))) => (b, [b])
+                  | Sum.inr (Sum.inl (Sum.inr (Sum.inr (Sum.inl b)))) => (b, [b, b])
+                  | Sum.inr (Sum.inl (Sum.inr (Sum.inr (Sum.inr b)))) => (b, [b])
+                  | Sum.inr (Sum.inr (Sum.inl (a, b, c))) => ((a, c), [(a, b), (b, c)])
+                  | Sum.inr (Sum.inr (Sum.inr ((a, b), c, d))) => ((a + c, b + d), [(a, b), (c, d)]);
+                let Inputs := fun o => Fin (shape o).2.length;
+                let SortOf := fun o i => (shape o).2.get i;
+                let Tree := WType Inputs;
+                let inspect :=
+                  WType.elim (Boundary × Prop) fun node =>
+                    ((shape node.fst).1, ∀ (i : Inputs node.fst), (node.snd i).1 = SortOf node.fst i ∧ (node.snd i).2);
+                let Raw := fun b => { t // (inspect t).1 = b ∧ (inspect t).2 };
+                let make := fun o xs => ⟨WType.mk o fun i => ↑(xs i), ⋯⟩;
+                let Operations := fun H => (o : Operation) → ((i : Inputs o) → H (SortOf o i)) → H (shape o).1;
+                let identity := fun {H} op n => op (Sum.inl (Sum.inl n)) fun j => Fin.elim0 j;
+                let cup := fun {H} op => op (Sum.inl (Sum.inr (Sum.inl 0))) fun j => Fin.elim0 j;
+                let cap := fun {H} op => op (Sum.inl (Sum.inr (Sum.inl 1))) fun j => Fin.elim0 j;
+                let cross := fun {H} op => op (Sum.inl (Sum.inr (Sum.inl 2))) fun j => Fin.elim0 j;
+                let dot := fun {H} op => op (Sum.inl (Sum.inr (Sum.inl 3))) fun j => Fin.elim0 j;
+                let token := fun {H} op a => op (Sum.inl (Sum.inr (Sum.inr a))) fun j => Fin.elim0 j;
+                let zero := fun {H} op b => op (Sum.inr (Sum.inl (Sum.inl b))) fun j => Fin.elim0 j;
+                let scale := fun {H} op {b} k f =>
+                  op (Sum.inr (Sum.inl (Sum.inr (Sum.inl (b, k))))) fun i => Fin.cases f (fun j => j.elim0) i;
+                let add := fun {H} op {b} f g =>
+                  op (Sum.inr (Sum.inl (Sum.inr (Sum.inr (Sum.inl b))))) fun i =>
+                    Fin.cases f (fun i => Fin.cases g (fun j => j.elim0) i) i;
+                let odd := fun {H} op {b} f =>
+                  op (Sum.inr (Sum.inl (Sum.inr (Sum.inr (Sum.inr b))))) fun i => Fin.cases f (fun j => j.elim0) i;
+                let stack := fun {H} op {a b c} lower upper =>
+                  op (Sum.inr (Sum.inr (Sum.inl (a, b, c)))) fun i =>
+                    Fin.cases lower (fun i => Fin.cases upper (fun j => j.elim0) i) i;
+                let tensor := fun {H} op {a b c d} left right =>
+                  op (Sum.inr (Sum.inr (Sum.inr ((a, b), c, d)))) fun i =>
+                    Fin.cases left (fun i => Fin.cases right (fun j => j.elim0) i) i;
+                let part := fun {H} op {b} p f => if p = true then odd op f else add op f (scale op (-1) (odd op f));
+                let shift := fun {H} {a b c d} h k f => ⋯.mp (⋯.mp f);
+                let ordinaryTeleporter := fun {H} op =>
+                  List.foldr (add op) (zero op (2, 2)) (List.map (fun i => tensor op ⋯ (token op (dual i))) indices);
+                let bentTeleporter := fun {H} op =>
+                  List.foldr (add op) (zero op (2, 2)) (List.map (fun i => ⋯) indices);
+                let Equation := fun H => (b : Boundary) × H b × H b;
+                let equation := fun {H} {b} left right => ⟨b, (left, right)⟩;
+                let rules := fun {H} op => ⋯;
+                let definingRelations := ⋯;
+                ⋯)
+    x
+    ((K : Type ?u.4) →
+      (A : Type ?u.3) →
+        [inst : Field K] →
+          [inst_1 : Ring A] →
+            [inst_2 : Algebra K A] →
+              (F : SymmetricInvolutiveFrobeniusData K A) →
+                let grading := F.fst;
+                let trace := F.snd.fst;
+                have star := ↑F.snd.snd;
+                have internal := ⋯;
+                let pairing := (LinearMap.mul K A).compr₂ trace;
+                have nondegenerate := ⋯;
+                have componentBasis := fun p => Module.finBasis K ↥(grading p);
+                let Index := (p : ZMod 2) × Fin (Module.finrank K ↥(grading p));
+                have basis := internal.collectedBasis componentBasis;
+                have dual := fun i => (LinearMap.BilinForm.toDual pairing nondegenerate).symm (basis.coord i);
+                have indices := Finset.univ.toList;
+                let Boundary := ℕ × ℕ;
+                let GeneratingArrow := ℕ ⊕ Fin 4 ⊕ A;
+                let LinearOperation := Boundary ⊕ Boundary × K ⊕ Boundary ⊕ Boundary;
+                let GluingOperation := ℕ × ℕ × ℕ ⊕ Boundary × Boundary;
+                let Operation := GeneratingArrow ⊕ LinearOperation ⊕ GluingOperation;
+                let shape := fun x =>
+                  match x with
+                  | Sum.inl (Sum.inl n) => ((n, n), [])
+                  | Sum.inl (Sum.inr (Sum.inl i)) =>
+                    (if i = 0 then (0, 2) else if i = 1 then (2, 0) else if i = 2 then (2, 2) else (1, 1), [])
+                  | Sum.inl (Sum.inr (Sum.inr val)) => ((1, 1), [])
+                  | Sum.inr (Sum.inl (Sum.inl b)) => (b, [])
+                  | Sum.inr (Sum.inl (Sum.inr (Sum.inl (b, snd)))) => (b, [b])
+                  | Sum.inr (Sum.inl (Sum.inr (Sum.inr (Sum.inl b)))) => (b, [b, b])
+                  | Sum.inr (Sum.inl (Sum.inr (Sum.inr (Sum.inr b)))) => (b, [b])
+                  | Sum.inr (Sum.inr (Sum.inl (a, b, c))) => ((a, c), [(a, b), (b, c)])
+                  | Sum.inr (Sum.inr (Sum.inr ((a, b), c, d))) => ((a + c, b + d), [(a, b), (c, d)]);
+                let Inputs := fun o => Fin (shape o).2.length;
+                let SortOf := fun o i => (shape o).2.get i;
+                let Tree := WType Inputs;
+                let inspect :=
+                  WType.elim (Boundary × Prop) fun node =>
+                    ((shape node.fst).1, ∀ (i : Inputs node.fst), (node.snd i).1 = SortOf node.fst i ∧ (node.snd i).2);
+                let Raw := fun b => { t // (inspect t).1 = b ∧ (inspect t).2 };
+                have make := fun o xs => ⟨WType.mk o fun i => ↑(xs i), ⋯⟩;
+                let Operations := fun H => (o : Operation) → ((i : Inputs o) → H (SortOf o i)) → H (shape o).1;
+                have identity := fun {H} op n => op (Sum.inl (Sum.inl n)) fun j => Fin.elim0 j;
+                have cup := fun {H} op => op (Sum.inl (Sum.inr (Sum.inl 0))) fun j => Fin.elim0 j;
+                have cap := fun {H} op => op (Sum.inl (Sum.inr (Sum.inl 1))) fun j => Fin.elim0 j;
+                have cross := fun {H} op => op (Sum.inl (Sum.inr (Sum.inl 2))) fun j => Fin.elim0 j;
+                have dot := fun {H} op => op (Sum.inl (Sum.inr (Sum.inl 3))) fun j => Fin.elim0 j;
+                have token := fun {H} op a => op (Sum.inl (Sum.inr (Sum.inr a))) fun j => Fin.elim0 j;
+                have zero := fun {H} op b => op (Sum.inr (Sum.inl (Sum.inl b))) fun j => Fin.elim0 j;
+                have scale := fun {H} op {b} k f =>
+                  op (Sum.inr (Sum.inl (Sum.inr (Sum.inl (b, k))))) fun i => Fin.cases f (fun j => j.elim0) i;
+                have add := fun {H} op {b} f g =>
+                  op (Sum.inr (Sum.inl (Sum.inr (Sum.inr (Sum.inl b))))) fun i =>
+                    Fin.cases f (fun i => Fin.cases g (fun j => j.elim0) i) i;
+                have odd := fun {H} op {b} f =>
+                  op (Sum.inr (Sum.inl (Sum.inr (Sum.inr (Sum.inr b))))) fun i => Fin.cases f (fun j => j.elim0) i;
+                have stack := fun {H} op {a b c} lower upper =>
+                  op (Sum.inr (Sum.inr (Sum.inl (a, b, c)))) fun i =>
+                    Fin.cases lower (fun i => Fin.cases upper (fun j => j.elim0) i) i;
+                have tensor := fun {H} op {a b c d} left right =>
+                  op (Sum.inr (Sum.inr (Sum.inr ((a, b), c, d)))) fun i =>
+                    Fin.cases left (fun i => Fin.cases right (fun j => j.elim0) i) i;
+                have part := fun {H} op {b} p f => if p = true then odd op f else add op f (scale op (-1) (odd op f));
+                have shift := fun {H} {a b c d} h k f => ⋯.mp (⋯.mp f);
+                have ordinaryTeleporter := fun {H} op =>
+                  List.foldr (add op) (zero op (2, 2)) (List.map (fun i => tensor op ⋯ (token op (dual i))) indices);
+                have bentTeleporter := fun {H} op =>
+                  List.foldr (add op) (zero op (2, 2)) (List.map (fun i => ⋯) indices);
+                let Equation := fun H => (b : Boundary) × H b × H b;
+                have equation := fun {H} {b} left right => ⟨b, (left, right)⟩;
+                have rules := fun {H} op => ⋯;
+                have definingRelations := ⋯;
+                ⋯)
+(deterministic) timeout at `typeclass`, maximum number of heartbeats (20000) has been reached
+
+Note: Use `set_option synthInstance.maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+evidence/exact-endpoint-audit/core-eight/Audit.lean:954:50: error: Tactic `rfl` failed: The left-hand side
+  true
+is not definitionally equal to the right-hand side
+  Function.const Lean.Name ()
+    `evidence.exact-endpoint-audit.core-eight.Audit.552.10.954.43.10.43._sorry._@.evidence.exact-endpoint-audit.core-eight.Audit.2021293405._hygCtx._hyg.6671
+
+⊢ sorry
+evidence/exact-endpoint-audit/core-eight/Audit.lean:552:0: error: unused universe parameter 'u_2'
+'AffineFrobeniusBrauerPresentation' depends on axioms: [propext, Classical.choice, Quot.sound]

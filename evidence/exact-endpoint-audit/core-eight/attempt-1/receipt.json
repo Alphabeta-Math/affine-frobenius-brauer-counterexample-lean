@@ -1,0 +1,11 @@
+{
+  "exit_code": 1,
+  "status": "failed_audit_harness",
+  "time_utc": "2026-12-01T22:47:33.111677+00:00",
+  "files": {
+    "Audit.lean": "d6466920dee43331537e4725e8322b8c70c5ec9ef2302a4402381d8466d271d5",
+    "Audit.log": "e4ee7dbfd0b4d77f09a1f912cab3fd0ceac65f3e0bf36b6508819049242faa10",
+    "inputs.json": "2442295065b438b443f550634fa63d0f96b38a6509bfef4c2a24ec7847741350"
+  },
+  "native_credit_changed": false
+}

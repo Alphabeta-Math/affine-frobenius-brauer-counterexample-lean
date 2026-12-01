@@ -1,0 +1,131 @@
+{
+  "status": "PASS",
+  "recursive": true,
+  "import_only_separate_compilation": true,
+  "declarations_count": 69,
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declarations": {
+    "AffineFrobeniusBrauerPresentation.DiagramOperations": [],
+    "AffineFrobeniusBrauerPresentation.shift": [],
+    "AffineFrobeniusBrauerPresentation.DiagramOperations.part": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.map_shift": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.map_part": [
+      "propext"
+    ],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.map_sum": [
+      "propext"
+    ],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.mem_rule": [],
+    "AffineFrobeniusBrauerPresentation.DiagramOperations.addCommGroup": [
+      "propext"
+    ],
+    "AffineFrobeniusBrauerPresentation.DiagramOperations.module": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AffineFrobeniusBrauerPresentation.DiagramOperations.ordinaryTeleporter": [],
+    "AffineFrobeniusBrauerPresentation.DiagramOperations.bentTeleporter": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.add_assoc": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.add_comm": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.add_zero": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.add_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.one_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.zero_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.scale_zero": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.mul_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.add_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.scale_add": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.odd_zero": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.odd_add": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.odd_scale": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.odd_odd": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.identity_stack": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.stack_identity": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.stack_assoc": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.tensor_identity_identity": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.identity_tensor": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.tensor_identity": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.tensor_assoc": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.zero_stack": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.stack_zero": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.add_stack": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.stack_add": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.scale_stack": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.stack_scale": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.odd_stack_parts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.zero_tensor": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.tensor_zero": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.add_tensor": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.tensor_add": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.scale_tensor": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.tensor_scale": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.odd_tensor_parts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.odd_identity": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.superinterchange": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.odd_cup": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.odd_cap": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.odd_cross": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.odd_dot": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.odd_token": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.cross_involutive": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.cross_braid": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.snake_left": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.snake_right": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.cross_cap": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.cross_cap_slide": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.token_one": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.token_linear": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.token_mul": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.token_cross": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.token_cap": [],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.dot_cross": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.dot_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AffineFrobeniusBrauerPresentation.RuleProjection.dot_token": [],
+    "AffineFrobeniusBrauerPresentation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

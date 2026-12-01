@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "scope": "Exact reviewed types and definition values for eight existing native suppliers; no new native proof credit",
+  "strict_auto_implicit": true,
+  "exact_types": 8,
+  "exact_definition_values": 3,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declaration_axioms": {
+    "ComplexS3GroupAlgebraData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SymmetricInvolutiveFrobeniusData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteGroupAlgebraIdentityTrace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "InversionEigenspaceDescription": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GroupBasisTraceDuality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RegularInductionGroupDotAndInverseBend": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllAlgebraAndBasisHypotheses": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AffineFrobeniusBrauerPresentation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "command": "systemd-run --user --scope --quiet --slice=leanworkflow-f8952ffa841e1be6.slice flock /run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock timeout --kill-after=5s 180s lake env lean -j1 -o evidence/exact-endpoint-audit/core-eight/Audit.olean evidence/exact-endpoint-audit/core-eight/Audit.lean",
+  "files": {
+    "Audit.lean": "a893de570b2c137b67b2adc17beae80cad18371830a460092f540e80608df7a5",
+    "Audit.olean": "152ae7a40fc21aff8d8fdd6ce77f74cdfbd0be3bd54916fe36f636d0cbf66d82",
+    "Audit.log": "9d6fc4674e101ce0d417286207058f245cff6592b48273c6ca716cf5d5e9f8ec",
+    "inputs.json": "1471cf78f26672e191948e7e20e9ae911d3102eb31086f20734a649d8cabf027"
+  },
+  "native_credit_changed": false,
+  "limits": "Checks existing eight native suppliers only; remaining seven endpoints and final graph verification are pending."
+}

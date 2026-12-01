@@ -1,0 +1,8 @@
+{
+  "whole_source_byte_identical_to_verified_native": true,
+  "endpoint_type_whitespace_equal_to_accepted_translation": true,
+  "native_and_port_value_byte_identical": true,
+  "accepted_translation_value_kind": "str",
+  "accepted_translation_value_equals_port_modulo_one_outer_parenthesis_pair_and_whitespace": true,
+  "native_source_value_has_one_outer_parenthesis_pair_around_accepted_value": true
+}
