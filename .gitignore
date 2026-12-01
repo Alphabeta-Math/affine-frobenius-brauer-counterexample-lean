@@ -7,3 +7,4 @@ english/*.fdb_latexmk
 english/*.synctex.gz
 english/*.log
 english/build/
+submission/checker/.lake/

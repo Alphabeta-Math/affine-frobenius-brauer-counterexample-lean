@@ -1,0 +1,86 @@
+{
+  "review_type": "independent-English-manuscript-review",
+  "review_date": "2026-12-02",
+  "reviewer": "/root/brauer_independent",
+  "verdict": "ACCEPT",
+  "required_repairs": [],
+  "native_endpoint_or_proof_credit": false,
+  "artifacts": {
+    "tex": {
+      "path": "english/affine-frobenius-brauer-counterexample.tex",
+      "sha256": "4ec3c94a125bc62d1dcf3381b055a3d8adeb106cb950917d711199aa3ba0bd5a",
+      "inspection": "Entire final TeX read after requested abstract, v1 and semisimplicity edits."
+    },
+    "pdf": {
+      "path": "english/affine-frobenius-brauer-counterexample.pdf",
+      "identical_inspected_build_copy": "english/build/affine-frobenius-brauer-counterexample.pdf",
+      "sha256": "84ae6ffca8e1a3a4fd4d8ac83e057efdb99e1b38d4596032401a050e47cfdc67",
+      "page_count": 5,
+      "pages_visually_inspected": [1, 2, 3, 4, 5],
+      "render_method": "PyMuPDF at scale 1.3; each rendered page inspected with view_image.",
+      "layout_verdict": "No clipped text, equations, labels or diagrams; all diagram marks and intended label distinctions readable.",
+      "text_boxes_outside_pages": 0,
+      "invalid_internal_link_page_targets": 0,
+      "latex_log_warning_or_error_matches": 0
+    },
+    "original_source": {
+      "path": "source/2403.09103v2.pdf",
+      "url": "https://arxiv.org/pdf/2403.09103v2",
+      "version_date": "2025-09-18",
+      "sha256": "ce3f4d1b6e943fe75c2a9afc9d4fce56846d7bbe5e40e31f922d3866695c86f7",
+      "passages_checked": [
+        "Section 2.1 p.3; Definitions 2.1–2.2 pp.4–5",
+        "Definition 3.1 and relations (3.1)–(3.3) p.8",
+        "Lemma 3.2 relation (3.4) p.9",
+        "Definition 3.7 and relation (3.12) p.11",
+        "Section 4 and explicit n=0 convention pp.18–19",
+        "Eigenspace basis choice and Definition 4.3 p.20",
+        "Decoration placement conventions and Conjecture 4.4 p.21"
+      ],
+      "source_pages_visually_inspected": [8, 9, 20],
+      "other_passages_method": "Exact PDF text extraction and comparison with source HTML/plain-text extraction."
+    }
+  },
+  "mathematical_checks": [
+    {"check": "All original algebra, trace, grading and involution hypotheses", "result": "pass"},
+    {"check": "Complex-linear inversion rather than conjugate-linear involution", "result": "pass"},
+    {"check": "Source permits arbitrary fixed homogeneous bases of actual eigenspaces in A", "result": "pass"},
+    {"check": "Explicit positive and negative eigenspace bases, including nonzero t-u", "result": "pass"},
+    {"check": "Permutation arithmetic under right-to-left composition: hth^-1=u, (th^-1)h=t", "result": "pass"},
+    {"check": "Token multiplication order theta_a theta_b=theta_ab", "result": "pass"},
+    {"check": "Internal cyclicity from cap slide, cup slide, token linearity and dot commutation", "result": "pass"},
+    {"check": "Every map used in the purely even cyclicity argument is even; no omitted sign", "result": "pass"},
+    {"check": "Dots remain on their leg; no affine bend correction discarded", "result": "pass"},
+    {"check": "Undotted witness allowed by explicit source n=0 convention", "result": "pass"},
+    {"check": "Actual zero morphism belongs to Definition 4.3 set at r=s=1; not merely duplicate indexed drawings", "result": "pass"},
+    {"check": "Source category is unspecialized; no scalar bubble evaluation or representation-faithfulness assumption used", "result": "pass"},
+    {"check": "One allowed algebra, basis choice and boundary negates full printed universal conjecture", "result": "pass"},
+    {"check": "Xiao language role stated precisely; no essential parabolic theorem or unchecked comparison functor", "result": "pass"},
+    {"check": "No corrected cocenter basis theorem, worldwide priority guarantee or completed Lean proof claimed", "result": "pass"}
+  ],
+  "external_link_checks": [
+    {"url": "https://arxiv.org/abs/2403.09103v2", "http_status": 200},
+    {"url": "https://getcurious.cc/downloads/mackey-bimodules.pdf", "http_status": 200},
+    {"url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean", "http_status": 200},
+    {"url": "https://arxiv.org/abs/2609.25159", "http_status": 200},
+    {
+      "url": "https://doi.org/10.1080/00927872.2025.2522901",
+      "redirect_target": "https://www.tandfonline.com/doi/full/10.1080/00927872.2025.2522901",
+      "http_status": 403,
+      "disposition": "Correct DOI resolves to corresponding publisher article; publisher access restriction in this environment, not a malformed link. Full publisher text not independently inspected."
+    }
+  ],
+  "reading_limits": [
+    "This is independent English review only; no native endpoint acceptance or Lean proof credit is granted.",
+    "The full proof of source Theorem 3.11 and the cited non-affine basis theorem were not independently audited and are not inputs to this counterexample.",
+    "The later Groebner paper was checked only for its abstract, contents and stated introductory scope here; no exhaustive later-literature or worldwide-priority certification is made.",
+    "Owner-language comparison checked the source's strand/node formulas and owner Lean documentation; no faithful equivalence of the complete diagram categories is asserted.",
+    "External links were checked by HTTP requests and PDF link annotation inspection, without interactive browser navigation."
+  ],
+  "source_defect_disposition": {
+    "source": "arXiv:2403.09103v2 Conjecture 4.4 p.21 with Definition 4.3 p.20",
+    "finding": "The proposed basis can contain an internally zero commutator-labelled bubble for permitted eigenspace bases.",
+    "status": "confirmed",
+    "scope": "Full printed universal basis claim; no conclusion about a corrected basis theorem."
+  }
+}
