@@ -1,0 +1,15 @@
+{
+  "base_evidence": "evidence/translator-7fa192a2-a277-4d79-979f-56a16f8333a3.json",
+  "base_evidence_sha256": "9f3e857625ec6f477db5db233abcb93ed1ac3d2f5c31368c0f9735dab5661650",
+  "base_translation_hash_algorithm": "SHA256 of UTF-8 compact JSON with ordered keys type,value,source,sourceReason; ensure_ascii=false, separators comma/colon (JSON.stringify equivalent)",
+  "base_translation_sha256": "46fa06d372a0432f58990087a1a5cf9877f81a93d0e5ec85b118f391fe8e39e4",
+  "base_type_sha256": "184fc5000a34e64b792a24573f3c3b396d64f563e2af1782ae19157340618f80",
+  "base_value_sha256": "3f9d7bf5ef3135466e8e9c427dc0dc6b9e8d3530849e4d7f63fcc97ec4e70e55",
+  "replacement_translation_sha256": "a8c1c6d1d1f4f083e3b287e833cc42d4acc18871f8b0b8858c6aa3b3a3e26f3f",
+  "replacement_type_sha256": "c9335298a4ca66d9d805481a108b1a420e1d277b6231153d71f05090fc95890a",
+  "replacement_value_sha256": "3f9d7bf5ef3135466e8e9c427dc0dc6b9e8d3530849e4d7f63fcc97ec4e70e55",
+  "request_sha256": "bfea602ffe2614baf7f6e457fb0ce20dbc51a150814b7288637cd02dfe7f6a93",
+  "value_unchanged": true,
+  "compiled": false,
+  "native_credit": false
+}

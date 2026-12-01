@@ -1,0 +1,19 @@
+{
+  "retrieved_at_utc": "2026-12-01T20:12:25.961309+00:00",
+  "source": "GitHub connector public repository fetch",
+  "scope": "Read-only snapshot of checker/linter rules; no submission and no checker success claimed",
+  "files": [
+    {
+      "path": "lint.py",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/tools/lint.py",
+      "source_modified_at": "2026-12-01T09:20:52Z",
+      "sha256": "5a5dc580e29a3cab0bca9094f77480545baa07dab2f3431c7a02370291b1814c"
+    },
+    {
+      "path": "check.sh",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/tools/check.sh",
+      "source_modified_at": "2026-12-01T09:20:52Z",
+      "sha256": "03997bded097075142ab95571f088482a7136b2c1c642ec0d03b4ca8f43b2018"
+    }
+  ]
+}
