@@ -1,0 +1,23 @@
+{
+  "retrieved_at_utc": "2026-12-01 23:15:06 UTC",
+  "tool": "GitHub connector search_prs",
+  "query": {
+    "query": "\"arxiv-2403.09103\" in:title base:main",
+    "repository_full_name": "lefttosolve2/open-math-agents",
+    "state": "open",
+    "topn": 20
+  },
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "issues": []
+    },
+    "isError": false
+  },
+  "limits": "Best-effort exact-ID title search. No matching open PR returned; unusual titles or indexing delay may be missed."
+}

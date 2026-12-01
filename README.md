@@ -1,6 +1,6 @@
 # A zero bubble in the affine Frobenius–Brauer basis conjecture
 
-The complete five-page [English counterexample](english/affine-frobenius-brauer-counterexample.pdf), [LaTeX source](english/affine-frobenius-brauer-counterexample.tex), and [independent English review](docs/research/manuscript-independent-review.md) are available. All fifteen current endpoints, including the representative-family corrections, passed two independent reviews. Step 4 is in progress with eight compiled, axiom-checked endpoints. The full native Lean refutation and official LeftToSolve submission remain pending.
+The complete five-page [English counterexample](english/affine-frobenius-brauer-counterexample.pdf), [LaTeX source](english/affine-frobenius-brauer-counterexample.tex), and [independent English review](docs/research/manuscript-independent-review.md) are available. All fifteen current endpoints, including the representative-family corrections, passed two independent reviews. Step 4 is in progress with nine compiled, axiom-checked endpoints. The full native Lean refutation and official LeftToSolve submission remain pending.
 
 The target is the full printed Conjecture 4.4 of [arXiv:2403.09103v2](https://arxiv.org/abs/2403.09103v2). The explicit C[S3] eigenspace basis admits a commutator-labelled bubble that is internally zero, so the proposed set of morphisms contains zero.
 

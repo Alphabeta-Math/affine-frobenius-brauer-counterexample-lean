@@ -177,7 +177,8 @@
     "GroupBasisTraceDuality": "c36d8b2729b3158ba7090e1e6b0223e79c3884f53d820b5177693c66a55ada52",
     "RegularInductionGroupDotAndInverseBend": "3986dcc6f41b9d3cfbb4538124828a266cb03ffb0193412abc7ad1ce41c0548e",
     "AllAlgebraAndBasisHypotheses": "4438624f51fb3e0844e33ad81f7b17c40b3546d31838d6e66154d3061917b3ad",
-    "AffineFrobeniusBrauerPresentation": "6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c"
+    "AffineFrobeniusBrauerPresentation": "6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+    "RightTokenClosure": "29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f"
   },
   "complete": false,
   "proofProgress": {
@@ -1744,28 +1745,267 @@
   "proofRepairs": {},
   "proofBlockers": {},
   "proofGraph": {
-    "inputHash": "8be846156d889363a85976028eff9b5f573c54ad77aaf05fb216380ef831d6ed",
-    "routingHash": "8be846156d889363a85976028eff9b5f573c54ad77aaf05fb216380ef831d6ed",
+    "inputHash": "1335a6f0d6b64113d0287bc9e81ae0667d1aca53bd4b7a2fd6cc1a0cd33c5c4d",
+    "routingHash": "4849cfe515332d738864b167b6fc938bb7ef5ab78f234c12c4ebaf36fdf9adef",
     "routeInputs": {
       "SymmetricInvolutiveFrobeniusData": "3b12b8f75d859e114828b0a571a8ef2a2fce0ad7d8afcf3e01a3537acac7ffed",
       "ComplexS3GroupAlgebraData": "a6854e86b68cf49e656fb5066e322cca3fe79c90a024573b57abd44d8e1acdc2",
       "FiniteGroupAlgebraIdentityTrace": "2f9942e07fa4663567ba39561637d2025432921b5b21218784a5b61f57476b40",
       "AffineFrobeniusBrauerPresentation": "f682e5185e8b6a4868fb75b367baaecd7fcef3c914861f3fc042530043ca9513",
       "RightTokenClosure": "d34c1bc801c0f9fef6b39e14aa1c0ef9ce25ffd3b604890ae4ea49b1af79ea64",
-      "DecoratedBrauerMatchingSet": "6dfc4b0d8efe313898d8ee9039838933291bdc701b85d5fd1b1e7eb19f38f58e",
+      "DecoratedBrauerMatchingSet": "1a8459767f71e1d2cb4bd837a1c9040711a23030970269afa79f84205ef99238",
       "CyclicTokenClosure": "6c7fa42e4621d3914f649d57a577f2dff402b0ae7135ca0375f024da9cb464c0",
       "AllAlgebraAndBasisHypotheses": "10248265c4ba725fba22fe4cfb6929ea4cb4de5967e7e3c2202c3c664258526a",
       "GroupBasisTraceDuality": "e3188ab9ef33a913b84bca049b25b1eb5881185d0e0419a8724452b0e07cff9c",
       "InversionEigenspaceDescription": "ddb39097aa7bd584fed84081baa793c9fbd6c8905d080c134db3e0787610eb2c",
-      "RefutationOfThePrintedUniversalConjecture": "da99f668336bc57cd9fea49cd7efe6ba1488d7a1170c17b7c13dc28583f4ed7c",
+      "RefutationOfThePrintedUniversalConjecture": "f64f72b8aed06f42875feee4524ea58c9865c76564b4bfb9a12b23eb4201232e",
       "AdmissibleUndottedBubbleVanishes": "b9fbb3f2ef254f4b0b8c676dd4b7c17f122ca650d2ec3d7afeb1a3b78989447d",
-      "DecoratedThroughStringWithZeroBubble": "3b7941bd729e35a2cede2ff6e93f1da9abf8edce8d6665e3cdfea9c19591cb3e",
+      "DecoratedThroughStringWithZeroBubble": "22593b1b3a7d4702c874263157124b64d94ecf0e368fa79b7e9ea3538e708d64",
       "RegularInductionGroupDotAndInverseBend": "1f78446d722d72233fa1b3dc8693d61c1770c7c5260b318044e06ea0204371a6",
       "TokenClosureFactorsThroughCommutatorQuotient": "7690ba909b85ea2d86e2cd759211afea3b7b980eedf7b35c9020761d5634cb87"
     },
     "verified": false,
     "graph": {
       "routes": [
+        {
+          "id": "DecoratedBrauerMatchingSet",
+          "deps": [
+            "AffineFrobeniusBrauerPresentation"
+          ],
+          "available": [
+            {
+              "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+              "declaration": "AffineFrobeniusBrauerPresentation",
+              "revision": "bfb2d54d9bc0027740adf9789777cfc352bdee62",
+              "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/bfb2d54d9bc0027740adf9789777cfc352bdee62/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean#L713-L744",
+              "use": "Provides the actual Hom carriers and operations used by the reviewed renderer. Source digest matches the native proof hash in the input."
+            },
+            {
+              "module": "Mathlib.Data.Multiset.Basic",
+              "declaration": "Multiset.toList",
+              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Multiset/Basic.lean#L27-L37",
+              "use": "Chooses one list for each multiset of labelled bubbles, as permitted by Definition 4.3."
+            },
+            {
+              "module": "Mathlib.Data.Multiset.Basic",
+              "declaration": "Multiset.coe_toList",
+              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Multiset/Basic.lean#L32-L37",
+              "use": "Confirms that the chosen order retains all bubble labels and multiplicities."
+            },
+            {
+              "module": "Check",
+              "declaration": "DecoratedBrauerMatchingSet",
+              "revision": "sha256:0995c96eddc04bb6b7508a11bf62b364926af987c48f665a41a441089ffc15d7",
+              "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/translator-56aa6439-486d-42e3-8e38-f6147d69a2ea/Check.lean#L6",
+              "use": "Exact reviewed definition and value checked against the compiled presentation. The independent reviewer-2 harness has identical bytes and the review reports only propext, Classical.choice and Quot.sound. Adopt the reviewed value under its assigned native module."
+            }
+          ],
+          "approach": "Preserve the accepted type and value and adopt the narrow imports from the translator Check.lean: Mathlib.LinearAlgebra.Eigenspace.Basic, Mathlib.Data.Multiset.Basic and BrauerCounterexample.AffineFrobeniusBrauerPresentation. The source first fixes a complete representative family. The definition takes givenRepresentative as a parameter, returns it, renders its decorated words in the actual quotient, and defines D as that renderer's range. Its five certificates give renderer agreement, exact range membership, membership for any certified atCut decoration, membership for empty chains, and equality of the returned and given families. Keep Fits as the pairwise height condition for a nonempty row, allowing either vertical order and with vacuous comparisons when one kind of bend is absent. GeometryCheck.lean separately exercises a lower cup and upper cap at (2,2). The exact Check.lean and identical reviewer-2 EndpointCheck.lean give declaration-level evidence, and the engine still owns native compilation and the axiom link. The accepted value closes directly by its range witnesses and rfl. The former global band-existence obligation is gone because the representative choice is now an input as on source pp. 20–21. Record the pairwise cut encoding and fixed multiset order in proof comments and provenance."
+        },
+        {
+          "id": "DecoratedThroughStringWithZeroBubble",
+          "deps": [
+            "AllAlgebraAndBasisHypotheses",
+            "AdmissibleUndottedBubbleVanishes",
+            "DecoratedBrauerMatchingSet",
+            "RightTokenClosure",
+            "ComplexS3GroupAlgebraData",
+            "AffineFrobeniusBrauerPresentation"
+          ],
+          "available": [
+            {
+              "module": "Mathlib.Data.Fin.Basic",
+              "declaration": "Fin.eq_one_of_ne_zero",
+              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Fin/Basic.lean#L488-L496",
+              "use": "Every nonzero index of Fin 2 is 1. Apply to m 0 using the fixed-point-free hypothesis."
+            },
+            {
+              "module": "Init.Data.List.FinRange",
+              "declaration": "List.finRange_succ",
+              "revision": "v4.36.0-rc2",
+              "url": "file:///home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/src/lean/Init/Data/List/FinRange.lean#L34-L42",
+              "use": "When instantiated at 0, the boundary enumeration for one wire is the singleton [0]. Use before computing the bottom and top component lists."
+            },
+            {
+              "module": "Init.Data.Fin.Lemmas",
+              "declaration": "Fin.forall_fin_two",
+              "revision": "v4.36.0-rc2",
+              "url": "file:///home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/src/lean/Init/Data/Fin/Lemmas.lean#L979-L984",
+              "use": "Reduces proofs quantified over Fin 2 to the two endpoints, with no decision procedure over morphisms."
+            },
+            {
+              "module": "Mathlib.Logic.Equiv.Basic",
+              "declaration": "Equiv.swap_apply_left",
+              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Logic/Equiv/Basic.lean#L651-L657",
+              "use": "For the concrete matching swap 0 1, sends the bottom endpoint 0 to the top endpoint 1."
+            },
+            {
+              "module": "Mathlib.Logic.Equiv.Basic",
+              "declaration": "Equiv.swap_apply_right",
+              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Logic/Equiv/Basic.lean#L658-L662",
+              "use": "Sends endpoint 1 to 0. With the left evaluation and Fin.forall_fin_two, supplies involutivity and fixed-point-freeness."
+            },
+            {
+              "module": "Mathlib.Algebra.Module.Submodule.Equiv",
+              "declaration": "LinearEquiv.ofEq",
+              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/Submodule/Equiv.lean#L32-L42",
+              "use": "Supplies the linear equivalence between equal eigenspace submodules obtained by rewriting the star equality."
+            },
+            {
+              "module": "Mathlib.Algebra.Module.Submodule.Equiv",
+              "declaration": "LinearEquiv.coe_ofEq_apply",
+              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/Submodule/Equiv.lean#L42-L47",
+              "use": "The transported eigenspace vector has the same ambient group-algebra value, so both basis ranges and label equalities transfer."
+            },
+            {
+              "module": "Mathlib.LinearAlgebra.Basis.Defs",
+              "declaration": "Module.Basis.map_apply",
+              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Basis/Defs.lean#L163-L174",
+              "use": "A basis transported by a linear equivalence evaluates as that equivalence on each original vector."
+            },
+            {
+              "module": "Mathlib.Data.Multiset.ZeroCons",
+              "declaration": "Multiset.coe_singleton",
+              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Multiset/ZeroCons.lean#L253-L259",
+              "use": "Turns the concrete list [bubble] in the atCut witness into the singleton multiset used by the renderer."
+            },
+            {
+              "module": "Mathlib.Data.Multiset.Basic",
+              "declaration": "Multiset.toList_singleton",
+              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Multiset/Basic.lean#L54-L59",
+              "use": "For the singleton admissible bubble, the renderer's chosen order is exactly the witness singleton."
+            },
+            {
+              "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+              "declaration": "AffineFrobeniusBrauerPresentation.RuleProjection.mem_rule",
+              "revision": "bfb2d54d9bc0027740adf9789777cfc352bdee62",
+              "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/bfb2d54d9bc0027740adf9789777cfc352bdee62/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean#L116-L126",
+              "use": "Given a checked family at a fixed rule index, supplies membership of its instance in the precise defining relation set."
+            },
+            {
+              "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+              "declaration": "AffineFrobeniusBrauerPresentation.RuleProjection.identity_stack",
+              "revision": "bfb2d54d9bc0027740adf9789777cfc352bdee62",
+              "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/bfb2d54d9bc0027740adf9789777cfc352bdee62/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean#L308-L315",
+              "use": "Requires a RuleProjection and the raw left stack-unit family. Reduces leading identity stacks in the singleton renderer."
+            },
+            {
+              "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+              "declaration": "AffineFrobeniusBrauerPresentation.RuleProjection.stack_identity",
+              "revision": "bfb2d54d9bc0027740adf9789777cfc352bdee62",
+              "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/bfb2d54d9bc0027740adf9789777cfc352bdee62/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean#L317-L324",
+              "use": "Requires a RuleProjection and the raw right stack-unit family. Reduces the zero dot power and the identities from empty words or marks."
+            },
+            {
+              "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+              "declaration": "AffineFrobeniusBrauerPresentation.RuleProjection.identity_tensor",
+              "revision": "bfb2d54d9bc0027740adf9789777cfc352bdee62",
+              "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/bfb2d54d9bc0027740adf9789777cfc352bdee62/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean#L344-L351",
+              "use": "Requires the raw left tensor-unit family and retains the boundary transport. At boundary (1,1), removes the initial identity on zero wires from the mark row."
+            },
+            {
+              "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+              "declaration": "AffineFrobeniusBrauerPresentation.RuleProjection.tensor_identity",
+              "revision": "bfb2d54d9bc0027740adf9789777cfc352bdee62",
+              "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/bfb2d54d9bc0027740adf9789777cfc352bdee62/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean#L353-L360",
+              "use": "Requires the raw right tensor-unit family. This is the trailing identity in the singleton bubble fold."
+            },
+            {
+              "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+              "declaration": "AffineFrobeniusBrauerPresentation.RuleProjection.tensor_zero",
+              "revision": "bfb2d54d9bc0027740adf9789777cfc352bdee62",
+              "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/bfb2d54d9bc0027740adf9789777cfc352bdee62/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean#L452-L459",
+              "use": "Requires the raw right tensor-zero family. At (1,1) tensor (0,0), gives zero after the bubble is rewritten to the actual quotient zero."
+            },
+            {
+              "module": "BrauerCounterexample.RightTokenClosure",
+              "declaration": "RightTokenClosure",
+              "revision": "sha256:29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f",
+              "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/RightTokenClosure.lean#L645",
+              "use": "For the same F and purely-even proof, its certificate gives the right-leg closure with token below the dot power and the unit-token identity. The native compile and recursive axiom receipt and matching olean are now present. The closure certificate is an equality in the same presented quotient as the renderer."
+            }
+          ],
+          "approach": "Follow Theorem 4.1 steps 2–3. Keep the two positive-index existentials outside the givenRepresentative quantifier. Extract iOne and iA from the supplied positive range using basis 1=1 and membership of a. First prove a small geometry lemma for the exact two-endpoint types, separate from all Hom operations. For any matching m at (1,1), m 0=1 by fixed-point-freeness and Fin.eq_one_of_ne_zero, and m 1=0 by involutivity. Both boundary component lists are [0]. A nonempty connected representative would have a first tile with beforeTile of length 1. A crossing or cap consumes two wires, and an allowed cup would require two distinct top endpoints. Thus the word is empty for every supplied certified family. Retain the small geometry interface and export a local support declaration giving the complete empty-word family at (1,1) for the final consumer. For that declaration, map each matching to the empty word, prove connectivity by the common singleton boundary list, and simplify the normal-word filters only at the empty word. Its signature should bind the exact representativeFamilyType of the partially applied native D constructor and quantify the field, algebra and eigenbasis data separately from the geometry. For membership, first intro the reviewed givenRepresentative and bind D := constructD givenRepresentative once. Use D's last certificate to transport the returned representative where needed. Take the swap matching, its empty-word representative, the cut with middle [0] and both halves [], the constant open mark (inl iOne,0), and the singleton bubble (inl iA,0) with Even 0. Fits follows because the cut has no cup or cap. For cert := D.2.2.2, cert.2.2.1 admits this atCut decoration and cert.1 supplies the exact render equation. Use the native renderer with abstract Hom operations first, rewriting Multiset.coe_singleton and Multiset.toList_singleton. Discharge the resulting identity compositions and tensors, with boundary transports reduced separately at 0 and 1. Left mark-row unit, empty words, the top identity mark, and the trailing identity on the tensor unit are precisely the reductions needed. The renderer is tensor (token 1) (beta 0 a) with the bubble on the right. For beta identify its subterm with R.2.1 at 0 and a, where R is the native RightTokenClosure F at the same purely-even proof. The token-one certificate R.2.2.2.1 identifies the bare strand. Use AdmissibleUndottedBubbleVanishes and the right tensor-zero identity for the final equality. For the inputs to AdmissibleUndottedBubbleVanishes, transport the two bases from F.star to the concrete star using hF.2.2 and the indicated basis-map lemmas, then simplify ambient values and the ranges. Perform that transport separately from all renderer reductions. Instantiate the recorded RuleProjection helpers from the native presentation's descent, validity and surjectivity fields, using typed boundary instances only. The raw zero-based rule indices are 14 and 15 for stack units, 18 and 19 for tensor units, and 29 for right tensor-zero. Prove the fixed family membership with mem_rule on those indices and an explicit raw argument. For the last vanishing check a direct raw representative for identity 1 also suffices, using descent and the same relation validity field. Check the singleton cut, the renderer equality, and the boundary (1,1) tensor-zero separately before joining the proof. Carry forward generic witnessStatement staging from the amendment's ExactEndpointElaboration.lean and related reviewer harnesses. The successful through-string review elaborated a proposition with local signatures. The new checks must apply to the actual compiled D and RightTokenClosure. Record the passage from the source drawing to the indexed empty-word cut and the precise §4 reduction in proof comments and provenance."
+        },
+        {
+          "id": "RefutationOfThePrintedUniversalConjecture",
+          "deps": [
+            "AllAlgebraAndBasisHypotheses",
+            "DecoratedThroughStringWithZeroBubble",
+            "DecoratedBrauerMatchingSet",
+            "ComplexS3GroupAlgebraData",
+            "AffineFrobeniusBrauerPresentation"
+          ],
+          "available": [
+            {
+              "module": "Mathlib.Data.Fin.Basic",
+              "declaration": "Fin.eq_one_of_ne_zero",
+              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Fin/Basic.lean#L488-L496",
+              "use": "Every nonzero index of Fin 2 is 1. Apply to m 0 using the fixed-point-free hypothesis."
+            },
+            {
+              "module": "Init.Data.List.FinRange",
+              "declaration": "List.finRange_succ",
+              "revision": "v4.36.0-rc2",
+              "url": "file:///home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/src/lean/Init/Data/List/FinRange.lean#L34-L42",
+              "use": "When instantiated at 0, the boundary enumeration for one wire is the singleton [0]. Use before computing the bottom and top component lists."
+            },
+            {
+              "module": "Init.Data.Fin.Lemmas",
+              "declaration": "Fin.forall_fin_two",
+              "revision": "v4.36.0-rc2",
+              "url": "file:///home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/src/lean/Init/Data/Fin/Lemmas.lean#L979-L984",
+              "use": "Reduces proofs quantified over Fin 2 to the two endpoints, with no decision procedure over morphisms."
+            },
+            {
+              "module": "Mathlib.Algebra.Module.Submodule.Equiv",
+              "declaration": "LinearEquiv.ofEq",
+              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/Submodule/Equiv.lean#L32-L42",
+              "use": "Supplies the linear equivalence between equal eigenspace submodules obtained by rewriting the star equality."
+            },
+            {
+              "module": "Mathlib.Algebra.Module.Submodule.Equiv",
+              "declaration": "LinearEquiv.coe_ofEq_apply",
+              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/Submodule/Equiv.lean#L42-L47",
+              "use": "The transported eigenspace vector has the same ambient group-algebra value, so both basis ranges and label equalities transfer."
+            },
+            {
+              "module": "Mathlib.LinearAlgebra.Basis.Defs",
+              "declaration": "Module.Basis.map_apply",
+              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Basis/Defs.lean#L163-L174",
+              "use": "A basis transported by a linear equivalence evaluates as that equivalence on each original vector."
+            },
+            {
+              "module": "BrauerCounterexample.AllAlgebraAndBasisHypotheses",
+              "declaration": "AllAlgebraAndBasisHypotheses",
+              "revision": "bfb2d54d9bc0027740adf9789777cfc352bdee62",
+              "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/bfb2d54d9bc0027740adf9789777cfc352bdee62/BrauerCounterexample/AllAlgebraAndBasisHypotheses.lean#L311-L351",
+              "use": "The compiled endpoint gives the permitted complex algebra, identifications of its trace, grading and star, and full bases with the exact required ranges. The returned bases use the concrete star, so transport to F's eigenspaces."
+            },
+            {
+              "module": "Mathlib.LinearAlgebra.LinearIndependent.Defs",
+              "declaration": "LinearIndepOn.ne_zero",
+              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/LinearIndependent/Defs.lean#L149-L164",
+              "use": "Import Mathlib.LinearAlgebra.LinearIndependent.Defs. Direct. Given [Semiring R], [Nontrivial R], [AddCommMonoid M], [Module R M], a LinearIndepOn R v s hypothesis and i ∈ s imply v i ≠ 0. Specialize to R=ℂ, v=id and i=0 in the set of Hom morphisms. This application compiles without any Nontrivial hypothesis on M."
+            }
+          ],
+          "approach": "Follow Theorem 4.1 step 4. Choose actual F with its trace, linear-star and grading equalities and the two full eigenspace bases from BrauerCounterexample.AllAlgebraAndBasisHypotheses. Transport those bases along hF.2.2 into the eigenspaces of F, preserving their ranges, and fix the degree-zero homogeneity witnesses in the reviewed type. Construct the explicit complete (1,1) family required by the reviewed existential, sharing the helper from BrauerCounterexample.DecoratedThroughStringWithZeroBubble when it is available. This is one function on all certified matchings of Fin 2, assigning the empty word to each. Fixed-point-freeness and involutivity give m 0=1 and m 1=0, so the bottom and top component lists are [0]. Connectivity of the empty word and all normal-word conditions follow directly. The family needs no cut at its input type. Connect it with an explicit type annotation to representativeFamilyType choicesD, which extracts the last argument type of the actual specialized constructor after the boundary arguments. This is the first new local check; the checked reviewer EndpointCheck.lean had the supplied decorated-set definition and established the proposition type, with no witness proof. Apply the all-families through-string endpoint to that same family and eigenspace data, project the admitted arrow, and rewrite it by its proven equality to the presented zero. Check that its D set and zero agree with choicesD givenRepresentative and H.2.1 by exposing only the small projection lets. Abstract the following argument over a carrier, its operation tuple and D: any proposed linear structure in the reviewed independence or basis predicate has zero agreeing with H.2.1, so zero membership contradicts LinearIndepOn.ne_zero for id. This is the library form of the English singleton nonzero coefficient argument. It uses Nontrivial Complex and requires no Nontrivial instance on the presented Hom. The same contradiction handles the independence conjunct of the basis predicate. Return the full concrete existential with the family and all three conclusions, and apply the alleged smallUniverseInstance to those very same data, bases, boundaries and family. Preserve the Type 0 label and every reviewed quantifier from source Conjecture 4.4. The concrete permitted witness is the mathematical refutation, and its local logical consequence negates the Type 0 instance. Record the finite representative-family bridge and the use of the library's zero-member lemma in proof comments and provenance."
+        },
         {
           "id": "SymmetricInvolutiveFrobeniusData",
           "deps": [],
@@ -2063,43 +2303,6 @@
           "approach": "Reuse the exact reviewed W-type value and narrow imports. The retained RightTokenClosure checkpoint has the compiled Prerequisite module containing this construction and a duplicate SymmetricInvolutiveFrobeniusData. The module's presentation axioms are propext, Classical.choice and Quot.sound. In native work import BrauerCounterexample.SymmetricInvolutiveFrobeniusData instead of importing that duplicate module. Follow the source relation inventory in Definitions 3.1 and 3.7, including the ordinary and left-leg bent teleporter expansions, the odd projection, and contextual linear/supermonoidal closure. The six reviewed certificates already witness operation descent, relation validity, the least compatible setoid equality criterion, representative surjectivity, homogeneity and trace left-duality. Record why the W-type and indexed quotient realize the source syntax. For consumers supply small named lemmas in this module over the actual indexed Hom operations: lift a chosen relation family from Raw to Hom using representative surjectivity, the defining-equation field and operation-on-projections, then extract separately the stack/tensor units, associativity, bilinearity, two snakes, odd-projection rules, superinterchange, cap slide, and token/affine rules. Build a named additive/linear structure with zero/add/scale agreement, used only where necessary; a symbolic boundary is enough. The workflow places support before the endpoint, so state reusable helpers over symbolic operation, equation and representative data and instantiate them against the reviewed P in the importing module. Do not reference the later root definition from its own leading support. Check one generic relation extraction (e.g. right tensor-zero) against the compiled presentation: apply the Raw relation with an arbitrary representative, then use operation descent to replace applications of the projected inputs, and transport along representative surjectivity. Repeat per family with small typed statements and fixed relation membership witnesses, without reducing the whole relation list in every consumer. Keep the raw relation list and the review-approved definition unchanged. The exact projection and equality proofs use the setoid quotient. Use Quotient.sound and Quotient.exact for the reviewed constructor/equality proofs. Record any departures from the cited English proof or definition in proof comments and provenance."
         },
         {
-          "id": "DecoratedBrauerMatchingSet",
-          "deps": [
-            "AffineFrobeniusBrauerPresentation"
-          ],
-          "available": [
-            {
-              "module": "Mathlib.Data.Multiset.Basic",
-              "declaration": "Multiset.toList",
-              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Multiset/Basic.lean#L27-L37",
-              "use": "Chooses one list for each multiset of labelled bubbles, as permitted by Definition 4.3."
-            },
-            {
-              "module": "Mathlib.Data.Multiset.Basic",
-              "declaration": "Multiset.coe_toList",
-              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Multiset/Basic.lean#L32-L37",
-              "use": "Confirms that the chosen order retains all bubble labels and multiplicities."
-            },
-            {
-              "module": "Mathlib.Data.Multiset.Basic",
-              "declaration": "Multiset.toList_eq_nil",
-              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Multiset/Basic.lean#L38-L46",
-              "use": "Transfers the emptiness check on the raw bubble chain to the chosen ordering."
-            },
-            {
-              "module": "Mathlib.Data.List.Perm.Basic",
-              "declaration": "List.count_eq_count_filter_add",
-              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/List/Perm/Basic.lean#L175-L188",
-              "use": "Count bookkeeping on symbolic component lists if using filters to separate capped from surviving wires."
-            }
-          ],
-          "approach": "Keep the reviewed value and supply its local decoratedBrauerMatchingSet_existsBand proof. The retained owner-activation Decorated draft contains only the task context and an empty reply; the retained Prerequisite module from the other worker supplies the presentation, never a band-existence proof. Work first with endpoint lists and then with the exact typed tile/cut predicates, keeping r+s, the matching and all filters symbolic. Derive the component occurrence invariant from the fixed-point-free involution: each component is present twice on the bottom, twice on the top, or once on each side. For the bottom stage choose a duplicated label whose second surviving occurrence is earliest. Move that right occurrence left across the intervening labels and cap the adjacent pair. The intervening labels are distinct and different from the capped label, since a repeated intervening label would have had an earlier second occurrence. Untouched wires retain their relative order, the capped label disappears, and no later step can cross it again. Induct on length or number of unprocessed pairs. Run the same elimination on the top and reverse its tiles, turning caps into cups. The remaining lists contain the same distinct through labels. Match their orders by moving the next target label left into place, fixing the completed prefix. Each such swap crosses an inversion of the target order and no pair is swapped again. Pair types separate the three stages: each cap-stage crossing involves a bottom-paired component, each cup-stage crossing a top-paired component, and each middle crossing two through components. Concatenate bottom caps and through swaps below the chosen cut and the reversed top elimination above it. Prove connects for append and reversal, allowedTile, filtered bend and crossing length bounds, and InBand before linking the exact reviewed existential. This supplies the topological normal representatives that the English definition takes as chosen. Keep the source endpoint and height rules, the raw-list decoration data, fixed multiset ordering, and the range in the actual quotient. For the through-string consumer prove a small renderer lemma at (1,1) over symbolic Hom operations, using the atBand membership field, one positive open label, one positive zero-dot bubble, and the fact that every connected allowed word on this sole component is empty. State the short renderer calculation in leading support with a representative and the projected membership certificate as parameters, so the consumer can apply it to the compiled value. Document the finite tile realization and chosen bubble order in provenance. Record any departures from the cited English proof or definition in proof comments and provenance."
-        },
-        {
           "id": "RightTokenClosure",
           "deps": [
             "AffineFrobeniusBrauerPresentation"
@@ -2331,47 +2534,6 @@
           "approach": "Follow §4 step 1 without repeating the cyclicity calculation. Apply AllAlgebraAndBasisHypotheses to obtain a=xy−yx for its specified x,y; use the given positive range equality to put a in the actual full positive basis and supply Even 0. Use hF.1 and the concrete grading certificate for exactly the purelyEven proof in the goal. Specialize the commutator-span conjunct of CyclicTokenClosure at K=Complex, that F and n=0, using the explicit generator witness x,y. This yields beta 0 a equal to the actual quotient zero. Preserve the reviewed generic bubbleVanishes predicate, which checked with recursive standard axioms after the historical type-elaboration memory failure. Prove a short helper on symbolic F, label and span membership first, then instantiate at S3 with the presentation hidden behind that lemma. The presentation supplies the carrier and zero through already imported modules. The commutator quotient factorization is an independent consequence and is unnecessary here. Record any departures from the cited English proof or definition in proof comments and provenance."
         },
         {
-          "id": "DecoratedThroughStringWithZeroBubble",
-          "deps": [
-            "AllAlgebraAndBasisHypotheses",
-            "AdmissibleUndottedBubbleVanishes",
-            "DecoratedBrauerMatchingSet",
-            "RightTokenClosure",
-            "ComplexS3GroupAlgebraData",
-            "AffineFrobeniusBrauerPresentation"
-          ],
-          "available": [
-            {
-              "module": "Mathlib.Data.Multiset.Basic",
-              "declaration": "Multiset.toList_singleton",
-              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Multiset/Basic.lean#L54-L59",
-              "use": "For the singleton admissible bubble, the renderer's chosen order is exactly the witness singleton."
-            }
-          ],
-          "approach": "Follow §4 steps 2–3. Obtain the positive indices for 1 and a from the supplied range, using basis 1=1 by the group algebra definition. At (1,1), the fixed-point-free involution on Fin 2 swaps its two endpoints. Via connects and allowedTile, there can be no first move from the one-wire cut: no crossing or cap has a one-wire input, and a cup would require a top pair. Hence the concatenated chosen word and both halves are empty, with middle the one through label. Use the actual chosen representative and its atBand membership certificate for the constant mark (inl iOne,0) and the singleton bubble (inl iA,0). Normalize the renderer first with symbolic Hom operations and local typed structural equations, then specialize. Multiset.toList_singleton gives the bubble list; the bottom mark is the through token, upper marks and empty words are identities, zero dot power is identity, and right unit eliminates the trailing Hom(0,0) identity. The exact result is tensor (token 1) ((_root_.RightTokenClosure K A F purelyEven).1 0 a), with the bubble position on the right. Use the RightTokenClosure token-unit equation for the bare strand and AdmissibleUndottedBubbleVanishes followed by presentation tensor-zero for vanishing. Transport the bases from F.star to the concrete star using hF.2.2 and preserve the given range equalities; stage this away from the renderer. Carry forward the generic witnessStatement arrangement of CheckSealed.lean. Its retained log checked the type with abstract supplier signatures only. Check.lean and CheckAbstract.lean timed out in isDefEq, and CheckParts.lean isolated a whnf timeout. The concrete new check is renderer normalization at the actual D and the bridge from the singleton closure to beta after each supplier compiles. Record the chosen band and simplification from the indexed renderer to the English drawing. Record any departures from the cited English proof or definition in proof comments and provenance."
-        },
-        {
-          "id": "RefutationOfThePrintedUniversalConjecture",
-          "deps": [
-            "AllAlgebraAndBasisHypotheses",
-            "DecoratedThroughStringWithZeroBubble",
-            "DecoratedBrauerMatchingSet",
-            "ComplexS3GroupAlgebraData",
-            "AffineFrobeniusBrauerPresentation"
-          ],
-          "available": [
-            {
-              "module": "Mathlib.LinearAlgebra.LinearIndependent.Defs",
-              "declaration": "LinearIndepOn.ne_zero",
-              "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-              "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/LinearIndependent/Defs.lean#L149-L164",
-              "use": "Import Mathlib.LinearAlgebra.LinearIndependent.Defs. Direct. Given [Semiring R], [Nontrivial R], [AddCommMonoid M], [Module R M], a LinearIndepOn R v s hypothesis and i ∈ s imply v i ≠ 0. Specialize to R=ℂ, v=id and i=0 in the set of Hom morphisms. This application compiles without any Nontrivial hypothesis on M."
-            }
-          ],
-          "approach": "Follow Theorem 4.1 step 4. Use AllAlgebraAndBasisHypotheses to choose the actual Frobenius data and both full bases, transporting along the recorded star equality to the eigenspaces of F. Use the concrete grading certificate to give the degree-zero homogeneity witnesses exactly as in the reviewed endpoint. Specialize DecoratedThroughStringWithZeroBubble to those data and rewrite its admitted morphism by its zero equality to get zero membership in the exact D(1,1) set. For any package in hasLinearStructure, its zero agreement makes the admitted element the additive zero of that package. Apply LinearIndepOn.ne_zero to id at that member with R=Complex. This excludes both independence and a basis, using the independence conjunct of the latter. The argument requires no Nontrivial Hom instance. Prove this logical calculation once over abstract H, D and the matching operations, before applying it to the concrete indexed Hom. The presentation supplies the actual Hom operations also named directly in the statement. Instantiate smallUniverseInstance at the certified Complex, A, F, full bases and boundaries 1,1 to refute it. Preserve the concrete existential witness and all reviewed quantifiers. Check the two operations/zero/set projection connections to the actual compiled DecoratedBrauerMatchingSet and witness, as the successful type harness used only its exact signature. Follow docs/research/universe-scope-adjudication.md in provenance and label the universal component the Type 0 instance. The exhibit itself falsifies the printed mathematical conjecture. Record any departures from the cited English proof or definition in proof comments and provenance."
-        },
-        {
           "id": "RegularInductionGroupDotAndInverseBend",
           "deps": [
             "ComplexS3GroupAlgebraData"
@@ -2535,10 +2697,9 @@
       "repairs": [],
       "holds": [],
       "artifacts": [
-        "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-coordinator-c4717bcc-3924-4807-a77b-3a451311957d/OriginChecks.lean",
-        "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-coordinator-c4717bcc-3924-4807-a77b-3a451311957d/RouteChecks.lean",
-        "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-coordinator-c4717bcc-3924-4807-a77b-3a451311957d/RouteChecks.log",
-        "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-coordinator-c4717bcc-3924-4807-a77b-3a451311957d/proposal.json"
+        "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-coordinator-fe096287-a8eb-4dfd-a49e-dcc9d7160599/SupplierChecks.lean",
+        "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-coordinator-fe096287-a8eb-4dfd-a49e-dcc9d7160599/SupplierChecks.log",
+        "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-coordinator-fe096287-a8eb-4dfd-a49e-dcc9d7160599/proposal.json"
       ]
     }
   },

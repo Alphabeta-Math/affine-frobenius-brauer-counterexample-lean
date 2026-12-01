@@ -1,0 +1,63 @@
+Fin.eq_one_of_ne_zero (i : Fin 2) (hi : i ≠ 0) : i = 1
+Fin.forall_fin_two {p : Fin 2 → Prop} : (∀ (i : Fin 2), p i) ↔ p 0 ∧ p 1
+Equiv.swap_apply_left.{u_1} {α : Sort u_1} [DecidableEq α] (a b : α) : (Equiv.swap a b) a = b
+Equiv.swap_apply_right.{u_1} {α : Sort u_1} [DecidableEq α] (a b : α) : (Equiv.swap a b) b = a
+List.finRange_succ {n : ℕ} : List.finRange (n + 1) = 0 :: List.map Fin.succ (List.finRange n)
+Multiset.coe_singleton.{u_1} {α : Type u_1} (a : α) : ↑[a] = {a}
+Multiset.toList_singleton.{u_1} {α : Type u_1} (a : α) : {a}.toList = [a]
+AffineFrobeniusBrauerPresentation.RuleProjection.mem_rule.{u_5, u_6, u_7} {B : Type u_5} {Arg : Type u_6}
+  {T : B → Type u_7} (rules : List (Set ((b : B) × T b × T b))) (i : ℕ) (hi : i < rules.length)
+  (family : Arg → (b : B) × T b × T b) (atIndex : rules[i] = Set.range family) (arg : Arg) :
+  family arg ∈ {e | ∃ s ∈ rules, e ∈ s}
+AffineFrobeniusBrauerPresentation.RuleProjection.identity_stack.{u_1, u_2, u_3, u_4} {K : Type u_1} {A : Type u_2}
+  {Raw : ℕ × ℕ → Type u_3} {Hom : ℕ × ℕ → Type u_4} {raw : AffineFrobeniusBrauerPresentation.DiagramOperations K A Raw}
+  {hom : AffineFrobeniusBrauerPresentation.DiagramOperations K A Hom} {diagram : {b : ℕ × ℕ} → Raw b → Hom b}
+  {relations : Set ((b : ℕ × ℕ) × Raw b × Raw b)}
+  (P : AffineFrobeniusBrauerPresentation.RuleProjection raw hom (fun {b} => diagram) relations) (a b : ℕ)
+  (member : ∀ (f : Raw (a, b)), ⟨(a, b), (raw.stack (raw.identity a) f, f)⟩ ∈ relations) (f : Hom (a, b)) :
+  hom.stack (hom.identity a) f = f
+AffineFrobeniusBrauerPresentation.RuleProjection.stack_identity.{u_1, u_2, u_3, u_4} {K : Type u_1} {A : Type u_2}
+  {Raw : ℕ × ℕ → Type u_3} {Hom : ℕ × ℕ → Type u_4} {raw : AffineFrobeniusBrauerPresentation.DiagramOperations K A Raw}
+  {hom : AffineFrobeniusBrauerPresentation.DiagramOperations K A Hom} {diagram : {b : ℕ × ℕ} → Raw b → Hom b}
+  {relations : Set ((b : ℕ × ℕ) × Raw b × Raw b)}
+  (P : AffineFrobeniusBrauerPresentation.RuleProjection raw hom (fun {b} => diagram) relations) (a b : ℕ)
+  (member : ∀ (f : Raw (a, b)), ⟨(a, b), (raw.stack f (raw.identity b), f)⟩ ∈ relations) (f : Hom (a, b)) :
+  hom.stack f (hom.identity b) = f
+AffineFrobeniusBrauerPresentation.RuleProjection.identity_tensor.{u_1, u_2, u_3, u_4} {K : Type u_1} {A : Type u_2}
+  {Raw : ℕ × ℕ → Type u_3} {Hom : ℕ × ℕ → Type u_4} {raw : AffineFrobeniusBrauerPresentation.DiagramOperations K A Raw}
+  {hom : AffineFrobeniusBrauerPresentation.DiagramOperations K A Hom} {diagram : {b : ℕ × ℕ} → Raw b → Hom b}
+  {relations : Set ((b : ℕ × ℕ) × Raw b × Raw b)}
+  (P : AffineFrobeniusBrauerPresentation.RuleProjection raw hom (fun {b} => diagram) relations) (a b : ℕ)
+  (member :
+    ∀ (f : Raw (a, b)),
+      ⟨(a, b), (AffineFrobeniusBrauerPresentation.shift ⋯ ⋯ (raw.tensor (raw.identity 0) f), f)⟩ ∈ relations)
+  (f : Hom (a, b)) : AffineFrobeniusBrauerPresentation.shift ⋯ ⋯ (hom.tensor (hom.identity 0) f) = f
+AffineFrobeniusBrauerPresentation.RuleProjection.tensor_identity.{u_1, u_2, u_3, u_4} {K : Type u_1} {A : Type u_2}
+  {Raw : ℕ × ℕ → Type u_3} {Hom : ℕ × ℕ → Type u_4} {raw : AffineFrobeniusBrauerPresentation.DiagramOperations K A Raw}
+  {hom : AffineFrobeniusBrauerPresentation.DiagramOperations K A Hom} {diagram : {b : ℕ × ℕ} → Raw b → Hom b}
+  {relations : Set ((b : ℕ × ℕ) × Raw b × Raw b)}
+  (P : AffineFrobeniusBrauerPresentation.RuleProjection raw hom (fun {b} => diagram) relations) (a b : ℕ)
+  (member : ∀ (f : Raw (a, b)), ⟨(a + 0, b + 0), (raw.tensor f (raw.identity 0), f)⟩ ∈ relations) (f : Hom (a, b)) :
+  hom.tensor f (hom.identity 0) = f
+AffineFrobeniusBrauerPresentation.RuleProjection.tensor_zero.{u_1, u_2, u_3, u_4} {K : Type u_1} {A : Type u_2}
+  {Raw : ℕ × ℕ → Type u_3} {Hom : ℕ × ℕ → Type u_4} {raw : AffineFrobeniusBrauerPresentation.DiagramOperations K A Raw}
+  {hom : AffineFrobeniusBrauerPresentation.DiagramOperations K A Hom} {diagram : {b : ℕ × ℕ} → Raw b → Hom b}
+  {relations : Set ((b : ℕ × ℕ) × Raw b × Raw b)}
+  (P : AffineFrobeniusBrauerPresentation.RuleProjection raw hom (fun {b} => diagram) relations) (a b c d : ℕ)
+  (member : ∀ (f : Raw (a, b)), ⟨(a + c, b + d), (raw.tensor f (raw.zero (c, d)), raw.zero (a + c, b + d))⟩ ∈ relations)
+  (f : Hom (a, b)) : hom.tensor f (hom.zero (c, d)) = hom.zero (a + c, b + d)
+LinearIndepOn.ne_zero.{u', u_2, u_4} {ι : Type u'} {R : Type u_2} {s : Set ι} {M : Type u_4} {v : ι → M} [Semiring R]
+  [AddCommMonoid M] [Module R M] [Nontrivial R] {i : ι} (hv : LinearIndepOn R v s) (hi : i ∈ s) : v i ≠ 0
+S3AlgebraBasis.permitted :
+  ∃ frobenius,
+    frobenius.fst = S3AlgebraBasis.grading✝ ∧
+      frobenius.snd.fst = S3AlgebraBasis.trace✝ ∧ ↑frobenius.snd.snd = S3Eigenspaces.star
+S3AlgebraBasis.eigenbases :
+  ∃ positive negative,
+    (Set.range fun i => ↑(positive i)) =
+        {S3Eigenspaces.basis 1, S3Eigenspaces.basis S3Eigenspaces.u, S3Eigenspaces.basis S3Eigenspaces.v,
+          S3AlgebraBasis.a✝, S3Eigenspaces.basis S3Eigenspaces.h + S3Eigenspaces.basis S3Eigenspaces.h⁻¹} ∧
+      (Set.range fun i => ↑(negative i)) =
+          {S3Eigenspaces.basis S3Eigenspaces.h - S3Eigenspaces.basis S3Eigenspaces.h⁻¹} ∧
+        (∀ (i : Fin 5), ↑(positive i) ∈ S3AlgebraBasis.grading✝ 0) ∧
+          ∀ (i : Fin 1), ↑(negative i) ∈ S3AlgebraBasis.grading✝ 0

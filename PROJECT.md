@@ -617,7 +617,7 @@ Files: [reviewed translation](translations/AffineFrobeniusBrauerPresentation.jso
 
 ## RightTokenClosure: Actual dotted right-token closure in the presented category
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 

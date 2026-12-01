@@ -1,0 +1,2 @@
+import BrauerCounterexample.RightTokenClosure
+#print axioms RightTokenClosure
