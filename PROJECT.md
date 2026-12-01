@@ -779,7 +779,7 @@ bubbles lie between any cups and caps of the underlying matching.
 
 ### Lean statement
 
-Translation source: portal. The exact source is Alphabeta item DecoratedBrauerMatchingSet, Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture, §1, pp. 1–2, lines 92–111 of the pinned manuscript. The item has article null and its portal text matches those lines. Definition 4.3 and the enclosing text on pp. 20–21 of arXiv:2403.09103v2 supply the referenced endpoint, height, and bubble-order conventions. The definition chooses one certified word for each matching, with a distinguished cut above all caps and below all cups. It allows all eligible cuts in that word. A proof field admits every decoration and chain at the distinguished cut, including for a matching with both bottom and top pairs. Lean verified the required cut for the cap-then-cup drawing of the disjoint pairs at (2,2). The cup-then-cap drawing of those same disjoint pairs is related by even interchange. Step 4 must supply the local combinatorial lemma decoratedBrauerMatchingSet_existsBand at its displayed obligation. One construction removes bottom pairs in order of earliest surviving right endpoint, sliding that endpoint next to its partner before capping. The interval between the partners contains at most one endpoint of each surviving pair. Repeat this construction from the top, then join the through strings by adjacent inversion swaps. This gives at most one crossing per pair of strings and supplies the common band. The owner request requires homogeneous bases of the full involution eigenspaces and actual members of the morphism set in the unspecialized presented category. The renderer uses the quotient operations of AffineFrobeniusBrauerPresentation, includes every left-to-right ordering of a bubble chain, and retains the presentation’s superinterchange signs. Lean checked the definition against the compiled presentation with the exact local existence obligation supplied as a parameter of the check harness. The check reports only propext, Classical.choice, and Quot.sound. The linked defect report was accessible and matched the repository copy. It records an admissible two-dot zero member of D(1,1) refuting printed Conjecture 4.4. The manuscript uses an undotted witness. Definition 4.3 is used as printed. The report leaves a corrected cocenter-based statement open. https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/5c9b16a774da4c99a5cc34b7aa69845ccbd6bd89/english/affine-frobenius-brauer-counterexample.tex#L92-L111 https://arxiv.org/pdf/2403.09103v2#page=20 https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+Translation source: portal. The exact source is Alphabeta item DecoratedBrauerMatchingSet, Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture, §1, pp. 1–2, lines 92–111 of the pinned manuscript. The item has article null and its portal text matches those lines. Definition 4.3 and the enclosing text on pp. 20–21 of arXiv:2403.09103v2 supply the referenced endpoint, height, and bubble-order conventions. The definition chooses one certified word for each matching, with a distinguished cut above all caps and below all cups. It allows all eligible cuts in that word. A proof field admits every decoration and chain at the distinguished cut, including for a matching with both bottom and top pairs. Lean verified the required cut for the cap-then-cup drawing of the disjoint pairs at (2,2). The cup-then-cap drawing of those same disjoint pairs is related by even interchange. Step 4 must supply the local combinatorial lemma decoratedBrauerMatchingSet_existsBand at its displayed obligation. One construction removes bottom pairs in order of earliest surviving right endpoint, sliding that endpoint next to its partner before capping. The interval between the partners contains at most one endpoint of each surviving pair. Repeat this construction from the top, then join the through strings by adjacent inversion swaps. This gives at most one crossing per pair of strings and supplies the common band. The owner request requires homogeneous bases of the full involution eigenspaces and actual members of the morphism set in the unspecialized presented category. The renderer uses the quotient operations of AffineFrobeniusBrauerPresentation and fixes the source-permitted sign convention by applying Multiset.toList to the raw bubble list before rendering the row. Multiset is the quotient of lists by permutation, and Multiset.toList chooses one representative list per class while retaining multiplicities. Raw input lists remain available to preserve the decoration constructors and band proof fields; their rendering depends on their multiset. This changes no field, grading, Frobenius, involution, basis, endpoint, dot-count or placement hypothesis. No morphisms are identified with their negatives in the source Hom space. The translator checked the preceding band-repaired definition against the compiled presentation with the exact local existence obligation supplied as a parameter of its harness. This proposed ordering-only correction is a research draft for native translation review; it has not been separately compiled or granted proof credit. It uses the existing pinned Mathlib Multiset.toList definition, whose coe_toList and toList_eq_nil lemmas certify preservation of the multiset and emptiness. The original Step 4 decoratedBrauerMatchingSet_existsBand obligation and definition value are unchanged. The linked defect report was accessible and matched the repository copy. It records an admissible two-dot zero member of D(1,1) refuting printed Conjecture 4.4. The manuscript uses an undotted witness. Definition 4.3 is used as printed. The report leaves a corrected cocenter-based statement open. https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/5c9b16a774da4c99a5cc34b7aa69845ccbd6bd89/english/affine-frobenius-brauer-counterexample.tex#L92-L111 https://arxiv.org/pdf/2403.09103v2#page=20 https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
 
 ```lean
 def DecoratedBrauerMatchingSet : ∀ (K : Type*) (A : Type*) [_root_.Field K] [_root_.Ring A] [_root_.Algebra K A]
@@ -933,7 +933,10 @@ def DecoratedBrauerMatchingSet : ∀ (K : Type*) (A : Type*) [_root_.Field K] [_
       bubbles.foldr (fun b rest => tensor (bubbleMorphism b) rest) (identity 0)
     let m := d.1
     let marks := d.2.1
-    let bubbles := d.2.2.1
+    -- Definition 4.3 permits a fixed order for each bubble chain.
+    -- Multiset.toList chooses one list per permutation class, retaining multiplicities.
+    let bubbles : _root_.List Bubble :=
+      _root_.Multiset.toList (d.2.2.1 : _root_.Multiset Bubble)
     let middle := d.2.2.2.1
     let halves := d.2.2.2.2
     let lowerMarks : H (r, r) := row r (fun i =>
@@ -1302,8 +1305,92 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture, §4, Theorem 4.1, with data and bases (5)–(6) and the statement of the universal conjecture in §1. The literature defect report identifies a two-dot zero member for Samchuck-Schnarch’s printed Conjecture 4.4 and supplies no corrected full basis statement. It reports no defect in the selected Theorem 4.1, which gives the undotted counterexample. https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=3 https://arxiv.org/pdf/2403.09103v2#page=21 https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md
+
+The owner’s FOUNDATIONAL UNIVERSE CLARIFICATION in input.request, recorded in checkpoint universe-scope-clarification-20261202 and docs/research/universe-scope-adjudication.md, specifies a Type 0 encoding for the local universal proposition smallUniverseInstance. This proposition quantifies over all permitted field and algebra data in that universe, both full homogeneous eigenspace bases, and all natural-number boundaries. The existential counterexample fixes the entirely even complex S3 group algebra, identity-coefficient trace, complex-linear inversion, and the two basis ranges. It asserts actual zero membership in the Definition 4.3 set of the unspecialized presented category at (1,1), failure of linear independence, and failure of the basis property. The concrete permitted witness refutes the printed universal conjecture.
+
+The type elaborated through the shared compilation slot against the compiled presentation and concrete data, with DecoratedBrauerMatchingSet supplied by its exact accepted signature at Type 0 as a local parameter because its compiled definition is unavailable. Lean reported propext, Classical.choice, and Quot.sound for this type check. [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+
 ```lean
--- pending
+theorem RefutationOfThePrintedUniversalConjecture : let LinearOperations (K : Type) := Σ V : Type, V × (V → V → V) × (K → V → V)
+let homOperations (K A : Type) [_root_.Field K] [_root_.Ring A] [_root_.Algebra K A]
+    (F : _root_.SymmetricInvolutiveFrobeniusData K A) (b : _root_.Nat × _root_.Nat) :
+    LinearOperations K :=
+  let apply := (_root_.AffineFrobeniusBrauerPresentation K A F).1
+  let zero := apply (.inr (.inl (.inl b))) (fun j => _root_.Fin.elim0 j)
+  let H := type_of% zero
+  let add (x y : H) : H := apply (.inr (.inl (.inr (.inr (.inl b)))))
+    (_root_.Fin.cases x (_root_.Fin.cases y (fun j => _root_.Fin.elim0 j)))
+  let scale (c : K) (x : H) : H :=
+    apply (.inr (.inl (.inr (.inl (b, c))))) (_root_.Fin.cases x (fun j => _root_.Fin.elim0 j))
+  ⟨H, zero, add, scale⟩
+let hasLinearStructure (K : Type) [_root_.Field K] (H : LinearOperations K)
+    (property : (additive : _root_.AddCommMonoid H.1) → @_root_.Module K H.1 _ additive → Prop) :
+    Prop :=
+  ∃ (additive : _root_.AddCommMonoid H.1) (module : @_root_.Module K H.1 _ additive),
+    (letI := additive; (0 : H.1) = H.2.1 ∧ (fun x y : H.1 => x + y) = H.2.2.1) ∧
+    (letI := additive; letI := module; (fun (c : K) (x : H.1) => c • x) = H.2.2.2) ∧
+    property additive module
+let independent (K : Type) [_root_.Field K] (H : LinearOperations K) (D : _root_.Set H.1) : Prop :=
+  hasLinearStructure K H (fun additive module =>
+    letI := additive
+    letI := module
+    _root_.LinearIndepOn K (_root_.id : H.1 → H.1) D)
+let isBasis (K : Type) [_root_.Field K] (H : LinearOperations K) (D : _root_.Set H.1) : Prop :=
+  hasLinearStructure K H (fun additive module =>
+    letI := additive
+    letI := module
+    _root_.LinearIndepOn K (_root_.id : H.1 → H.1) D ∧ _root_.Submodule.span K D = ⊤)
+let decoratedSet (K A : Type) [_root_.Field K] [_root_.Ring A] [_root_.Algebra K A]
+    (F : _root_.SymmetricInvolutiveFrobeniusData K A) (JPlus JMinus : Type)
+    (positive : _root_.Module.Basis JPlus K (_root_.Module.End.eigenspace F.2.2.1 1))
+    (negative : _root_.Module.Basis JMinus K (_root_.Module.End.eigenspace F.2.2.1 (-1)))
+    (plusHomogeneous : ∀ i : JPlus, ∃ p : _root_.ZMod 2, (positive i : A) ∈ F.1 p)
+    (minusHomogeneous : ∀ i : JMinus, ∃ p : _root_.ZMod 2, (negative i : A) ∈ F.1 p)
+    (r s : _root_.Nat) : _root_.Set (homOperations K A F (r, s)).1 :=
+  (_root_.DecoratedBrauerMatchingSet K A F JPlus JMinus positive negative
+    plusHomogeneous minusHomogeneous r s).2.2.1
+let smallUniverseInstance : Prop :=
+  ∀ (K A : Type 0) [_root_.Field K] [_root_.Ring A] [_root_.Algebra K A]
+    (F : _root_.SymmetricInvolutiveFrobeniusData K A) (JPlus JMinus : Type 0)
+    (positive : _root_.Module.Basis JPlus K (_root_.Module.End.eigenspace F.2.2.1 1))
+    (negative : _root_.Module.Basis JMinus K (_root_.Module.End.eigenspace F.2.2.1 (-1)))
+    (plusHomogeneous : ∀ i : JPlus, ∃ p : _root_.ZMod 2, (positive i : A) ∈ F.1 p)
+    (minusHomogeneous : ∀ i : JMinus, ∃ p : _root_.ZMod 2, (negative i : A) ∈ F.1 p)
+    (r s : _root_.Nat),
+    isBasis K (homOperations K A F (r, s))
+      (decoratedSet K A F JPlus JMinus positive negative plusHomogeneous minusHomogeneous r s)
+let G := _root_.Equiv.Perm (_root_.Fin 3)
+let A := _root_.MonoidAlgebra _root_.Complex G
+let data := _root_.ComplexS3GroupAlgebraData
+let basis : _root_.Module.Basis G _root_.Complex A := data.2.1
+let u : G := data.1.2.1
+let v : G := data.1.2.2.1
+let h : G := data.1.2.2.2
+let a : A := data.2.2.1.1
+let trace : _root_.LinearMap (_root_.RingHom.id _root_.Complex) A _root_.Complex := data.2.2.2.1.1
+let star : _root_.Module.End _root_.Complex A :=
+  _root_.LinearEquiv.toLinearMap data.2.2.2.2.1.1
+let grading : _root_.ZMod 2 → _root_.Submodule _root_.Complex A := data.2.2.2.2.2.1
+(∃ (F : _root_.SymmetricInvolutiveFrobeniusData _root_.Complex A)
+    (hF : F.1 = grading ∧ F.2.1 = trace ∧ F.2.2.1 = star)
+    (positive : _root_.Module.Basis (_root_.Fin 5) _root_.Complex
+      (_root_.Module.End.eigenspace F.2.2.1 1))
+    (negative : _root_.Module.Basis (_root_.Fin 1) _root_.Complex
+      (_root_.Module.End.eigenspace F.2.2.1 (-1))),
+  _root_.Set.range (fun i => (positive i : A)) = {basis 1, basis u, basis v, a, basis h + basis h⁻¹} ∧
+  _root_.Set.range (fun i => (negative i : A)) = {basis h - basis h⁻¹} ∧
+  (let degreeZero : F.1 0 = ⊤ :=
+    _root_.Eq.trans (_root_.congrFun hF.1 (0 : _root_.ZMod 2)) data.2.2.2.2.2.2.1
+  let allEven (x : A) : x ∈ F.1 0 :=
+    _root_.Eq.mpr (_root_.congrArg (fun S : _root_.Submodule _root_.Complex A => x ∈ S) degreeZero)
+      _root_.Submodule.mem_top
+  let H := homOperations _root_.Complex A F (1, 1)
+  let D := decoratedSet _root_.Complex A F (_root_.Fin 5) (_root_.Fin 1) positive negative
+    (fun i => ⟨0, allEven (positive i : A)⟩)
+    (fun i => ⟨0, allEven (negative i : A)⟩) 1 1
+  H.2.1 ∈ D ∧ ¬ independent _root_.Complex H D ∧ ¬ isBasis _root_.Complex H D)) ∧
+¬ smallUniverseInstance
 ```
 
 Immediate internal dependencies: AllAlgebraAndBasisHypotheses, DecoratedThroughStringWithZeroBubble, DecoratedBrauerMatchingSet, ComplexS3GroupAlgebraData.
@@ -1312,7 +1399,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: MathlibZeroPrecludesSetIndependence (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](BrauerCounterexample/RefutationOfThePrintedUniversalConjecture.lean), [compilation evidence](evidence/RefutationOfThePrintedUniversalConjecture-compile.json).
+Files: [reviewed translation](translations/RefutationOfThePrintedUniversalConjecture.json), [proof](BrauerCounterexample/RefutationOfThePrintedUniversalConjecture.lean), [compilation evidence](evidence/RefutationOfThePrintedUniversalConjecture-compile.json).
 
 ## AdmissibleUndottedBubbleVanishes: Internal vanishing of the admissible undotted bubble
 
