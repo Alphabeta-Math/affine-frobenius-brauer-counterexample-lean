@@ -1,13 +1,26 @@
 {
   "scope": "Generated Lean translation only; not a defect in the original article or the reviewed English manuscript.",
   "item": "AffineFrobeniusBrauerPresentation",
-  "finding": "Equation3.11 repeated the left-leg dot on its RHS rather than using the right-leg dot. Both native reviewers rejected this alteration. Native repair/review is in progress; no proof credit or endpoint acceptance has been granted for the rejected definition.",
+  "finding": "Two generated tensor-leg transcription errors were repaired under native Step3: equation3.11 first, then the subtracted term of3.10. The corrected exact presentation passed both fresh independent reviews. These were translation defects, not original-source or English-proof defects.",
   "records": [
     {
-      "receipt": "evidence/reviewer-2-d98e693a-01f8-4fbc-88ef-8d0e268074fc.json",
+      "receipt": "evidence/reviewer-1-551e4ddf-6412-4ca7-ac16-3049f21581ad.json",
       "verdict": {
-        "accept": false,
-        "reasons": "The endpoint source is the portal statement in Xiao, \u00a71, p. 1. It specifies the unspecialized strict linear monoidal supercategory and incorporates Definitions 3.1 and 3.7 of arXiv:2403.09103v2. The owner's request clarifies that the relations must hold internally in the presented category, before applying any representation functor.\n\nThe translation changes equation (3.11) on p. 11. The printed equation is cap \u2218 (z \u2297 id) = \u2212cap \u2218 (id \u2297 z). The right-hand side in `rules` repeats `tensor op (dot op) (identity op 1)`, so the quotient instead imposes cap \u2218 (z \u2297 id) = \u2212cap \u2218 (z \u2297 id). In characteristic different from two this forces the left-leg dotted cap to vanish. Swap the tensor factors on the right-hand side of that rule.\n\nThe proof fields concern the constructed objects. They cover operation descent on representatives, equality for catalogued relations, the least-congruence equality criterion, surjectivity of the diagram projection, basis homogeneity, and trace left-duality. The quotient obligations depend on the chosen rule list, while the basis obligations depend on the grading and nondegenerate trace pairing. In particular, `\u2200 e \u2208 definingRelations, diagram e.2.1 = diagram e.2.2` certifies the mistranscribed equation as written. Step 4 must prove and compile the fields for the corrected presentation.\n\nThe checked defect report records a zero member in the proposed basis of Conjecture 4.4 and leaves a corrected cocenter-based theorem open. The cap-slide mismatch is in the Lean translation."
+        "accept": true,
+        "reasons": "Source is the exact portal statement in Ian Xiao\u2019s manuscript, \u00a71, lines 93\u201399 at commit 5c9b16a. The incorporated Definitions 3.1 and 3.7 and \u00a73.2 of arXiv:2403.09103v2 confirm the generators, degrees, defining equations, and teleporter signs and orientations. The translation preserves the field and Frobenius hypotheses and constructs the unspecialized category as typed diagrams modulo the least compatible congruence. This implements the owner\u2019s requirement that equalities hold internally in the presented category. The explicit proof fields concern the constructed operations, quotient, and basis. They cover operation descent, the defining relations, the quotient equality criterion, projection surjectivity, basis homogeneity, and trace left-duality, all under the source hypotheses. The defect report records a two-dot zero member for Conjecture 4.4, whereas the portal manuscript uses an undotted witness. The report identifies no defect in this presentation and leaves a corrected cocenter-based basis theorem open. The exact Lean candidate compiled through the shared slot using the existing prerequisite and only propext, Classical.choice, and Quot.sound.",
+        "artifacts": [
+          "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/reviewer-1-8c08b9d7-6acc-4057-badb-8898ae17ed43/Check.lean"
+        ]
+      }
+    },
+    {
+      "receipt": "evidence/reviewer-1-7e5e0855-44fd-459e-ac9c-662264334fa2.json",
+      "verdict": {
+        "accept": true,
+        "reasons": "Source is portal. The translation matches the exact statement in item.portal, from the English manuscript, \u00a71, p. 1. Definitions 3.1 and 3.7 and \u00a73.2 of arXiv:2403.09103v2 supply the referenced presentation details. The translation preserves the field and symmetric involutive Frobenius superalgebra hypotheses, the generating strand and morphisms, the superinterchange sign, the defining relations, and both teleporter expansions in (3.10). In (3.11), the cap has a left-leg dot on one side and a right-leg dot with coefficient \u22121 on the other.\n\nThe owner requires equality inside the unspecialized presented category. The translation constructs typed diagrams and their quotient by the least compatible congruence, without a bubble specialization parameter, an incarnation functor, or a faithfulness assumption. Its explicit proof obligations concern the actual construction: operations on projected diagrams, validity of the defining relations, the quotient equality criterion, surjectivity of the diagram projection, and homogeneity and trace-left-duality of the chosen basis. These obligations follow from the construction and the supplied Frobenius data. The exact declaration compiled through the shared slot with only propext, Classical.choice, and Quot.sound.\n\nThe defect report records an admissible two-dot zero member of D(1,1), refuting the universal Conjecture 4.4. It leaves a corrected cocenter-based basis theorem open and records no defect in the defining presentation reviewed here.",
+        "artifacts": [
+          "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/reviewer-1-d0cd5e2e-70e9-4d13-bb77-c3c6c0ac7c4e/EndpointCheck.lean"
+        ]
       }
     },
     {
@@ -19,6 +32,38 @@
           "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/reviewer-1-60cff637-76bc-436d-a567-ba1991595e83/EndpointType.lean"
         ]
       }
+    },
+    {
+      "receipt": "evidence/reviewer-2-4f1fd777-602b-47d8-bd38-7c790be12188.json",
+      "verdict": {
+        "accept": true,
+        "reasons": "Source is portal, Ian Xiao\u2019s manuscript \u00a71, p. 1, lines 93\u201399. The translation preserves the symmetric involutive Frobenius hypotheses and constructs the strict linear monoidal supercategory with the generators, degrees, and relations of the incorporated Definitions 3.1 and 3.7. In (3.10), the crossing is followed by the upper-left dot in the first term and preceded by the lower-right dot in the subtracted term. Both teleporter expansions and the cap-slide sign in (3.11) match the source. The proof fields concern the actual constructed quotient and its auxiliary basis. They establish operation descent, satisfaction of the defining equations, the least-congruence equality criterion, surjectivity of the diagram projection, basis homogeneity, and trace left-duality. The owner requires equality internal to the unspecialized presentation, which the quotient implements without an incarnation functor or faithfulness assumption. The defect report records a two-dot zero member for Conjecture 4.4. The portal manuscript uses an undotted witness. The report identifies no defect in the presentation and leaves a corrected cocenter basis theorem open. The exact Lean declaration compiled through the shared slot with only propext, Classical.choice, and Quot.sound.",
+        "artifacts": [
+          "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/reviewer-2-8f0684f1-ca3a-47c6-bf40-6b3cdef24907/EndpointAudit.lean"
+        ]
+      }
+    },
+    {
+      "receipt": "evidence/reviewer-2-78b7b0a4-cc95-4a88-88b9-f0fdf3e9986f.json",
+      "verdict": {
+        "accept": false,
+        "reasons": "The source is the exact portal statement in \u00a71, p. 1 of Ian Xiao\u2019s manuscript. Its reference to Definition 3.7 specifies the affine crossing relation (3.10). The subtracted term in that equation places the dot on the lower-right input before the crossing, so with bottom-to-top stacking it is `stack op (tensor op (identity op 1) (dot op)) (cross op)`. The translation puts the dot on the lower-left input. This changes the defining congruence. The proof field `\u2200 e \u2208 definingRelations, diagram e.2.1 = diagram e.2.2` therefore certifies the altered rule. Step 4 must establish that field for the corrected presentation. The cap slide (3.11) has the printed leg placements and minus sign.\n\nThe original algebra hypotheses are carried by `SymmetricInvolutiveFrobeniusData`. The other five proof fields concern operation descent, the least-congruence equality criterion, surjectivity of the diagram projection, basis homogeneity, and trace-left-duality for the constructed objects. The exact submission compiled through the shared slot with only `propext`, `Classical.choice`, and `Quot.sound`.\n\nThe owner requires equality inside the unspecialized presented category before applying any incarnation functor. The defect report records an admissible two-dot zero member of the set in Conjecture 4.4 and leaves a corrected cocenter-based basis theorem open. The portal manuscript uses an undotted witness. Both witness choices are separate from the presentation endpoint.",
+        "artifacts": [
+          "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/reviewer-2-e121a791-b394-4df7-b96a-41da7dce65d3/EndpointCheck.lean"
+        ]
+      }
+    },
+    {
+      "receipt": "evidence/reviewer-2-d98e693a-01f8-4fbc-88ef-8d0e268074fc.json",
+      "verdict": {
+        "accept": false,
+        "reasons": "The endpoint source is the portal statement in Xiao, \u00a71, p. 1. It specifies the unspecialized strict linear monoidal supercategory and incorporates Definitions 3.1 and 3.7 of arXiv:2403.09103v2. The owner's request clarifies that the relations must hold internally in the presented category, before applying any representation functor.\n\nThe translation changes equation (3.11) on p. 11. The printed equation is cap \u2218 (z \u2297 id) = \u2212cap \u2218 (id \u2297 z). The right-hand side in `rules` repeats `tensor op (dot op) (identity op 1)`, so the quotient instead imposes cap \u2218 (z \u2297 id) = \u2212cap \u2218 (z \u2297 id). In characteristic different from two this forces the left-leg dotted cap to vanish. Swap the tensor factors on the right-hand side of that rule.\n\nThe proof fields concern the constructed objects. They cover operation descent on representatives, equality for catalogued relations, the least-congruence equality criterion, surjectivity of the diagram projection, basis homogeneity, and trace left-duality. The quotient obligations depend on the chosen rule list, while the basis obligations depend on the grading and nondegenerate trace pairing. In particular, `\u2200 e \u2208 definingRelations, diagram e.2.1 = diagram e.2.2` certifies the mistranscribed equation as written. Step 4 must prove and compile the fields for the corrected presentation.\n\nThe checked defect report records a zero member in the proposed basis of Conjecture 4.4 and leaves a corrected cocenter-based theorem open. The cap-slide mismatch is in the Lean translation."
+      }
     }
+  ],
+  "status": "Corrected presentation passed two fresh independent native reviews; stored translation accepted. Native proof credit remains zero.",
+  "findings": [
+    "Generated equation3.11 repeated the left-leg dot; corrected to the right leg.",
+    "The next draft put the lower dot of subtracted equation3.10 on the left input; corrected to the right input."
   ]
 }

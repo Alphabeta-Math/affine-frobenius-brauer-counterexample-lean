@@ -9,7 +9,7 @@
     "Proofs.CupCapDotSlides"
   ],
   "module_count": 64,
-  "mode": "Exact source and actual existing artifact copies; no upstream rebuild, no native endpoint credit. Root Lake/import configuration still awaits a controlled native-worker checkpoint.",
+  "mode": "Exact source and actual existing artifact copies; no upstream rebuild or native endpoint credit. Local libraries and per-item imports activated at the native checkpoint after eight reviewed statements.",
   "modules": [
     {
       "module": "MackeyDiagrams",
