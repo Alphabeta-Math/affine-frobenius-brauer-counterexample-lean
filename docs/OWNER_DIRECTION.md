@@ -9,3 +9,7 @@ The final endpoint must expose an actual permitted algebra/involution/trace/eige
 The role of the owner theory must remain exact: finite linear eligible group-dot labels and cup/cap adjunction language. Generalized parabolic Mackey decomposition is unnecessary for this counterexample. No existing owner evaluator is claimed faithful to the target category.
 
 Public repo drafts and progress do not assert verification. getcurious publication and the requested submission occur after the full endpoint passes native translation reviews, Lean compilation, recursive axiom audit, and coordinator proof-link verification. Step 5 is not requested.
+
+## Foundational universe convention
+
+The full mathematical refutation requires one actual permitted counterexample, with all original algebra/basis conditions and source-category membership verified. It does not require a counterexample transported into every Lean universe. A local Type0 universal proposition must be labelled as that instance; the explicit certified C[S3] witness is the decisive full mathematical refutation. A separately declared universe-polymorphic conjecture family may be instantiated at Type0 in its disproof. Preserve all ordinary field, algebra, homogeneous-eigenbasis and boundary quantifiers and every concrete witness condition. This is an encoding clarification, not a changed English theorem or a manual endpoint acceptance. Native independent reviews and proof checks remain required.

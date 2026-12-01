@@ -11,5 +11,20 @@
     "Requested external helper use same bounded project slice for future compiler calls.",
     "Kept the6GiB hard ceiling but removed the5GiB soft throttle after observing reclaim stalls near it; launcher default has no soft throttle."
   ],
-  "native_proof_credit": false
+  "native_proof_credit": false,
+  "followup_events": [
+    {
+      "at_utc": "2026-12-01T20:29:59Z",
+      "kind": "Project cgroup memory limit, not global OOM",
+      "worker_scope": "leanworker-dc6299c5-72aa-4f6c-a330-02aaf6d91ce3.scope",
+      "mathematical_disposition": "No mathematical failure inferred; native endpoint checks/reviews retain their separate evidence."
+    },
+    {
+      "at_utc": "2026-12-01T20:41:17Z",
+      "kind": "Project cgroup memory limit, not global OOM",
+      "worker_scope": "leanworker-5cd0fe7f-3025-4ba0-bad5-e7ed1e556107.scope",
+      "affected_role": "DecoratedThroughStringWithZeroBubble translator",
+      "disposition": "Translator retained signature module and is checking smaller type-preserving encodings. Its ongoing failures are not native proof credit. The initial failing source was overwritten by its own repairs; no exact failing-source hash claimed."
+    }
+  ]
 }
