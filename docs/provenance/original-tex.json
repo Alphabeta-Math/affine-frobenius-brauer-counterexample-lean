@@ -1,0 +1,8 @@
+{
+  "source_url": "https://arxiv.org/src/2403.09103v2",
+  "original_member": "UnorientedFrobenius.tex",
+  "retained": "source/UnorientedFrobenius-v2.tex",
+  "sha256": "ec8e31ccf9342aa98b304bf6eafd1dc84cd93ed42437286f782b42ad8386dc2e",
+  "role": "Exact primary-source TeX companion for checking the source presentation; source PDF remains authoritative for page/figure fidelity.",
+  "retrieved_by": "quantum_route source audit"
+}

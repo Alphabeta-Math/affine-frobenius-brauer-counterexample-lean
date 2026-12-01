@@ -1,0 +1,26 @@
+{
+  "checked_utc": "2026-12-01T19:08:17.858514+00:00",
+  "command": [
+    "lake",
+    "env",
+    "bash",
+    "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+    "-j1",
+    "--root=/tmp/brauer-quantum-route",
+    "-o",
+    "/tmp/brauer-quantum-route/PresentedCore.olean",
+    "/tmp/brauer-quantum-route/PresentedCore.lean"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean",
+  "exit_code": 0,
+  "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+  "lean": "4.36.0-rc2",
+  "native_credit": false,
+  "sha256": {
+    "/tmp/brauer-quantum-route/PresentedCore.lean": "6dbe97f9c4fb74460d97b8cf8a59a5a0bec03083aa897bb0a74f6cce1aa1efdb",
+    "/tmp/brauer-quantum-route/PresentedCore.olean": "95ce909e09c17c2e19be84e0c21f05c94068f55c895cbcc154ca7cb4fc0505f0",
+    "/tmp/brauer-quantum-route/presented-core-final.log": "914d557912f09804246d7a242848721c0c453f613d4a433ed6adf2891753fa72"
+  }
+}

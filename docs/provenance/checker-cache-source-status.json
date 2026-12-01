@@ -1,0 +1,242 @@
+[
+  {
+    "package": "batteries",
+    "revision": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+    "status_counts": {
+      " D": 281
+    },
+    "lean_or_config_changes": [
+      " D Batteries/Classes/Cast.lean",
+      " D Batteries/Classes/Order.lean",
+      " D Batteries/Classes/RatCast.lean",
+      " D Batteries/Classes/SatisfiesM.lean",
+      " D Batteries/CodeAction.lean",
+      " D Batteries/CodeAction/Attr.lean",
+      " D Batteries/CodeAction/Basic.lean",
+      " D Batteries/CodeAction/Deprecated.lean",
+      " D Batteries/CodeAction/Match.lean",
+      " D Batteries/CodeAction/Misc.lean",
+      " D Batteries/Control/AlternativeMonad.lean",
+      " D Batteries/Control/ForInStep.lean",
+      " D Batteries/Control/ForInStep/Basic.lean",
+      " D Batteries/Control/ForInStep/Lemmas.lean",
+      " D Batteries/Control/LawfulMonadState.lean",
+      " D Batteries/Control/Lemmas.lean",
+      " D Batteries/Control/Monad.lean",
+      " D Batteries/Control/Nondet/Basic.lean",
+      " D Batteries/Control/OptionT.lean",
+      " D Batteries/Data/Array.lean"
+    ],
+    "lean_or_config_change_count": 259
+  },
+  {
+    "package": "Cli",
+    "revision": "6130a47896ce867c6a4a55373441e59e565bad0f",
+    "status_counts": {
+      " D": 5
+    },
+    "lean_or_config_changes": [
+      " D Cli/Basic.lean",
+      " D Cli/Extensions.lean",
+      " D CliTest/Example.lean",
+      " D CliTest/Tests.lean"
+    ],
+    "lean_or_config_change_count": 4
+  },
+  {
+    "package": "mathlib",
+    "revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "status_counts": {
+      " D": 9016
+    },
+    "lean_or_config_changes": [
+      " D Archive/Arithcc.lean",
+      " D Archive/Examples/Eisenstein.lean",
+      " D Archive/Examples/IfNormalization/Result.lean",
+      " D Archive/Examples/IfNormalization/Statement.lean",
+      " D Archive/Examples/IfNormalization/WithoutAesop.lean",
+      " D Archive/Examples/Kuratowski.lean",
+      " D Archive/Examples/MersennePrimes.lean",
+      " D Archive/Examples/PropEncodable.lean",
+      " D Archive/Hairer.lean",
+      " D Archive/Imo/Imo1959Q1.lean",
+      " D Archive/Imo/Imo1959Q2.lean",
+      " D Archive/Imo/Imo1960Q1.lean",
+      " D Archive/Imo/Imo1960Q2.lean",
+      " D Archive/Imo/Imo1961Q3.lean",
+      " D Archive/Imo/Imo1962Q1.lean",
+      " D Archive/Imo/Imo1962Q4.lean",
+      " D Archive/Imo/Imo1963Q5.lean",
+      " D Archive/Imo/Imo1964Q1.lean",
+      " D Archive/Imo/Imo1969Q1.lean",
+      " D Archive/Imo/Imo1972Q5.lean"
+    ],
+    "lean_or_config_change_count": 8847
+  },
+  {
+    "package": "aesop",
+    "revision": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+    "status_counts": {
+      " D": 251
+    },
+    "lean_or_config_changes": [
+      " D Aesop/BaseM.lean",
+      " D Aesop/Builder.lean",
+      " D Aesop/Builder/Apply.lean",
+      " D Aesop/Builder/Basic.lean",
+      " D Aesop/Builder/Cases.lean",
+      " D Aesop/Builder/Constructors.lean",
+      " D Aesop/Builder/Default.lean",
+      " D Aesop/Builder/Forward.lean",
+      " D Aesop/Builder/NormSimp.lean",
+      " D Aesop/Builder/Tactic.lean",
+      " D Aesop/Builder/Unfold.lean",
+      " D Aesop/BuiltinRules.lean",
+      " D Aesop/BuiltinRules/ApplyHyps.lean",
+      " D Aesop/BuiltinRules/Assumption.lean",
+      " D Aesop/BuiltinRules/DestructProducts.lean",
+      " D Aesop/BuiltinRules/Ext.lean",
+      " D Aesop/BuiltinRules/Intros.lean",
+      " D Aesop/BuiltinRules/Rfl.lean",
+      " D Aesop/BuiltinRules/Split.lean",
+      " D Aesop/BuiltinRules/Subst.lean"
+    ],
+    "lean_or_config_change_count": 249
+  },
+  {
+    "package": "plausible",
+    "revision": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+    "status_counts": {
+      " D": 27
+    },
+    "lean_or_config_changes": [
+      " D Plausible/Arbitrary.lean",
+      " D Plausible/ArbitraryFueled.lean",
+      " D Plausible/Attr.lean",
+      " D Plausible/DeriveArbitrary.lean",
+      " D Plausible/DeriveShrinkable.lean",
+      " D Plausible/Functions.lean",
+      " D Plausible/Gen.lean",
+      " D Plausible/Random.lean",
+      " D Plausible/Sampleable.lean",
+      " D Plausible/Shrinkable.lean",
+      " D Plausible/Tactic.lean",
+      " D Plausible/Testable.lean",
+      " D PlausibleTest/DeriveArbitrary/BitVecStructureTest.lean",
+      " D PlausibleTest/DeriveArbitrary/DeriveNKIBinopGenerator.lean",
+      " D PlausibleTest/DeriveArbitrary/DeriveNKIValueGenerator.lean",
+      " D PlausibleTest/DeriveArbitrary/DeriveRegExpGenerator.lean",
+      " D PlausibleTest/DeriveArbitrary/DeriveSTLCTermTypeGenerators.lean",
+      " D PlausibleTest/DeriveArbitrary/DeriveTreeGenerator.lean",
+      " D PlausibleTest/DeriveArbitrary/MissingNonRecursiveConstructorTest.lean",
+      " D PlausibleTest/DeriveArbitrary/MutuallyRecursiveTypeTest.lean"
+    ],
+    "lean_or_config_change_count": 26
+  },
+  {
+    "package": "Qq",
+    "revision": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+    "status_counts": {
+      " D": 28
+    },
+    "lean_or_config_changes": [
+      " D Qq/AssertInstancesCommute.lean",
+      " D Qq/Commands.lean",
+      " D Qq/Delab.lean",
+      " D Qq/ForLean/Do.lean",
+      " D Qq/ForLean/ReduceEval.lean",
+      " D Qq/ForLean/ToExpr.lean",
+      " D Qq/Macro.lean",
+      " D Qq/Match.lean",
+      " D Qq/MatchImpl.lean",
+      " D Qq/MetaM.lean",
+      " D Qq/Simp.lean",
+      " D Qq/SortLocalDecls.lean",
+      " D Qq/Typ.lean",
+      " D QqTest/betterApp.lean",
+      " D QqTest/clauseConvertProp.lean",
+      " D QqTest/clauseConvertType.lean",
+      " D QqTest/commandTest.lean",
+      " D QqTest/conjs.lean",
+      " D QqTest/defeqs.lean",
+      " D QqTest/hoMatching.lean"
+    ],
+    "lean_or_config_change_count": 27
+  },
+  {
+    "package": "LeanSearchClient",
+    "revision": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+    "status_counts": {
+      " D": 7
+    },
+    "lean_or_config_changes": [
+      " D LeanSearchClient/Basic.lean",
+      " D LeanSearchClient/LoogleSyntax.lean",
+      " D LeanSearchClient/Syntax.lean",
+      " D LeanSearchClientTest/Examples.lean",
+      " D LeanSearchClientTest/LoogleExamples.lean",
+      " D LeanSearchClientTest/StateSearchExamples.lean"
+    ],
+    "lean_or_config_change_count": 6
+  },
+  {
+    "package": "importGraph",
+    "revision": "16f02aa7642864af59f1ff0e384a015994db9118",
+    "status_counts": {
+      " D": 45
+    },
+    "lean_or_config_changes": [
+      " D ImportGraph/Export/DotFile.lean",
+      " D ImportGraph/Export/Gexf.lean",
+      " D ImportGraph/FromSource.lean",
+      " D ImportGraph/Graph/Filter.lean",
+      " D ImportGraph/Graph/TransitiveClosure.lean",
+      " D ImportGraph/Imports.lean",
+      " D ImportGraph/Imports/FromSource.lean",
+      " D ImportGraph/Imports/ImportGraph.lean",
+      " D ImportGraph/Imports/Redundant.lean",
+      " D ImportGraph/Imports/RequiredModules.lean",
+      " D ImportGraph/Imports/Unused.lean",
+      " D ImportGraph/Lean/Environment.lean",
+      " D ImportGraph/Lean/Name.lean",
+      " D ImportGraph/Lean/WithImportModules.lean",
+      " D ImportGraph/Meta.lean",
+      " D ImportGraph/RequiredModules.lean",
+      " D ImportGraph/Tools.lean",
+      " D ImportGraph/Tools/FindHome.lean",
+      " D ImportGraph/Tools/ImportDiff.lean",
+      " D ImportGraph/Tools/MinImports.lean"
+    ],
+    "lean_or_config_change_count": 33
+  },
+  {
+    "package": "proofwidgets",
+    "revision": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+    "status_counts": {
+      " D": 103
+    },
+    "lean_or_config_changes": [
+      " D ProofWidgets/Cancellable.lean",
+      " D ProofWidgets/Compat.lean",
+      " D ProofWidgets/Component/Basic.lean",
+      " D ProofWidgets/Component/FilterDetails.lean",
+      " D ProofWidgets/Component/ForceGraphDisplay.lean",
+      " D ProofWidgets/Component/GraphDisplay.lean",
+      " D ProofWidgets/Component/GraphvizDisplay.lean",
+      " D ProofWidgets/Component/HtmlDisplay.lean",
+      " D ProofWidgets/Component/InteractiveSvg.lean",
+      " D ProofWidgets/Component/MakeEditLink.lean",
+      " D ProofWidgets/Component/Maximizable.lean",
+      " D ProofWidgets/Component/OfRpcMethod.lean",
+      " D ProofWidgets/Component/Panel/Basic.lean",
+      " D ProofWidgets/Component/Panel/GoalTypePanel.lean",
+      " D ProofWidgets/Component/Panel/SelectionPanel.lean",
+      " D ProofWidgets/Component/PenroseDiagram.lean",
+      " D ProofWidgets/Component/Recharts.lean",
+      " D ProofWidgets/Component/RefreshComponent.lean",
+      " D ProofWidgets/Data/Html.lean",
+      " D ProofWidgets/Data/Svg.lean"
+    ],
+    "lean_or_config_change_count": 44
+  }
+]

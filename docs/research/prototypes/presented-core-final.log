@@ -1,0 +1,14 @@
+/tmp/brauer-quantum-route/PresentedCore.lean:258:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'CategoryTheory.RawMonoidal.cup_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CategoryTheory.RawMonoidal.bubble_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CategoryTheory.RawMonoidal.linearized_commutator_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CategoryTheory.RawMonoidal.commutator_zero_in_every_further_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

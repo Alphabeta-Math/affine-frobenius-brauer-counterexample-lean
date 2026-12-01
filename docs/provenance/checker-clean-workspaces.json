@@ -1,0 +1,59 @@
+{
+  "note": "Each checker dependency now has a full clean pinned source checkout. Cached build artifacts reused locally without an upstream rebuild; all .lake paths are ignored. Earlier source-status record describes source-omitted archive snapshots, not modified Lean code.",
+  "packages": [
+    {
+      "package": "batteries",
+      "revision": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "tracked_worktree_clean": true,
+      "local_compiled_cache_reused": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/site4.33/.lake/packages/batteries/.lake/build"
+    },
+    {
+      "package": "Cli",
+      "revision": "6130a47896ce867c6a4a55373441e59e565bad0f",
+      "tracked_worktree_clean": true,
+      "local_compiled_cache_reused": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/site4.33/.lake/packages/Cli/.lake/build"
+    },
+    {
+      "package": "mathlib",
+      "revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "tracked_worktree_clean": true,
+      "local_compiled_cache_reused": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/site4.33/.lake/packages/mathlib/.lake/build"
+    },
+    {
+      "package": "aesop",
+      "revision": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "tracked_worktree_clean": true,
+      "local_compiled_cache_reused": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/site4.33/.lake/packages/aesop/.lake/build"
+    },
+    {
+      "package": "plausible",
+      "revision": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "tracked_worktree_clean": true,
+      "local_compiled_cache_reused": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/site4.33/.lake/packages/plausible/.lake/build"
+    },
+    {
+      "package": "Qq",
+      "revision": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "tracked_worktree_clean": true,
+      "local_compiled_cache_reused": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/site4.33/.lake/packages/Qq/.lake/build"
+    },
+    {
+      "package": "LeanSearchClient",
+      "revision": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "tracked_worktree_clean": true,
+      "local_compiled_cache_reused": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/site4.33/.lake/packages/LeanSearchClient/.lake/build"
+    },
+    {
+      "package": "importGraph",
+      "revision": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "tracked_worktree_clean": true,
+      "local_compiled_cache_reused": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/site4.33/.lake/packages/importGraph/.lake/build"
+    },
+    {
+      "package": "proofwidgets",
+      "revision": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "tracked_worktree_clean": true,
+      "local_compiled_cache_reused": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/site4.33/.lake/packages/proofwidgets/.lake/build"
+    }
+  ]
+}
