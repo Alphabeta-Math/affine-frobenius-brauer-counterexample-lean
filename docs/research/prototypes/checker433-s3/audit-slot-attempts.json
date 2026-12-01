@@ -1,0 +1,42 @@
+[
+  {
+    "ordinal": 1,
+    "exit_code": 75,
+    "meaning": "nonblocking slot busy; no Lean compiler launched"
+  },
+  {
+    "ordinal": 2,
+    "exit_code": 75,
+    "meaning": "nonblocking slot busy; no Lean compiler launched"
+  },
+  {
+    "ordinal": 3,
+    "exit_code": 75,
+    "meaning": "nonblocking slot busy; no Lean compiler launched"
+  },
+  {
+    "ordinal": 4,
+    "exit_code": 75,
+    "meaning": "nonblocking slot busy; no Lean compiler launched"
+  },
+  {
+    "ordinal": 5,
+    "exit_code": 75,
+    "meaning": "nonblocking slot busy; no Lean compiler launched"
+  },
+  {
+    "ordinal": 6,
+    "exit_code": 75,
+    "meaning": "nonblocking slot busy; no Lean compiler launched"
+  },
+  {
+    "ordinal": 7,
+    "exit_code": 75,
+    "meaning": "nonblocking slot busy; no Lean compiler launched"
+  },
+  {
+    "ordinal": 8,
+    "exit_code": 0,
+    "meaning": "audit compiler completed"
+  }
+]

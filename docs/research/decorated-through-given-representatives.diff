@@ -1,0 +1,30 @@
+--- accepted-DecoratedThroughStringWithZeroBubble
++++ given-representatives-DecoratedThroughStringWithZeroBubble
+@@ -1,3 +1,5 @@
++let representativeFamilyType {I : Type} {Output : I → Type}
++    (_constructor : (i : I) → Output i) : Type := I
+ let witnessStatement (K A : Type) [_root_.Field K] [_root_.Ring A] [_root_.Algebra K A]
+     (F : _root_.SymmetricInvolutiveFrobeniusData K A)
+     (degreeZero : F.1 0 = ⊤) (purelyEven : F.1 1 = ⊥)
+@@ -7,7 +9,7 @@
+   let allEven (z : A) : z ∈ F.1 0 :=
+     _root_.Eq.mpr (_root_.congrArg (fun S : _root_.Submodule K A => z ∈ S) degreeZero)
+       _root_.Submodule.mem_top
+-  let D := _root_.DecoratedBrauerMatchingSet K A F (_root_.Fin 5) (_root_.Fin 1)
++  let constructD := _root_.DecoratedBrauerMatchingSet K A F (_root_.Fin 5) (_root_.Fin 1)
+     positive negative
+     (fun i => ⟨0, allEven (positive i : A)⟩)
+     (fun i => ⟨0, allEven (negative i : A)⟩) 1 1
+@@ -28,8 +30,10 @@
+   let tensorOnUnit := @tensor 1 1 0 0
+   (_root_.Exists fun iOne : _root_.Fin 5 => (positive iOne : A) = 1) ∧
+   (_root_.Exists fun iA : _root_.Fin 5 => (positive iA : A) = a) ∧
+-  result (Hom (1, 1)) D.2.2.1 (tensorOnUnit (token 1) b)
+-    (tensorOnUnit identity b) (zero (1, 1))
++  ∀ givenRepresentative : representativeFamilyType constructD,
++    let D := constructD givenRepresentative
++    result (Hom (1, 1)) D.2.2.1 (tensorOnUnit (token 1) b)
++      (tensorOnUnit identity b) (zero (1, 1))
+ let G := _root_.Equiv.Perm (_root_.Fin 3)
+ let A := _root_.MonoidAlgebra _root_.Complex G
+ let data := _root_.ComplexS3GroupAlgebraData

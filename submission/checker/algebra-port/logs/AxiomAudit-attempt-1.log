@@ -1,0 +1,6 @@
+'ComplexS3GroupAlgebraData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricInvolutiveFrobeniusData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteGroupAlgebraIdentityTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InversionEigenspaceDescription' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupBasisTraceDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllAlgebraAndBasisHypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]

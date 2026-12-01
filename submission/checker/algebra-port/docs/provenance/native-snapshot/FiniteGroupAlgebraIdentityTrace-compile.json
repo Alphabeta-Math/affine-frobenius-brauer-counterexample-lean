@@ -1,0 +1,34 @@
+{
+  "source_sha256": "748138469e564bfe34ab88e725e51404ffd6fe274fe89cebc96574b09ab7de45",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.olean",
+      "BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/FiniteGroupAlgebraIdentityTrace-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'FiniteGroupAlgebraIdentityTrace' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "80fbdabd46488d049d2752a9801b80e95ae2dc7f5f5b7c2acf3446c3629d7fe3",
+  "olean_sha256": "6707fcc8fdfc03f4a16ab63fcf5a92c0dfb486c2137c3178ce80fc2e4a39b181"
+}

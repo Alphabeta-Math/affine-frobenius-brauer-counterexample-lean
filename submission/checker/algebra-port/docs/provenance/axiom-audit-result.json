@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "separate_import_only_audit": true,
+  "recursive": true,
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declarations": {
+    "ComplexS3GroupAlgebraData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SymmetricInvolutiveFrobeniusData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FiniteGroupAlgebraIdentityTrace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "InversionEigenspaceDescription": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GroupBasisTraceDuality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllAlgebraAndBasisHypotheses": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

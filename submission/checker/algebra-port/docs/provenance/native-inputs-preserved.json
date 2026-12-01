@@ -1,0 +1,5 @@
+{
+  "all_six_native_sources_match_snapshot": true,
+  "all_six_native_receipts_match_snapshot": true,
+  "all_six_state_proved_bindings_still_match": true
+}

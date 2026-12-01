@@ -1,0 +1,32 @@
+{
+  "ComplexS3GroupAlgebraData": {
+    "native_and_port_endpoint_type_byte_equal": true,
+    "port_and_accepted_translation_type_whitespace_equal": true,
+    "accepted_translation_sha256": "ac8129cbda2ec5f1b87dabcfff305e382d418e20eb7ff994d6c5204ee79b7d84"
+  },
+  "SymmetricInvolutiveFrobeniusData": {
+    "native_and_port_endpoint_type_byte_equal": true,
+    "port_and_accepted_translation_type_whitespace_equal": true,
+    "accepted_translation_sha256": "26da10cc6cdba7bb217584a1818d4bf77567baf273c426b4aee516c1c343da39"
+  },
+  "FiniteGroupAlgebraIdentityTrace": {
+    "native_and_port_endpoint_type_byte_equal": true,
+    "port_and_accepted_translation_type_whitespace_equal": true,
+    "accepted_translation_sha256": "4369ffc2c3b8673e91e11f2ebb3dc30c54ee657a3e7af469c6218387f5de31ee"
+  },
+  "InversionEigenspaceDescription": {
+    "native_and_port_endpoint_type_byte_equal": true,
+    "port_and_accepted_translation_type_whitespace_equal": true,
+    "accepted_translation_sha256": "79349a5c456911cab6903143910e990ef252cd60b4a13ade9befc11026f0835e"
+  },
+  "GroupBasisTraceDuality": {
+    "native_and_port_endpoint_type_byte_equal": true,
+    "port_and_accepted_translation_type_whitespace_equal": true,
+    "accepted_translation_sha256": "1391c91f372361a282a6ac8ff99eb03aded36394a7114a9b40573069e098c358"
+  },
+  "AllAlgebraAndBasisHypotheses": {
+    "native_and_port_endpoint_type_byte_equal": true,
+    "port_and_accepted_translation_type_whitespace_equal": true,
+    "accepted_translation_sha256": "18d4e3ff15d728f9131745f639e62227996d7420be462bbc4fb1e978c6063dcf"
+  }
+}

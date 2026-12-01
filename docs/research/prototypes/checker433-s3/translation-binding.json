@@ -1,0 +1,7 @@
+{
+  "data_type_whitespace_equal": true,
+  "data_value_after_two_conditional_proof_name_substitutions_whitespace_equal": true,
+  "endpoint_type_whitespace_equal": true,
+  "namespace_and_final_theorem_byte_identical_to_original": true,
+  "complete_source_equals_three_documented_compatibility_edits": true
+}

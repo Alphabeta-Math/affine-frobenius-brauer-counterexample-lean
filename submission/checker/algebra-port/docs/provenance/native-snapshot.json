@@ -1,0 +1,85 @@
+{
+  "utc": "2026-12-01T21:48:33.950268+00:00",
+  "scope": [
+    "ComplexS3GroupAlgebraData",
+    "SymmetricInvolutiveFrobeniusData",
+    "FiniteGroupAlgebraIdentityTrace",
+    "InversionEigenspaceDescription",
+    "GroupBasisTraceDuality",
+    "AllAlgebraAndBasisHypotheses"
+  ],
+  "excluded": [
+    "RegularInductionGroupDotAndInverseBend",
+    "AffineFrobeniusBrauerPresentation",
+    "all presentation and closure work"
+  ],
+  "source_state_file_sha256_at_snapshot": "8e14fdc83e6fd3344de3db1d57893bb5e6e7c2c7e2b3e6cb7a5643628f254bfd",
+  "items": {
+    "ComplexS3GroupAlgebraData": {
+      "native_source_path": "BrauerCounterexample/ComplexS3GroupAlgebraData.lean",
+      "native_source_sha256": "5dc7447f49485c1be1d5746fda484d55953e1c1e8a95059201222c91835477bb",
+      "native_state_proved_sha256": "5dc7447f49485c1be1d5746fda484d55953e1c1e8a95059201222c91835477bb",
+      "successful_native_receipt_path": "evidence/ComplexS3GroupAlgebraData-compile.json",
+      "successful_native_receipt_sha256": "b824d3f4b29653497845e0c240add353713e962e190ce1978ea29f13288ca1ca",
+      "native_axiom_script_sha256": "041952d1c284c069833a80bb749c68948025087a116bcb9aea1ed36b52bc1dfa",
+      "native_recursive_axiom_output_sha256": "4104e3d1e5468c1493271da2887f9964e3a1c8f39c080659c159dfeea61b1e55",
+      "native_olean_sha256": "a1b9f1dc9c3cad37438403b931add170421f516812dc19ca84ec48ae15605801",
+      "native_recursive_axiom_output": "'ComplexS3GroupAlgebraData' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "SymmetricInvolutiveFrobeniusData": {
+      "native_source_path": "BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean",
+      "native_source_sha256": "b39b1452fe5f58004dab073bb9d2923512b93bb78bda465391f4065706f457df",
+      "native_state_proved_sha256": "b39b1452fe5f58004dab073bb9d2923512b93bb78bda465391f4065706f457df",
+      "successful_native_receipt_path": "evidence/SymmetricInvolutiveFrobeniusData-compile.json",
+      "successful_native_receipt_sha256": "43571fd20224452b767baf6e13061f5e4fd84efcedb1e0ed3ebd35859add294b",
+      "native_axiom_script_sha256": "fd6e9a15ab101b3f9cc018d3f710a41767285ce0ff0895008a9efb35419784e3",
+      "native_recursive_axiom_output_sha256": "285915320f2a4ebcdcfec0616b03fcd257af2ade494dbc432624bbfe409b9046",
+      "native_olean_sha256": "ba319bbf0d8af380a645ab3298efd1062f01af9ddc4d71288df0dacefb399479",
+      "native_recursive_axiom_output": "'SymmetricInvolutiveFrobeniusData' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "FiniteGroupAlgebraIdentityTrace": {
+      "native_source_path": "BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean",
+      "native_source_sha256": "748138469e564bfe34ab88e725e51404ffd6fe274fe89cebc96574b09ab7de45",
+      "native_state_proved_sha256": "748138469e564bfe34ab88e725e51404ffd6fe274fe89cebc96574b09ab7de45",
+      "successful_native_receipt_path": "evidence/FiniteGroupAlgebraIdentityTrace-compile.json",
+      "successful_native_receipt_sha256": "f852b602fdfb2d4720e10a7c81bd553f73bff1aa9615b7c9ddc5a61995119189",
+      "native_axiom_script_sha256": "e03b6f7d1555af3b4023828ba17a1f8cf092cc838de978fc254745f65d83c28e",
+      "native_recursive_axiom_output_sha256": "0d3c7f1d518e39118aea0193182fc97ebccc56ae30ff1a071f8cc2ec76beb5c8",
+      "native_olean_sha256": "6707fcc8fdfc03f4a16ab63fcf5a92c0dfb486c2137c3178ce80fc2e4a39b181",
+      "native_recursive_axiom_output": "'FiniteGroupAlgebraIdentityTrace' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "InversionEigenspaceDescription": {
+      "native_source_path": "BrauerCounterexample/InversionEigenspaceDescription.lean",
+      "native_source_sha256": "8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037",
+      "native_state_proved_sha256": "8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037",
+      "successful_native_receipt_path": "evidence/InversionEigenspaceDescription-compile.json",
+      "successful_native_receipt_sha256": "e0c0c5e8a33af1031afaac6fe6d6542314138efd4e920c8b075157e8d2485f09",
+      "native_axiom_script_sha256": "08f53938b825cfd22dda0323cc88f66b55770d91b24a37e9da6ea2b5c5e3f2ce",
+      "native_recursive_axiom_output_sha256": "dcbf7598f5880f87a852fe043a35e97665b19e0cd8096b8dc291803a40098de7",
+      "native_olean_sha256": "82e1a742a305eef7d223c6d34e7a0198b44b3962cb63c55fe11e76521f65d8e6",
+      "native_recursive_axiom_output": "'InversionEigenspaceDescription' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "GroupBasisTraceDuality": {
+      "native_source_path": "BrauerCounterexample/GroupBasisTraceDuality.lean",
+      "native_source_sha256": "c36d8b2729b3158ba7090e1e6b0223e79c3884f53d820b5177693c66a55ada52",
+      "native_state_proved_sha256": "c36d8b2729b3158ba7090e1e6b0223e79c3884f53d820b5177693c66a55ada52",
+      "successful_native_receipt_path": "evidence/GroupBasisTraceDuality-compile.json",
+      "successful_native_receipt_sha256": "5a66a7ac4a2f373319190cc7a574d9c5ede44aab3726b513f7c88171acdd827c",
+      "native_axiom_script_sha256": "4d125b76e274cc8a687bf5436983393456c4096891e494fe8a0a7df841d91cde",
+      "native_recursive_axiom_output_sha256": "b0e79b126e75033aacc334cd7701c44939c604761de79effb896941b7ec2efdf",
+      "native_olean_sha256": "7f3b82175b53078b36c645820dec537784e311be06eebf9153d6b6f13d18cca3",
+      "native_recursive_axiom_output": "'GroupBasisTraceDuality' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "AllAlgebraAndBasisHypotheses": {
+      "native_source_path": "BrauerCounterexample/AllAlgebraAndBasisHypotheses.lean",
+      "native_source_sha256": "4438624f51fb3e0844e33ad81f7b17c40b3546d31838d6e66154d3061917b3ad",
+      "native_state_proved_sha256": "4438624f51fb3e0844e33ad81f7b17c40b3546d31838d6e66154d3061917b3ad",
+      "successful_native_receipt_path": "evidence/AllAlgebraAndBasisHypotheses-compile.json",
+      "successful_native_receipt_sha256": "fc8aa291d2efd7d806f36f7322e2afd315b3fd22206d08a26e6b42bf1ffd0093",
+      "native_axiom_script_sha256": "abad47d28a2c94e89965e3fb10009d5f4df4634fe8ab2c7835e33dcc6e258717",
+      "native_recursive_axiom_output_sha256": "fe767ce396a28af5d09b11ec464c796913e75c19064c19755d02c190f0be8c6e",
+      "native_olean_sha256": "d18096478dcf0b072d205c89f5e087473b424b9bcf09279c61f6162364b9845d",
+      "native_recursive_axiom_output": "'AllAlgebraAndBasisHypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}

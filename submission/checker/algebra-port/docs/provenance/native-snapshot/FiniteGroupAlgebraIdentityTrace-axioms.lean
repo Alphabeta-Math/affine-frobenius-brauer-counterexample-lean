@@ -1,0 +1,2 @@
+import BrauerCounterexample.FiniteGroupAlgebraIdentityTrace
+#print axioms FiniteGroupAlgebraIdentityTrace

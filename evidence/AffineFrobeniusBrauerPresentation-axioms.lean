@@ -1,0 +1,2 @@
+import BrauerCounterexample.AffineFrobeniusBrauerPresentation
+#print axioms AffineFrobeniusBrauerPresentation

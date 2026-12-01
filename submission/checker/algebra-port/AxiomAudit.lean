@@ -1,0 +1,14 @@
+import BrauerCounterexample.ComplexS3GroupAlgebraData
+import BrauerCounterexample.SymmetricInvolutiveFrobeniusData
+import BrauerCounterexample.FiniteGroupAlgebraIdentityTrace
+import BrauerCounterexample.InversionEigenspaceDescription
+import BrauerCounterexample.GroupBasisTraceDuality
+import BrauerCounterexample.AllAlgebraAndBasisHypotheses
+
+-- Recursive imported-artifact audits of the six scoped endpoints.
+#print axioms ComplexS3GroupAlgebraData
+#print axioms SymmetricInvolutiveFrobeniusData
+#print axioms FiniteGroupAlgebraIdentityTrace
+#print axioms InversionEigenspaceDescription
+#print axioms GroupBasisTraceDuality
+#print axioms AllAlgebraAndBasisHypotheses

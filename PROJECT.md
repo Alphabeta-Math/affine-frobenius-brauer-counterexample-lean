@@ -179,7 +179,7 @@ Files: [reviewed translation](translations/FiniteGroupAlgebraIdentityTrace.json)
 
 ## AffineFrobeniusBrauerPresentation: Unspecialized affine Frobenius–Brauer presentation
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 
@@ -611,7 +611,7 @@ Immediate internal dependencies: SymmetricInvolutiveFrobeniusData.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibBasisCoordinate, MathlibNondegenerateToDual, MathlibFreeLinearExtension, MathlibQuotientProjection, MathlibQuotientEquality, MathlibQuotientLift (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibBasisCoordinate, MathlibNondegenerateToDual, MathlibFreeLinearExtension, MathlibQuotientProjection, MathlibQuotientEquality, MathlibQuotientLift, RetainedBrauerPresentationCheckpoint, MathlibWTypeElim, MathlibDirectSumCollectedBasis, MathlibTraceDualEvaluation, MathlibAddGroupOfRightAxioms, MathlibModuleOfMinimalAxioms (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/AffineFrobeniusBrauerPresentation.json), [proof](BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean), [compilation evidence](evidence/AffineFrobeniusBrauerPresentation-compile.json).
 
@@ -1087,7 +1087,7 @@ Files: [reviewed translation](translations/CyclicTokenClosure.json), [proof](Bra
 
 ## AllAlgebraAndBasisHypotheses: All algebra and basis hypotheses
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 

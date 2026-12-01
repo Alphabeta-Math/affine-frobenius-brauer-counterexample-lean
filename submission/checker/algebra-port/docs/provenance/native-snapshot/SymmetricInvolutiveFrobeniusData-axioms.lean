@@ -1,0 +1,2 @@
+import BrauerCounterexample.SymmetricInvolutiveFrobeniusData
+#print axioms SymmetricInvolutiveFrobeniusData

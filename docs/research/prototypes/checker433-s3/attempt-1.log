@@ -1,0 +1,5 @@
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/checker433-s3/S3Eigenspaces.lean:50:12: error(lean.unknownIdentifier): Unknown identifier `ite_eq_left`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/checker433-s3/S3Eigenspaces.lean:51:12: error(lean.unknownIdentifier): Unknown identifier `ite_eq_right`
+'InversionEigenspaceDescription_checked' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'S3Eigenspaces.coefficient_expansion' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'S3Eigenspaces.neg_expansion' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

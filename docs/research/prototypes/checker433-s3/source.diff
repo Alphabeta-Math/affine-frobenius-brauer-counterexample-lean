@@ -1,0 +1,21 @@
+--- s3-eigenspaces/S3Eigenspaces.lean
++++ checker433-s3/S3Eigenspaces.lean
+@@ -1,6 +1,6 @@
+ import Mathlib.Algebra.MonoidAlgebra.Module
+ import Mathlib.Algebra.Group.End
+-import Mathlib.Basic.Complex.Basic
++import Mathlib.Data.Complex.Basic
+ import Mathlib.Data.ZMod.Basic
+ import Mathlib.Data.Fintype.Perm
+ import Mathlib.LinearAlgebra.Eigenspace.Basic
+@@ -47,8 +47,8 @@
+       fun z g => Finsupp.equivMapDomain_apply (Equiv.inv G) (MonoidAlgebra.coeff z) g⟩,
+   ⟨grading, show grading 0 = ⊤ ∧ grading 1 = ⊥ from by
+     constructor
+-    · exact ite_eq_left rfl
+-    · exact ite_eq_right (by decide)⟩⟩)
++    · exact if_pos rfl
++    · exact if_neg (by decide)⟩⟩)
+ 
+ namespace S3Eigenspaces
+ 

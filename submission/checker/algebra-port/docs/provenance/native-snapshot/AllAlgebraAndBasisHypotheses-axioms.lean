@@ -1,0 +1,2 @@
+import BrauerCounterexample.AllAlgebraAndBasisHypotheses
+#print axioms AllAlgebraAndBasisHypotheses

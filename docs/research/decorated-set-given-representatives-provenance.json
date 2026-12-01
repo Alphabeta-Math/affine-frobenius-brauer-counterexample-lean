@@ -1,0 +1,17 @@
+{
+  "status": "unaccepted native-review draft; source-data interpretation reported faithful by supervisor",
+  "base": "current state.translations.DecoratedBrauerMatchingSet read without state modification",
+  "hash_algorithm": "SHA256 compact UTF-8 JSON in ordered fields type,value,source,sourceReason; JSON.stringify-equivalent",
+  "base_translation_sha256": "a8c1c6d1d1f4f083e3b287e833cc42d4acc18871f8b0b8858c6aa3b3a3e26f3f",
+  "base_type_sha256": "c9335298a4ca66d9d805481a108b1a420e1d277b6231153d71f05090fc95890a",
+  "base_value_sha256": "3f9d7bf5ef3135466e8e9c427dc0dc6b9e8d3530849e4d7f63fcc97ec4e70e55",
+  "replacement_translation_sha256": "8a7c8407c6d01156b351d95d02fbc31bee3380f34b95a79ce43ecc5a5cbbaa7c",
+  "replacement_type_sha256": "1e30cbdcd0d879d5af6119c23c549e9baa66a36362ab5637ec8adf25a2f52d4b",
+  "replacement_value_sha256": "2c1bcf620c5800cfa3296f5b3b43c275c79965c195579dc0bd83f750aafd384b",
+  "request_sha256": "cbe7e41967378cf83db5f6d2808ca31d416719a47d806d6f94c8b54594d0b374",
+  "compiled": false,
+  "native_state_changed": false,
+  "native_credit": false,
+  "previous_optional_draft_request_sha256": "988922b13773ebdde69316e2677a66eb1fd70e8695af60eff9566a7a651da562",
+  "diff_sha256": "9cb2e2583bc429b5eea3d0908113824d20a6c0b834f33ba9e56cae3ef6f6d2ae"
+}

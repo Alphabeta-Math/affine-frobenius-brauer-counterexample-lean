@@ -1,0 +1,44 @@
+--- accepted-type
++++ given-representative-type
+@@ -189,10 +189,13 @@
+   let evaluate (representative : ∀ m : Matching, Representative m) :
+       Diagram representative → Hom (r, s) :=
+     renderIn (H := Hom) identity cup cap cross dot token (@stack) (@tensor) representative
++  -- The source fixes this certified geometric representative family as input.
++  ∀ givenRepresentative : (∀ m : Matching, Representative m),
+   Σ representative : (∀ m : Matching, Representative m),
+     Σ render : Diagram representative → Hom (r, s),
+       {D : _root_.Set (Hom (r, s)) //
+         (∀ d : Diagram representative, render d = evaluate representative d) ∧
+         (∀ f : Hom (r, s), f ∈ D ↔ ∃ d : Diagram representative, render d = f) ∧
+         (∀ (m : Matching) (marks : StringOf m → Mark) (bubbles : _root_.List Bubble),
+-          render ⟨m, atBand m (representative m) marks bubbles⟩ ∈ D)}
++          render ⟨m, atBand m (representative m) marks bubbles⟩ ∈ D) ∧
++        representative = givenRepresentative}
+
+--- accepted-value
++++ given-representative-value
+@@ -4,14 +4,7 @@
+   intro beforeTile afterTile connects bendOn crossingOf allowedTile NormalWord
+   intro Label labelValue Mark Bubble isCup isCap InBand Representative Decorations atBand Diagram renderIn
+   intro P typeOf Hom identity cup cap cross dot token stack tensor evaluate
+-  let representative (m : Matching) : Representative m :=
+-    _root_.Classical.choice (by
+-      obtain ⟨middle, lower, upper, certified⟩ :=
+-        (show ∃ (middle : _root_.List Endpoint) (lower upper : _root_.List Tile),
+-        connects (bottom m) middle lower ∧ connects middle (top m) upper ∧
+-        NormalWord m (lower ++ upper) ∧ InBand lower upper from
+-          _root_.decoratedBrauerMatchingSet_existsBand r s m)
+-      exact ⟨⟨middle, ⟨(lower, upper), certified⟩⟩⟩)
++  intro representative
+   exact ⟨representative, evaluate representative, _root_.Set.range (evaluate representative), ⟨
+     (show ∀ d : Diagram representative, evaluate representative d = evaluate representative d
+       from fun _ => rfl),
+@@ -20,4 +13,5 @@
+     (show ∀ (m : Matching) (marks : StringOf m → Mark) (bubbles : _root_.List Bubble),
+       evaluate representative ⟨m, atBand m (representative m) marks bubbles⟩ ∈
+         _root_.Set.range (evaluate representative)
+-      from fun m marks bubbles => ⟨⟨m, atBand m (representative m) marks bubbles⟩, rfl⟩)⟩⟩
++      from fun m marks bubbles => ⟨⟨m, atBand m (representative m) marks bubbles⟩, rfl⟩),
++    rfl⟩⟩
+

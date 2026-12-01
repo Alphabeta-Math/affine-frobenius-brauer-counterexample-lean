@@ -1,0 +1,20 @@
+--- native/BrauerCounterexample/AllAlgebraAndBasisHypotheses.lean
++++ checker433/BrauerCounterexample/AllAlgebraAndBasisHypotheses.lean
+@@ -132,7 +132,7 @@
+     rw [Fintype.sum_eq_single j]
+     · simp
+     · intro i hij
+-      rw [ite_eq_right (Ne.symm hij), smul_zero]
++      rw [if_neg (Ne.symm hij), smul_zero]
+   let coordinates := LinearEquiv.ofBijective read ⟨left.injective, right.surjective⟩
+   refine ⟨Module.Basis.ofEquivFun coordinates, ?_⟩
+   rw [Module.Basis.coe_ofEquivFun]
+@@ -281,7 +281,7 @@
+   -- Step 4 checks the t-coordinate, which is 1 because t and u differ.
+   have hut : u ≠ t := by decide
+   have hat : coeff a t = 1 := by
+-    rw [a_eq, coeff_sub, basis_coeff, basis_coeff, ite_eq_left rfl, ite_eq_right hut, sub_zero]
++    rw [a_eq, coeff_sub, basis_coeff, basis_coeff, if_pos rfl, if_neg hut, sub_zero]
+   intro ha
+   have hz : coeff (0 : A) t = 0 := (coefficient t).map_zero
+   rw [ha, hz] at hat

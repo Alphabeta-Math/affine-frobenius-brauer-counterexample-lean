@@ -1,0 +1,58 @@
+{
+  "status": "checked checker-version compatibility support only; no native or official checker credit",
+  "utc": "2026-12-01T21:46:20.599219+00:00",
+  "scope": "docs/research/prototypes/checker433-s3/ only",
+  "endpoint": "InversionEigenspaceDescription",
+  "checked_theorem": "InversionEigenspaceDescription_checked",
+  "lean": "leanprover/lean4:v4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "compiler_exit_code": 0,
+  "imported_artifact_recursive_audit_exit_code": 0,
+  "recursive_audit_declarations": 14,
+  "source_changes": [
+    "Mathlib.Basic.Complex.Basic -> Mathlib.Data.Complex.Basic",
+    "ite_eq_left -> if_pos in grading proof",
+    "ite_eq_right -> if_neg in grading proof"
+  ],
+  "mathematical_endpoint_changed": false,
+  "coefficient_proof_method_preserved": true,
+  "all_helper_and_endpoint_declarations_after_data_byte_identical": true,
+  "translation_binding": {
+    "data_type_whitespace_equal": true,
+    "data_value_after_two_conditional_proof_name_substitutions_whitespace_equal": true,
+    "endpoint_type_whitespace_equal": true,
+    "namespace_and_final_theorem_byte_identical_to_original": true,
+    "complete_source_equals_three_documented_compatibility_edits": true
+  },
+  "remaining_gap": "none in the version port; native/official acceptance is not claimed",
+  "original_checked_source_sha256": "7aaf0afdd23af87d2751cf10c5e9300aaf1302fa561fef236ad5a6d5b336f04f",
+  "artifacts_sha256": {
+    "S3Eigenspaces.lean": "66981bebd1aa1c76323b5ed56c0745ad21bd78829c138572a1d657b90cc6222a",
+    "S3Eigenspaces.olean": "855ba011bdb2335763643758b1825b2819566cd77533d0cb2c159f9a89154100",
+    "AxiomAudit.lean": "6853a773a9ce466d9446094fce49d2624bce5c6877f10970907256b3111deb64",
+    "AxiomAudit.olean": "0193d565dadd3886c3896113d86eafda2394ef73c6be5ba893580ff87f7fba41",
+    "attempt-2.log": "1f77011f038d16c5e3ffbc29947137aeafff2243f583d7cfc16c943a944bc349",
+    "attempt-2-command.json": "afd78c58d4408d075999475f2171956e2ffe9c5c80ec625eedd6bb31829ec23c",
+    "recursive-axioms.log": "3afe332e0c44ef4355e160fb0268bb9e977f144b854c50420646a2b9a50ef1c4",
+    "audit-command.json": "cff61842c6e843839a539297e24c479a62eb9223bc039af9bcdc0e353d614e12",
+    "source.diff": "c0d10cb200754872c9ac118ad3260ae4e7a6b5cadff5bd238b9d50620be7b995",
+    "checker-pins.json": "5928cfa9f30328aa89b37a5e2f076257c3cd3bc4724130beadf0cb06634d76f3",
+    "environment-check.json": "31a522a11af1091419f3ce04208f3330308b9eb21e1bc9350c8a8d87d88e3693",
+    "translation-binding.json": "6e314884106561d6d48380d58495d96906bb01ef361bed3fe310745c74ef6f34",
+    "axiom-audit-result.json": "f6a6356a739450bc8937ccb08920f57ebf6e7076596ea5b32b64551444d58d85",
+    "support-snippet.lean.txt": "fd917b3920ea0eafc53dd5f68c6c781b94b35f331c67eba59a556daf07c5966f",
+    "proof-expression.lean.txt": "0439c6bfbc82c1eb3720efc46ab0c007d85af3b3ae7643c832108830e0287f3f",
+    "README.md": "226f50f2857d06cfc321a9d4427830b2bef28afc883cc4f6cf53abe984aa5c9b",
+    "reproduce.py": "0e8e7d65c49222e834bff5f4c573b7e81a003e6c406447892395a063d581635f",
+    "lean-path.txt": "2150f99e09f11c6a2bf3b541aa240f3bf3410c3cb14d4a15fc43b1306dca5af5",
+    "audit-slot-attempts.json": "525f3067bd14ef50756f4bc419d3d54fd425fe6b4baf1c7d48672b95a69f60e4"
+  },
+  "read_only_inputs_sha256": {
+    "submission/checker/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "submission/checker/lake-manifest.json": "6be11c8f45779424034a0536140b5030f26d48efdce37a94e98449aad8acd4f5",
+    "submission/checker/lakefile.toml": "d460786526de211292aa01c7e71a6031b9504f296d536db556019b682d09ed85",
+    "translations/ComplexS3GroupAlgebraData.json": "ac8129cbda2ec5f1b87dabcfff305e382d418e20eb7ff994d6c5204ee79b7d84",
+    "translations/InversionEigenspaceDescription.json": "79349a5c456911cab6903143910e990ef252cd60b4a13ade9befc11026f0835e"
+  }
+}

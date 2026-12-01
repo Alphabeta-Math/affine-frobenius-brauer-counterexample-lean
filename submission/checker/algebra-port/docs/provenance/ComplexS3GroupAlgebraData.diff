@@ -1,0 +1,18 @@
+--- native/BrauerCounterexample/ComplexS3GroupAlgebraData.lean
++++ checker433/BrauerCounterexample/ComplexS3GroupAlgebraData.lean
+@@ -1,6 +1,6 @@
+ import Mathlib.Algebra.MonoidAlgebra.Module
+ import Mathlib.Algebra.Group.End
+-import Mathlib.Basic.Complex.Basic
++import Mathlib.Data.Complex.Basic
+ import Mathlib.Data.ZMod.Basic
+ 
+ set_option maxHeartbeats 2000000
+@@ -56,5 +56,5 @@
+       fun z g => Finsupp.equivMapDomain_apply (Equiv.inv G) (MonoidAlgebra.coeff z) g⟩,
+   ⟨grading, show grading 0 = ⊤ ∧ grading 1 = ⊥ from by
+     constructor
+-    · exact ite_eq_left rfl
+-    · exact ite_eq_right (by decide)⟩⟩)
++    · exact if_pos rfl
++    · exact if_neg (by decide)⟩⟩)

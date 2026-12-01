@@ -1,0 +1,4 @@
+'AffineFrobeniusBrauerPresentation.RuleProjection.mem_rule' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.tensor_zero' does not depend on any axioms
+'AffineFrobeniusBrauerPresentation.RuleProjection.superinterchange' depends on axioms: [propext, Quot.sound]
+'AffineFrobeniusBrauerPresentation.RuleProjection.dot_cross' depends on axioms: [propext, Quot.sound]
