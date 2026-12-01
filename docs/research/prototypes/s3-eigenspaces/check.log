@@ -1,0 +1,21 @@
+MonoidAlgebra.basis_apply.{u_1, u_7} {R : Type u_1} (k : Type u_7) [Semiring k] (r : R) :
+  (MonoidAlgebra.basis R k) r = MonoidAlgebra.single r 1
+MonoidAlgebra.ext.{u_1, u_4} {R : Type u_1} {M : Type u_4} [Semiring R] {x y : MonoidAlgebra R M} :
+  x.coeff = y.coeff → x = y
+MonoidAlgebra.coeff_smul.{u_1, u_4, u_8} {R : Type u_1} {M : Type u_4} [Semiring R] {A : Type u_8} [SMulZeroClass A R]
+  (a : A) (x : MonoidAlgebra R M) : (a • x).coeff = a • x.coeff
+MonoidAlgebra.coeff_add.{u_1, u_4} {R : Type u_1} {M : Type u_4} [Semiring R] (x y : MonoidAlgebra R M) :
+  (x + y).coeff = x.coeff + y.coeff
+MonoidAlgebra.coeff_sub.{u_1, u_4} {R : Type u_1} {M : Type u_4} [Ring R] (x y : MonoidAlgebra R M) :
+  (x - y).coeff = x.coeff - y.coeff
+MonoidAlgebra.coeff_neg.{u_1, u_4} {R : Type u_1} {M : Type u_4} [Ring R] (x : MonoidAlgebra R M) :
+  (-x).coeff = -x.coeff
+Fin.sum_univ_six.{u_2} {M : Type u_2} [AddCommMonoid M] (f : Fin 6 → M) : ∑ i, f i = f 0 + f 1 + f 2 + f 3 + f 4 + f 5
+Fintype.sum_equiv.{u_1, u_2, u_3} {ι : Type u_1} {κ : Type u_2} {M : Type u_3} [Fintype ι] [Fintype κ] [AddCommMonoid M]
+  (e : ι ≃ κ) (f : ι → M) (g : κ → M) (h : ∀ (x : ι), f x = g (e x)) : ∑ x, f x = ∑ x, g x
+inv_eq_iff_eq_inv.{u_3} {G : Type u_3} [InvolutiveInv G] {a b : G} : a⁻¹ = b ↔ a = b⁻¹
+Module.Basis.sum_repr.{u_1, u_3, u_4} {ι : Type u_1} {R : Type u_3} {M : Type u_4} [Semiring R] [AddCommMonoid M]
+  [Module R M] [Fintype ι] (b : Module.Basis ι R M) (u : M) : ∑ i, (b.repr u) i • b i = u
+def MonoidAlgebra.basis.{u_7, u_8} : (R : Type u_7) →
+  (k : Type u_8) → [inst : Semiring k] → Module.Basis R k (MonoidAlgebra k R) :=
+fun R k [Semiring k] => { repr := MonoidAlgebra.coeffLinearEquiv k }

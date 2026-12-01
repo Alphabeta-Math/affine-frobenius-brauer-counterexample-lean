@@ -1,0 +1,43 @@
+{
+  "scope": "read-only elaboration diagnostic; native translation evidence only, no proof credit or reviewer verdict",
+  "native_success_files": [
+    {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/translator-8c1aad2d-9760-405d-842c-7531da4f2ed6/Check.lean",
+      "bytes": 6867,
+      "sha256": "1159cfd3b2d56366199eee5c2acd685ea9a738ee3ffb606e6ceb962870742eac"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/translator-8c1aad2d-9760-405d-842c-7531da4f2ed6/check.log",
+      "bytes": 144,
+      "sha256": "2ff2868e568e82421fb3d1e14b72b4206093855818b81d057b1b4b14e517f1de"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/translator-15b6fd55-a9d4-492e-b1b2-1be750a8d4f8.json",
+      "bytes": 134442,
+      "sha256": "fd1eab0fa6142be8d688593f3e819b9cb89be047ca092b2046d3bc7e5eab2cdc"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/reviewer-2-39a62204-aaf4-457e-8a01-1d2d4aba33a8/CheckEndpoint.lean",
+      "bytes": 4321,
+      "sha256": "be9e59b579a343930a0545a8118f9f283f7f79552745337897a856779f0a93c2"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/translations/AffineFrobeniusBrauerPresentation.json",
+      "bytes": 25793,
+      "sha256": "ba3a402df77944b8ec6cb6dcc01e183446e001c19ad44b0bf4486150c9ea3f3d"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/translations/RightTokenClosure.json",
+      "bytes": 7067,
+      "sha256": "395055dba8b859b05a1d6feb8a819969194ec94233d13015f033cb0910432b0b"
+    }
+  ],
+  "our_scoped_sealing_probe": {
+    "exit_code": 124,
+    "reason": "timeout waiting for shared compile lock; user/system CPU both0.00s, max launcher RSS7992KiB, no phase marker reached; no supported conclusion about sealing or elaboration",
+    "source_path": "/tmp/brauer-quantum-route/elaboration-diagnostic/GenericEndpoint-sealed.lean",
+    "systemd_slice": "leanworkflow-f8952ffa841e1be6.slice",
+    "lock": "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock"
+  },
+  "native_files_modified": false
+}

@@ -1,0 +1,10 @@
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/s3-eigenspaces/S3Eigenspaces.lean:93:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (star (basis g)).coeff k
+in the target expression
+  coeff (star (basis g)) k = coeff (basis g⁻¹) k
+
+g k : G
+⊢ coeff (star (basis g)) k = coeff (basis g⁻¹) k
+'InversionEigenspaceDescription_checked' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'S3Eigenspaces.coefficient_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3Eigenspaces.neg_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]

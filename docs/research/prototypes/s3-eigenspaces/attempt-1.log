@@ -1,0 +1,37 @@
+docs/research/prototypes/s3-eigenspaces/S3Eigenspaces.lean:85:73: error: failed to synthesize
+  Decidable (Function.Bijective enumerate)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+docs/research/prototypes/s3-eigenspaces/S3Eigenspaces.lean:92:17: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  coeff (basis ?g) ?k
+in the target expression
+  (if g = k⁻¹ then 1 else 0) = (basis g⁻¹).coeff k
+
+g k : G
+⊢ (if g = k⁻¹ then 1 else 0) = (basis g⁻¹).coeff k
+docs/research/prototypes/s3-eigenspaces/S3Eigenspaces.lean:98:15: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Fintype G
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+docs/research/prototypes/s3-eigenspaces/S3Eigenspaces.lean:98:50: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Fintype G
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+docs/research/prototypes/s3-eigenspaces/S3Eigenspaces.lean:100:8: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Fintype G
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+docs/research/prototypes/s3-eigenspaces/S3Eigenspaces.lean:101:4: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (2000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+docs/research/prototypes/s3-eigenspaces/S3Eigenspaces.lean:135:2: error: Type mismatch: After simplification, term
+  he
+ has type
+  z = coeff z h • basis h + -(coeff z h • basis h⁻¹)
+but is expected to have type
+  z = coeff z h • (basis h + -basis h⁻¹)
+'InversionEigenspaceDescription_checked' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'S3Eigenspaces.coefficient_expansion' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'S3Eigenspaces.neg_expansion' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

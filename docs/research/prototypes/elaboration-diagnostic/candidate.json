@@ -1,0 +1,8 @@
+{
+  "source_worker_path": "/tmp/lean-agent-ZCmFIN/EndpointCheck.lean",
+  "source_sha256": "3fa338a64093026132cbc2753b7db7da7ab126ff5a562935d45066a4c176f884",
+  "source_bytes": 4553,
+  "patch": "Add local irreducibility attribute for AffineFrobeniusBrauerPresentation; add three eprintln phase markers only.",
+  "status": "uncompiled candidate; no conclusion yet",
+  "prerequisite_path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/checkpoints/owner-import-activation-20261202/worker-drafts/lean-agent-cFwVeu/Prerequisite.lean"
+}

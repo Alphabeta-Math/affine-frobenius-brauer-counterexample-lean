@@ -1,0 +1,22 @@
+[
+  "systemd-run",
+  "--user",
+  "--scope",
+  "--quiet",
+  "--slice=leanworkflow-f8952ffa841e1be6.slice",
+  "/usr/bin/env",
+  "LEAN_PATH=/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/checkpoints/owner-import-activation-20261202/worker-drafts/lean-agent-cFwVeu:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/Cli/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/batteries/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/Qq/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/aesop/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/importGraph/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/plausible/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/mathlib/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/.lake/build/lib/lean:/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/lib/lean",
+  "LEAN_SYSROOT=/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2",
+  "/usr/bin/time",
+  "-v",
+  "/usr/bin/timeout",
+  "-k",
+  "2",
+  "30",
+  "bash",
+  "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+  "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+  "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+  "-j1",
+  "/tmp/brauer-quantum-route/elaboration-diagnostic/GenericEndpoint-sealed.lean"
+]

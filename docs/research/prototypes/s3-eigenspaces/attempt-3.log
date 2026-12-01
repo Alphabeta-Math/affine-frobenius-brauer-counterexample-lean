@@ -1,0 +1,3 @@
+'InversionEigenspaceDescription_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3Eigenspaces.coefficient_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S3Eigenspaces.neg_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]

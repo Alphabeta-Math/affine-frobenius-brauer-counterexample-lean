@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "recursive": true,
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declarations": {
+    "ComplexS3GroupAlgebraData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3Eigenspaces.star_coeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3Eigenspaces.basis_coeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3Eigenspaces.coefficient_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3Eigenspaces.enumerateEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3Eigenspaces.star_basis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3Eigenspaces.coefficient_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3Eigenspaces.fixed_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3Eigenspaces.neg_fixed_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3Eigenspaces.neg_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3Eigenspaces.fixed_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3Eigenspaces.neg_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "S3Eigenspaces.inversion_eigenspaces": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "InversionEigenspaceDescription_checked": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

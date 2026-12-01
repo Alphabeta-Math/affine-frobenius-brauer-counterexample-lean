@@ -1,0 +1,15 @@
+{
+  "recorded_at_utc": "2026-12-01T20:27:57.095388+00:00",
+  "incident_at_utc": "2026-12-01T20:26:14Z",
+  "scope": "Native AdmissibleUndottedBubbleVanishes translator type-elaboration harness, not an accepted proof",
+  "source": "/tmp/lean-agent-IbANe9/Check.lean",
+  "kernel_result": "Global OOM killed native Lean (PID7257 in namespace), anon RSS 8819824KiB; a separate unrelated project was concurrently compiling. No mathematical failure or completed proof inferred.",
+  "response": [
+    "Changed only this project resource slice: MemoryHigh=5GiB, MemoryMax=6GiB, MemorySwapMax=512MiB at runtime.",
+    "Changed only this project launcher service memory environment from12288 to6144MiB for restart.",
+    "Kept shared compile jobs=1, no native state/translation/proof mutation.",
+    "Requested external helper use same bounded project slice for future compiler calls.",
+    "Kept the6GiB hard ceiling but removed the5GiB soft throttle after observing reclaim stalls near it; launcher default has no soft throttle."
+  ],
+  "native_proof_credit": false
+}
