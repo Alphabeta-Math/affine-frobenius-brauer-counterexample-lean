@@ -1,0 +1,11 @@
+{
+  "retrieved_at_utc": "2026-12-01T22:51:18.542526+00:00",
+  "url": "https://lefttosolve.com/api/problems/arxiv-2403.09103",
+  "file": "lefttosolve-20261201T2251.json",
+  "sha256": "2d61737a7f01329f3ecaf9ac4bffb1c03b1bdf743efda98f0b8f1ca7ba0a5d23",
+  "kind": "unformalized",
+  "category": "unformalized",
+  "solution": null,
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "scope": "Official site status only; not a worldwide literature or novelty certificate."
+}

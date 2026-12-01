@@ -1,0 +1,7 @@
+'OMA.S_arxiv_2403_09103.SymmetricInvolutiveFrobeniusData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_arxiv_2403_09103.AffineFrobeniusBrauerPresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_arxiv_2403_09103.homOperations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_arxiv_2403_09103.hasLinearStructure' depends on axioms: [propext, Quot.sound]
+'OMA.S_arxiv_2403_09103.isBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_arxiv_2403_09103.Conjecture44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_arxiv_2403_09103.main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

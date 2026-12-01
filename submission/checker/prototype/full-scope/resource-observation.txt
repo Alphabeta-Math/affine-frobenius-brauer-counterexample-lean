@@ -1,0 +1,7 @@
+ActiveState=active
+ExecMainStartTimestamp=Wed 2026-12-02 09:51:07 AEDT
+Slice=leanworkflow-f8952ffa841e1be6.slice
+MemoryCurrent=2337288192
+MemoryPeak=3202793472
+CPUUsageNSec=24404167000
+MemoryMax=6442450944

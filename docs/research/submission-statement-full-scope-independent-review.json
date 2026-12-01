@@ -1,0 +1,102 @@
+{
+  "decision": "source-fidelity-suitable-for-further-integration",
+  "official_or_native_verdict": false,
+  "candidate": {
+    "path": "submission/checker/prototype/full-scope/statements/arxiv-2403.09103.lean",
+    "bytes": 39226,
+    "sha256": "6309d09d9a9a5debb143dd95c951a7d1e5540c388df820ede897a87211fdf74e"
+  },
+  "expected_hash_matches": true,
+  "review_scope": "Fresh source-first review of new full-scope file; no reliance on earlier band-prototype acceptance or private native drafts",
+  "sources": [
+    {
+      "path": "CLAUDE.md",
+      "bytes": 1528,
+      "sha256": "e15039e6b88ede27f3efaa360b302e5809ad25601034e9d4d5153ac46cde3554"
+    },
+    {
+      "path": "source/2403.09103v2.pdf",
+      "bytes": 523449,
+      "sha256": "ce3f4d1b6e943fe75c2a9afc9d4fce56846d7bbe5e40e31f922d3866695c86f7"
+    },
+    {
+      "path": "source/UnorientedFrobenius-v2.tex",
+      "bytes": 137771,
+      "sha256": "ec8e31ccf9342aa98b304bf6eafd1dc84cd93ed42437286f782b42ad8386dc2e"
+    },
+    {
+      "path": "english/affine-frobenius-brauer-counterexample.tex",
+      "bytes": 18773,
+      "sha256": "4ec3c94a125bc62d1dcf3381b055a3d8adeb106cb950917d711199aa3ba0bd5a"
+    },
+    {
+      "path": "docs/research/universe-scope-adjudication.md",
+      "bytes": 3682,
+      "sha256": "c7cf4eb472d662ecc29c4e67bf882b153b838cfc97c4092aab249928e6524475"
+    }
+  ],
+  "current_native_definitions": [
+    {
+      "id": "SymmetricInvolutiveFrobeniusData",
+      "file": {
+        "path": "translations/SymmetricInvolutiveFrobeniusData.json",
+        "bytes": 2412,
+        "sha256": "26da10cc6cdba7bb217584a1818d4bf77567baf273c426b4aee516c1c343da39"
+      },
+      "type_sha256": "2c2b17978ff9a9ba1393dce767f88a63194b12fe92c525110a0d65ed930cf02c",
+      "value_sha256": "3936ace2a9296faed77779f3dcc0eb2e03c5cccfc37ed8d097c3026e9dc79d69"
+    },
+    {
+      "id": "AffineFrobeniusBrauerPresentation",
+      "file": {
+        "path": "translations/AffineFrobeniusBrauerPresentation.json",
+        "bytes": 25793,
+        "sha256": "ba3a402df77944b8ec6cb6dcc01e183446e001c19ad44b0bf4486150c9ea3f3d"
+      },
+      "type_sha256": "39d2cd3e37a7fd26968ed41ee1c87ee9b71206c515447c4b709f28c7e8b6f55e",
+      "value_sha256": "8837fa9f116e30a57b91dc2a33d0402b791a13283a886cb745366c1280e3de5a"
+    },
+    {
+      "id": "DecoratedBrauerMatchingSet",
+      "file": {
+        "path": "translations/DecoratedBrauerMatchingSet.json",
+        "bytes": 17374,
+        "sha256": "941d3052b435e0de4750631151c12cdf465a299433c592cadb983150e43e1bf9"
+      },
+      "type_sha256": "0d987a8a9a2456397bdc1e3a44b5d846e8f29a60060054fe2b48b4f94490c71a",
+      "value_sha256": "8a53c2ba75be5306dc7b1e5c228326fdb8f1d865939995735415fee25bb59c6b"
+    }
+  ],
+  "exact_source_comparison_checks": {
+    "SymmetricInvolutiveFrobeniusData_exact_definition_modulo_namespace_universes": true,
+    "AffineFrobeniusBrauerPresentation_exact_definition_modulo_namespace_universes": true,
+    "current_native_decorated_prefix_exact_modulo_namespace_universes": true
+  },
+  "findings": {
+    "representative_requires_band": false,
+    "given_complete_normal_family": true,
+    "legal_cuts_separate": true,
+    "pairwise_betweenness_either_orientation": true,
+    "empty_chains_preserved": true,
+    "bend_conditions_vacuous_if_one_kind_absent": true,
+    "actual_image_set": true,
+    "full_algebra_and_homogeneous_eigenbasis_scope": true,
+    "global_universe_family_with_type_zero_main": true,
+    "cyclicity_zero_faithfulness_or_basis_failure_assumed": false
+  },
+  "required_source_repairs": [],
+  "compilation_performed": false,
+  "compilation_status_for_exact_hash": "pending separately; no result claimed by this review",
+  "remaining_obligations": [
+    "Compile and recursively audit these exact bytes under checker pins.",
+    "Complete native/checker-version given-representative image-set connection and actual internal S3 zero witness.",
+    "Obtain official checker/catalogue and independent human statement acceptance."
+  ],
+  "report": {
+    "path": "docs/research/submission-statement-full-scope-independent-review.md",
+    "bytes": 10929,
+    "sha256": "5d4025d0071f4806e430804b58facad34180fcff25d2a9b43cde83ef5e8a73e9"
+  },
+  "native_state_or_statement_modified": false,
+  "publication_or_commit": false
+}

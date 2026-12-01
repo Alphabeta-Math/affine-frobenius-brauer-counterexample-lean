@@ -1,0 +1,122 @@
+(K : Type u_1) →
+  (A : Type u_2) →
+    [inst : Field K] →
+      [inst_1 : Ring A] →
+        [inst_2 : Algebra K A] →
+          (F : SymmetricInvolutiveFrobeniusData K A) →
+            (JPlus : Type u_3) →
+              (JMinus : Type u_4) →
+                let Eigenspace := fun eigenvalue => Module.End.eigenspace (↑F.snd.snd) eigenvalue;
+                (BPlus : Module.Basis JPlus K ↥(Eigenspace 1)) →
+                  (BMinus : Module.Basis JMinus K ↥(Eigenspace (-1))) →
+                    (∀ (i : JPlus), ∃ p, ↑(BPlus i) ∈ F.fst p) →
+                      (∀ (i : JMinus), ∃ p, ↑(BMinus i) ∈ F.fst p) →
+                        (r s : ℕ) →
+                          let Endpoint := Fin (r + s);
+                          let Matching := { p // Function.Involutive ⇑p ∧ ∀ (i : Endpoint), p i ≠ i };
+                          let StringOf := fun m => { i // i < ↑m i };
+                          let component := fun m i => ⟨min i (↑m i), ⋯⟩;
+                          let bottom := fun m => List.map (fun i => ↑(component m (Fin.castAdd s i))) (List.finRange r);
+                          let top := fun m => List.map (fun i => ↑(component m (Fin.natAdd r i))) (List.finRange s);
+                          let Move := Endpoint × Endpoint ⊕ Endpoint ⊕ Endpoint;
+                          let Tile := List Endpoint × List Endpoint × Move;
+                          let inputWires := fun x =>
+                            match x with
+                            | Sum.inl (a, b) => [a, b]
+                            | Sum.inr (Sum.inl a) => [a, a]
+                            | Sum.inr (Sum.inr val) => [];
+                          let outputWires := fun x =>
+                            match x with
+                            | Sum.inl (a, b) => [b, a]
+                            | Sum.inr (Sum.inl val) => []
+                            | Sum.inr (Sum.inr a) => [a, a];
+                          let beforeTile := fun tile => tile.1 ++ inputWires tile.2.2 ++ tile.2.1;
+                          let afterTile := fun tile => tile.1 ++ outputWires tile.2.2 ++ tile.2.1;
+                          let connects := fun first last word =>
+                            List.rec (motive := fun x => List Endpoint → Prop) (fun here => here = last)
+                              (fun tile x rest here => here = beforeTile tile ∧ rest (afterTile tile)) word first;
+                          let bendOn := fun a tile =>
+                            match tile.2.2 with
+                            | Sum.inl val => False
+                            | Sum.inr (Sum.inl b) => b = a
+                            | Sum.inr (Sum.inr b) => b = a;
+                          let crossingOf := fun a b tile =>
+                            match tile.2.2 with
+                            | Sum.inl (x, y) => x = a ∧ y = b ∨ x = b ∧ y = a
+                            | Sum.inr val => False;
+                          let allowedTile := fun m tile =>
+                            match tile.2.2 with
+                            | Sum.inl (a, b) => a ≠ b
+                            | Sum.inr (Sum.inl a) => a < ↑m a ∧ ↑a < r ∧ ↑(↑m a) < r
+                            | Sum.inr (Sum.inr a) => a < ↑m a ∧ r ≤ ↑a ∧ r ≤ ↑(↑m a);
+                          let NormalWord := fun m word =>
+                            (∀ tile ∈ word, allowedTile m tile) ∧
+                              (∀ (a : Endpoint), (List.filter (fun tile => decide (bendOn a tile)) word).length ≤ 1) ∧
+                                ∀ (a b : Endpoint),
+                                  (List.filter (fun tile => decide (crossingOf a b tile)) word).length ≤ 1;
+                          let Label := JPlus ⊕ JMinus;
+                          let labelValue := fun x =>
+                            match x with
+                            | Sum.inl i => ↑(BPlus i)
+                            | Sum.inr i => ↑(BMinus i);
+                          let Mark := Label × ℕ;
+                          let Bubble :=
+                            { mark //
+                              match mark.1 with
+                              | Sum.inl val => Even mark.2
+                              | Sum.inr val => Odd mark.2 };
+                          let isCup := fun tile =>
+                            match tile.2.2 with
+                            | Sum.inr (Sum.inr val) => True
+                            | x => False;
+                          let isCap := fun tile =>
+                            match tile.2.2 with
+                            | Sum.inr (Sum.inl val) => True
+                            | x => False;
+                          let InBand := fun lower upper => (∀ tile ∈ lower, ¬isCup tile) ∧ ∀ tile ∈ upper, ¬isCap tile;
+                          let Representative := fun m =>
+                            { word // connects (bottom m) (top m) word ∧ NormalWord m word };
+                          let Cut := fun m rep =>
+                            (middle : List Endpoint) ×
+                              { halves //
+                                ↑rep = halves.1 ++ halves.2 ∧
+                                  connects (bottom m) middle halves.1 ∧ connects middle (top m) halves.2 };
+                          let Fits := fun m rep cut bubbles => bubbles ≠ [] → InBand (↑cut.snd).1 (↑cut.snd).2;
+                          let Decorations := fun m rep =>
+                            (_ : StringOf m → Mark) × (bubbles : List Bubble) × { cut // Fits m rep cut bubbles };
+                          let atCut := fun m rep marks bubbles cut fits => ⟨marks, ⟨bubbles, ⟨cut, fits⟩⟩⟩;
+                          let withoutBubbles := fun m rep marks =>
+                            let lastCut := ⟨top m, ⟨(↑rep, []), ⋯⟩⟩;
+                            atCut m rep marks [] lastCut ⋯;
+                          let Diagram := fun representative => (m : Matching) × Decorations m (representative m);
+                          let renderIn := fun {H} identity cup cap cross dot token stack tensor representative d =>
+                            let shift := fun {a b c d} h k f => ⋯.mp (⋯.mp f);
+                            let frame := fun {a b} left right f =>
+                              tensor (tensor (identity left.length) f) (identity right.length);
+                            let width := ⋯;
+                            let drawTile := ⋯;
+                            ⋯;
+                          let P := AffineFrobeniusBrauerPresentation K A F;
+                          let typeOf := fun {T} x => T;
+                          let Hom := fun b => typeOf ⋯;
+                          let identity := fun n => ⋯;
+                          let cup := ⋯;
+                          ⋯ : Type (max (max (max (u_1 + 1) (u_2 + 1)) (u_3 + 1)) (u_4 + 1))
+EndpointType.lean:11:5: warning: Variable name `plusHomogeneous` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _plusHomogeneous
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+EndpointType.lean:12:5: warning: Variable name `minusHomogeneous` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _minusHomogeneous
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+EndpointType.lean:102:6: warning: Variable name `marks` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _marks
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

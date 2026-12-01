@@ -1,0 +1,12 @@
+Check.lean:530:2: warning: Try this: intro K A _ _ _ F purelyEven grading star Boundary GeneratingArrow LinearOperation GluingOperation Operation
+  shape Inputs SortOf Tree inspect Raw make Operations identity cup cap cross dot token zero scale add odd stack tensor
+  raw Equation Hom op diagram rules descent valid surj checks hom
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+Check.lean:637:2: warning: Try this: intro K A _ _ _ F purelyEven presentation apply zero Hom identity cup cap dot token add scale odd stack tensor
+  dotPower diagramClosure
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+'RightTokenClosure_sourceRelations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RightTokenClosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+wall 184.02 s, CPU 58.41+5.09 s, max RSS 4420764 KiB

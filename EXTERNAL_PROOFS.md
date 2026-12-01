@@ -131,6 +131,8 @@ Proposition 3.1, steps 2–4. Reuse the native BrauerCounterexample.InversionEig
   Used by: AffineFrobeniusBrauerPresentation.
 - **MathlibModuleOfMinimalAxioms**: [Module.ofMinimalAxioms](https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/MinimalAxioms.lean#L22-L38);  [repository](https://github.com/leanprover-community/mathlib4); revision `65d730f7150f21fdfa32f3e73a3f549c1f96a0e9`; license: Apache-2.0. Constructs the module from the lifted scalar laws and the additive group, using the presented action as the scalar multiplication.
   Used by: AffineFrobeniusBrauerPresentation.
+- **MathlibInternalGradingSpan**: [DirectSum.IsInternal.submodule_iSup_eq_top](https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/DirectSum/Module.lean#L450-L453);  [repository](https://github.com/leanprover-community/mathlib4); revision `65d730f7150f21fdfa32f3e73a3f549c1f96a0e9`; license: Apache-2.0. Direct use in even_component. The reviewed Frobenius data supplies internality. Its two grading submodules span the algebra, and the purely even hypothesis makes the degree-one submodule bottom. Each token label therefore lies in degree zero, which is exactly the membership premise of the quotient's odd-token relation.
+  Used by: RightTokenClosure.
 
 ## Upstream Lean verification
 

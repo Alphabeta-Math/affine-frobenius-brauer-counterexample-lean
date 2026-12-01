@@ -740,7 +740,7 @@ Immediate internal dependencies: AffineFrobeniusBrauerPresentation.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibInternalGradingSpan (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/RightTokenClosure.json), [proof](BrauerCounterexample/RightTokenClosure.lean), [compilation evidence](evidence/RightTokenClosure-compile.json).
 
@@ -779,7 +779,15 @@ bubbles lie between any cups and caps of the underlying matching.
 
 ### Lean statement
 
-Translation source: portal. The exact source is Alphabeta item DecoratedBrauerMatchingSet, Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture, §1, pp. 1–2, lines 92–111 of the pinned manuscript. The item has article null and its portal text matches those lines. Definition 4.3 and the enclosing text on pp. 20–21 of arXiv:2403.09103v2 supply the referenced endpoint, height, and bubble-order conventions. The definition chooses one certified word for each matching, with a distinguished cut above all caps and below all cups. It allows all eligible cuts in that word. A proof field admits every decoration and chain at the distinguished cut, including for a matching with both bottom and top pairs. Lean verified the required cut for the cap-then-cup drawing of the disjoint pairs at (2,2). The cup-then-cap drawing of those same disjoint pairs is related by even interchange. Step 4 must supply the local combinatorial lemma decoratedBrauerMatchingSet_existsBand at its displayed obligation. One construction removes bottom pairs in order of earliest surviving right endpoint, sliding that endpoint next to its partner before capping. The interval between the partners contains at most one endpoint of each surviving pair. Repeat this construction from the top, then join the through strings by adjacent inversion swaps. This gives at most one crossing per pair of strings and supplies the common band. The owner request requires homogeneous bases of the full involution eigenspaces and actual members of the morphism set in the unspecialized presented category. The renderer uses the quotient operations of AffineFrobeniusBrauerPresentation and fixes the source-permitted sign convention by applying Multiset.toList to the raw bubble list before rendering the row. Multiset is the quotient of lists by permutation, and Multiset.toList chooses one representative list per class while retaining multiplicities. Raw input lists remain available to preserve the decoration constructors and band proof fields; their rendering depends on their multiset. This changes no field, grading, Frobenius, involution, basis, endpoint, dot-count or placement hypothesis. No morphisms are identified with their negatives in the source Hom space. The translator checked the preceding band-repaired definition against the compiled presentation with the exact local existence obligation supplied as a parameter of its harness. This proposed ordering-only correction is a research draft for native translation review; it has not been separately compiled or granted proof credit. It uses the existing pinned Mathlib Multiset.toList definition, whose coe_toList and toList_eq_nil lemmas certify preservation of the multiset and emptiness. The original Step 4 decoratedBrauerMatchingSet_existsBand obligation and definition value are unchanged. The linked defect report was accessible and matched the repository copy. It records an admissible two-dot zero member of D(1,1) refuting printed Conjecture 4.4. The manuscript uses an undotted witness. Definition 4.3 is used as printed. The report leaves a corrected cocenter-based statement open. https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/5c9b16a774da4c99a5cc34b7aa69845ccbd6bd89/english/affine-frobenius-brauer-counterexample.tex#L92-L111 https://arxiv.org/pdf/2403.09103v2#page=20 https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+Translation source: portal. The source is Alphabeta item DecoratedBrauerMatchingSet, Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture, §1, pp. 1–2. The item has article null and its exact portal statement matches lines 92–111 of the pinned manuscript. The preceding representative choice and Definition 4.3 of arXiv:2403.09103v2, pp. 19–21, supply the referenced conventions. https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/5c9b16a774da4c99a5cc34b7aa69845ccbd6bd89/english/affine-frobenius-brauer-counterexample.tex#L92-L111 https://arxiv.org/pdf/2403.09103v2#page=20
+
+Owner amendment DecoratedBrauerMatchingSet treats the fixed complete representative family as source data. The definition returns that family, the renderer into the unspecialized quotient of AffineFrobeniusBrauerPresentation, and its actual range. The proof fields certify the family, renderer, exact range membership, all admissible placements, and the empty-chain members. The two homogeneous bases span the full involution eigenspaces. The renderer places each open-string token at the prescribed boundary endpoint, puts its dots immediately above it, and places the bubble row to the right. Multiset.toList implements a source-permitted fixed order for the bubble chains with multiplicities.
+
+The strict height rule is encoded pairwise. Every cup and cap pair must be on opposite sides of a nonempty bubble row. Both vertical orders are permitted, and the condition is vacuous when either kind of bend is absent. With an empty chain the placement check imposes no constraint. Lean verified the cut between the disjoint lower-right cup and upper-left cap at (2,2), and ruled out cuts putting both bends on the same side in that example. The exact declaration compiled against the existing presentation through the shared slot, and its recursive axiom report lists propext, Classical.choice, and Quot.sound.
+
+The owner’s foundational clarification in input.request, recorded under checkpoint universe-scope-clarification-20261202, applies to the small-universe proposition in the final refutation. This definition retains universe-polymorphic parameters. https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/research/universe-scope-adjudication.md
+
+The linked defect report was read in full and matched the repository copy. It records an admissible two-dot zero member of D(1,1) that refutes printed Conjecture 4.4. The new manuscript uses an undotted witness. The definition here uses the printed admissibility conventions, and the report leaves a corrected cocenter-based basis theorem open. https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
 
 ```lean
 def DecoratedBrauerMatchingSet : ∀ (K : Type*) (A : Type*) [_root_.Field K] [_root_.Ring A] [_root_.Algebra K A]
@@ -830,13 +838,13 @@ def DecoratedBrauerMatchingSet : ∀ (K : Type*) (A : Type*) [_root_.Field K] [_
       (fun tile _ rest here => here = beforeTile tile ∧ rest (afterTile tile)) word) first
   let bendOn (a : Endpoint) (tile : Tile) : Prop :=
     match tile.2.2 with
-    | .inl _ => False
+    | .inl _ => _root_.False
     | .inr (.inl b) => b = a
     | .inr (.inr b) => b = a
   let crossingOf (a b : Endpoint) (tile : Tile) : Prop :=
     match tile.2.2 with
     | .inl (x, y) => (x = a ∧ y = b) ∨ (x = b ∧ y = a)
-    | .inr _ => False
+    | .inr _ => _root_.False
   let allowedTile (m : Matching) (tile : Tile) : Prop :=
     match tile.2.2 with
     | .inl (a, b) => a ≠ b
@@ -859,31 +867,40 @@ def DecoratedBrauerMatchingSet : ∀ (K : Type*) (A : Type*) [_root_.Field K] [_
     | .inr _ => _root_.Odd mark.2}
   let isCup (tile : Tile) : Prop :=
     match tile.2.2 with
-    | .inr (.inr _) => True
-    | _ => False
+    | .inr (.inr _) => _root_.True
+    | _ => _root_.False
   let isCap (tile : Tile) : Prop :=
     match tile.2.2 with
-    | .inr (.inl _) => True
-    | _ => False
+    | .inr (.inl _) => _root_.True
+    | _ => _root_.False
+  -- Each cup-cap pair straddles the bubble row, in either vertical order.
   let InBand (lower upper : _root_.List Tile) : Prop :=
-    (∀ tile ∈ lower, ¬ isCup tile) ∧ (∀ tile ∈ upper, ¬ isCap tile)
-  -- The chosen representative includes a cut with all caps below and all cups above.
+    ∀ cupTile ∈ lower ++ upper, ∀ capTile ∈ lower ++ upper,
+      isCup cupTile → isCap capTile →
+      (cupTile ∈ lower ∧ capTile ∈ upper) ∨ (cupTile ∈ upper ∧ capTile ∈ lower)
   let Representative (m : Matching) :=
+    {word : _root_.List Tile //
+      connects (bottom m) (top m) word ∧ NormalWord m word}
+  let Cut (m : Matching) (rep : Representative m) :=
     Σ middle : _root_.List Endpoint,
       {halves : _root_.List Tile × _root_.List Tile //
-        connects (bottom m) middle halves.1 ∧ connects middle (top m) halves.2 ∧
-        NormalWord m (halves.1 ++ halves.2) ∧ InBand halves.1 halves.2}
-  -- Decorations allow every source cut in the chosen word.
+        rep.1 = halves.1 ++ halves.2 ∧
+        connects (bottom m) middle halves.1 ∧ connects middle (top m) halves.2}
+  let Fits (m : Matching) (rep : Representative m) (cut : Cut m rep)
+      (bubbles : _root_.List Bubble) : Prop :=
+    bubbles ≠ [] → InBand cut.2.1.1 cut.2.1.2
   let Decorations (m : Matching) (rep : Representative m) :=
-    Σ marks : StringOf m → Mark, Σ bubbles : _root_.List Bubble, Σ middle : _root_.List Endpoint,
-      {halves : _root_.List Tile × _root_.List Tile //
-        rep.2.1.1 ++ rep.2.1.2 = halves.1 ++ halves.2 ∧
-        connects (bottom m) middle halves.1 ∧ connects middle (top m) halves.2 ∧
-        (bubbles ≠ [] → InBand halves.1 halves.2)}
-  let atBand (m : Matching) (rep : Representative m)
-      (marks : StringOf m → Mark) (bubbles : _root_.List Bubble) : Decorations m rep :=
-    ⟨marks, bubbles, rep.1, rep.2.1,
-      rfl, rep.2.2.1, rep.2.2.2.1, fun _ => rep.2.2.2.2.2⟩
+    Σ marks : StringOf m → Mark, Σ bubbles : _root_.List Bubble,
+      {cut : Cut m rep // Fits m rep cut bubbles}
+  let atCut (m : Matching) (rep : Representative m)
+      (marks : StringOf m → Mark) (bubbles : _root_.List Bubble)
+      (cut : Cut m rep) (fits : Fits m rep cut bubbles) : Decorations m rep :=
+    ⟨marks, bubbles, cut, fits⟩
+  let withoutBubbles (m : Matching) (rep : Representative m)
+      (marks : StringOf m → Mark) : Decorations m rep :=
+    let lastCut : Cut m rep :=
+      ⟨top m, (rep.1, []), (_root_.List.append_nil rep.1).symm, rep.2.1, rfl⟩
+    atCut m rep marks [] lastCut (fun h => _root_.False.elim (h rfl))
   let Diagram (representative : ∀ m : Matching, Representative m) :=
     Σ m : Matching, Decorations m (representative m)
   let renderIn {H : _root_.Nat × _root_.Nat → Type _}
@@ -926,7 +943,7 @@ def DecoratedBrauerMatchingSet : ∀ (K : Type*) (A : Type*) [_root_.Field K] [_
     let row : ∀ n : _root_.Nat, (_root_.Fin n → H (1, 1)) → H (n, n) :=
       _root_.Nat.rec (fun _ => identity 0)
         (fun n preceding atPosition =>
-          tensor (preceding (fun i => atPosition i.castSucc)) (atPosition (_root_.Fin.last n)))
+          tensor (preceding (fun i => atPosition (_root_.Fin.castSucc i))) (atPosition (_root_.Fin.last n)))
     let bubbleMorphism (b : Bubble) : H (0, 0) :=
       stack (stack cup (tensor (identity 1) (tokenWithDots b.1))) cap
     let bubbleRow (bubbles : _root_.List Bubble) : H (0, 0) :=
@@ -937,8 +954,9 @@ def DecoratedBrauerMatchingSet : ∀ (K : Type*) (A : Type*) [_root_.Field K] [_
     -- Multiset.toList chooses one list per permutation class, retaining multiplicities.
     let bubbles : _root_.List Bubble :=
       _root_.Multiset.toList (d.2.2.1 : _root_.Multiset Bubble)
-    let middle := d.2.2.2.1
-    let halves := d.2.2.2.2
+    let cut := d.2.2.2.1
+    let middle := cut.1
+    let halves := cut.2
     let lowerMarks : H (r, r) := row r (fun i =>
       let j := _root_.Fin.castAdd s i
       let partner := m.1 j
@@ -952,7 +970,7 @@ def DecoratedBrauerMatchingSet : ∀ (K : Type*) (A : Type*) [_root_.Field K] [_
     let lowerWord : H (r, middle.length) :=
       shift (by simp [bottom]) rfl (drawWord middle halves.1.1 (bottom m) halves.2.2.1)
     let upperWord : H (middle.length, s) :=
-      shift rfl (by simp [top]) (drawWord (top m) halves.1.2 middle halves.2.2.2.1)
+      shift rfl (by simp [top]) (drawWord (top m) halves.1.2 middle halves.2.2.2)
     stack (stack (stack (stack lowerMarks lowerWord)
       (tensor (identity middle.length) (bubbleRow bubbles))) upperWord) upperMarks
   let P := _root_.AffineFrobeniusBrauerPresentation K A F
@@ -973,35 +991,42 @@ def DecoratedBrauerMatchingSet : ∀ (K : Type*) (A : Type*) [_root_.Field K] [_
   let evaluate (representative : ∀ m : Matching, Representative m) :
       Diagram representative → Hom (r, s) :=
     renderIn (H := Hom) identity cup cap cross dot token (@stack) (@tensor) representative
+  -- The source fixes one normal word for every matching.
+  ∀ givenRepresentative : (∀ m : Matching, Representative m),
   Σ representative : (∀ m : Matching, Representative m),
     Σ render : Diagram representative → Hom (r, s),
       {D : _root_.Set (Hom (r, s)) //
         (∀ d : Diagram representative, render d = evaluate representative d) ∧
         (∀ f : Hom (r, s), f ∈ D ↔ ∃ d : Diagram representative, render d = f) ∧
-        (∀ (m : Matching) (marks : StringOf m → Mark) (bubbles : _root_.List Bubble),
-          render ⟨m, atBand m (representative m) marks bubbles⟩ ∈ D)} := fun K A _ _ _ F JPlus JMinus => by
+        (∀ (m : Matching) (marks : StringOf m → Mark) (bubbles : _root_.List Bubble)
+          (cut : Cut m (representative m)) (fits : Fits m (representative m) cut bubbles),
+          render ⟨m, atCut m (representative m) marks bubbles cut fits⟩ ∈ D) ∧
+        (∀ (m : Matching) (marks : StringOf m → Mark),
+          render ⟨m, withoutBubbles m (representative m) marks⟩ ∈ D) ∧
+        representative = givenRepresentative} := fun K A _ _ _ F JPlus JMinus => by
   intro Eigenspace BPlus BMinus plusHomogeneous minusHomogeneous r s
   intro Endpoint Matching StringOf component bottom top Move Tile inputWires outputWires
   intro beforeTile afterTile connects bendOn crossingOf allowedTile NormalWord
-  intro Label labelValue Mark Bubble isCup isCap InBand Representative Decorations atBand Diagram renderIn
+  intro Label labelValue Mark Bubble isCup isCap InBand Representative Cut Fits
+  intro Decorations atCut withoutBubbles Diagram renderIn
   intro P typeOf Hom identity cup cap cross dot token stack tensor evaluate
-  let representative (m : Matching) : Representative m :=
-    _root_.Classical.choice (by
-      obtain ⟨middle, lower, upper, certified⟩ :=
-        (show ∃ (middle : _root_.List Endpoint) (lower upper : _root_.List Tile),
-        connects (bottom m) middle lower ∧ connects middle (top m) upper ∧
-        NormalWord m (lower ++ upper) ∧ InBand lower upper from
-          _root_.decoratedBrauerMatchingSet_existsBand r s m)
-      exact ⟨⟨middle, ⟨(lower, upper), certified⟩⟩⟩)
-  exact ⟨representative, evaluate representative, _root_.Set.range (evaluate representative), ⟨
-    (show ∀ d : Diagram representative, evaluate representative d = evaluate representative d
+  intro representative
+  let render := evaluate representative
+  let D := _root_.Set.range render
+  exact ⟨representative, render, D, ⟨
+    (show ∀ d : Diagram representative, render d = evaluate representative d
       from fun _ => rfl),
-    (show ∀ f : Hom (r, s), f ∈ _root_.Set.range (evaluate representative) ↔
-      ∃ d : Diagram representative, evaluate representative d = f from fun _ => _root_.Iff.rfl),
-    (show ∀ (m : Matching) (marks : StringOf m → Mark) (bubbles : _root_.List Bubble),
-      evaluate representative ⟨m, atBand m (representative m) marks bubbles⟩ ∈
-        _root_.Set.range (evaluate representative)
-      from fun m marks bubbles => ⟨⟨m, atBand m (representative m) marks bubbles⟩, rfl⟩)⟩⟩
+    (show ∀ f : Hom (r, s), f ∈ D ↔ ∃ d : Diagram representative, render d = f
+      from fun _ => _root_.Iff.rfl),
+    (show ∀ (m : Matching) (marks : StringOf m → Mark) (bubbles : _root_.List Bubble)
+        (cut : Cut m (representative m)) (fits : Fits m (representative m) cut bubbles),
+        render ⟨m, atCut m (representative m) marks bubbles cut fits⟩ ∈ D
+      from fun m marks bubbles cut fits =>
+        ⟨⟨m, atCut m (representative m) marks bubbles cut fits⟩, rfl⟩),
+    (show ∀ (m : Matching) (marks : StringOf m → Mark),
+        render ⟨m, withoutBubbles m (representative m) marks⟩ ∈ D
+      from fun m marks => ⟨⟨m, withoutBubbles m (representative m) marks⟩, rfl⟩),
+    (show representative = representative from rfl)⟩⟩
 ```
 
 Immediate internal dependencies: AffineFrobeniusBrauerPresentation.
@@ -1305,14 +1330,12 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. Ian Xiao, A zero bubble in the affine Frobenius–Brauer basis conjecture, §4, Theorem 4.1, with data and bases (5)–(6) and the statement of the universal conjecture in §1. The literature defect report identifies a two-dot zero member for Samchuck-Schnarch’s printed Conjecture 4.4 and supplies no corrected full basis statement. It reports no defect in the selected Theorem 4.1, which gives the undotted counterexample. https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=3 https://arxiv.org/pdf/2403.09103v2#page=21 https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md
-
-The owner’s FOUNDATIONAL UNIVERSE CLARIFICATION in input.request, recorded in checkpoint universe-scope-clarification-20261202 and docs/research/universe-scope-adjudication.md, specifies a Type 0 encoding for the local universal proposition smallUniverseInstance. This proposition quantifies over all permitted field and algebra data in that universe, both full homogeneous eigenspace bases, and all natural-number boundaries. The existential counterexample fixes the entirely even complex S3 group algebra, identity-coefficient trace, complex-linear inversion, and the two basis ranges. It asserts actual zero membership in the Definition 4.3 set of the unspecialized presented category at (1,1), failure of linear independence, and failure of the basis property. The concrete permitted witness refutes the printed universal conjecture.
-
-The type elaborated through the shared compilation slot against the compiled presentation and concrete data, with DecoratedBrauerMatchingSet supplied by its exact accepted signature at Type 0 as a local parameter because its compiled definition is unavailable. Lean reported propext, Classical.choice, and Quot.sound for this type check. [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+Translation source: article. UNACCEPTED DEPENDENT TYPE CORRECTION FOR ORDINARY NATIVE REVIEWS AFTER THE GIVEN-FAMILY D CORRECTION. Source and source selection are unchanged: Ian Xiao English manuscript §4 Theorem4.1 and its full-source refutation, data/ranges (5)–(6), and §1 original universal basis assertion; original arXiv:2403.09103v2 pp.20–21 fixes complete representative choices before Definition4.3. Preserve the Type0 smallUniverseInstance label and all permitted field/algebra/Frobenius/trace/star/grading/full homogeneous basis/boundary quantifiers. The universal component additionally quantifies every supplied certified complete representative family, using the exact proposed D domain via a local transparent argument-type extractor. The concrete existential retains the same actual complex S3 algebra, trace/involution/grading identities, full positive and negative basis ranges and all prior zero/nonindependence/nonbasis conclusions; it now also requires an actual certified complete (1,1) representative family producing those conclusions. That existential is an obligation to construct a family, not an implication assuming a family exists, and cannot be discharged by an empty choice domain. The local empty-word family for the two-endpoint matching suffices; no all-boundary matching algorithm or global existsBand is introduced. The same family is passed to the actual D constructor throughout. Source quotient, fixed Multiset.toList ordering, multiplicities and set-valued basis predicate remain unchanged; no scalar shadow, representation model, vanishing or faithfulness is assumed. The stronger allchoices ThroughString result can be instantiated after constructing this actual family. This is an uncompiled theorem type with value null, not proof evidence or native acceptance. https://arxiv.org/pdf/2403.09103v2#page=21 https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=3 [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
 
 ```lean
-theorem RefutationOfThePrintedUniversalConjecture : let LinearOperations (K : Type) := Σ V : Type, V × (V → V → V) × (K → V → V)
+theorem RefutationOfThePrintedUniversalConjecture : let representativeFamilyType {I : Type} {Output : I → Type}
+    (_constructor : (i : I) → Output i) : Type := I
+let LinearOperations (K : Type) := Σ V : Type, V × (V → V → V) × (K → V → V)
 let homOperations (K A : Type) [_root_.Field K] [_root_.Ring A] [_root_.Algebra K A]
     (F : _root_.SymmetricInvolutiveFrobeniusData K A) (b : _root_.Nat × _root_.Nat) :
     LinearOperations K :=
@@ -1347,9 +1370,11 @@ let decoratedSet (K A : Type) [_root_.Field K] [_root_.Ring A] [_root_.Algebra K
     (negative : _root_.Module.Basis JMinus K (_root_.Module.End.eigenspace F.2.2.1 (-1)))
     (plusHomogeneous : ∀ i : JPlus, ∃ p : _root_.ZMod 2, (positive i : A) ∈ F.1 p)
     (minusHomogeneous : ∀ i : JMinus, ∃ p : _root_.ZMod 2, (negative i : A) ∈ F.1 p)
-    (r s : _root_.Nat) : _root_.Set (homOperations K A F (r, s)).1 :=
-  (_root_.DecoratedBrauerMatchingSet K A F JPlus JMinus positive negative
-    plusHomogeneous minusHomogeneous r s).2.2.1
+    (r s : _root_.Nat) :=
+  let constructD := _root_.DecoratedBrauerMatchingSet K A F JPlus JMinus positive negative
+    plusHomogeneous minusHomogeneous r s
+  fun (givenRepresentative : representativeFamilyType constructD) =>
+    (constructD givenRepresentative).2.2.1
 let smallUniverseInstance : Prop :=
   ∀ (K A : Type 0) [_root_.Field K] [_root_.Ring A] [_root_.Algebra K A]
     (F : _root_.SymmetricInvolutiveFrobeniusData K A) (JPlus JMinus : Type 0)
@@ -1358,8 +1383,11 @@ let smallUniverseInstance : Prop :=
     (plusHomogeneous : ∀ i : JPlus, ∃ p : _root_.ZMod 2, (positive i : A) ∈ F.1 p)
     (minusHomogeneous : ∀ i : JMinus, ∃ p : _root_.ZMod 2, (negative i : A) ∈ F.1 p)
     (r s : _root_.Nat),
+    ∀ givenRepresentative : representativeFamilyType
+      (decoratedSet K A F JPlus JMinus positive negative plusHomogeneous minusHomogeneous r s),
     isBasis K (homOperations K A F (r, s))
-      (decoratedSet K A F JPlus JMinus positive negative plusHomogeneous minusHomogeneous r s)
+      (decoratedSet K A F JPlus JMinus positive negative plusHomogeneous minusHomogeneous r s
+        givenRepresentative)
 let G := _root_.Equiv.Perm (_root_.Fin 3)
 let A := _root_.MonoidAlgebra _root_.Complex G
 let data := _root_.ComplexS3GroupAlgebraData
@@ -1386,10 +1414,12 @@ let grading : _root_.ZMod 2 → _root_.Submodule _root_.Complex A := data.2.2.2.
     _root_.Eq.mpr (_root_.congrArg (fun S : _root_.Submodule _root_.Complex A => x ∈ S) degreeZero)
       _root_.Submodule.mem_top
   let H := homOperations _root_.Complex A F (1, 1)
-  let D := decoratedSet _root_.Complex A F (_root_.Fin 5) (_root_.Fin 1) positive negative
+  let choicesD := decoratedSet _root_.Complex A F (_root_.Fin 5) (_root_.Fin 1) positive negative
     (fun i => ⟨0, allEven (positive i : A)⟩)
     (fun i => ⟨0, allEven (negative i : A)⟩) 1 1
-  H.2.1 ∈ D ∧ ¬ independent _root_.Complex H D ∧ ¬ isBasis _root_.Complex H D)) ∧
+  ∃ givenRepresentative : representativeFamilyType choicesD,
+    let D := choicesD givenRepresentative
+    H.2.1 ∈ D ∧ ¬ independent _root_.Complex H D ∧ ¬ isBasis _root_.Complex H D)) ∧
 ¬ smallUniverseInstance
 ```
 
@@ -1483,14 +1513,12 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. Ian Xiao’s English manuscript, §4, setup and Theorem 4.1 proof steps 2–3, with the concrete data and bases in (5)–(6) and the closure in (4). The selected endpoint states that the vertical (1,1) representative with the unit token and zero dots at the bottom and one undotted a-bubble on its right represents a member of D(1,1) equal to the zero endomorphism of I. The tensor expression places the single undotted positive-label bubble to the right of the through-string. Membership is in the morphism set of Definition 4.3. The owner clarification in input.request calls for the identity-coefficient trace, complex-linear inversion, homogeneous bases of the full involution eigenspaces and equality in the unspecialized presented category. https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=4 https://arxiv.org/pdf/2403.09103v2#page=20
-
-The checked literature defect report records a two-dot counterexample to the printed original Conjecture 4.4 and leaves a corrected full basis statement open. The selected undotted endpoint stands as stated in the English manuscript. https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md
-
-The endpoint type elaborated through the shared compilation slot using the exact compiled presentation checkpoint and the accepted RightTokenClosure and DecoratedBrauerMatchingSet signatures at the required universes as local parameters pending their verified definitions. [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
+Translation source: article. UNACCEPTED DEPENDENT TYPE CORRECTION FOR ORDINARY NATIVE REVIEWS AFTER THE GIVEN-FAMILY D CORRECTION. Source and source selection are unchanged: Ian Xiao English manuscript §4 Theorem4.1 proof steps2–3, with actual data/ranges (5)–(6) and closure (4); original arXiv:2403.09103v2 pp.20–21 fixes representative choices before Definition4.3. The generic witnessStatement retains the same F/degree-zero/pure-even/full basis data, the same concrete outer F/trace/star/grading equalities and exact basis ranges, and the original unit-label and a-label existence conclusions outside the new family quantifier. Its final result now holds for every supplied certified complete (1,1) representative family. A local transparent representativeFamilyType extracts only the first argument type of the actual proposed D constructor; it adds no geometry alias, theorem assumption or model. The chosen family is passed directly to D. Renderer/set projections and the actual tensor/bubble zero, bare-diagram and membership conclusions are unchanged. The new last D certificate supplies chosen=given if proof transport is needed; the earlier atBand membership certificate now has its final .1 projection. No zero relation, faithfulness or desired geometry is assumed beyond the exact certified source input. This draft has value null and has not been compiled or accepted. No native proof credit is granted. https://arxiv.org/pdf/2403.09103v2#page=20 https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf#page=4 [Defect report](https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md).
 
 ```lean
-theorem DecoratedThroughStringWithZeroBubble : let witnessStatement (K A : Type) [_root_.Field K] [_root_.Ring A] [_root_.Algebra K A]
+theorem DecoratedThroughStringWithZeroBubble : let representativeFamilyType {I : Type} {Output : I → Type}
+    (_constructor : (i : I) → Output i) : Type := I
+let witnessStatement (K A : Type) [_root_.Field K] [_root_.Ring A] [_root_.Algebra K A]
     (F : _root_.SymmetricInvolutiveFrobeniusData K A)
     (degreeZero : F.1 0 = ⊤) (purelyEven : F.1 1 = ⊥)
     (positive : _root_.Module.Basis (_root_.Fin 5) K (_root_.Module.End.eigenspace F.2.2.1 1))
@@ -1499,7 +1527,7 @@ theorem DecoratedThroughStringWithZeroBubble : let witnessStatement (K A : Type)
   let allEven (z : A) : z ∈ F.1 0 :=
     _root_.Eq.mpr (_root_.congrArg (fun S : _root_.Submodule K A => z ∈ S) degreeZero)
       _root_.Submodule.mem_top
-  let D := _root_.DecoratedBrauerMatchingSet K A F (_root_.Fin 5) (_root_.Fin 1)
+  let constructD := _root_.DecoratedBrauerMatchingSet K A F (_root_.Fin 5) (_root_.Fin 1)
     positive negative
     (fun i => ⟨0, allEven (positive i : A)⟩)
     (fun i => ⟨0, allEven (negative i : A)⟩) 1 1
@@ -1520,8 +1548,10 @@ theorem DecoratedThroughStringWithZeroBubble : let witnessStatement (K A : Type)
   let tensorOnUnit := @tensor 1 1 0 0
   (_root_.Exists fun iOne : _root_.Fin 5 => (positive iOne : A) = 1) ∧
   (_root_.Exists fun iA : _root_.Fin 5 => (positive iA : A) = a) ∧
-  result (Hom (1, 1)) D.2.2.1 (tensorOnUnit (token 1) b)
-    (tensorOnUnit identity b) (zero (1, 1))
+  ∀ givenRepresentative : representativeFamilyType constructD,
+    let D := constructD givenRepresentative
+    result (Hom (1, 1)) D.2.2.1 (tensorOnUnit (token 1) b)
+      (tensorOnUnit identity b) (zero (1, 1))
 let G := _root_.Equiv.Perm (_root_.Fin 3)
 let A := _root_.MonoidAlgebra _root_.Complex G
 let data := _root_.ComplexS3GroupAlgebraData

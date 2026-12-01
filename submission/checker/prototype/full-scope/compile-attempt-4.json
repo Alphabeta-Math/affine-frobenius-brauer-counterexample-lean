@@ -1,0 +1,32 @@
+{
+  "command": [
+    "systemd-run",
+    "--user",
+    "--wait",
+    "--pipe",
+    "--quiet",
+    "--unit=brauer-fullscope-elaboration-4",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "--property=MemoryMax=6G",
+    "--property=MemorySwapMax=0",
+    "--working-directory=/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker",
+    "flock",
+    "-n",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--kill-after=5s",
+    "150s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-o",
+    "prototype/full-scope/Statement.olean",
+    "prototype/full-scope/statements/arxiv-2403.09103.lean"
+  ],
+  "started_at_utc": "2026-12-01T22:40:10.731811+00:00",
+  "finished_at_utc": "2026-12-01T22:40:10.765786+00:00",
+  "exit_code": 1
+}

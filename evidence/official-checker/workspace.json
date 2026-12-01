@@ -1,0 +1,15 @@
+{
+  "prepared_at_utc": "2026-12-01T22:57:04.755506+00:00",
+  "upstream_commit": "b19f4939a2a43b75b6d14d27b0a2d2d1706ed818",
+  "worktree": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/.lake/lefttosolve-open-math-agents",
+  "tracked_tree_clean": true,
+  "formal_conjectures": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/.lake/lefttosolve-formal-conjectures",
+  "statement_sha256": "6309d09d9a9a5debb143dd95c951a7d1e5540c388df820ede897a87211fdf74e",
+  "source_files": {
+    "tools/check.sh": "03997bded097075142ab95571f088482a7136b2c1c642ec0d03b4ca8f43b2018",
+    "tools/lint.py": "5a5dc580e29a3cab0bca9094f77480545baa07dab2f3431c7a02370291b1814c",
+    "data/catalog.json": "3aca811ce338ddba582cd46aef321c3e9fe165220c77207201d3c25a21e9970e",
+    "data/extra.json": "e48871bb7f1b00596561f85b02328f17b5991562b57fbbd0fe9cc932d7a56a0a"
+  },
+  "scope": "Real upstream checker and catalogue; copied only the exact new statement into an otherwise clean, detached sparse checkout. No PR/submission."
+}

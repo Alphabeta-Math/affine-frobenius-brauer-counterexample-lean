@@ -1,0 +1,19 @@
+{
+  "status": "passed_statement_elaboration_only",
+  "exit_code": 0,
+  "recorded_at_utc": "2026-12-01T23:05:34.223370+00:00",
+  "command": "systemd-run --user --scope --quiet --slice=leanworkflow-f8952ffa841e1be6.slice env OMA_FC=/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/.lake/lefttosolve-formal-conjectures LEAN_NUM_THREADS=1 flock /run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock timeout --kill-after=5s 240s bash tools/check.sh statements/arxiv-2403.09103.lean /home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/official-checker/statement-verdict.json",
+  "cwd": ".lake/lefttosolve-open-math-agents",
+  "source_sha256": "6309d09d9a9a5debb143dd95c951a7d1e5540c388df820ede897a87211fdf74e",
+  "files": {
+    "workspace.json": "583dbea08c067454e8b2c777bfa8f6f0b8abfb6be3fa0c9d004f7b6a8286b50c",
+    "statement-verdict.json": "9976937903e9450c48471be6dc47d7ba0e2d7e6d622191d9b9f0135bc59f4790",
+    "statement-run.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "limits": [
+    "Official checker only establishes elaboration for a statement; human translation review remains required.",
+    "The one question placeholder is expected and is not usable as proof evidence.",
+    "No closed disproof, native proof credit, PR, site acceptance or publication is conferred.",
+    "Official check.sh captures compiler output internally and includes its own final 6000-character tail in the verdict."
+  ]
+}
