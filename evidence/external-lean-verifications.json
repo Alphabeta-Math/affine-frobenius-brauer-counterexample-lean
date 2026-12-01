@@ -1,0 +1,59 @@
+{
+  "InversionEigenspaceDescription": {
+    "status": "Exact accepted endpoint checked in local support harness; native proof credit not granted",
+    "localIntegration": "Adopt docs/research/prototypes/s3-eigenspaces/support-snippet.lean.txt after importing the actual native ComplexS3GroupAlgebraData supplier; use by exact S3Eigenspaces.inversion_eigenspaces. Do not import the standalone harness directly: it contains a duplicate root data definition. Its accepted data type/value and endpoint match. Native module must compile and pass its own axiom audit/link verification.",
+    "sources": [
+      {
+        "declaration": "S3Eigenspaces.inversion_eigenspaces (exact InversionEigenspaceDescription_checked wrapper)",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "b79466287cd5dae6cd03293ff11aa8d2b8848d19",
+        "sourceUrl": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/b79466287cd5dae6cd03293ff11aa8d2b8848d19/docs/research/prototypes/s3-eigenspaces/S3Eigenspaces.lean",
+        "verificationUrl": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/b79466287cd5dae6cd03293ff11aa8d2b8848d19/docs/research/prototypes/s3-eigenspaces/receipt.json"
+      }
+    ],
+    "receipt": "docs/research/prototypes/s3-eigenspaces/receipt.json",
+    "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+    "sourceSha256": "7aaf0afdd23af87d2751cf10c5e9300aaf1302fa561fef236ad5a6d5b336f04f",
+    "oleanSha256": "ccb5903a7b8958869f6fd1742225a699c295192073056702d7157b7bfabd8a77"
+  },
+  "RegularInductionGroupDotAndInverseBend": {
+    "status": "Exact owner module closure imported and audited; native endpoint still requires proof",
+    "localIntegration": "The pinned64-module source closure is already in vendor/mackey-core and matching artifacts are installed. Target-specific itemImports are configured. Reuse actual eligible-dot, upward drawing evaluation, inversion and cup/cap declarations; no upstream rebuild. These do not assert a faithful comparison with the target Brauer category.",
+    "sources": [
+      {
+        "declaration": "MackeyDiagrams.DotLabel.upDrawing_basis",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+        "sourceUrl": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/DotLabels.lean",
+        "verificationUrl": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/b79466287cd5dae6cd03293ff11aa8d2b8848d19/evidence/owner-reuse/replay.json"
+      },
+      {
+        "declaration": "MackeyDiagrams.AlgebraUpDot.eval_apply",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+        "sourceUrl": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/AlgebraDot.lean",
+        "verificationUrl": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/b79466287cd5dae6cd03293ff11aa8d2b8848d19/evidence/owner-reuse/replay.json"
+      },
+      {
+        "declaration": "CupCapDotSlides",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+        "sourceUrl": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/CupCapDotSlides.lean",
+        "verificationUrl": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/b79466287cd5dae6cd03293ff11aa8d2b8848d19/evidence/owner-reuse/replay.json"
+      }
+    ]
+  },
+  "RightTokenClosure": {
+    "status": "Optional checked categorical core support; not the full source quotient or native endpoint",
+    "localIntegration": "The generic cup_slide_of_cap_slide helper and concrete core quotient calculation are available in docs/research/prototypes/PresentedCore.lean. Adapt the short mate proof or check the required forward interpretation into the actual reviewed full presentation. Do not replace that presentation by the core, assume faithfulness, or assume cup-slide/cyclicity as generators. Read the exact scope in adjacent README.",
+    "sources": [
+      {
+        "declaration": "BrauerPrototype.cup_slide_of_cap_slide; CategoryTheory.RawMonoidal.cup_slide; CategoryTheory.RawMonoidal.bubble_cyclic",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "b79466287cd5dae6cd03293ff11aa8d2b8848d19",
+        "sourceUrl": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/b79466287cd5dae6cd03293ff11aa8d2b8848d19/docs/research/prototypes/PresentedCore.lean",
+        "verificationUrl": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/b79466287cd5dae6cd03293ff11aa8d2b8848d19/docs/research/prototypes/presented-core-receipt.json"
+      }
+    ]
+  }
+}
