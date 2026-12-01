@@ -1,0 +1,339 @@
+{
+  "ok": true,
+  "time_utc": "2026-12-01T19:19:19.873735+00:00",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+  "module_count": 64,
+  "actions": [
+    {
+      "module": "MackeyDiagrams.Embedding",
+      "action": "reused",
+      "olean_sha256": "823cca1321a38370613bba2678e0fea17dc57b12f42cfe5f472c6fdd402a71a1"
+    },
+    {
+      "module": "MackeyDiagrams.Biset",
+      "action": "reused",
+      "olean_sha256": "b67dae267e2b408f732b588f897b196d95af6794260eca2917f4a9f9ae2f583f"
+    },
+    {
+      "module": "MackeyDiagrams.Linear",
+      "action": "reused",
+      "olean_sha256": "8417fc43954595ac131e0fc55b41345c2806540fe6a70271ab4d1d96793f3d3d"
+    },
+    {
+      "module": "MackeyDiagrams.Balanced",
+      "action": "reused",
+      "olean_sha256": "5cbf1117080861e26c4fef869cf8cbfdb8a99881d208c36d9d5ddad9684bad77"
+    },
+    {
+      "module": "MackeyDiagrams.Dot",
+      "action": "reused",
+      "olean_sha256": "92803853248d9da687837698cdd85c7528b2a5bf7d1b3f5dcd4d4619928bef6b"
+    },
+    {
+      "module": "MackeyDiagrams.Generators",
+      "action": "reused",
+      "olean_sha256": "2a5b6a66f847e107ae2f5e66728d7d5a78e755f44ece90d8fc4a4b6013557f29"
+    },
+    {
+      "module": "MackeyDiagrams.Trace",
+      "action": "reused",
+      "olean_sha256": "78513adc24ca13102f087a63fc48086c994c58417186d8072cbee33fbeede69a"
+    },
+    {
+      "module": "MackeyDiagrams.Transfer",
+      "action": "reused",
+      "olean_sha256": "fbfb7053b656c4d6305d9ded79528e9313b9d802de89932fc43c8c5b3b3feca0"
+    },
+    {
+      "module": "MackeyDiagrams.Mixed",
+      "action": "reused",
+      "olean_sha256": "ba34bf713ccd3febc584ecd8b3b2dad7a22a2732219c2455943de1d4e6800816"
+    },
+    {
+      "module": "MackeyDiagrams.Associator",
+      "action": "reused",
+      "olean_sha256": "f555ebaf6489d36cc5af839bd4de463303c300b81f23129a279ab494ef4cc586"
+    },
+    {
+      "module": "MackeyDiagrams.Unitors",
+      "action": "reused",
+      "olean_sha256": "9294229973e500503f383c892e0b9f5f787f54d559e0569c13dc0512b3f1425e"
+    },
+    {
+      "module": "MackeyDiagrams.Diagram",
+      "action": "reused",
+      "olean_sha256": "47224a5b8953c46572123d150e94dc84a458eddeb93e70f813b7d5e5162e87ec"
+    },
+    {
+      "module": "MackeyDiagrams.Identities",
+      "action": "reused",
+      "olean_sha256": "f657dde72a1f015c793b4a415d4c4eede70acde94179f1b5982eb6b6ea47689a"
+    },
+    {
+      "module": "MackeyDiagrams.MixedIdentities",
+      "action": "reused",
+      "olean_sha256": "e1db08e735fb5541bea350ec25213eb8b4d66f82b01dad698e8fbc874edff8bc"
+    },
+    {
+      "module": "MackeyDiagrams.Parallel",
+      "action": "reused",
+      "olean_sha256": "910fbdf9ce4d0c9a222190666df48c3ee5f79d7605d72ef96934e0afeb7c81a5"
+    },
+    {
+      "module": "MackeyDiagrams.ParallelDown",
+      "action": "reused",
+      "olean_sha256": "4cd7b0477d0bacbe55df6386966c7338c22248dfa53f3a6be5eb478a80103937"
+    },
+    {
+      "module": "MackeyDiagrams.CupCapIdentities",
+      "action": "reused",
+      "olean_sha256": "ba03c60654c19563673c4f272085d90763a744173cd88cea743f81a98bf97bba"
+    },
+    {
+      "module": "MackeyDiagrams.LinearDots",
+      "action": "reused",
+      "olean_sha256": "f8cb3816045db3d9f059138441ac8b7f583f220a15f4e4f22359a9037d68bd56"
+    },
+    {
+      "module": "MackeyDiagrams.AlgebraDot",
+      "action": "reused",
+      "olean_sha256": "54bf98c71aa4057d571b4ef84a366595557e4c79e6cbee81188c517c727efa2a"
+    },
+    {
+      "module": "MackeyDiagrams.BentVertices",
+      "action": "reused",
+      "olean_sha256": "5fafefd960b55782530092189face67aa59dce601225e260417b796e707e970a"
+    },
+    {
+      "module": "MackeyDiagrams.ScopedCup",
+      "action": "reused",
+      "olean_sha256": "4b7f371ea2f66efc0d0e0446f2f3da7cde17dfbf785d38789705ce288cb5f231"
+    },
+    {
+      "module": "MackeyDiagrams.ScopedCupEquivariance",
+      "action": "reused",
+      "olean_sha256": "496ee4812522913fe19a1a9988f8dfbf1821c7dbb5916973e277494d9118be07"
+    },
+    {
+      "module": "MackeyDiagrams.ScopedCupFinite",
+      "action": "reused",
+      "olean_sha256": "352514ee6aab1af958d605c47c8c42f0d361c06ea048ee343286b7608d7df52f"
+    },
+    {
+      "module": "MackeyDiagrams.Boundary",
+      "action": "reused",
+      "olean_sha256": "9a684e92bedf13b8db727f1e3f74d11ae03542dbe6ab4e09e093b3204954502b"
+    },
+    {
+      "module": "MackeyDiagrams.HorizontalComposition",
+      "action": "reused",
+      "olean_sha256": "6ae9108b8b360c364d39eade8108c644c6cdcd3e4085322aba3ce72aeb63f1ce"
+    },
+    {
+      "module": "MackeyDiagrams.BoundaryEvaluation",
+      "action": "reused",
+      "olean_sha256": "1335e2d7894b8379b3078ba6a9d382df247c19d687b4976246cf9e47319a61e2"
+    },
+    {
+      "module": "MackeyDiagrams.Replacement",
+      "action": "reused",
+      "olean_sha256": "466744bd5f83decc82c28f70b50a4031ab291a26b34d19198cb7c0d527f621e3"
+    },
+    {
+      "module": "MackeyDiagrams.DotSlideObstruction",
+      "action": "reused",
+      "olean_sha256": "da92cbba191cff540618980c7ad4cd310d8e58fefcf496e9132545d0ecc6b2b7"
+    },
+    {
+      "module": "MackeyDiagrams.MixedProjectionExpansion",
+      "action": "reused",
+      "olean_sha256": "950f82894cc7d4f7b49cb98ccc79eb66ad228a98202073caa20d135e67a5ea63"
+    },
+    {
+      "module": "MackeyDiagrams.StructuralBasis",
+      "action": "reused",
+      "olean_sha256": "b11e7d1ad1e9f7370170e376cc255301e2be19b595977d7990c1dccb775aa903"
+    },
+    {
+      "module": "MackeyDiagrams.ProjectionFiber",
+      "action": "reused",
+      "olean_sha256": "36c67673565a88f84adcc3c0bd22b57240823eb2731f7654a2de8a68be79472a"
+    },
+    {
+      "module": "MackeyDiagrams.DotChain",
+      "action": "reused",
+      "olean_sha256": "26a7ab71d7dace6a4281e04de606b80f171582e565fc86b40bb990d1428cf7e7"
+    },
+    {
+      "module": "MackeyDiagrams.ParallelDotChain",
+      "action": "reused",
+      "olean_sha256": "e55fed353eb69de7b10298b23e4a67d44846266472359496bf2b0a2694fdd0c3"
+    },
+    {
+      "module": "MackeyDiagrams.ProjectionDotChain",
+      "action": "reused",
+      "olean_sha256": "8463d0449d4575d19c266fcae7f1eda09de409d3390ca5604463f6c0c9b3c001"
+    },
+    {
+      "module": "MackeyDiagrams.RightCurlLabels",
+      "action": "reused",
+      "olean_sha256": "837c0ece0ce560bc2502234f9d1f5679b1019906a337e53797f5a2a68fa853be"
+    },
+    {
+      "module": "MackeyDiagrams.Trivalent",
+      "action": "reused",
+      "olean_sha256": "64a0cfacb9f8930568e89007d9bde193c3a9ba4defdc1208017a32a4ad095c76"
+    },
+    {
+      "module": "MackeyDiagrams.DrawingShape",
+      "action": "reused",
+      "olean_sha256": "37513dfd8e167af3d431ced4726282089a6c13de44933329f8d8f47c9686dc0d"
+    },
+    {
+      "module": "MackeyDiagrams.OrdinaryCupTrace",
+      "action": "reused",
+      "olean_sha256": "838e41e0b231bee4281b16992b8ee080d0ecb74ba5351c821e8ab2fc0110ae11"
+    },
+    {
+      "module": "MackeyDiagrams.LinearDotComposition",
+      "action": "reused",
+      "olean_sha256": "8aaddedc744a1ab89828a573741ccf2c366980fa489315eddb32953dbe5af012"
+    },
+    {
+      "module": "MackeyDiagrams.ParallelComposition",
+      "action": "reused",
+      "olean_sha256": "ce9501a3ab2918c1aa5a38fd633d0958aa34db2d44435d9525fc5dbe17a66e37"
+    },
+    {
+      "module": "MackeyDiagrams.ParallelUnit",
+      "action": "reused",
+      "olean_sha256": "ee74a7500ef9a966de20efad2bbedfc4d0a3eaa86d51668ecf13d207b75a5520"
+    },
+    {
+      "module": "MackeyDiagrams.MackeySummand",
+      "action": "reused",
+      "olean_sha256": "68c9b47dfb4b0a45d8c0aae132e16b5c41505b5b89894e7296636eadc99c830a"
+    },
+    {
+      "module": "MackeyDiagrams.MackeyOrthogonality",
+      "action": "reused",
+      "olean_sha256": "2a1b36bdf32abd1a132d543e50bd878b89f726a7c845999d9c21f3768c0db2f7"
+    },
+    {
+      "module": "MackeyDiagrams.MackeyDirectSum",
+      "action": "reused",
+      "olean_sha256": "d1e6d01da5393fbc9bc49221fff087dcd5193fd74e42c66106fc92b21b9e6e7f"
+    },
+    {
+      "module": "MackeyDiagrams.DotLabels",
+      "action": "reused",
+      "olean_sha256": "9f962486ce22a47f2c31728767eb7dbb590cc6a561910cf0e6abd96c38520040"
+    },
+    {
+      "module": "MackeyDiagrams.PlanarShape",
+      "action": "reused",
+      "olean_sha256": "ba8a3a3df6d537659f788bea403d9eb428bcf264cdf24ec176e060348aad8f6a"
+    },
+    {
+      "module": "MackeyDiagrams.LanguageChecks",
+      "action": "reused",
+      "olean_sha256": "aa68ee83815205eb7b753f0bbcf880d0cee8b8ae86b20f4950ff91d9966a13a5"
+    },
+    {
+      "module": "MackeyDiagrams.IndexedDrawing",
+      "action": "reused",
+      "olean_sha256": "e415c24a686e3f87b3b535bb83575f494b6b6a6fe7551a8727466c5c5e1ea307"
+    },
+    {
+      "module": "MackeyDiagrams.PointwiseIndexedDrawing",
+      "action": "reused",
+      "olean_sha256": "208a49d90355fc51699ad266dbcd6c6d2d66c95b90630c54537bd6c03dd1edda"
+    },
+    {
+      "module": "MackeyDiagrams.PointwiseIndexedBimodule",
+      "action": "reused",
+      "olean_sha256": "7a3d6b65e36b090ed826965cc904aaa63fbc559e7b18ef843fb746e77b74dca1"
+    },
+    {
+      "module": "MackeyDiagrams.DiagramVectorSpace",
+      "action": "reused",
+      "olean_sha256": "af2f33c3fe87358ab1ce88c8a230a60ff27224ec8eca44ab3ef6178d274844b4"
+    },
+    {
+      "module": "MackeyDiagrams.DiagramAlgebra",
+      "action": "reused",
+      "olean_sha256": "084969f204c9a3d36e7db74a5bbfb099aeebb3651a49c815f4807a2f8e7b183f"
+    },
+    {
+      "module": "MackeyDiagrams.IndexedQuotient",
+      "action": "reused",
+      "olean_sha256": "de4add56ae223a8fec30bb128af63f4d661255e16658c953aaf768661bc85022"
+    },
+    {
+      "module": "MackeyDiagrams.DiagramComposition",
+      "action": "reused",
+      "olean_sha256": "5c6bcf1ae38a4452ee94b8e2a64f593041ee12f9205f0ca50e85ce8efb361e80"
+    },
+    {
+      "module": "MackeyDiagrams.BlockAlgebra",
+      "action": "reused",
+      "olean_sha256": "649f57e0a77d2502d5fb9a4e84b5c89f2328382d44b8052e423e68c7f8ec903d"
+    },
+    {
+      "module": "MackeyDiagrams",
+      "action": "reused",
+      "olean_sha256": "c7ef7381d23b594b4610f69c0abf46bf9be4a2a04b7e8e945398a3b979716c2c"
+    },
+    {
+      "module": "Proofs.Bimodule",
+      "action": "reused",
+      "olean_sha256": "bc8c0146b287e19222eb5598497008bcc93179444d266e0b78f28743faab66a1"
+    },
+    {
+      "module": "Proofs.ConjugationEmbeddingCentralizerCoset",
+      "action": "reused",
+      "olean_sha256": "2668c7680bfe2bb141a92482680e782e79a757ee1813e0688129c40339bcfe14"
+    },
+    {
+      "module": "Proofs.ModuleTensorUniversalProperty",
+      "action": "reused",
+      "olean_sha256": "05b6721ec86a3184d4247d685e08d31cb0e00853dc89e7670dfb1e419b0f4178"
+    },
+    {
+      "module": "Proofs.InductionRestrictionBimoduleStrands",
+      "action": "reused",
+      "olean_sha256": "8d505b3b05d44dc08383bbf38f638babe7f97410d3ff89ebdfb04cece9c7e8fe"
+    },
+    {
+      "module": "Proofs.GroupElementDotCriterion",
+      "action": "reused",
+      "olean_sha256": "36d71d81a3d084d7d46b1e988d6f9fbe6a5c4d725a7c73c64e08f19b3ce21c93"
+    },
+    {
+      "module": "Proofs.InductionRestrictionAdjunction",
+      "action": "reused",
+      "olean_sha256": "b3b7f5388b48269901bed98b3068f4c232e0bdc846946d737c778f34dfd4ad5e"
+    },
+    {
+      "module": "Proofs.FiniteIndexReverseAdjunction",
+      "action": "reused",
+      "olean_sha256": "ae31ab1b7f19def08e4c9ba106a57912b4de10c8c67ce00fc12aa5df6a95b614"
+    },
+    {
+      "module": "Proofs.CupCapDotSlides",
+      "action": "reused",
+      "olean_sha256": "56d16bd8cacdcee248a09fab04a0c1e0cdf6d3b4c53c860e117d0c3b67fb572a"
+    }
+  ],
+  "audit_command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "evidence/owner-reuse/Audit.lean"
+  ],
+  "audit_sha256": "a21fee490ba2fdd31ada7c4da08ee03e5428d7dfbf4d070ddbd62f0955249175",
+  "audit_log_sha256": "261d01182197a10b3ddd8e4363599e7316992c918b3245eba5f2c81d992a0435",
+  "native_endpoint_credit": false
+}

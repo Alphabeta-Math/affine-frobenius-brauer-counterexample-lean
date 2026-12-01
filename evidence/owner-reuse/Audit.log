@@ -1,0 +1,5 @@
+'MackeyDiagrams.DotLabel.upDrawing_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.DotLabel.downDrawing_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.AlgebraUpDot.eval_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.Dot.inverse' depends on axioms: [propext]
+'CupCapDotSlides' depends on axioms: [propext, Classical.choice, Quot.sound]

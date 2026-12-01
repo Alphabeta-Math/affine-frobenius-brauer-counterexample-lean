@@ -1,0 +1,591 @@
+{
+  "repository": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+  "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+  "seeds": [
+    "MackeyDiagrams.DotLabels",
+    "MackeyDiagrams.AlgebraDot",
+    "Proofs.CupCapDotSlides"
+  ],
+  "module_count": 64,
+  "mode": "Exact source and actual existing artifact copies; no upstream rebuild, no native endpoint credit. Root Lake/import configuration still awaits a controlled native-worker checkpoint.",
+  "modules": [
+    {
+      "module": "MackeyDiagrams",
+      "source": "vendor/mackey-core/MackeyDiagrams.lean",
+      "source_sha256": "0081cc917c6f2e32e1617506a83b98e7ec9d5d37178eab5e4e21240934c2af47",
+      "artifacts": {
+        "olean": "c7ef7381d23b594b4610f69c0abf46bf9be4a2a04b7e8e945398a3b979716c2c",
+        "olean.hash": "daaa71907a5b4c0bc533c9769c819412dd41c29ddca693eaa1f295f01af9108f"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.AlgebraDot",
+      "source": "vendor/mackey-core/MackeyDiagrams/AlgebraDot.lean",
+      "source_sha256": "4be5488dedff5b8fec0b4385b805f92476a0d533124e4b15210f01b8512cf596",
+      "artifacts": {
+        "olean.hash": "71f965e112f87e91adc2c491c1b4afcee2163953cbc5fefc53dba7be2786497f",
+        "olean": "54bf98c71aa4057d571b4ef84a366595557e4c79e6cbee81188c517c727efa2a"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Associator",
+      "source": "vendor/mackey-core/MackeyDiagrams/Associator.lean",
+      "source_sha256": "435ba63a12852052e15b4a0aa42800e77de61eb15d85a7ca8a36314603302403",
+      "artifacts": {
+        "olean": "f555ebaf6489d36cc5af839bd4de463303c300b81f23129a279ab494ef4cc586",
+        "olean.hash": "e790454e12ffcdcad48b4c3e1faae035114fd2549955c3fd8dad0e39bd196fd4"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Balanced",
+      "source": "vendor/mackey-core/MackeyDiagrams/Balanced.lean",
+      "source_sha256": "c9bc152a75161903bbd1e32f5145c4c58d11398ae806b1ac426fe30dd228beb3",
+      "artifacts": {
+        "olean": "5cbf1117080861e26c4fef869cf8cbfdb8a99881d208c36d9d5ddad9684bad77",
+        "olean.hash": "9a1c34e42bfebb2232f5fe03214daba10ee4645c62bdbcd25eeffb91f68868fa"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.BentVertices",
+      "source": "vendor/mackey-core/MackeyDiagrams/BentVertices.lean",
+      "source_sha256": "6a05964d782a0700a5adc98fd158b8eab16a50931cc4e372a37feedfff6b820c",
+      "artifacts": {
+        "olean.hash": "e764c0badb7ae567360f6f83e55044bab6b9842d2ea76f178a5b8d9a2eb3ac5e",
+        "olean": "5fafefd960b55782530092189face67aa59dce601225e260417b796e707e970a"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Biset",
+      "source": "vendor/mackey-core/MackeyDiagrams/Biset.lean",
+      "source_sha256": "0e1469df7139a937f649a741281d0891588ec589df0b46bd122cb390b5f6b252",
+      "artifacts": {
+        "olean": "b67dae267e2b408f732b588f897b196d95af6794260eca2917f4a9f9ae2f583f",
+        "olean.hash": "b5995d3e01f82ebcf9b1dbc19108c8c50f46554a1878ff10a64743766b61749f"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.BlockAlgebra",
+      "source": "vendor/mackey-core/MackeyDiagrams/BlockAlgebra.lean",
+      "source_sha256": "64cc3508035cbc03961d49e1140be7d417e11b008700f9e18851a6545f653d5a",
+      "artifacts": {
+        "olean.hash": "c7ca437a170162ba4f4bdc3a365aab85254d6b1e927058b9d5909236a53929c2",
+        "olean": "649f57e0a77d2502d5fb9a4e84b5c89f2328382d44b8052e423e68c7f8ec903d"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Boundary",
+      "source": "vendor/mackey-core/MackeyDiagrams/Boundary.lean",
+      "source_sha256": "e6f5f86fde88be5d72d39e4221e2543b2ad08186598f8bd4252eb2a746fb0f76",
+      "artifacts": {
+        "olean": "9a684e92bedf13b8db727f1e3f74d11ae03542dbe6ab4e09e093b3204954502b",
+        "olean.hash": "71eb248a5abb88a4430b308f813cd0e12d4c7ea5aa3b64ebf9144936a9650a3d"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.BoundaryEvaluation",
+      "source": "vendor/mackey-core/MackeyDiagrams/BoundaryEvaluation.lean",
+      "source_sha256": "0882d9b673ab860edda4bbbd4c7a04995aeec3949278fbf12415561874af39f2",
+      "artifacts": {
+        "olean.hash": "b9ef725752f015a72fb6b0acbf41b7462ab8aa8b4e58b27312ca19202f57d20e",
+        "olean": "1335e2d7894b8379b3078ba6a9d382df247c19d687b4976246cf9e47319a61e2"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.CupCapIdentities",
+      "source": "vendor/mackey-core/MackeyDiagrams/CupCapIdentities.lean",
+      "source_sha256": "4ef56a10595e48b202f7f15ac9671a32b70cf6534c92cd17fac474db443f9109",
+      "artifacts": {
+        "olean.hash": "e8a3549d779b9a9f8299cf8f8506d4af3e418ee97a684e57b7c6271fbee65c17",
+        "olean": "ba03c60654c19563673c4f272085d90763a744173cd88cea743f81a98bf97bba"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Diagram",
+      "source": "vendor/mackey-core/MackeyDiagrams/Diagram.lean",
+      "source_sha256": "71e5520da9171f024692c5ac4cd6045b4d087785070a6781839d4addba66ba31",
+      "artifacts": {
+        "olean.hash": "ff8800c50727e86acc0ff8fa0acf5d281d1529df6dfaf2abd92a7914fbfc9e43",
+        "olean": "47224a5b8953c46572123d150e94dc84a458eddeb93e70f813b7d5e5162e87ec"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.DiagramAlgebra",
+      "source": "vendor/mackey-core/MackeyDiagrams/DiagramAlgebra.lean",
+      "source_sha256": "9abbdf6a66b1278fd16fc4112f7ad968e6b300211157063d1bed7ad2a68fe6b5",
+      "artifacts": {
+        "olean": "084969f204c9a3d36e7db74a5bbfb099aeebb3651a49c815f4807a2f8e7b183f",
+        "olean.hash": "6a36e90217a3982b72efc9ce5a3dca2d2df507684307478b4589f29ddb373fdc"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.DiagramComposition",
+      "source": "vendor/mackey-core/MackeyDiagrams/DiagramComposition.lean",
+      "source_sha256": "74d19d78a07ccacca28a06337574025b0daa860cdcfe515fa1fb7f8c68096759",
+      "artifacts": {
+        "olean.hash": "8cfa5b9c937557750e0e70a6e055a6ebbb7796a1bf5c884e9ba7a58cb7b798b7",
+        "olean": "5c6bcf1ae38a4452ee94b8e2a64f593041ee12f9205f0ca50e85ce8efb361e80"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.DiagramVectorSpace",
+      "source": "vendor/mackey-core/MackeyDiagrams/DiagramVectorSpace.lean",
+      "source_sha256": "5dca2e060a0d1961780566f605aac5720afcc60e01c1048d3a321530aad622b1",
+      "artifacts": {
+        "olean.hash": "ad8674a914ab659adb3fe42b8d1a62992a584b6334248a23f8691136e6e24a32",
+        "olean": "af2f33c3fe87358ab1ce88c8a230a60ff27224ec8eca44ab3ef6178d274844b4"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Dot",
+      "source": "vendor/mackey-core/MackeyDiagrams/Dot.lean",
+      "source_sha256": "c19f7d943afc8d4129fc03858864eb976a4beae4b5f9552b418d0804bf9508c7",
+      "artifacts": {
+        "olean": "92803853248d9da687837698cdd85c7528b2a5bf7d1b3f5dcd4d4619928bef6b",
+        "olean.hash": "80efce09a3febfe33d5a35e1cdfc53cb18dfdd5a8c38176e13f2ee3e0f5c4bf0"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.DotChain",
+      "source": "vendor/mackey-core/MackeyDiagrams/DotChain.lean",
+      "source_sha256": "76e11c0267eccb963b92c8ae58be5e223ab761071ccf42909ac4d1f26ac7b0ee",
+      "artifacts": {
+        "olean.hash": "bfd19da89b2a0d2326c55342e85059a135e70e920bcae05a12487addb3fc1e8a",
+        "olean": "26a7ab71d7dace6a4281e04de606b80f171582e565fc86b40bb990d1428cf7e7"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.DotLabels",
+      "source": "vendor/mackey-core/MackeyDiagrams/DotLabels.lean",
+      "source_sha256": "582ad650cad815bc5aa04a5381bebabafad1adc6806deeea1581370e0fe10e60",
+      "artifacts": {
+        "olean": "9f962486ce22a47f2c31728767eb7dbb590cc6a561910cf0e6abd96c38520040",
+        "olean.hash": "d4d18fb44731fca0c27b606aebe26bd4b658054e1b5221245e5c45ffb3a5148b"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.DotSlideObstruction",
+      "source": "vendor/mackey-core/MackeyDiagrams/DotSlideObstruction.lean",
+      "source_sha256": "b36d6a91ed9d16a9bd7591a926410b8f78955fb8eb7888d5fb59cc3e041560f4",
+      "artifacts": {
+        "olean": "da92cbba191cff540618980c7ad4cd310d8e58fefcf496e9132545d0ecc6b2b7",
+        "olean.hash": "eec752c9407cb1f78c3d011869189eea1ec64036bf5fc2096ce0fbb3c15ee349"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.DrawingShape",
+      "source": "vendor/mackey-core/MackeyDiagrams/DrawingShape.lean",
+      "source_sha256": "551876dfe50a2f3c871d6d2230c2c919d30a4de71cf683ce1a0c1f2c3d5151dd",
+      "artifacts": {
+        "olean": "37513dfd8e167af3d431ced4726282089a6c13de44933329f8d8f47c9686dc0d",
+        "olean.hash": "4ffad116b49fd69467d067544558f69a0598aacb8f4e43bafd0e12c092428a50"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Embedding",
+      "source": "vendor/mackey-core/MackeyDiagrams/Embedding.lean",
+      "source_sha256": "aa3743ef693b2ba53a39bf55f97adcb03f9fc8330dce5203bab49b1f4a4566d5",
+      "artifacts": {
+        "olean": "823cca1321a38370613bba2678e0fea17dc57b12f42cfe5f472c6fdd402a71a1",
+        "olean.hash": "defd0d68a95cbcbb8efeda0761fd2569c5d1b9e8af9403eaad15617030f17955"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Generators",
+      "source": "vendor/mackey-core/MackeyDiagrams/Generators.lean",
+      "source_sha256": "309c9bf934e1b32d08a8c25107f66ddf7d7a5abc7601f3beeb58152a934fac98",
+      "artifacts": {
+        "olean.hash": "4b6cf2efd3030dca3350c9d51a9277f41446a15a59212df574f77ab00d5411ad",
+        "olean": "2a5b6a66f847e107ae2f5e66728d7d5a78e755f44ece90d8fc4a4b6013557f29"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.HorizontalComposition",
+      "source": "vendor/mackey-core/MackeyDiagrams/HorizontalComposition.lean",
+      "source_sha256": "6f285aec79e47e8175326e915ce43e0bd6c2a2e4f9a3d15f28cc9847753551d2",
+      "artifacts": {
+        "olean.hash": "ff695200f0f2816a9fc95eefd7cf6290caf42bd845dc08bac7abdef2eea3c6f8",
+        "olean": "6ae9108b8b360c364d39eade8108c644c6cdcd3e4085322aba3ce72aeb63f1ce"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Identities",
+      "source": "vendor/mackey-core/MackeyDiagrams/Identities.lean",
+      "source_sha256": "7796c8e3a56f678c6fdc1f578a029d8b7258ec724d2425ac6d6f17c847aa5302",
+      "artifacts": {
+        "olean.hash": "bdeb0624219e5a8bfcd4bcd93b3b902155e629690d0266b977bdf7bcc5287880",
+        "olean": "f657dde72a1f015c793b4a415d4c4eede70acde94179f1b5982eb6b6ea47689a"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.IndexedDrawing",
+      "source": "vendor/mackey-core/MackeyDiagrams/IndexedDrawing.lean",
+      "source_sha256": "81d91f9aceca3a90d9ac315298cd7988f57c0c22b3e6770d1ab1a5cb15afd0e6",
+      "artifacts": {
+        "olean": "e415c24a686e3f87b3b535bb83575f494b6b6a6fe7551a8727466c5c5e1ea307",
+        "olean.hash": "602313897ef5afef5b04b88ceafbf63c04246c080611de9e4372f6d27c221cca"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.IndexedQuotient",
+      "source": "vendor/mackey-core/MackeyDiagrams/IndexedQuotient.lean",
+      "source_sha256": "262cc784cf9527d7e46883fe95bb9b2c6c5c71da37fc80c8f6acb902ff7c7238",
+      "artifacts": {
+        "olean.hash": "0e48d4c08a4b3f85939b67a75dc77e8915cd319108012b2969b30aa0c09e2a7b",
+        "olean": "de4add56ae223a8fec30bb128af63f4d661255e16658c953aaf768661bc85022"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.LanguageChecks",
+      "source": "vendor/mackey-core/MackeyDiagrams/LanguageChecks.lean",
+      "source_sha256": "b5b543b5e2d6dc1e3e7f2feff82d6155e66defa697762b504d34c69d48c332b7",
+      "artifacts": {
+        "olean": "aa68ee83815205eb7b753f0bbcf880d0cee8b8ae86b20f4950ff91d9966a13a5",
+        "olean.hash": "17f26b602be190e61c5551918ea6d9467cff100acacf42f03252d27c645a53a1"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Linear",
+      "source": "vendor/mackey-core/MackeyDiagrams/Linear.lean",
+      "source_sha256": "9f22b655ebe182c336bd978ab77b26f639f504dfbd0fb2cce8f9b52f5f11413b",
+      "artifacts": {
+        "olean.hash": "ec40fbbb15e8771ad3f32007882b6c1c419be237076cc369e6ed2f26deef0a9e",
+        "olean": "8417fc43954595ac131e0fc55b41345c2806540fe6a70271ab4d1d96793f3d3d"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.LinearDotComposition",
+      "source": "vendor/mackey-core/MackeyDiagrams/LinearDotComposition.lean",
+      "source_sha256": "8a2f2ab811886e1551011499fecf62754b0df0ce30435e43025bc4e656545eac",
+      "artifacts": {
+        "olean": "8aaddedc744a1ab89828a573741ccf2c366980fa489315eddb32953dbe5af012",
+        "olean.hash": "b9a1a1225d1518931378656a38fc39bc28d54a46b5695114e5ba812c7aebf025"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.LinearDots",
+      "source": "vendor/mackey-core/MackeyDiagrams/LinearDots.lean",
+      "source_sha256": "2b1254eace998a72daf1d033a892815daea97191c45b2488479fa5d8ef8f6eb8",
+      "artifacts": {
+        "olean.hash": "53135d1c7fb1d7f924e6899c3b3862d9df2ab31cd9d3bef36487defc9d2f3283",
+        "olean": "f8cb3816045db3d9f059138441ac8b7f583f220a15f4e4f22359a9037d68bd56"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.MackeyDirectSum",
+      "source": "vendor/mackey-core/MackeyDiagrams/MackeyDirectSum.lean",
+      "source_sha256": "3f19b122455e121d1b330e1b88b9581a6c451843b19bb8a8d2dd1b4081f3153a",
+      "artifacts": {
+        "olean": "d1e6d01da5393fbc9bc49221fff087dcd5193fd74e42c66106fc92b21b9e6e7f",
+        "olean.hash": "4d85cdf2768630636e21de868cc75c49eeffeb95b5b35d12d0987f901965adb2"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.MackeyOrthogonality",
+      "source": "vendor/mackey-core/MackeyDiagrams/MackeyOrthogonality.lean",
+      "source_sha256": "08004608d65ba56d85f8a5ec83737ebc5ad68314dce98ac8fb6888c5680c7f8c",
+      "artifacts": {
+        "olean.hash": "083067ea2c55f9ece728f37827aae21f343c115bad915b1fbfe0194f1035bc50",
+        "olean": "2a1b36bdf32abd1a132d543e50bd878b89f726a7c845999d9c21f3768c0db2f7"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.MackeySummand",
+      "source": "vendor/mackey-core/MackeyDiagrams/MackeySummand.lean",
+      "source_sha256": "daadca418c06fa2a901ff571b252446e745c8d9d26dae0148282a28ed4bac788",
+      "artifacts": {
+        "olean.hash": "3a7e2dac47990f0f4d7e334dd655e736df589514482edde60ccf4c17de892484",
+        "olean": "68c9b47dfb4b0a45d8c0aae132e16b5c41505b5b89894e7296636eadc99c830a"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Mixed",
+      "source": "vendor/mackey-core/MackeyDiagrams/Mixed.lean",
+      "source_sha256": "afcb7c755c84989ddc812d98557f501290469d6d9e1136839c3618aa55c73ce0",
+      "artifacts": {
+        "olean.hash": "5e8b4ee40661fa0fbedf5941648a15dcdd81f51d97452805b79002b0a97c8866",
+        "olean": "ba34bf713ccd3febc584ecd8b3b2dad7a22a2732219c2455943de1d4e6800816"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.MixedIdentities",
+      "source": "vendor/mackey-core/MackeyDiagrams/MixedIdentities.lean",
+      "source_sha256": "c739722827ee60ea5b7fc6c7ed0aa51bba24a6c551728259f89aeaf1cb4f0975",
+      "artifacts": {
+        "olean.hash": "b86a5528d58e1b66cf8950a24b0cecb65efa4a2d9857daeac755b48bba68399d",
+        "olean": "e1db08e735fb5541bea350ec25213eb8b4d66f82b01dad698e8fbc874edff8bc"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.MixedProjectionExpansion",
+      "source": "vendor/mackey-core/MackeyDiagrams/MixedProjectionExpansion.lean",
+      "source_sha256": "e1bfa09edeecb252601f00e384422f3b5d4d3706eaebb8b0cb2054ea38e0a04d",
+      "artifacts": {
+        "olean.hash": "91cb85ca923a7208fdbf4eae5243c947619937292839da66e66f66b92dc834dd",
+        "olean": "950f82894cc7d4f7b49cb98ccc79eb66ad228a98202073caa20d135e67a5ea63"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.OrdinaryCupTrace",
+      "source": "vendor/mackey-core/MackeyDiagrams/OrdinaryCupTrace.lean",
+      "source_sha256": "f1383f13b55f1831cdb2fad0885bc1e66b146683d3543dacd8b7e8303af539ac",
+      "artifacts": {
+        "olean": "838e41e0b231bee4281b16992b8ee080d0ecb74ba5351c821e8ab2fc0110ae11",
+        "olean.hash": "489d0706a6c07c9d918a178e17ae641f9bcc3094819f1a2da5335e2faf7b17b9"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Parallel",
+      "source": "vendor/mackey-core/MackeyDiagrams/Parallel.lean",
+      "source_sha256": "4e8dfd35bb3a16e343607f728e8c990fc0b5382067970420485afe11c3aa852a",
+      "artifacts": {
+        "olean.hash": "523e633436223ea3275f863c40ce22f0160314fac06d1c11e5f7e4347af2714e",
+        "olean": "910fbdf9ce4d0c9a222190666df48c3ee5f79d7605d72ef96934e0afeb7c81a5"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.ParallelComposition",
+      "source": "vendor/mackey-core/MackeyDiagrams/ParallelComposition.lean",
+      "source_sha256": "ccb81b9b5539ea0df4f80f0313d4791dd30e2d2d3889951bc8c354d16c340021",
+      "artifacts": {
+        "olean.hash": "130dd6170521aa7cc76a5d94ef49948b5118799a15119a2aa61d3b6f3faeff6f",
+        "olean": "ce9501a3ab2918c1aa5a38fd633d0958aa34db2d44435d9525fc5dbe17a66e37"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.ParallelDotChain",
+      "source": "vendor/mackey-core/MackeyDiagrams/ParallelDotChain.lean",
+      "source_sha256": "abab81255e317f87b753f12346d3e1450b7de324d804029325392d0869c872a1",
+      "artifacts": {
+        "olean": "e55fed353eb69de7b10298b23e4a67d44846266472359496bf2b0a2694fdd0c3",
+        "olean.hash": "0e18f8829d6b3a6ceeb80766a7fcc3463ea5c93185f437ebf9ce057a847e0d46"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.ParallelDown",
+      "source": "vendor/mackey-core/MackeyDiagrams/ParallelDown.lean",
+      "source_sha256": "3ca8424907ecc9773d95c7dccc3127f0788650a61acf7a3a2dfc7c44dc107bc1",
+      "artifacts": {
+        "olean": "4cd7b0477d0bacbe55df6386966c7338c22248dfa53f3a6be5eb478a80103937",
+        "olean.hash": "9b1510a620fc4903858ccf8385f7b4ee39abf65768d841802cf4e87636dba29b"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.ParallelUnit",
+      "source": "vendor/mackey-core/MackeyDiagrams/ParallelUnit.lean",
+      "source_sha256": "6559d4691cb906b95ee9d2153f4cab1178e2cd66aaa7101c71a34e1140742d57",
+      "artifacts": {
+        "olean.hash": "4b07a648bb2ea5c0cc85b64f021328b7f018ff98b2081430aa2be9b49182aecd",
+        "olean": "ee74a7500ef9a966de20efad2bbedfc4d0a3eaa86d51668ecf13d207b75a5520"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.PlanarShape",
+      "source": "vendor/mackey-core/MackeyDiagrams/PlanarShape.lean",
+      "source_sha256": "da276779707d995f477ed2a18a6cb12d20259649865f42bb583cbdac2cf147cd",
+      "artifacts": {
+        "olean.hash": "0a8b85452f532801e918440be474efc6d7b49d86a9a25241bec070fd83cf1216",
+        "olean": "ba8a3a3df6d537659f788bea403d9eb428bcf264cdf24ec176e060348aad8f6a"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.PointwiseIndexedBimodule",
+      "source": "vendor/mackey-core/MackeyDiagrams/PointwiseIndexedBimodule.lean",
+      "source_sha256": "9b29da2ec5ef1232f0b1138f84316f0f4fb5afe3d5c069fac472b2571b45efb6",
+      "artifacts": {
+        "olean": "7a3d6b65e36b090ed826965cc904aaa63fbc559e7b18ef843fb746e77b74dca1",
+        "olean.hash": "c32694796966c8a050db23b28df104e6278fb39a296ff851bf7827863e4b4291"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.PointwiseIndexedDrawing",
+      "source": "vendor/mackey-core/MackeyDiagrams/PointwiseIndexedDrawing.lean",
+      "source_sha256": "533e75bc752c7bc1cdf9f37ac63a33dde70abf9f35d92496e985873d3f32913f",
+      "artifacts": {
+        "olean": "208a49d90355fc51699ad266dbcd6c6d2d66c95b90630c54537bd6c03dd1edda",
+        "olean.hash": "9e3c01ffaf49ca9430ed7331040bb240790f67fb9c28b8e6edbce300aace98cd"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.ProjectionDotChain",
+      "source": "vendor/mackey-core/MackeyDiagrams/ProjectionDotChain.lean",
+      "source_sha256": "3c83c33ef5c25d09230440fbf8b326418019eccf760e1466856306d3b912101d",
+      "artifacts": {
+        "olean": "8463d0449d4575d19c266fcae7f1eda09de409d3390ca5604463f6c0c9b3c001",
+        "olean.hash": "485a6b67268dbd431c12de6aa7a342bf3c4d84a0cd289237464dbdf54d41ddde"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.ProjectionFiber",
+      "source": "vendor/mackey-core/MackeyDiagrams/ProjectionFiber.lean",
+      "source_sha256": "be139d4bbb1f557a41436ae45c6aed3128772c28c746e8df641a0bf7588e8f04",
+      "artifacts": {
+        "olean.hash": "6b148b0e168df4e5302501382d5b643fd71cd7187e2162156103fb2dd38223bf",
+        "olean": "36c67673565a88f84adcc3c0bd22b57240823eb2731f7654a2de8a68be79472a"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Replacement",
+      "source": "vendor/mackey-core/MackeyDiagrams/Replacement.lean",
+      "source_sha256": "f1ee53485b5f5e66e054be2da80ed8fe74f57291c9e4ed5b2a4e532b2345051b",
+      "artifacts": {
+        "olean": "466744bd5f83decc82c28f70b50a4031ab291a26b34d19198cb7c0d527f621e3",
+        "olean.hash": "dd13bdeb909d0365fb9121b79b11bee52581b033c2a61ddef6a2732e2615a399"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.RightCurlLabels",
+      "source": "vendor/mackey-core/MackeyDiagrams/RightCurlLabels.lean",
+      "source_sha256": "8d15bfa0e054f0220aac901a991b90986eccc51fc8a4037e96748099ffd2e573",
+      "artifacts": {
+        "olean": "837c0ece0ce560bc2502234f9d1f5679b1019906a337e53797f5a2a68fa853be",
+        "olean.hash": "598d8f84cb0a1f1c8b339f8863db014551c5549e6ece8cd6d8a3849f3d24417d"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.ScopedCup",
+      "source": "vendor/mackey-core/MackeyDiagrams/ScopedCup.lean",
+      "source_sha256": "1089b5d24184f922dd7723d5a20b4a8b881918e23bf34634f73c1fb10a0d88e3",
+      "artifacts": {
+        "olean": "4b7f371ea2f66efc0d0e0446f2f3da7cde17dfbf785d38789705ce288cb5f231",
+        "olean.hash": "4830ff7c37338e439d7eca9deaa179646340c2b42d90245f06d38adeb9677671"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.ScopedCupEquivariance",
+      "source": "vendor/mackey-core/MackeyDiagrams/ScopedCupEquivariance.lean",
+      "source_sha256": "a5cf0830e88238eb62f8b0a4dd4b0d902f5b300176f63baab5f52a9101f6e8d6",
+      "artifacts": {
+        "olean.hash": "0b59e16c67e21dd751ea6a710bae5b02c3e2502752d2563cdd121524f9d29600",
+        "olean": "496ee4812522913fe19a1a9988f8dfbf1821c7dbb5916973e277494d9118be07"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.ScopedCupFinite",
+      "source": "vendor/mackey-core/MackeyDiagrams/ScopedCupFinite.lean",
+      "source_sha256": "d696603fc4cd38440e2961f545e99c1ac4f3cfb9b5b880fe3a3263fbea0d3746",
+      "artifacts": {
+        "olean.hash": "9097c415caa09ea6577f59ecbefa118826a7077c58820ab317bc2dfc8c6a0304",
+        "olean": "352514ee6aab1af958d605c47c8c42f0d361c06ea048ee343286b7608d7df52f"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.StructuralBasis",
+      "source": "vendor/mackey-core/MackeyDiagrams/StructuralBasis.lean",
+      "source_sha256": "f53bbb62a3d7bd7c5f9c9e03f813a336727759f5b6a39322a80a666585acaded",
+      "artifacts": {
+        "olean.hash": "f5dcd69192eeba65dda3ab7b54ed02a497adba6de020f3c97dafdc1bc14d75e2",
+        "olean": "b11e7d1ad1e9f7370170e376cc255301e2be19b595977d7990c1dccb775aa903"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Trace",
+      "source": "vendor/mackey-core/MackeyDiagrams/Trace.lean",
+      "source_sha256": "477d2b80f0dfcde88984396e9c3ac984033edb279581c6d91cc12df523796527",
+      "artifacts": {
+        "olean.hash": "8ca09d16981572fe8eba138b3b6df4bdade09ca05ddb37070c106bebc920bfcd",
+        "olean": "78513adc24ca13102f087a63fc48086c994c58417186d8072cbee33fbeede69a"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Transfer",
+      "source": "vendor/mackey-core/MackeyDiagrams/Transfer.lean",
+      "source_sha256": "61db06af9cf58c5006e39a66df497eabd06a5456c310f10bcf1df4edc83ad5eb",
+      "artifacts": {
+        "olean.hash": "b008a57660525a067b281bc240e15eaa5a253b1e3c404ddd56eff2407108ac5c",
+        "olean": "fbfb7053b656c4d6305d9ded79528e9313b9d802de89932fc43c8c5b3b3feca0"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Trivalent",
+      "source": "vendor/mackey-core/MackeyDiagrams/Trivalent.lean",
+      "source_sha256": "38ac3656939cb746d918084f4ebc302cf53ed089ae6c8539287452e17059a08a",
+      "artifacts": {
+        "olean.hash": "1db910ba82df39fe9f4640848469bd2b28c65a887f65ba1c13ba62f68884a28d",
+        "olean": "64a0cfacb9f8930568e89007d9bde193c3a9ba4defdc1208017a32a4ad095c76"
+      }
+    },
+    {
+      "module": "MackeyDiagrams.Unitors",
+      "source": "vendor/mackey-core/MackeyDiagrams/Unitors.lean",
+      "source_sha256": "14a6e9d8aec3e8ccdbe852df20c74b351f5ca95dbf89a0d3092198f6049d4133",
+      "artifacts": {
+        "olean.hash": "7eb9c6fa1df0fda6330ac21e92a1dc46922ae70c04bfd527574ab75309d9ce7f",
+        "olean": "9294229973e500503f383c892e0b9f5f787f54d559e0569c13dc0512b3f1425e"
+      }
+    },
+    {
+      "module": "Proofs.Bimodule",
+      "source": "vendor/mackey-core/Proofs/Bimodule.lean",
+      "source_sha256": "d988cfe27082f914298f1a6cfced9d0dfa8a2e703996ff311e7c6d4f51a867f8",
+      "artifacts": {
+        "olean.hash": "4d676b9f4ebf7fbd20e11b3b8b0af327c2b7668f6cb7e1280231f2d432a50ffd",
+        "olean": "bc8c0146b287e19222eb5598497008bcc93179444d266e0b78f28743faab66a1"
+      }
+    },
+    {
+      "module": "Proofs.ConjugationEmbeddingCentralizerCoset",
+      "source": "vendor/mackey-core/Proofs/ConjugationEmbeddingCentralizerCoset.lean",
+      "source_sha256": "c9e3fb36c2bef09b5089ada0bf2709680c6185355e3b4fe451d2ead06f23ba0e",
+      "artifacts": {
+        "olean.hash": "8e03e3b51e321eb7327b07f2f2a1114fe31018c69134ec281d04f523dc5ff0a9",
+        "olean": "2668c7680bfe2bb141a92482680e782e79a757ee1813e0688129c40339bcfe14"
+      }
+    },
+    {
+      "module": "Proofs.CupCapDotSlides",
+      "source": "vendor/mackey-core/Proofs/CupCapDotSlides.lean",
+      "source_sha256": "9cf2a1b7636fa3c47d1915a00958bcd247326002d430e305ec5281d181550084",
+      "artifacts": {
+        "olean": "56d16bd8cacdcee248a09fab04a0c1e0cdf6d3b4c53c860e117d0c3b67fb572a",
+        "olean.hash": "d33c7bcf51a5082b5597e5f6123a1ff430f2cf33bfb6de17a64f28790d07f0b5"
+      }
+    },
+    {
+      "module": "Proofs.FiniteIndexReverseAdjunction",
+      "source": "vendor/mackey-core/Proofs/FiniteIndexReverseAdjunction.lean",
+      "source_sha256": "6f322ea68217e5fe0654717fbbf14135d367edad14672729238860cf4d12cc70",
+      "artifacts": {
+        "olean": "ae31ab1b7f19def08e4c9ba106a57912b4de10c8c67ce00fc12aa5df6a95b614",
+        "olean.hash": "3c096b28534cbca9428459a9d047dd413434c370cc674586e95a9b3e71a5638f"
+      }
+    },
+    {
+      "module": "Proofs.GroupElementDotCriterion",
+      "source": "vendor/mackey-core/Proofs/GroupElementDotCriterion.lean",
+      "source_sha256": "035f3601602965dea23921db59eb2e3be39aeb2d1ab38c9dc3fa884293ff9297",
+      "artifacts": {
+        "olean.hash": "479ac659a4fe538ae5991ec41fca76b681dbf29d65d69c1b483c78eea3a06715",
+        "olean": "36d71d81a3d084d7d46b1e988d6f9fbe6a5c4d725a7c73c64e08f19b3ce21c93"
+      }
+    },
+    {
+      "module": "Proofs.InductionRestrictionAdjunction",
+      "source": "vendor/mackey-core/Proofs/InductionRestrictionAdjunction.lean",
+      "source_sha256": "17fa89cd1b7a93f39276b5e6ea102d8617c3e6d7b0ba6121bf7a653529671967",
+      "artifacts": {
+        "olean": "b3b7f5388b48269901bed98b3068f4c232e0bdc846946d737c778f34dfd4ad5e",
+        "olean.hash": "d8c91cfb618addd7751d8c8feb5219836eac8e61b303a74f5d532e0fcd81f344"
+      }
+    },
+    {
+      "module": "Proofs.InductionRestrictionBimoduleStrands",
+      "source": "vendor/mackey-core/Proofs/InductionRestrictionBimoduleStrands.lean",
+      "source_sha256": "1e6f783f72f835dd505c4e982f12dd440a147326276ed895483e77730cbaddf3",
+      "artifacts": {
+        "olean": "8d505b3b05d44dc08383bbf38f638babe7f97410d3ff89ebdfb04cece9c7e8fe",
+        "olean.hash": "f161077dfc5f4074144ff278592521b53d390b8394c835c6622492e052fc4470"
+      }
+    },
+    {
+      "module": "Proofs.ModuleTensorUniversalProperty",
+      "source": "vendor/mackey-core/Proofs/ModuleTensorUniversalProperty.lean",
+      "source_sha256": "0d247f5a690de5611eeb14b48e68d00da06b97747d8da8a88c7253a61a5a2ad7",
+      "artifacts": {
+        "olean.hash": "e88b4a4b45cdbd4a9ceba335f119bd05bd47f0a571778eca7585b7daf9594418",
+        "olean": "05b6721ec86a3184d4247d685e08d31cb0e00853dc89e7670dfb1e419b0f4178"
+      }
+    }
+  ]
+}
