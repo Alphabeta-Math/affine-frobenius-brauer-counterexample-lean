@@ -1,0 +1,417 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype,tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A zero bubble in the affine Frobenius--Brauer basis conjecture},pdfauthor={Ian Xiao}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{2em}
+\newenvironment{proofsteps}{\begin{enumerate}\setlength{\itemsep}{3pt}\setlength{\parsep}{0pt}}{\end{enumerate}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\C}{\mathbb C}
+\newcommand{\N}{\mathbb N}
+\newcommand{\one}{\mathbf1}
+\newcommand{\Id}{\operatorname{id}}
+\newcommand{\AB}{\mathcal{AB}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\D}{D^{\bullet\circ}}
+\newcommand{\tok}{\theta}
+\tikzset{wire/.style={line width=.85pt,line cap=round},
+ token/.style={circle,fill=blue!75!black,inner sep=1.8pt},
+ affine/.style={circle,fill=black,inner sep=1.6pt},
+ smalllabel/.style={font=\small,inner sep=2pt}}
+\newcommand{\bubble}[1]{%
+ \begin{tikzpicture}[baseline=(current bounding box.center),x=.78cm,y=.78cm]
+ \draw[wire] (-.45,-.40)--(-.45,.40)
+   arc[start angle=180,end angle=0,x radius=.45,y radius=.34]
+   --(.45,-.40) arc[start angle=0,end angle=-180,x radius=.45,y radius=.34];
+ \node[token] at (.45,-.14) {};
+ \node[smalllabel,anchor=west] at (.51,-.14) {$#1$};
+ \end{tikzpicture}}
+\newcommand{\affinebubble}[2]{%
+ \begin{tikzpicture}[baseline=(current bounding box.center),x=.78cm,y=.78cm]
+ \draw[wire] (-.45,-.40)--(-.45,.40)
+   arc[start angle=180,end angle=0,x radius=.45,y radius=.34]
+   --(.45,-.40) arc[start angle=0,end angle=-180,x radius=.45,y radius=.34];
+ \node[token] at (.45,-.16) {};
+ \node[smalllabel,anchor=west] at (.51,-.16) {$#1$};
+ \node[affine] at (.45,.17) {};
+ \node[smalllabel,anchor=west] at (.51,.17) {$#2$};
+ \end{tikzpicture}}
+\title{\textbf{A zero bubble in the affine Frobenius--Brauer\\basis conjecture}}
+\author{Ian Xiao (Alphabeta-Math)\\
+ \small Prepared with assistance from Codex and GPT-6.1 Sol}
+\date{2 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Samchuck-Schnarch's Conjecture~4.4 proposes that, for every permitted
+symmetric involutive Frobenius superalgebra, arbitrary specified homogeneous
+bases of its involution eigenspaces, and all boundary sizes $r,s$, the set
+$D^{\bullet\circ}(r,s)$ of decorated Brauer matching morphisms with admissible
+bubble chains is a basis of the corresponding affine Frobenius--Brauer
+hom-space. We refute this printed universal claim. Take
+$A=\C[S_3]$, with identity-coefficient trace and the complex-linear inversion
+involution. We give valid eigenspace bases containing
+$a=(12)-(23)$ in the positive eigenspace. The defining token and cup/cap
+relations imply, internally in the presented category, that closure kills
+commutators. Consequently the admissible undotted $a$-bubble is zero.
+The proposed set $D^{\bullet\circ}(1,1)$ therefore contains an actual zero
+morphism, even when it is regarded as a set rather than an indexed family.
+Ian Xiao's bimodule string-diagram language organizes the calculation
+through finite linear group-dot labels and cup/cap adjunction slides.
+The target equality is then checked from the category's own defining
+relations. No faithful representation or generalized parabolic Mackey
+theorem is used, and no corrected basis theorem is asserted.
+\end{abstract}
+
+\section{The printed conjecture and its scope}
+
+We use the published revision of \cite{SS}, arXiv:2403.09103v2,
+18~September 2025. Its conventions are a field $\Bbbk$ of characteristic
+different from two and a finite-dimensional associative unital superalgebra
+$A$ with an even functional $\tau:A\to\Bbbk$. The pairing
+$(a,b)\mapsto\tau(ab)$ is nondegenerate and satisfies
+$\tau(ab)=(-1)^{\bar a\bar b}\tau(ba)$ on homogeneous elements.
+An involution is an even \emph{$\Bbbk$-linear} map $\star$ with
+\[
+ (a^\star)^\star=a,\qquad
+ (ab)^\star=(-1)^{\bar a\bar b}b^\star a^\star,\qquad
+ \tau(a^\star)=\tau(a).
+\]
+These are Definitions~2.1--2.2 of \cite[pp.~4--5]{SS}. In particular
+commutativity of $A$ is not a hypothesis.
+
+Let $E_\pm=\{a:a^\star=\pm a\}$ and fix homogeneous bases $B_\pm$
+of these spaces. The category $\AB(A,\star)$ is the unspecialized,
+strict $\Bbbk$-linear monoidal supercategory of
+\cite[Definitions~3.1 and 3.7, pp.~8 and 11]{SS}. It has one generating
+object $I$, even cup and cap, a crossing, a linear family of tokens
+$\tok_a:I\to I$, and an even affine dot $z:I\to I$.
+We impose no bubble specialization parameter $d$ and do not pass to an
+incarnation functor.
+
+The proposed normal forms start with one representative of each Brauer
+matching. The representative has no closed components, tokens or dots;
+each string has at most one critical point, no self-intersection, and
+crosses another string at most once. Each open string is then decorated
+with one token from $B_+\cup B_-$ and a nonnegative number of affine dots,
+at the endpoint prescribed in \cite[Definition~4.3, pp.~20--21]{SS}.
+A bubble chain is added on the right. Its constituent bubbles have
+an even number of dots and a token from $B_+$, or an odd number of dots
+and a token from $B_-$. Zero dots are allowed. Dots lie just above
+their token; tokens near the same boundary are at the same height;
+bubbles lie between any cups and caps of the underlying matching.
+
+\medskip
+\textbf{Conjecture~4.4 of \cite[p.~21]{SS}.}
+For all the permitted data above and all $r,s\in\N$, the resulting
+set $\D(r,s)$ is a $\Bbbk$-basis of
+$\Hom_{\AB(A,\star)}(I^{\otimes r},I^{\otimes s})$.
+\medskip
+
+The word \emph{set} matters: the source defines a set of morphisms, so
+different drawings with the same value may coalesce. Our obstruction
+survives that identification: one of the admitted morphisms is zero.
+It occurs at the positive boundary $r=s=1$.
+
+\section{The internal closure identity}
+
+For this section suppose $A$ is purely even. Write
+$\eta:\one\to I\otimes I$ for the cup and
+$\epsilon:I\otimes I\to\one$ for the cap; composition is read right
+to left. The source relations give
+\begin{align}
+ \tok_{\lambda a+\mu b}&=\lambda\tok_a+\mu\tok_b,&
+ \tok_1&=\Id_I,& \tok_a\tok_b&=\tok_{ab},\label{eq:tokens}\\
+ \epsilon(\tok_a\otimes1)&=\epsilon(1\otimes\tok_{a^\star}),&
+ (\tok_a\otimes1)\eta&=(1\otimes\tok_{a^\star})\eta,\label{eq:bends}\\
+ z\tok_a&=\tok_a z.\label{eq:dot}
+\end{align}
+Here \eqref{eq:tokens} and the cap identity are \cite[(3.2), p.~8]{SS};
+the cup identity is \cite[Lemma~3.2, (3.4), p.~9]{SS}; and
+\eqref{eq:dot} is \cite[(3.12), p.~11]{SS}. All maps involved are even,
+so interchange has no super sign. For $n\in\N$ define the actual
+right-token closure
+\begin{equation}\label{eq:closure}
+ \beta_n(a)=\epsilon(1\otimes z^n\tok_a)\eta
+       \ \in\End_{\AB(A,\star)}(\one).
+\end{equation}
+The dot power is above the token. Diagrammatically,
+\[
+ \beta_n(a)=\affinebubble{a}{n},
+ \qquad \beta_0(a)=\bubble{a}.
+\]
+The label $n$ abbreviates a stack of $n$ affine dots; for $n=0$
+that stack is absent. The blue mark is a Frobenius token, not an
+affine dot.
+
+\begin{lemma}[Cyclic token closure]\label{lem:cyclic}
+For every $n\in\N$, the map $a\mapsto\beta_n(a)$ is $\Bbbk$-linear and
+\[
+ \beta_n(ab)=\beta_n(ba)\qquad(a,b\in A).
+\]
+In particular it vanishes on the vector subspace $[A,A]$ spanned
+by associative commutators.
+\end{lemma}
+\begin{proof}
+\begin{proofsteps}
+\item Linearity follows from \eqref{eq:tokens} and the bilinearity of
+tensor product and composition. Equation~\eqref{eq:dot} also implies
+$z^n\tok_a=\tok_a z^n$, by induction on $n$.
+\item Apply the cap identity in \eqref{eq:bends} to $a^\star$.
+Since $\star^2=1$, it yields
+$\epsilon(1\otimes\tok_a)=\epsilon(\tok_{a^\star}\otimes1)$.
+Similarly the cup identity applied to $a^\star$ gives
+$(\tok_{a^\star}\otimes1)\eta=(1\otimes\tok_a)\eta$.
+\item Move only the token $a$, leaving the affine dots on their original
+leg. The identities from steps~1--2 and interchange give
+\begin{align*}
+ \beta_n(ab)
+ &=\epsilon(1\otimes \tok_a z^n\tok_b)\eta\\
+ &=\epsilon(\tok_{a^\star}\otimes z^n\tok_b)\eta\\
+ &=\epsilon(1\otimes z^n\tok_b)(\tok_{a^\star}\otimes1)\eta\\
+ &=\epsilon(1\otimes z^n\tok_b)(1\otimes\tok_a)\eta
+ =\beta_n(ba).
+\end{align*}
+No affine dot is moved through a bend, so no affine correction term is
+being discarded.
+\item Thus $\beta_n(ab-ba)=0$ by step~1. Linearity proves the assertion
+for the span $[A,A]$.
+\end{proofsteps}
+\end{proof}
+
+This is an equality in the presented category, deduced from its own
+relations. Vanishing under one representation would not suffice, since
+that representation need not be faithful. Nor is $\beta_n$ the numerical
+Frobenius functional $\tau$: its values are morphisms of the unit object.
+
+\section{A finite group algebra and its permitted eigenbases}
+
+Let $G=S_3$, with permutations composed right to left, and set
+\[
+ t=(12),\quad u=(23),\quad v=(13),\quad h=(123),\qquad a=t-u.
+\]
+We write the same symbol for a permutation and its standard basis
+element in $A=\C[G]$. Define
+\begin{equation}\label{eq:example}
+ \tau\Bigl(\sum_{g\in G}c_g g\Bigr)=c_1,\qquad
+ \Bigl(\sum_{g\in G}c_g g\Bigr)^\star=\sum_{g\in G}c_g g^{-1}.
+\end{equation}
+All elements are even. In particular \eqref{eq:example} does not
+conjugate complex coefficients.
+
+\begin{proposition}[All algebra and basis hypotheses]\label{prop:example}
+The triple $(A,\tau,\star)$ is a symmetric involutive Frobenius
+superalgebra permitted by \cite{SS}. Valid homogeneous involution
+eigenbases are
+\begin{equation}\label{eq:bases}
+ B_+=\{1,u,v,a,h+h^{-1}\},\qquad
+ B_-=\{h-h^{-1}\}.
+\end{equation}
+Moreover $a\ne0$, $a^\star=a$, and, for $x=th^{-1}$ and $y=h$,
+\begin{equation}\label{eq:commutator}
+ xy=t,\qquad yx=u,\qquad a=xy-yx.
+\end{equation}
+\end{proposition}
+\begin{proof}
+\begin{proofsteps}
+\item The usual group algebra is associative, unital and
+six-dimensional. On its standard basis,
+$\tau(g^{-1}k)=\delta_{g,k}$. Thus the group basis and its inverse
+basis are trace dual, proving nondegeneracy. Equivalently, if $c_g\ne0$
+then $\tau((\sum c_k k)g^{-1})=c_g\ne0$.
+\item For $b=\sum b_g g$ and $c=\sum c_g g$,
+$\tau(bc)=\sum_g b_g c_{g^{-1}}=\tau(cb)$.
+Inversion reverses multiplication and squares to the identity;
+linear extension gives $(bc)^\star=c^\star b^\star$ and
+$\tau(b^\star)=\tau(b)$. Pure evenness makes the trace and involution
+even, and every required super sign equals one.
+\item The basis elements $1,t,u,v$ are fixed by inversion, whereas
+$h$ and $h^{-1}$ are exchanged. Hence an arbitrary element is fixed
+precisely when its coefficients at $h,h^{-1}$ agree. It is negated
+precisely when its other four coefficients vanish and those two
+coefficients are opposite. Since $2$ is invertible in $\C$, this proves
+\[
+ E_+=\Span\{1,t,u,v,h+h^{-1}\},\qquad
+ E_-=\C(h-h^{-1}).
+\]
+Replacing $t$ in the displayed positive basis by $t-u$ is an invertible
+change of basis: its inverse is $t=a+u$. This proves \eqref{eq:bases}.
+All its labels are homogeneous.
+\item The coefficients of $a$ at the distinct permutations $t,u$
+are $1,-1$, so $a\ne0$. Both transpositions are fixed by inversion,
+so $a^\star=a$.
+\item Conjugation relabels transpositions:
+$h(12)h^{-1}=(h(1)\ h(2))=(23)$.
+Consequently $(th^{-1})h=t$ and $h(th^{-1})=u$, which prove
+\eqref{eq:commutator}.
+\end{proofsteps}
+\end{proof}
+
+\section{A zero member of the proposed set}
+
+In $\AB(\C[S_3],\star)$ choose the bases \eqref{eq:bases} and put
+$b=\beta_0(a)$. The claimed basis allows this bubble: its label
+$a$ is in $B_+$ and its number of affine dots is the even integer zero.
+
+\begin{theorem}[Refutation of the printed universal conjecture]
+\label{thm:counterexample}
+For the permitted data \eqref{eq:example}--\eqref{eq:bases},
+\[
+ 0\in\D(1,1).
+\]
+Thus $\D(1,1)$ is not linearly independent and is not a basis of
+$\Hom_{\AB(\C[S_3],\star)}(I,I)$.
+In particular Conjecture~4.4 of \cite{SS}, with its full stated
+universal scope, is false.
+\end{theorem}
+\begin{proof}
+\begin{proofsteps}
+\item By Proposition~\ref{prop:example}, $a=xy-yx$ for two even
+group-algebra elements. Lemma~\ref{lem:cyclic} therefore gives the
+\emph{internal} identity
+$b=\beta_0(xy)-\beta_0(yx)=0$.
+\item Choose the vertical representative of the $(1,1)$ matching.
+Decorate its through-string near the bottom with the allowed token
+$1\in B_+$ and zero affine dots. Add the single admissible bubble
+$b$ to its right. There are no crossings, cups or caps in the
+underlying matching, so all its endpoint and vertical-position
+conditions are satisfied. A singleton bubble chain has no ordering
+issue. This is one of the morphisms admitted by Definition~4.3.
+\item By $\tok_1=\Id_I$ the resulting morphism is
+$f=\Id_I\otimes b$. Tensor product is bilinear, so step~1 implies
+$f=\Id_I\otimes0=0$. In diagrams,
+\[
+\begin{tikzpicture}[baseline=(current bounding box.center),x=.8cm,y=.8cm]
+ \draw[wire] (0,-.95)--(0,.95);
+ \node[token] at (0,-.60) {};
+ \node[smalllabel,anchor=east] at (-.08,-.60) {$1$};
+ \node[smalllabel] at (0,-1.15) {$I$};
+ \node[smalllabel] at (0,1.15) {$I$};
+ \draw[wire] (.85,-.35)--(.85,.35)
+  arc[start angle=180,end angle=0,x radius=.40,y radius=.30]
+  --(1.65,-.35) arc[start angle=0,end angle=-180,x radius=.40,y radius=.30];
+ \node[token] at (1.65,-.10) {};
+ \node[smalllabel,anchor=west] at (1.72,-.10) {$a$};
+\end{tikzpicture}
+\quad=\quad 0\ \in\Hom(I,I).
+\]
+\item Although equal-valued diagrams may be deduplicated in the source's
+set of morphisms, step~2 still places the value $f=0$ in that set.
+The singleton coefficient function taking value $1$ at this member
+is nonzero over $\C$ and has zero linear combination. Thus the set
+is not linearly independent. The data satisfy every original algebra
+and basis hypothesis by Proposition~\ref{prop:example}, so this one
+instance disproves the universal conjecture.
+\end{proofsteps}
+\end{proof}
+
+The proof uses $(1,1)$ to make clear that the failure is not restricted
+to an empty boundary.
+
+\section{The exact role of the group-bimodule calculus}
+
+The calculation was organized using Xiao's finite linear group-dot
+and cup/cap adjunction language \cite{Xiao}. It is a concrete group
+algebra calculation. On a regular induction strand
+$\mathsf I^{G,1}_{\overline1}$, every $g\in G$ is eligible, because
+the source group is trivial. A dot with the finite label $a=t-u$
+acts on $\C[G]$ by $z\mapsto za$. Its inverse-bend label replaces
+each supported group element by its inverse, preserving the complex
+coefficients. This is precisely the linear involution in
+\eqref{eq:example}.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=.85cm]
+ \node[font=\small\bfseries] at (0,1.5) {Group-bimodule language};
+ \draw[wire,-{Stealth[length=4pt]}] (0,-1)--(0,1);
+ \node[token] at (0,0) {};
+ \node[smalllabel,anchor=west] at (.10,0) {$t-u$};
+ \node[smalllabel] at (-.55,.55) {$G$};
+ \node[smalllabel] at (.80,.55) {$1$};
+ \node[smalllabel] at (0,-1.25) {$\overline1$};
+ \node[font=\small\bfseries] at (4.1,1.5) {Target Brauer category};
+ \draw[wire] (4.1,-1)--(4.1,1);
+ \node[token] at (4.1,0) {};
+ \node[smalllabel,anchor=west] at (4.20,0) {$a$};
+ \node[smalllabel] at (4.1,-1.25) {$I$};
+ \node[smalllabel] at (4.1,1.20) {$I$};
+\end{tikzpicture}
+\end{center}
+
+The left drawing is an oriented induction bimodule with a finite eligible
+linear group label. The right drawing is the target category's
+generating token. They are different typed constructions. We use no
+comparison functor or faithfulness assertion between them.
+The group-dot composition and cup/cap slides suggest the closure
+calculation; Lemma~\ref{lem:cyclic} then verifies it from the
+\emph{target presentation's} explicit equations.
+
+The generalized parabolic Mackey decomposition is not needed here.
+In particular an evaluation in a group-bimodule model, even if zero,
+would not replace the internal calculation. The proof needs only
+linear labels, their multiplication and inversion, and the two token
+slides through cups and caps.
+
+\section{Scope and verification limits}
+
+Closed token labels are subject to commutator relations: already
+Lemma~\ref{lem:cyclic} factors closure through the vector-space quotient
+$A/[A,A]$ in the purely even case. Conjecture~4.4 instead permits
+arbitrary bases of the involution eigenspaces of $A$ as bubble labels.
+The chosen nonzero vector $a$ is in their kernel under closure. A proposed
+repair would have to account for these closed-label relations; replacing
+the conjecture by such an amended theorem is a separate problem.
+We do not claim a basis or a faithful realization for that amended
+problem, nor do we challenge the known $A=\Bbbk$ case.
+
+The latest original source directly checked for this argument is the
+published arXiv v2, including its revised Section~4. A bounded search
+also inspected the introduction and stated scope of the later
+Gr\"obner-system paper \cite{BS}; it did not locate a resolution of
+this general Frobenius-token conjecture. This is not an exhaustive
+worldwide-priority guarantee. The result above is an English proof.
+Lean compilation and independent endpoint review are separate evidence,
+not claims supplied by this manuscript. Finite permutation and basis
+calculations may be replayed as diagnostics; they do not substitute for
+the internal categorical equality.
+
+Ian Xiao is the author and owner of this agent-assisted work. Codex and
+GPT-6.1 Sol assisted with exploration, source checking and manuscript
+preparation. Prior authors retain credit for the categories, conjecture
+and diagrammatic tools cited below.
+
+\begin{thebibliography}{9}
+\bibitem{SS}
+S. Samchuck-Schnarch,
+\emph{Affine Frobenius Brauer categories},
+Communications in Algebra \textbf{54} (2026), no.~1, 226--248.
+\href{https://doi.org/10.1080/00927872.2025.2522901}{DOI};
+\href{https://arxiv.org/abs/2403.09103v2}{arXiv:2403.09103v2}
+(18 September 2025).
+Exact locators: Definitions~2.1--2.2, pp.~4--5; (3.2), p.~8;
+Lemma~3.2 and (3.4), p.~9; (3.12), p.~11;
+Definition~4.3, pp.~20--21; Conjecture~4.4, p.~21.
+\bibitem{Xiao}
+I. Xiao,
+\emph{Bimodule String Diagrams and the Generalized Mackey Decomposition}.
+\href{https://getcurious.cc/downloads/mackey-bimodules.pdf}{Author's PDF};
+\href{https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean}{source and Lean repository}.
+See the finite linear dot conventions and cup/cap dot-slide and
+straightening identities.
+\bibitem{BS}
+S. Barbier and L. Schelstraete,
+\emph{Monoidal Gr\"obner systems and categories of affine Brauer type},
+\href{https://arxiv.org/abs/2609.25159}{arXiv:2609.25159}
+(2026). Consulted for its stated scope; no general
+Frobenius-token basis theorem is imported.
+\end{thebibliography}
+\end{document}

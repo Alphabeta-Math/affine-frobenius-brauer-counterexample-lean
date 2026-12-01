@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-01T18:47:58.256024+00:00",
+  "problem": "arxiv-2403.09103",
+  "target": "v2 Conjecture 4.4, pp20\u201321",
+  "status": "full mathematical counterexample route; not Lean compiled",
+  "field": "C",
+  "algebra": "C[S3], purely even",
+  "involution": "linear inversion",
+  "Frobenius_trace": "identity coefficient",
+  "basis_determinant": "2",
+  "basis_inverse_eigenspaces_checked": true,
+  "conjugation_identity_checked": true,
+  "commutator_identity_checked": true,
+  "category_argument": "Internal cup/cap token-slide + token-linearity and multiplication yield beta(ab)=beta(ba); beta((12)-(23))=0. Definition4.3 admits this even-dot bubble, so D contains zero.",
+  "library_scope": "Owner finite linear group-dot language is applicable. No claim that generalized parabolic Mackey theorem is required, or that vanishing under owner evaluation establishes internal Brauer equality.",
+  "source_hashes": {
+    "2403.09103v2.pdf": "ce3f4d1b6e943fe75c2a9afc9d4fce56846d7bbe5e40e31f922d3866695c86f7",
+    "brauer-detail.json": "2d61737a7f01329f3ecaf9ac4bffb1c03b1bdf743efda98f0b8f1ca7ba0a5d23"
+  }
+}

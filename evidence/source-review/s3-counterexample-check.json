@@ -1,0 +1,34 @@
+{
+  "field": "C (all checks rational coefficients)",
+  "group": "S3",
+  "purely_even": true,
+  "order": 6,
+  "trace": "coefficient of identity",
+  "involution": "C-linear group inversion",
+  "Frobenius_trace_dual_pairing": "tau(g h^-1)=delta_g,h verified for all g,h",
+  "symmetric_trace": true,
+  "compatible_anti_involution": true,
+  "Bplus": [
+    "1",
+    "(23)",
+    "(13)",
+    "(12)-(23)",
+    "(123)+(132)"
+  ],
+  "Bminus": [
+    "(123)-(132)"
+  ],
+  "eigenbasis_ranks": [
+    5,
+    1,
+    6
+  ],
+  "a": "(12)-(23)",
+  "x": "(12)(132)",
+  "y": "(123)",
+  "xy": "(12)",
+  "yx": "(23)",
+  "commutator_equals_a": true,
+  "a_is_nonzero": true,
+  "category_step": "cap/cup token duality proves B(xy)=B(yx) inside presented category; hence B(a)=0. Not inferred from this finite algebra test."
+}

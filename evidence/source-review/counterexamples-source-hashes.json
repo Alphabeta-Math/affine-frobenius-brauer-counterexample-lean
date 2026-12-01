@@ -1,0 +1,9 @@
+{
+  "sources/2403.09103v1.pdf": "1475f59442df7c9b11509147a36fd15957437c4e0c27233edba50fad2196a751",
+  "sources/2403.09103v2.pdf": "ce3f4d1b6e943fe75c2a9afc9d4fce56846d7bbe5e40e31f922d3866695c86f7",
+  "sources/2609.25159.pdf": "defba52dacc2a89f5f5321a55e244d426966e37b76b699bf5594859e1d8f2fa4",
+  "sources/catalogue-2403.09103-current.json": "2d61737a7f01329f3ecaf9ac4bffb1c03b1bdf743efda98f0b8f1ca7ba0a5d23",
+  "s3-counterexample-check.py": "fd89367a7e9f846dd9d4f65a77c7760b95cc0f888e7d1a0ec1fb0c8c0e7bcea5",
+  "s3-counterexample-check.json": "91e79ef48f364e3abb1ccfa742483a2f9a3fae34ff0d52bc212c57c669794ba9",
+  "counterexamples-notes.md": "3b580458aaba839fa4b6bbe20a2a78d4b0f883168f79279ff9f899aa98843b47"
+}

@@ -1,0 +1,9 @@
+.lake/
+.lean-workflow.lock
+english/*.aux
+english/*.out
+english/*.fls
+english/*.fdb_latexmk
+english/*.synctex.gz
+english/*.log
+english/build/

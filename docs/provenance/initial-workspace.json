@@ -1,0 +1,8 @@
+{
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+  "local_cache_reuse": "Ignored .lake/packages entries link to exact cached packages in owner workspace. Standalone Lake configuration pins public git dependencies; these local absolute cache links are not committed.",
+  "owner_repository": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+  "owner_revision_inspected": "e365e037251b6961dd46aad7dd37066d28745dcf",
+  "source_pdf_sha256": "ce3f4d1b6e943fe75c2a9afc9d4fce56846d7bbe5e40e31f922d3866695c86f7"
+}

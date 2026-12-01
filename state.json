@@ -1,0 +1,19 @@
+{
+  "input": {
+    "title": "A zero bubble in the affine Frobenius\u2013Brauer basis conjecture",
+    "request": "Formalize the author's new English counterexample paper, not every result of the original 23-page article. The authoritative new manuscript will be english/affine-frobenius-brauer-counterexample.tex and .pdf in this directory, together with source/2403.09103v2.pdf for precise source comparison. Inventory all results of the NEW paper. Fully refute the actual universal Conjecture 4.4 using A=C[S3], identity-coefficient trace, linear inversion, explicit full involution eigenspace bases, the internal cup/cap token-slide cyclicity identity, and an actual admitted zero bubble in the proposed set D(1,1). Do not prove only a numerical shadow, specialized representation-kernel statement, weakened basis claim, or conditional theorem assuming the zero-bubble relation or intended negation. Preserve the full original statement, hypotheses, and Definition4.3 membership and distinguish the presented category from its representations. A universal theorem derived from the source's exact diagrammatic equations must be linked rigorously to the source category, with actual formal diagram syntax/relations or an equally faithful exact formulation; no invented faithfulness or comparison assumption. Replicate the English numbered proofs where possible, otherwise emulate/adapt with recorded reasons. Use only established reputable libraries and standard Lean axioms propext, Classical.choice, Quot.sound; no sorry, axioms, or native_decide proof shortcuts. Reuse applicable existing verified owner proofs from /home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean, pinned mathlib65d730f7150f21fdfa32f3e73a3f549c1f96a0e9 and Lean4.36.0-rc2, with exact declaration/source/compile evidence. The owner theory's actual role is finite linear group dots and cup/cap adjunction language; generalized parabolic Mackey decomposition is not required and must not be falsely credited. Native engine owns all transitions, endpoint reviews and credit. External exploratory drafts under docs/research are not preaccepted native proofs. Keep all work in this public standalone repository with only main, no new branches. Stop after fully verified Step4 (deferCloseout=true), retain exact source/artifact/recursive-axiom evidence and a reproducible standalone build. The supervisor will publish the final verified PDF to getcurious.cc and submit an eligible honest LeftToSolve PR only after full endpoint completion.",
+    "article": "https://raw.githubusercontent.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/main/english/affine-frobenius-brauer-counterexample.pdf",
+    "portal": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean",
+    "directory": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean",
+    "github": "Alphabeta-Math/affine-frobenius-brauer-counterexample-lean",
+    "visibility": "public",
+    "lean": "leanprover/lean4:v4.36.0-rc2",
+    "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+    "deferCloseout": true,
+    "defectReport": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/main/docs/literature-errors.md",
+    "moduleRoot": "BrauerCounterexample"
+  },
+  "translations": {},
+  "proved": {},
+  "complete": false
+}
