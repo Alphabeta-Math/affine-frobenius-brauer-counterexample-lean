@@ -51,15 +51,23 @@ python3 scripts/replay.py status --run evidence/replay/final-01
 `prepare-owner.py` verifies the exact pinned owner sources and reuses matching
 artifacts, compiling only missing or changed members of the recorded 64-module
 closure. It audits the owner declarations actually reused. It does not build
-the upstream owner repository. `lake build BrauerCounterexample` follows the
-project's imports and that vendored closure; it may regenerate closure modules
-when Lake metadata requires it. Do not substitute a whole owner-repository build.
+the upstream owner repository. The replay build follows the project's actual imports and that vendored closure.
+It does not rebuild the upstream owner repository or Mathlib. If a pinned
+external default facet is stale or missing, it stops with a cache-restoration
+diagnostic before any local build.
 
 `prepare` is gated by complete native readiness. Only then does it create the
 aggregate imports and a new frozen replay directory. It refuses to overwrite
-an existing run or unrelated aggregate content. `build` records the actual
-`lake build BrauerCounterexample` command, full log and resulting artifact
-hashes. `audit` independently imports the built aggregate, recursively prints
+an existing run or unrelated aggregate content. `build` computes an import-topological order of the exact 64 owner modules,
+all current native modules, and the aggregate. It first checks every direct
+external non-core import using `lake --no-build build +Module` (default
+facets), then awaits a separate `lake build +Module` for each local module.
+The default module facet includes the IR artifacts needed by later local jobs;
+using only `:olean` could leave later jobs to build missing imports in parallel.
+Finally, `lake --no-build build BrauerCounterexample` requires the whole library
+to be up to date. Each actual command, exit code, full per-command log and log
+hash is recorded in `build.json`; `build.log` summarizes that sequence, and the
+receipt binds the resulting actual kernel-importable OLean artifacts. `audit` independently imports the built aggregate, recursively prints
 axioms for every endpoint and the used owner declarations, and permits only
 `propext`, `Classical.choice`, and `Quot.sound`. Use a new run name after a
 failure or changed input; retain the previous evidence.
@@ -70,8 +78,13 @@ and `final.json` bind those actual outputs, source hashes, pins, graph inputs,
 and the separate current audit. `status --run ...` checks this fresh receipt
 chain rather than pretending the historical artifact hashes still match.
 
-Build and audit use a portable project-derived `flock` and one Lean thread;
-they never invoke the workflow engine. On the original workstation, add
+Build and audit use a portable project-derived `flock` and
+`LEAN_NUM_THREADS=1`; they never invoke the workflow engine. The environment
+setting alone does not establish an external-process concurrency cap: Lean
+can grow its worker pool while tasks wait. Sequential, separately awaited
+module commands provide the local heavy-process serialization; pinned external
+dependencies must already pass the nonbuilding preflight. The source-only
+scheduling evidence is in `docs/research/lake-build-serialization.md`. On the original workstation, add
 `--slice leanworkflow-f8952ffa841e1be6.slice` to both commands to retain its
 existing systemd memory bound. Other machines can use their own existing user
 slice or omit the option. These commands actually compile; run them only after
@@ -128,14 +141,18 @@ native hashes. Do not run `prepare` on the bare clone or relabel the fresh
 outputs as historical native artifacts. Archive restoration and `status` are
 the receipt-authorized path for this matching checkout.
 
-An independent rebuild can run `lake build BrauerCounterexample` followed by
+An independent rebuild should likewise preflight external default facets,
+then build one actual-import-topologically ordered local module per awaited
+`lake build +Module` command and finish with
+`lake --no-build build BrauerCounterexample`, followed by
 `lake env lean -j1 evidence/replay/final-01/AX.lean` in a separate restored copy.
+A single unconstrained library build is not the memory-bounded replay path.
 Retain its new output independently: any changed artifact bytes invalidate the
 archived final receipt for that copy. The current tooling does not issue a new
 replay run from a restored post-Lake snapshot; its `prepare` path remains gated
 by the original native artifacts. Neither restoration nor these receipts grant
 native proof credit, official checker acceptance, or publication status.
 
-Tooling validation initially covered Python syntax and the real incomplete
-preflight only. The gated ready/build/audit/archive paths require their first
+Tooling validation covers Python syntax and the real incomplete preflight only;
+the serialized ready-build path is not yet exercised. The gated ready/build/audit/archive paths require their first
 actual execution after native completion; they have not been claimed tested.

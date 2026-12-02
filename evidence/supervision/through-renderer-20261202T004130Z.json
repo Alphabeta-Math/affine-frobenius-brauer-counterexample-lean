@@ -1,0 +1,189 @@
+{
+  "time_utc": "2026-12-02T00:41:30.736416+00:00",
+  "context": ".lake/lean-workflow-supervision/2026-12-02T00-35-51.660Z/context.json",
+  "previous_investigation": ".lake/lean-workflow-supervision/2026-12-02T00-17-42.287Z/report.txt",
+  "journal": {
+    "path": ".lake/lean-workflow-supervision/2026-12-02T00-35-51.660Z/controller.log",
+    "sha256": "8d4194440f45881604d1253214b194dd84cfe7f2d1256774d55e0743b2effecd",
+    "events": [
+      "lean-workflow: 2026-12-02T00:15:14.346Z ALERT proof-main DecoratedThroughStringWithZeroBubble has run for 30 minutes",
+      "lean-workflow: 2026-12-02T00:25:14.278Z INVESTIGATE proof-main DecoratedThroughStringWithZeroBubble has run for 40 minutes",
+      "lean-workflow: 2026-12-02T00:35:44.384Z running proof-main DecoratedThroughStringWithZeroBubble"
+    ]
+  },
+  "workflow": {
+    "translated": 15,
+    "planned": 15,
+    "proved": 13,
+    "verified_graph": false,
+    "graph_sha256": "8eb7908f16b88b83f808568d9d5422ae8305cee89f7a765403c75cf41e2bf23f",
+    "defer_closeout": true,
+    "unmet_dependencies": {
+      "RefutationOfThePrintedUniversalConjecture": [
+        "DecoratedThroughStringWithZeroBubble"
+      ],
+      "DecoratedThroughStringWithZeroBubble": []
+    },
+    "controller_lock_pid": "251274",
+    "cgroup_scope_samples": {
+      "lean-controller-f8952ffa841e1be6.scope": {
+        "cgroup.events": "populated 1\nfrozen 0",
+        "cpu.stat": "usage_usec 665972139\nuser_usec 622248758\nsystem_usec 43723381\nnice_usec 0",
+        "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+      },
+      "leanworker-6a66be95-14b8-4cda-bdec-cda3b7d621b4.scope": {
+        "cgroup.events": "populated 1\nfrozen 0",
+        "cpu.stat": "usage_usec 2646287589\nuser_usec 2513135304\nsystem_usec 133152284\nnice_usec 0",
+        "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+      }
+    }
+  },
+  "verified_native_receipts": {
+    "ComplexS3GroupAlgebraData": {
+      "receipt_sha256": "b824d3f4b29653497845e0c240add353713e962e190ce1978ea29f13288ca1ca",
+      "source_sha256": "5dc7447f49485c1be1d5746fda484d55953e1c1e8a95059201222c91835477bb",
+      "olean_sha256": "a1b9f1dc9c3cad37438403b931add170421f516812dc19ca84ec48ae15605801",
+      "axioms": "'ComplexS3GroupAlgebraData' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "SymmetricInvolutiveFrobeniusData": {
+      "receipt_sha256": "43571fd20224452b767baf6e13061f5e4fd84efcedb1e0ed3ebd35859add294b",
+      "source_sha256": "b39b1452fe5f58004dab073bb9d2923512b93bb78bda465391f4065706f457df",
+      "olean_sha256": "ba319bbf0d8af380a645ab3298efd1062f01af9ddc4d71288df0dacefb399479",
+      "axioms": "'SymmetricInvolutiveFrobeniusData' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "FiniteGroupAlgebraIdentityTrace": {
+      "receipt_sha256": "f852b602fdfb2d4720e10a7c81bd553f73bff1aa9615b7c9ddc5a61995119189",
+      "source_sha256": "748138469e564bfe34ab88e725e51404ffd6fe274fe89cebc96574b09ab7de45",
+      "olean_sha256": "6707fcc8fdfc03f4a16ab63fcf5a92c0dfb486c2137c3178ce80fc2e4a39b181",
+      "axioms": "'FiniteGroupAlgebraIdentityTrace' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "InversionEigenspaceDescription": {
+      "receipt_sha256": "e0c0c5e8a33af1031afaac6fe6d6542314138efd4e920c8b075157e8d2485f09",
+      "source_sha256": "8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037",
+      "olean_sha256": "82e1a742a305eef7d223c6d34e7a0198b44b3962cb63c55fe11e76521f65d8e6",
+      "axioms": "'InversionEigenspaceDescription' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "GroupBasisTraceDuality": {
+      "receipt_sha256": "5a66a7ac4a2f373319190cc7a574d9c5ede44aab3726b513f7c88171acdd827c",
+      "source_sha256": "c36d8b2729b3158ba7090e1e6b0223e79c3884f53d820b5177693c66a55ada52",
+      "olean_sha256": "7f3b82175b53078b36c645820dec537784e311be06eebf9153d6b6f13d18cca3",
+      "axioms": "'GroupBasisTraceDuality' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "RegularInductionGroupDotAndInverseBend": {
+      "receipt_sha256": "1b12bd626689f10ab9f883c4d7fa34a0c117b4ce7ce8ce8e81077a892dbabd72",
+      "source_sha256": "3986dcc6f41b9d3cfbb4538124828a266cb03ffb0193412abc7ad1ce41c0548e",
+      "olean_sha256": "cabc92bc532b5628adbdef538af915add6853ba0a9d0fad8e58ff410c651e654",
+      "axioms": "'RegularInductionGroupDotAndInverseBend' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "AllAlgebraAndBasisHypotheses": {
+      "receipt_sha256": "fc8aa291d2efd7d806f36f7322e2afd315b3fd22206d08a26e6b42bf1ffd0093",
+      "source_sha256": "4438624f51fb3e0844e33ad81f7b17c40b3546d31838d6e66154d3061917b3ad",
+      "olean_sha256": "d18096478dcf0b072d205c89f5e087473b424b9bcf09279c61f6162364b9845d",
+      "axioms": "'AllAlgebraAndBasisHypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "AffineFrobeniusBrauerPresentation": {
+      "receipt_sha256": "aa4c2e970aab4117fda3daec79d25b4522dd53b35beeb3cc3553afd7c67f746a",
+      "source_sha256": "6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+      "olean_sha256": "cc3ad06c8ecc1e4b5dc5db4d8225b205dc9c2cd9c5774776b18faa575730021b",
+      "axioms": "'AffineFrobeniusBrauerPresentation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "RightTokenClosure": {
+      "receipt_sha256": "c6b6ffd159d76af9a4633be2539d02ea47bc52f72177678908e5a0455a6f605f",
+      "source_sha256": "29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f",
+      "olean_sha256": "cc90bd994b3f703757ceecb8f18790c9c169628ef2e35ad2be1dc40bb224ce9c",
+      "axioms": "'RightTokenClosure' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "DecoratedBrauerMatchingSet": {
+      "receipt_sha256": "0d012611523e3ef1e836a077c379136042d92c6f81a886fab5482ba5e9a9173a",
+      "source_sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a",
+      "olean_sha256": "c1d8305cab4cc859f8f4def32480bb3e4ffb748ca77d6ad0bb3705cd37c3c292",
+      "axioms": "'DecoratedBrauerMatchingSet' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "CyclicTokenClosure": {
+      "receipt_sha256": "9d248ad20f9542ee7336d17526d57e5574cd8b47dc64423ac542b68644c27427",
+      "source_sha256": "0fe26dc2382e099d6b9df45612bd12eee4cf4c87c5730d1a5ab3eb783d4a4d45",
+      "olean_sha256": "d3f856983d775d56757f2bbe45359dce79cca2b52b808228b73b8810ae563016",
+      "axioms": "'CyclicTokenClosure' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "AdmissibleUndottedBubbleVanishes": {
+      "receipt_sha256": "e5895ec6b805076970285899878368337dd55a85d3504c4e57f77de283e5718c",
+      "source_sha256": "b845ca0d73192514f6824978fc871a9f55d3124e75282e07d029e2d434b65340",
+      "olean_sha256": "387d118496996b316edaf1eef20fe0aa336c0dccc5beba7149e9e0cf3c5ea76f",
+      "axioms": "'AdmissibleUndottedBubbleVanishes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "TokenClosureFactorsThroughCommutatorQuotient": {
+      "receipt_sha256": "225eac418691215ffd673b5e27d75ecba167a8e1d881c6eaa499ca8de1e6a314",
+      "source_sha256": "c290cd203214dfe16b937c4dc00c413feb1bef83bde0c91322f9f3cbf41e66fa",
+      "olean_sha256": "c5ec050d8f6fbf885d25788c7925365ec3746937f51809c597e926ebac5c0b9a",
+      "axioms": "'TokenClosureFactorsThroughCommutatorQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  },
+  "worker": {
+    "directory": "/tmp/lean-agent-qU5uGm",
+    "failing_log": "RenderFocused15.log",
+    "failing_log_sha256": "4175efc31703dd002426518b6965615f230e55b685b790107165e9cca7c16d00",
+    "diagnostic": "RenderFocused.lean:223:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (450000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n",
+    "latest_source_sha256": "d690df271c96f39edefbcbcc265b6177bb7725eb4115d66e512f556d45023c2e",
+    "latest_log": "RenderFocused16.log",
+    "latest_log_bytes": 370,
+    "latest_stage": "obtain \u27e8_",
+    "focused_check": "The failed concrete cbv attempt reached conv at renderedSingleton. The active main now tests conversion with the presentation operation abstracted in the comparison.",
+    "symbolic_attempt_result": {
+      "path": "RenderFocused16.log",
+      "sha256": "56807b3f033ead4dd57864a0f24bacabc72c5e69719aaf8edbc5e76d2f8e6928",
+      "diagnostic": "RenderFocused.lean:335:4: error: the two symbolic renderer expressions differ\nRenderFocused.lean:221:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (450000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n",
+      "reading": "Tactic diagnostics show the symbolic comparison failed. A later stage marker alone cannot establish success because elaboration recovers from that failure."
+    },
+    "geometry_check": {
+      "source": "/tmp/lean-agent-qU5uGm/GeometryVerified.lean",
+      "source_sha256": "57f9accfb7b4ad51707111dbdac65badce3e8d220d14ff1ee8c95ba8d6c0ea03",
+      "axiom_log": "'ThroughStringWitness.completeThroughStringFamily' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "log_sha256": "c3ba58f762119f3ee63688f805fa3f7a95fb82b9db9762783eea4bf6c21524e0",
+      "reading": "Focused check of the complete (1,1) family, rather than workflow credit for either pending theorem."
+    },
+    "latest_symbolic_probe": {
+      "observed_at_utc": "2026-12-02T00:43:19.529819+00:00",
+      "source_sha256": "239ac8c510e6581cbf13b6e58f70e5913dc8745599c8010e3790afe5e46dd491",
+      "values": {
+        "symbolic-drawn.txt": "renderOperation",
+        "symbolic-target.txt": "expected"
+      },
+      "log_bytes": 0,
+      "stage": "have simplified",
+      "diagnosis": "The mismatch hook prints the left side as a bare renderOperation variable and the right side as the untouched expected local. This comparison therefore has yet to expose the two composites. Detect the actual presentation-operation subexpression using its dependent operation type instead of taking the whole unexposed left side as its application head. On the right, verify that the selected expected and operation locals have been expanded before substituting the same operation on both sides.",
+      "status": "Probe in progress when read. No renderer proof credit."
+    }
+  },
+  "generic_renderer_prototype": {
+    "source_sha256": "46aa038c8dcdff58cb4c035a93f3d329ed34b9812c5f714940645a344b481dab",
+    "renderer_sha256": "97b689fa6cf3870115670f07b4699e28c8dbd837b4a9b6ecc0b4516acfe1f344",
+    "byte_identical_occurrences": 2,
+    "receipt_path": "docs/research/prototypes/through-renderer/GenericThroughRenderer-attempt-4.json",
+    "log_sha256": "10cb92791939ed2798f8a813b85607af7258bcbf5162335d3118a8a4f4899cf7",
+    "exit_code": 124,
+    "user_cpu_seconds": 115.38,
+    "compile_or_axiom_credit": false
+  },
+  "outcome": "The exact missing connection is the actual D renderer at the admitted singleton cut to the explicit right-bubble composite. All planned suppliers have checked receipts. The native controller remains active. A separate exact downstream helper compiled and was recursively audited through the same lock with -j1. No restart, new plan ID, or proof registration was performed.",
+  "checked_final_support": {
+    "source": "evidence/supervision/ZeroInDecoratedSet.lean",
+    "source_sha256": "243f53f69f62182acba257cab85652b4d163417de2376c233c342ae430b5f95a",
+    "reviewed_translation": "translations/RefutationOfThePrintedUniversalConjecture.json",
+    "reviewed_translation_sha256": "988dcbb1f714df4465f816e11921b4ade4e38ba0f201b7d1d381f878eed02c54",
+    "reviewed_definitions_byte_identical": true,
+    "olean_sha256": "c1396edd24446ca4e98ccb7c6c98653e9a930c98b17974a35972d114786b4714",
+    "lean": "leanprover/lean4:v4.36.0-rc2",
+    "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+    "shared_compile_lock": "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "lean_jobs": 1,
+    "check_exit": 0,
+    "warnings": "Two style warnings about letI in a proposition.",
+    "recursive_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "uses": "Apply to the actual presented Hom operation tuple, actual set D and proof that the presented zero belongs to D. This supplies both negative predicates but leaves the concrete membership and final assembly to the native proof.",
+    "workflow_proof_credit": false
+  }
+}

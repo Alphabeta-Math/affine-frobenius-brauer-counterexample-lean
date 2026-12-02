@@ -1,0 +1,48 @@
+{
+  "scope": "Static tooling validation only; no ready/build/audit/archive path or Lean compilation executed",
+  "utc": "2026-12-02T00:21:18.530019+00:00",
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "-m",
+        "py_compile",
+        "scripts/replay.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/replay.py",
+        "preflight",
+        "--json"
+      ],
+      "exit_code": 1,
+      "expected": "actual incomplete native gate"
+    }
+  ],
+  "preflight_summary": {
+    "ready": false,
+    "plan_count": 15,
+    "native_proved_count": 13,
+    "pending": [
+      "RefutationOfThePrintedUniversalConjecture",
+      "DecoratedThroughStringWithZeroBubble"
+    ]
+  },
+  "files": [
+    {
+      "path": "scripts/replay.py",
+      "sha256": "e026425abd4b2cfbb0326f0ae22b67e5cb3608b8a580124a689c39a6c60b7d9d"
+    },
+    {
+      "path": "docs/replay.md",
+      "sha256": "9dca70c79dea65395069cc14f91f76994439a7ff767e22c39e425b3c5fe3d91f"
+    },
+    {
+      "path": "docs/research/lake-build-serialization.md",
+      "sha256": "273048dfd617d53171b249c1210b27fc2f9e75be4d084b02b38930d9b701fc0b"
+    }
+  ]
+}

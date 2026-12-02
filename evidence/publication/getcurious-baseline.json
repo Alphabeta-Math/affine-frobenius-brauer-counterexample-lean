@@ -1,0 +1,18 @@
+{
+  "checked_at_utc": "2026-12-02T00:06:53.964730+00:00",
+  "repository": "https://github.com/Alphabeta-Math/getcurious",
+  "commit": "137053620f558382b8d8c1926340c481729f6e38",
+  "branch": "main",
+  "tracked_worktree_clean_at_read": true,
+  "api_endpoint": "repos/Alphabeta-Math/getcurious/commits/137053620f558382b8d8c1926340c481729f6e38/check-runs",
+  "checks": [
+    {
+      "name": "Cloudflare Pages",
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://dash.cloudflare.com/?to=/614c120e77bc4a7e375a309430847d83/pages/view/getcurious/82c03a9a-0c19-4744-8c6f-4d278fbb6286",
+      "app": "cloudflare-workers-and-pages"
+    }
+  ],
+  "scope": "Baseline existing Git integration check only; this new PDF has not been published. Final publication requires full native verification, actual new deployment and live content/hash checks."
+}

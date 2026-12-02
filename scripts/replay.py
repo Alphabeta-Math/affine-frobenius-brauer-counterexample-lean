@@ -274,6 +274,86 @@ def artifacts(state, owner):
     return hashes(files)
 
 
+def header_imports(source):
+    """Read the import header, skipping Lean's nested comments, fail closed."""
+    text, pos, imports = source.read_text(), 0, []
+    while pos < len(text):
+        if text[pos].isspace():
+            pos += 1
+        elif text.startswith('--', pos):
+            end = text.find('\n', pos)
+            pos = len(text) if end < 0 else end + 1
+        elif text.startswith('/-', pos):
+            depth, pos = 1, pos + 2
+            while depth and pos < len(text):
+                if text.startswith('/-', pos):
+                    depth, pos = depth + 1, pos + 2
+                elif text.startswith('-/', pos):
+                    depth, pos = depth - 1, pos + 2
+                else:
+                    pos += 1
+            if depth:
+                raise ValueError('Unclosed header comment: ' + str(source))
+        else:
+            end = text.find('\n', pos)
+            end = len(text) if end < 0 else end
+            line = text[pos:end].split('--', 1)[0].strip()
+            if line in ('module', 'prelude'):
+                pos = end
+                continue
+            match = re.fullmatch(r'(?:(?:public|meta|private)\s+)*import\s+(.+)', line)
+            if not match:
+                break
+            names = match[1].split()
+            if names and names[0] == 'all':
+                names = names[1:]
+            if not names or any(not re.fullmatch(r'[A-Za-z_][A-Za-z0-9_]*(?:\.[A-Za-z_][A-Za-z0-9_]*)*', n) for n in names):
+                raise ValueError('Unsupported import header: ' + str(source) + ': ' + line)
+            imports.extend(names)
+            pos = end
+    return imports
+
+
+def sequential_modules(state, owner):
+    """Actual local import order, not manifest/plan order; no build runs here."""
+    root = state['input'].get('moduleRoot', 'Proofs')
+    sources = {x['module']: inside(x['source']) for x in owner['modules']}
+    sources.update({root + '.' + i['id']: ROOT / root / (i['id'] + '.lean')
+                    for i in state['plan']['items']})
+    sources[root] = ROOT / (root + '.lean')
+    edges, external = {}, set()
+    for name, source in sources.items():
+        edges[name] = []
+        for dep in header_imports(source):
+            if dep in sources:
+                edges[name].append(dep)
+            elif any(dep == p or dep.startswith(p + '.') for p in (root, 'MackeyDiagrams', 'Proofs')):
+                raise ValueError('Local import outside frozen closure: ' + name + ' -> ' + dep)
+            elif not any(dep == p or dep.startswith(p + '.') for p in ('Init', 'Lean', 'Std')):
+                external.add(dep)
+    order, visited, active = [], set(), set()
+    def visit(name):
+        if name in active:
+            raise ValueError('Local import cycle at ' + name)
+        if name in visited:
+            return
+        active.add(name)
+        for dep in edges[name]:
+            visit(dep)
+        active.remove(name)
+        visited.add(name)
+        order.append(name)
+    for name in sources:
+        visit(name)
+    return order, sorted(external)
+
+
+def verified_build_logs(build):
+    for step in build.get('steps', []):
+        if sha(inside(step['log'])) != step['log_sha256']:
+            raise ValueError('Changed sequential build log: ' + step['log'])
+
+
 def execute(command, log, resource_slice):
     # Standalone lock; no dependency on engine shell scripts. No call here is
     # reachable from preflight or prepare.
@@ -287,7 +367,7 @@ def execute(command, log, resource_slice):
         with log.open('w') as stream:
             result = subprocess.run(actual, cwd=ROOT, env=env, stdout=stream, stderr=subprocess.STDOUT)
     return {'command': actual, 'exit_code': result.returncode, 'log_sha256': sha(log),
-            'cwd': '.', 'environment': {'LEAN_NUM_THREADS': '1'}}
+            'log': str(log.relative_to(ROOT)), 'cwd': '.', 'environment': {'LEAN_NUM_THREADS': '1'}}
 
 
 def main():
@@ -338,10 +418,31 @@ def main():
     if args.command == 'build':
         if (run / 'build.json').exists():
             raise ValueError('Build evidence already exists; preserve it and choose a new run')
-        result = execute(['lake', 'build', state['input'].get('moduleRoot', 'Proofs')], run / 'build.log', args.slice)
+        order, external = sequential_modules(state, owner)
+        result = {'exit_code': None, 'steps': [], 'module_order': order,
+                  'external_default_facet_preflight': external}
         dump(run / 'build.json', result)
-        if result['exit_code']:
-            raise ValueError('Lake build failed; full output retained')
+        commands = []
+        if external:
+            commands.append(('external-cache-preflight', ['lake', '--no-build', 'build'] + ['+' + m for m in external]))
+        commands += [(m, ['lake', 'build', '+' + m]) for m in order]
+        commands.append(('library-up-to-date', ['lake', '--no-build', 'build', state['input'].get('moduleRoot', 'Proofs')]))
+        summary = run / 'build.log'
+        summary.write_text('Sequential default-facet builds; external dependencies must already be up to date.\n')
+        for number, (target, command) in enumerate(commands):
+            step = execute(command, run / f'build-{number:03d}.log', args.slice)
+            step['target'] = target
+            result['steps'].append(step)
+            with summary.open('a') as stream:
+                stream.write(json.dumps(step, ensure_ascii=False) + '\n')
+            result['exit_code'] = step['exit_code'] if step['exit_code'] else None
+            result['log_sha256'] = sha(summary)
+            dump(run / 'build.json', result)
+            if step['exit_code']:
+                reason = ('Pinned external default facets are missing/stale; restore their exact cache, do not rebuild upstream.'
+                          if target == 'external-cache-preflight' else 'Sequential Lake build/up-to-date check failed.')
+                raise ValueError(reason + ' Full per-command output retained.')
+        result['exit_code'] = 0
         frozen(run)
         result['artifacts'] = artifacts(state, owner)
         dump(run / 'build.json', result)
@@ -350,6 +451,7 @@ def main():
     build = load(run / 'build.json')
     if build['exit_code'] != 0 or sha(run / 'build.log') != build['log_sha256']:
         raise ValueError('No matching successful standalone Lake build receipt')
+    verified_build_logs(build)
     verify_hashes(build['artifacts'])
     if args.command == 'audit':
         if (run / 'final.json').exists() or (run / 'AX.lean').exists():
@@ -371,7 +473,8 @@ def main():
                   'artifacts': build['artifacts'], 'sources': hashes([inside(x['source']) for x in saved['endpoints'].values()]),
                   'audit_declarations': names, 'permitted_axioms': sorted(ALLOWED),
                   'evidence': hashes([run / 'native-ready.json', run / 'build.json', run / 'build.log',
-                                      run / 'audit.json', audit, run / 'AX.log', run / 'AX.olean'])}
+                                      run / 'audit.json', audit, run / 'AX.log', run / 'AX.olean'] +
+                                     [inside(step['log']) for step in build.get('steps', [])])}
         dump(run / 'final.json', record)
         print('Standalone current-output build and recursive audit recorded; native receipts preserved.')
         return 0
@@ -398,6 +501,7 @@ def main():
              if n in CONFIGS or n.startswith('vendor/mackey-core/')]
     files += [inside(x['source']) for x in saved['endpoints'].values()] + [inside(n) for n in saved['aggregate']]
     files += [run / n for n in ['native-ready.json', 'build.json', 'build.log', 'audit.json', 'AX.lean', 'AX.log', 'AX.olean', 'final.json']]
+    files += [inside(step['log']) for step in build.get('steps', [])]
     files += list((run / 'native-receipts').glob('*-compile.json'))
     files += [ROOT / 'evidence/owner-reuse/manifest.json', ROOT / 'scripts/prepare-owner.py', Path(__file__).resolve(), ROOT / 'docs/replay.md']
     records = hashes(files)

@@ -1,0 +1,18 @@
+{
+  "recorded_at_utc": "2026-12-02T00:15:31.074576+00:00",
+  "endpoint": "DecoratedThroughStringWithZeroBubble",
+  "native_author_started_utc": "2026-12-01T23:45:14.275Z",
+  "inspection": "Solo author approaching the native 30-minute alert; actual activity inspected.",
+  "observed_active_check": "MainCheck.lean",
+  "source_sha256": "93b3c983e10e368a081dbe3339b0d16c868570e9fa14c93f785a715a6506579c",
+  "check_log_bytes": 0,
+  "prior_generated_code_findings": [
+    "Focused helper needed explicit let reduction before rewriting.",
+    "One helper needed the actual List-to-Multiset conversion for its normalization lemma."
+  ],
+  "source_math_error_found": false,
+  "english_statement_changed": false,
+  "decision": "Continue the active main check; author is making concrete Lean implementation progress, no mathematical or external blocker reported.",
+  "native_verified_count": 13,
+  "proof_credit_conferred": false
+}

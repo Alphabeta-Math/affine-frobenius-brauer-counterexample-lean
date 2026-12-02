@@ -1654,7 +1654,7 @@ Files: [reviewed translation](translations/RegularInductionGroupDotAndInverseBen
 
 ## TokenClosureFactorsThroughCommutatorQuotient: Closure factors through the commutator quotient
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1710,6 +1710,6 @@ Immediate internal dependencies: CyclicTokenClosure, RightTokenClosure, AffineFr
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibQuotientLift (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibQuotientLift, MathlibQuotientProjectionSurjectivity, MathlibAddGroupOfRightAxioms, MathlibModuleOfMinimalAxioms (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/TokenClosureFactorsThroughCommutatorQuotient.json), [proof](BrauerCounterexample/TokenClosureFactorsThroughCommutatorQuotient.lean), [compilation evidence](evidence/TokenClosureFactorsThroughCommutatorQuotient-compile.json).
