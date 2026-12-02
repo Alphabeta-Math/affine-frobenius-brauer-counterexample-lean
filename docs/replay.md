@@ -67,7 +67,9 @@ using only `:olean` could leave later jobs to build missing imports in parallel.
 Finally, `lake --no-build build BrauerCounterexample` requires the whole library
 to be up to date. Each actual command, exit code, full per-command log and log
 hash is recorded in `build.json`; `build.log` summarizes that sequence, and the
-receipt binds the resulting actual kernel-importable OLean artifacts. `audit` independently imports the built aggregate, recursively prints
+receipt binds the resulting actual kernel-importable OLean artifacts. `audit` independently imports the built aggregate and checks every complete
+accepted endpoint type, plus equality to every accepted definition body by
+`rfl`, with implicit-variable inference disabled. It then recursively prints
 axioms for every endpoint and the used owner declarations, and permits only
 `propext`, `Classical.choice`, and `Quot.sound`. Use a new run name after a
 failure or changed input; retain the previous evidence.

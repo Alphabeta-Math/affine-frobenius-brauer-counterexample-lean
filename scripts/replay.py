@@ -354,6 +354,33 @@ def verified_build_logs(build):
             raise ValueError('Changed sequential build log: ' + step['log'])
 
 
+def exact_endpoint_guards(state):
+    """Check complete accepted types and definition bodies, without inference holes."""
+    lines = ['set_option autoImplicit false',
+             'set_option relaxedAutoImplicit false',
+             'set_option maxHeartbeats 2000000',
+             'set_option maxRecDepth 10000',
+             'set_option synthInstance.maxHeartbeats 200000',
+             'noncomputable section']
+    definitions = 0
+    for item in state['plan']['items']:
+        name = item['id']
+        statement = state['translations'].get(name) or state.get('proofStatements', {}).get(name)
+        if not statement or not statement.get('type'):
+            raise ValueError('Missing exact accepted endpoint: ' + name)
+        endpoint = statement['type']
+        lines.append('-- Exact accepted endpoint: ' + name)
+        lines.append('example : (' + endpoint + ') := @_root_.' + name)
+        if item['kind'] == 'definition':
+            if statement.get('value') is None:
+                raise ValueError('Missing accepted definition body: ' + name)
+            lines.append('example : @_root_.' + name + ' = (show (' + endpoint +
+                         ') from (' + statement['value'] + ')) := by rfl')
+            definitions += 1
+    lines.append('end')
+    return '\n\n'.join(lines) + '\n', definitions
+
+
 def execute(command, log, resource_slice):
     # Standalone lock; no dependency on engine shell scripts. No call here is
     # reachable from preflight or prepare.
@@ -459,7 +486,9 @@ def main():
         module = state['input'].get('moduleRoot', 'Proofs')
         names = [i['id'] for i in state['plan']['items']] + OWNER_NAMES
         audit = run / 'AX.lean'
-        audit.write_text('import ' + module + '\n' + ''.join('#print axioms ' + n + '\n' for n in names))
+        guards, definition_count = exact_endpoint_guards(state)
+        audit.write_text('import ' + module + '\n\n' + guards + '\n' +
+                         ''.join('#print axioms ' + n + '\n' for n in names))
         command = ['lake', 'env', 'lean', '-j1', '-o', str((run / 'AX.olean').relative_to(ROOT)), str(audit.relative_to(ROOT))]
         result = execute(command, run / 'AX.log', args.slice)
         dump(run / 'audit.json', result)
@@ -472,6 +501,9 @@ def main():
                   'native_or_official_credit': False, 'native_graph_input_sha256': saved['graph_input_sha256'],
                   'artifacts': build['artifacts'], 'sources': hashes([inside(x['source']) for x in saved['endpoints'].values()]),
                   'audit_declarations': names, 'permitted_axioms': sorted(ALLOWED),
+                  'exact_accepted_types': len(state['plan']['items']),
+                  'exact_accepted_definition_values': definition_count,
+                  'strict_auto_implicit': True,
                   'evidence': hashes([run / 'native-ready.json', run / 'build.json', run / 'build.log',
                                       run / 'audit.json', audit, run / 'AX.log', run / 'AX.olean'] +
                                      [inside(step['log']) for step in build.get('steps', [])])}
