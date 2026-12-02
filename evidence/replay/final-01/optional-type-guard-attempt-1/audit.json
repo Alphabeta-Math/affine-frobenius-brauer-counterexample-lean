@@ -1,0 +1,26 @@
+{
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "timeout",
+    "--kill-after=5s",
+    "600s",
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-o",
+    "evidence/replay/final-01/AX.olean",
+    "evidence/replay/final-01/AX.lean"
+  ],
+  "exit_code": -15,
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "log": "evidence/replay/final-01/AX.log",
+  "cwd": ".",
+  "environment": {
+    "LEAN_NUM_THREADS": "1"
+  }
+}

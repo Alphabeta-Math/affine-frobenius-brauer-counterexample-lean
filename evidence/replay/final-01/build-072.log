@@ -1,0 +1,18 @@
+⚠ [2669/2723] Replayed BrauerCounterexample.ComplexS3GroupAlgebraData
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Algebra.Group.End` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2670/2723] Ran BrauerCounterexample.ComplexS3GroupAlgebraData:irArts
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Algebra.Group.End` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3528/3531] Replayed BrauerCounterexample.FiniteGroupAlgebraIdentityTrace
+warning: BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean: imports `Mathlib.LinearAlgebra.BilinearForm.Properties` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3529/3531] Ran BrauerCounterexample.FiniteGroupAlgebraIdentityTrace:irArts
+warning: BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean: imports `Mathlib.LinearAlgebra.BilinearForm.Properties` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [3530/3531] Built BrauerCounterexample.GroupBasisTraceDuality (5.8s)
+Build completed successfully (3531 jobs).

@@ -1,0 +1,1011 @@
+⚠ [2803/3057] Replayed BrauerCounterexample.SymmetricInvolutiveFrobeniusData
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.Algebra.Bilinear` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.DirectSum.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.GradedMonoid` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.LinearAlgebra.SesquilinearForm.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.RingTheory.Finiteness.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2804/3057] Ran BrauerCounterexample.SymmetricInvolutiveFrobeniusData:irArts
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.Algebra.Bilinear` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.DirectSum.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.GradedMonoid` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.LinearAlgebra.SesquilinearForm.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.RingTheory.Finiteness.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2845/3057] Replayed BrauerCounterexample.ComplexS3GroupAlgebraData
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Algebra.Group.End` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2846/3057] Ran BrauerCounterexample.ComplexS3GroupAlgebraData:irArts
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Algebra.Group.End` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3531/3683] Replayed BrauerCounterexample.FiniteGroupAlgebraIdentityTrace
+warning: BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean: imports `Mathlib.LinearAlgebra.BilinearForm.Properties` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3532/3683] Ran BrauerCounterexample.FiniteGroupAlgebraIdentityTrace:irArts
+warning: BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean: imports `Mathlib.LinearAlgebra.BilinearForm.Properties` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3537/3683] Replayed BrauerCounterexample.AffineFrobeniusBrauerPresentation
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Data.W.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Data.Fintype.Sigma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Data.Finset.Dedup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Algebra.DirectSum.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.LinearAlgebra.BilinearForm.Properties` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.LinearAlgebra.Dimension.Free` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.LinearAlgebra.Dual.Basis` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Algebra.Group.MinimalAxioms` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Algebra.Module.MinimalAxioms` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:804:11: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:808:11: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:820:11: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:828:18: Variable name `f` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _f
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:832:18: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:836:18: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:840:15: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:849:11: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:853:15: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:857:11: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:862:15: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:866:12: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:870:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:870:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:870:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:870:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:882:12: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:882:15: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:888:31: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:892:35: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:898:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:898:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:898:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:902:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:902:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:902:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:906:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:906:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:906:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:910:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:910:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:910:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:914:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:916:31: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:916:33: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:920:35: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:920:37: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:926:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:926:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:926:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:926:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:930:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:930:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:930:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:930:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:934:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:934:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:934:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:934:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:938:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:938:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:938:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:938:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:951:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:951:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:951:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:951:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:951:23: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:951:26: Variable name `f` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _f
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:1076:2: Try this: intro grading trace star internal pairing nondegenerate componentBasis Index basis dual indices Boundary
+  GeneratingArrow LinearOperation GluingOperation Operation shape Inputs SortOf Tree inspect Raw make Operations
+  identity cup cap cross dot token zero scale add odd stack tensor part shift ordinaryTeleporter bentTeleporter Equation
+  equation rules definingRelations compatible related diagramSetoid Hom diagram
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [3538/3683] Ran BrauerCounterexample.AffineFrobeniusBrauerPresentation:irArts
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Data.W.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Data.Fintype.Sigma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Data.Finset.Dedup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Algebra.DirectSum.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.LinearAlgebra.BilinearForm.Properties` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.LinearAlgebra.Dimension.Free` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.LinearAlgebra.Dual.Basis` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Algebra.Group.MinimalAxioms` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Algebra.Module.MinimalAxioms` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3539/3683] Replayed BrauerCounterexample.RightTokenClosure
+warning: BrauerCounterexample/RightTokenClosure.lean:530:2: Try this: intro K A _ _ _ F purelyEven grading star Boundary GeneratingArrow LinearOperation GluingOperation Operation
+  shape Inputs SortOf Tree inspect Raw make Operations identity cup cap cross dot token zero scale add odd stack tensor
+  raw Equation Hom op diagram rules descent valid surj checks hom
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+warning: BrauerCounterexample/RightTokenClosure.lean:637:2: Try this: intro K A _ _ _ F purelyEven presentation apply zero Hom identity cup cap dot token add scale odd stack tensor
+  dotPower diagramClosure
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [3575/3683] Replayed BrauerCounterexample.DecoratedBrauerMatchingSet
+warning: BrauerCounterexample/DecoratedBrauerMatchingSet.lean: imports `Mathlib.LinearAlgebra.Eigenspace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/DecoratedBrauerMatchingSet.lean: imports `Mathlib.Data.Multiset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/DecoratedBrauerMatchingSet.lean:36:5: Variable name `plusHomogeneous` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _plusHomogeneous
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedBrauerMatchingSet.lean:37:5: Variable name `minusHomogeneous` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _minusHomogeneous
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedBrauerMatchingSet.lean:130:6: Variable name `marks` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _marks
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedBrauerMatchingSet.lean:246:2: Try this: intro Eigenspace BPlus BMinus plusHomogeneous minusHomogeneous r s Endpoint Matching StringOf component bottom
+  top Move Tile inputWires outputWires beforeTile afterTile connects bendOn crossingOf allowedTile NormalWord Label
+  labelValue Mark Bubble isCup isCap InBand Representative Cut Fits Decorations atCut withoutBubbles Diagram renderIn P
+  typeOf Hom identity cup cap cross dot token stack tensor evaluate representative
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [3576/3683] Ran BrauerCounterexample.DecoratedBrauerMatchingSet:irArts
+warning: BrauerCounterexample/DecoratedBrauerMatchingSet.lean: imports `Mathlib.LinearAlgebra.Eigenspace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/DecoratedBrauerMatchingSet.lean: imports `Mathlib.Data.Multiset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3577/3683] Replayed BrauerCounterexample.CyclicTokenClosure
+warning: BrauerCounterexample/CyclicTokenClosure.lean:179:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:181:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:223:11: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:227:11: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:239:11: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:243:18: Variable name `f` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _f
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:247:18: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:251:18: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:255:15: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:259:15: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:263:12: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:267:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:267:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:267:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:267:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:271:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:271:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:271:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:275:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:275:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:275:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:279:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:279:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:279:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:283:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:283:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:283:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:287:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:291:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:291:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:291:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:291:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:295:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:295:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:295:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:295:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:459:2: Try this: intro K A _ _ _ Boundary GeneratingArrow LinearOperation GluingOperation Operation shape Inputs SortOf Tree
+  inspect Raw make Operations identity cup cap cross dot token zero scale add odd stack tensor raw Equation Hom op
+  diagram rules descent valid surj checks hom
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [3587/3683] Replayed BrauerCounterexample.InversionEigenspaceDescription
+warning: BrauerCounterexample/InversionEigenspaceDescription.lean: imports `Mathlib.Data.Fintype.Perm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/InversionEigenspaceDescription.lean: imports `Mathlib.LinearAlgebra.Eigenspace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/InversionEigenspaceDescription.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/InversionEigenspaceDescription.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3588/3683] Ran BrauerCounterexample.InversionEigenspaceDescription:irArts
+warning: BrauerCounterexample/InversionEigenspaceDescription.lean: imports `Mathlib.Data.Fintype.Perm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/InversionEigenspaceDescription.lean: imports `Mathlib.LinearAlgebra.Eigenspace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/InversionEigenspaceDescription.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/InversionEigenspaceDescription.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3593/3683] Replayed BrauerCounterexample.DecoratedThroughStringWithZeroBubble
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:28:5: Variable name `plusHomogeneous` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _plusHomogeneous
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:29:5: Variable name `minusHomogeneous` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _minusHomogeneous
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:123:6: Variable name `marks` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _marks
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:129:6: Variable name `withoutBubbles` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _withoutBubbles
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:207:5: Variable name `partnerBottom` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _partnerBottom
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:207:33: Variable name `partnerTop` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _partnerTop
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:232:2: Try this: intro K A instField instRing instAlg F JPlus JMinus Eigenspace BPlus BMinus plusHomogeneous minusHomogeneous r
+  s Endpoint Matching StringOf component bottom top Move Tile inputWires outputWires beforeTile afterTile connects
+  bendOn crossingOf allowedTile NormalWord Label labelValue Mark Bubble isCup isCap InBand Representative Cut Fits
+  Decorations atCut withoutBubbles Diagram renderIn representative m partnerBottom partnerTop emptyWord bottomEq topEq
+  iOne iA evenZero marks bubble cut fits d H identity cup cap cross dot token stack tensor mark closure
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:395:23: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:395:25: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:503:2: Try this: intro K A _ _ _ Boundary GeneratingArrow LinearOperation GluingOperation Operation shape Inputs SortOf Tree
+  inspect Raw make Operations identity cup cap cross dot token zero scale add odd stack tensor raw Equation Hom op
+  diagram rules descent valid surj checks hom
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:756:6: Variable name `marks` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _marks
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:762:6: Variable name `withoutBubbles` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _withoutBubbles
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:854:6: Variable name `evaluate` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _evaluate
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:863:5: Variable name `partnerBottom` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _partnerBottom
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:863:33: Variable name `partnerTop` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _partnerTop
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:867:5: Variable name `oneLabel` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _oneLabel
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:867:39: Variable name `bubbleLabel` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _bubbleLabel
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:874:6: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:879:6: Variable name `flat` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _flat
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:887:2: Try this: intro K A instField instRing instAlg F purelyEven JPlus JMinus Eigenspace BPlus BMinus plusHomogeneous
+  minusHomogeneous r s Endpoint Matching StringOf component bottom top Move Tile inputWires outputWires beforeTile
+  afterTile connects bendOn crossingOf allowedTile NormalWord Label labelValue Mark Bubble isCup isCap InBand
+  Representative Cut Fits Decorations atCut withoutBubbles Diagram renderIn P typeOf Hom identity cup cap cross dot
+  token stack tensor evaluate constructD givenRepresentative result representative m partnerBottom partnerTop emptyWord
+  bottomEq topEq a iOne iA evenZero oneLabel bubbleLabel marks bubble cut fits d mark closure flat R f
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [3595/3683] Replayed BrauerCounterexample.RefutationOfThePrintedUniversalConjecture
+warning: BrauerCounterexample/RefutationOfThePrintedUniversalConjecture.lean:42:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BrauerCounterexample/RefutationOfThePrintedUniversalConjecture.lean:43:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3599/3683] Replayed MackeyDiagrams.Embedding
+warning: vendor/mackey-core/MackeyDiagrams/Embedding.lean: imports `Mathlib.GroupTheory.Subgroup.Centralizer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Embedding.lean: imports `Mathlib.Tactic.Group` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3600/3683] Ran MackeyDiagrams.Embedding:irArts
+warning: vendor/mackey-core/MackeyDiagrams/Embedding.lean: imports `Mathlib.GroupTheory.Subgroup.Centralizer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Embedding.lean: imports `Mathlib.Tactic.Group` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3601/3683] Replayed MackeyDiagrams.Dot
+warning: vendor/mackey-core/MackeyDiagrams/Dot.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3602/3683] Ran MackeyDiagrams.Dot:irArts
+warning: vendor/mackey-core/MackeyDiagrams/Dot.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3605/3683] Replayed MackeyDiagrams.Linear
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.BilinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.Finsupp.LSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.Span.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3606/3683] Ran MackeyDiagrams.Linear:irArts
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.BilinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.Finsupp.LSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.Span.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3609/3683] Replayed MackeyDiagrams.Trace
+warning: vendor/mackey-core/MackeyDiagrams/Trace.lean:27:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: vendor/mackey-core/MackeyDiagrams/Trace.lean:33:6: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [3611/3683] Replayed MackeyDiagrams.Transfer
+warning: vendor/mackey-core/MackeyDiagrams/Transfer.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Transfer.lean:136:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: vendor/mackey-core/MackeyDiagrams/Transfer.lean:137:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: vendor/mackey-core/MackeyDiagrams/Transfer.lean:139:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3612/3683] Ran MackeyDiagrams.Transfer:irArts
+warning: vendor/mackey-core/MackeyDiagrams/Transfer.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3653/3683] Replayed MackeyDiagrams.RightCurlLabels
+warning: vendor/mackey-core/MackeyDiagrams/RightCurlLabels.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3654/3683] Ran MackeyDiagrams.RightCurlLabels:irArts
+warning: vendor/mackey-core/MackeyDiagrams/RightCurlLabels.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3659/3683] Replayed MackeyDiagrams.CupCapIdentities
+warning: vendor/mackey-core/MackeyDiagrams/CupCapIdentities.lean: imports `Mathlib.Data.Set.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3660/3683] Ran MackeyDiagrams.CupCapIdentities:irArts
+warning: vendor/mackey-core/MackeyDiagrams/CupCapIdentities.lean: imports `Mathlib.Data.Set.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3661/3683] Replayed MackeyDiagrams.ScopedCupFinite
+warning: vendor/mackey-core/MackeyDiagrams/ScopedCupFinite.lean:26:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3663/3683] Replayed MackeyDiagrams.DotSlideObstruction
+warning: vendor/mackey-core/MackeyDiagrams/DotSlideObstruction.lean: imports `Mathlib.GroupTheory.Perm.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/DotSlideObstruction.lean: imports `Mathlib.GroupTheory.GroupAction.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3664/3683] Ran MackeyDiagrams.DotSlideObstruction:irArts
+warning: vendor/mackey-core/MackeyDiagrams/DotSlideObstruction.lean: imports `Mathlib.GroupTheory.Perm.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/DotSlideObstruction.lean: imports `Mathlib.GroupTheory.GroupAction.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3665/3683] Replayed MackeyDiagrams.ParallelComposition
+warning: vendor/mackey-core/MackeyDiagrams/ParallelComposition.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3668/3791] Replayed MackeyDiagrams.ProjectionFiber
+warning: vendor/mackey-core/MackeyDiagrams/ProjectionFiber.lean:45:2: Unused tactic linter: `change
+  (Diagram.mixedProjectionTail (R := R) a b l r d).eval.toLinearMap (Finsupp.single _ 1) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/mackey-core/MackeyDiagrams/ProjectionFiber.lean:61:2: Unused tactic linter: `change
+  (Diagram.mixedProjectionTail (R := R) a b l r d).eval.toLinearMap (Finsupp.single _ 1) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/mackey-core/MackeyDiagrams/ProjectionFiber.lean:149:2: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at hv
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3680/3791] Ran MackeyDiagrams.ParallelComposition:irArts
+warning: vendor/mackey-core/MackeyDiagrams/ParallelComposition.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3685/3791] Replayed MackeyDiagrams.MackeyOrthogonality
+warning: vendor/mackey-core/MackeyDiagrams/MackeyOrthogonality.lean:104:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: vendor/mackey-core/MackeyDiagrams/MackeyOrthogonality.lean:111:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: vendor/mackey-core/MackeyDiagrams/MackeyOrthogonality.lean:118:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [3687/3791] Replayed MackeyDiagrams.MackeyDirectSum
+warning: vendor/mackey-core/MackeyDiagrams/MackeyDirectSum.lean: imports `Mathlib.LinearAlgebra.DFinsupp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3688/3791] Ran MackeyDiagrams.MackeyDirectSum:irArts
+warning: vendor/mackey-core/MackeyDiagrams/MackeyDirectSum.lean: imports `Mathlib.LinearAlgebra.DFinsupp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3695/3791] Replayed MackeyDiagrams.PointwiseIndexedDrawing
+warning: vendor/mackey-core/MackeyDiagrams/PointwiseIndexedDrawing.lean: imports `Mathlib.Algebra.BigOperators.Finprod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3696/3791] Ran MackeyDiagrams.PointwiseIndexedDrawing:irArts
+warning: vendor/mackey-core/MackeyDiagrams/PointwiseIndexedDrawing.lean: imports `Mathlib.Algebra.BigOperators.Finprod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3699/3791] Replayed MackeyDiagrams.DiagramVectorSpace
+warning: vendor/mackey-core/MackeyDiagrams/DiagramVectorSpace.lean: imports `Mathlib.LinearAlgebra.Isomorphisms` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3700/3791] Ran MackeyDiagrams.DiagramVectorSpace:irArts
+warning: vendor/mackey-core/MackeyDiagrams/DiagramVectorSpace.lean: imports `Mathlib.LinearAlgebra.Isomorphisms` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3705/3791] Replayed MackeyDiagrams.DiagramAlgebra
+warning: vendor/mackey-core/MackeyDiagrams/DiagramAlgebra.lean: imports `Mathlib.Algebra.Algebra.Subalgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/DiagramAlgebra.lean: imports `Mathlib.Algebra.Algebra.TransferInstance` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3706/3791] Ran MackeyDiagrams.DiagramAlgebra:irArts
+warning: vendor/mackey-core/MackeyDiagrams/DiagramAlgebra.lean: imports `Mathlib.Algebra.Algebra.Subalgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/DiagramAlgebra.lean: imports `Mathlib.Algebra.Algebra.TransferInstance` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3713/3791] Replayed MackeyDiagrams.BlockAlgebra
+warning: vendor/mackey-core/MackeyDiagrams/BlockAlgebra.lean: imports `Mathlib.Algebra.FreeAlgebra` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/BlockAlgebra.lean: imports `Mathlib.RingTheory.Congruence.Hom` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3714/3791] Ran MackeyDiagrams.BlockAlgebra:irArts
+warning: vendor/mackey-core/MackeyDiagrams/BlockAlgebra.lean: imports `Mathlib.Algebra.FreeAlgebra` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/BlockAlgebra.lean: imports `Mathlib.RingTheory.Congruence.Hom` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4370/4399] Replayed Proofs.ConjugationEmbeddingCentralizerCoset
+warning: vendor/mackey-core/Proofs/ConjugationEmbeddingCentralizerCoset.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/ConjugationEmbeddingCentralizerCoset.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/ConjugationEmbeddingCentralizerCoset.lean: imports `Mathlib.GroupTheory.Coset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4371/4399] Ran Proofs.ConjugationEmbeddingCentralizerCoset:irArts
+warning: vendor/mackey-core/Proofs/ConjugationEmbeddingCentralizerCoset.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/ConjugationEmbeddingCentralizerCoset.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/ConjugationEmbeddingCentralizerCoset.lean: imports `Mathlib.GroupTheory.Coset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4372/4399] Replayed Proofs.Bimodule
+warning: vendor/mackey-core/Proofs/Bimodule.lean: imports `Mathlib.Algebra.Module.Opposite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4373/4399] Ran Proofs.Bimodule:irArts
+warning: vendor/mackey-core/Proofs/Bimodule.lean: imports `Mathlib.Algebra.Module.Opposite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4378/4399] Replayed BrauerCounterexample.TokenClosureFactorsThroughCommutatorQuotient
+warning: BrauerCounterexample/TokenClosureFactorsThroughCommutatorQuotient.lean:169:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BrauerCounterexample/TokenClosureFactorsThroughCommutatorQuotient.lean:174:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [4384/4399] Replayed Proofs.InductionRestrictionBimoduleStrands
+warning: vendor/mackey-core/Proofs/InductionRestrictionBimoduleStrands.lean: imports `Mathlib.Algebra.Category.ModuleCat.ChangeOfRings` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/InductionRestrictionBimoduleStrands.lean: imports `Mathlib.RepresentationTheory.Induced` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/InductionRestrictionBimoduleStrands.lean: imports `Mathlib.RepresentationTheory.Rep.Iso` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4385/4399] Ran Proofs.InductionRestrictionBimoduleStrands:irArts
+warning: vendor/mackey-core/Proofs/InductionRestrictionBimoduleStrands.lean: imports `Mathlib.Algebra.Category.ModuleCat.ChangeOfRings` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/InductionRestrictionBimoduleStrands.lean: imports `Mathlib.RepresentationTheory.Induced` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/InductionRestrictionBimoduleStrands.lean: imports `Mathlib.RepresentationTheory.Rep.Iso` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4386/4399] Replayed Proofs.GroupElementDotCriterion
+warning: vendor/mackey-core/Proofs/GroupElementDotCriterion.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/GroupElementDotCriterion.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/GroupElementDotCriterion.lean: imports `Mathlib.GroupTheory.Coset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4387/4399] Ran Proofs.GroupElementDotCriterion:irArts
+warning: vendor/mackey-core/Proofs/GroupElementDotCriterion.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/GroupElementDotCriterion.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/GroupElementDotCriterion.lean: imports `Mathlib.GroupTheory.Coset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4392/4399] Replayed Proofs.FiniteIndexReverseAdjunction
+warning: vendor/mackey-core/Proofs/FiniteIndexReverseAdjunction.lean: imports `Mathlib.RepresentationTheory.Coinduced` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4393/4399] Ran Proofs.FiniteIndexReverseAdjunction:irArts
+warning: vendor/mackey-core/Proofs/FiniteIndexReverseAdjunction.lean: imports `Mathlib.RepresentationTheory.Coinduced` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [4398/4399] Built BrauerCounterexample (1.1s)
+Build completed successfully (4399 jobs).

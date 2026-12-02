@@ -1,6 +1,6 @@
 # LeftToSolve preparation
 
-No submission has been made for this project. Native Lean verification is in progress.
+No submission has been made for this project. Native Steps 2–4 are complete for all15 endpoints; the standalone build and fresh axiom audit passed.
 
 The checker/ package pins the current LeftToSolve Lean4.33.1 and Mathlib0df444a360eaa60ab8c11dca51a86af692955474 environment, separately from the native4.36 workspace. It contains no submission proof yet. The official formal-conjectures pin checked on2December2026 is9097e2f90e66d2f6244209cb1c07f7120d17ec53.
 

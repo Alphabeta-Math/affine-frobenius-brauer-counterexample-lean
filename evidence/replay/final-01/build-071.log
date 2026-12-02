@@ -1,0 +1,631 @@
+⚠ [3508/3515] Replayed BrauerCounterexample.SymmetricInvolutiveFrobeniusData
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.Algebra.Bilinear` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.DirectSum.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.GradedMonoid` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.LinearAlgebra.SesquilinearForm.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.RingTheory.Finiteness.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3509/3515] Ran BrauerCounterexample.SymmetricInvolutiveFrobeniusData:irArts
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.Algebra.Bilinear` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.DirectSum.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.GradedMonoid` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.LinearAlgebra.SesquilinearForm.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.RingTheory.Finiteness.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3510/3515] Replayed BrauerCounterexample.AffineFrobeniusBrauerPresentation
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Data.W.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Data.Fintype.Sigma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Data.Finset.Dedup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Algebra.DirectSum.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.LinearAlgebra.BilinearForm.Properties` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.LinearAlgebra.Dimension.Free` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.LinearAlgebra.Dual.Basis` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Algebra.Group.MinimalAxioms` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Algebra.Module.MinimalAxioms` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:804:11: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:808:11: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:820:11: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:828:18: Variable name `f` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _f
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:832:18: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:836:18: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:840:15: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:849:11: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:853:15: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:857:11: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:862:15: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:866:12: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:870:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:870:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:870:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:870:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:882:12: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:882:15: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:888:31: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:892:35: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:898:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:898:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:898:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:902:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:902:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:902:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:906:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:906:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:906:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:910:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:910:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:910:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:914:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:916:31: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:916:33: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:920:35: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:920:37: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:926:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:926:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:926:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:926:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:930:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:930:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:930:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:930:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:934:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:934:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:934:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:934:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:938:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:938:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:938:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:938:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:951:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:951:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:951:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:951:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:951:23: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:951:26: Variable name `f` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _f
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean:1076:2: Try this: intro grading trace star internal pairing nondegenerate componentBasis Index basis dual indices Boundary
+  GeneratingArrow LinearOperation GluingOperation Operation shape Inputs SortOf Tree inspect Raw make Operations
+  identity cup cap cross dot token zero scale add odd stack tensor part shift ordinaryTeleporter bentTeleporter Equation
+  equation rules definingRelations compatible related diagramSetoid Hom diagram
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [3511/3515] Ran BrauerCounterexample.AffineFrobeniusBrauerPresentation:irArts
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Data.W.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Data.Fintype.Sigma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Data.Finset.Dedup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Algebra.DirectSum.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.LinearAlgebra.BilinearForm.Properties` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.LinearAlgebra.Dimension.Free` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.LinearAlgebra.Dual.Basis` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Algebra.Group.MinimalAxioms` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Algebra.Module.MinimalAxioms` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3512/3515] Replayed BrauerCounterexample.RightTokenClosure
+warning: BrauerCounterexample/RightTokenClosure.lean:530:2: Try this: intro K A _ _ _ F purelyEven grading star Boundary GeneratingArrow LinearOperation GluingOperation Operation
+  shape Inputs SortOf Tree inspect Raw make Operations identity cup cap cross dot token zero scale add odd stack tensor
+  raw Equation Hom op diagram rules descent valid surj checks hom
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+warning: BrauerCounterexample/RightTokenClosure.lean:637:2: Try this: intro K A _ _ _ F purelyEven presentation apply zero Hom identity cup cap dot token add scale odd stack tensor
+  dotPower diagramClosure
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [3514/3515] Built BrauerCounterexample.CyclicTokenClosure (221s)
+warning: BrauerCounterexample/CyclicTokenClosure.lean:179:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:181:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:223:11: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:227:11: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:239:11: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:243:18: Variable name `f` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _f
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:247:18: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:251:18: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:255:15: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:259:15: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:263:12: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:267:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:267:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:267:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:267:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:271:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:271:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:271:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:275:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:275:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:275:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:279:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:279:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:279:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:283:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:283:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:283:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:287:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:291:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:291:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:291:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:291:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:295:11: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:295:14: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:295:17: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:295:20: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/CyclicTokenClosure.lean:459:2: Try this: intro K A _ _ _ Boundary GeneratingArrow LinearOperation GluingOperation Operation shape Inputs SortOf Tree
+  inspect Raw make Operations identity cup cap cross dot token zero scale add odd stack tensor raw Equation Hom op
+  diagram rules descent valid surj checks hom
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+Build completed successfully (3515 jobs).

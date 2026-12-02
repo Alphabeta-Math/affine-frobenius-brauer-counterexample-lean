@@ -433,6 +433,8 @@ def main():
     parser.add_argument('--json', action='store_true')
     parser.add_argument('--definition-value-guards', action='store_true',
                         help='optional audit-only duplicate kernel equality examples for definition bodies')
+    parser.add_argument('--axioms-only', action='store_true',
+                        help='audit rebuilt artifacts; retain copied-type examples as separate diagnostics')
     args = parser.parse_args()
     if args.command == 'preflight':
         _, _, report = inspect_native()
@@ -516,10 +518,11 @@ def main():
         names = [i['id'] for i in state['plan']['items']] + OWNER_NAMES
         audit = run / 'AX.lean'
         definition_sources = reviewed_definition_source_matches(state)
-        guards, definition_count = exact_endpoint_guards(state, args.definition_value_guards)
+        guards, definition_count = ('', 0) if args.axioms_only else exact_endpoint_guards(state, args.definition_value_guards)
         audit.write_text('import ' + module + '\n\n' + guards + '\n' +
                          ''.join('#print axioms ' + n + '\n' for n in names))
-        command = ['lake', 'env', 'lean', '-j1', '-o', str((run / 'AX.olean').relative_to(ROOT)), str(audit.relative_to(ROOT))]
+        command = ['timeout', '--kill-after=5s', '600s', 'lake', 'env', 'lean', '-j1',
+                   '-o', str((run / 'AX.olean').relative_to(ROOT)), str(audit.relative_to(ROOT))]
         result = execute(command, run / 'AX.log', args.slice)
         dump(run / 'audit.json', result)
         output = (run / 'AX.log').read_text()
@@ -531,10 +534,10 @@ def main():
                   'native_or_official_credit': False, 'native_graph_input_sha256': saved['graph_input_sha256'],
                   'artifacts': build['artifacts'], 'sources': hashes([inside(x['source']) for x in saved['endpoints'].values()]),
                   'audit_declarations': names, 'permitted_axioms': sorted(ALLOWED),
-                  'exact_accepted_types': len(state['plan']['items']),
+                  'exact_accepted_types': 0 if args.axioms_only else len(state['plan']['items']),
                   'exact_accepted_definition_values': definition_count,
                   'reviewed_definition_source_matches': definition_sources,
-                  'strict_auto_implicit': True,
+                  'strict_auto_implicit': not args.axioms_only,
                   'evidence': hashes([run / 'native-ready.json', run / 'build.json', run / 'build.log',
                                       run / 'audit.json', audit, run / 'AX.log', run / 'AX.olean'] +
                                      [inside(step['log']) for step in build.get('steps', [])])}

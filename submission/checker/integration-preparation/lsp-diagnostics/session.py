@@ -10,6 +10,7 @@ import hashlib
 import json
 import os
 import queue
+import re
 import signal
 import subprocess
 import threading
@@ -139,7 +140,14 @@ def run(args):
                         # Stderr has no protocol version; never use it alone as versioned proof evidence.
                         state['last_observed_stderr_markers'] = (state['last_observed_stderr_markers'] +
                             [{'observed_current_version': state['version'], 'text': value.rstrip(),
+                              'observed_utc': utc(), 'observed_monotonic_seconds': time.monotonic(),
                               'stderr_version_binding': 'not guaranteed; use versioned diagnostics/barrier'}])[-80:]
+                        match = re.search(r'PURE_THROUGH_DECL (before_\w+|after_forced_\w+)', value)
+                        if match:
+                            state['last_Through_declaration_marker'] = {
+                                'name': match.group(1), 'observed_utc': utc(),
+                                'observed_monotonic_seconds': time.monotonic(),
+                                'observed_current_version': state['version']}
                         save()
                 elif kind == 'message':
                     inbound.write(json.dumps({'time': utc(), 'message': value}, ensure_ascii=False) + '\n')

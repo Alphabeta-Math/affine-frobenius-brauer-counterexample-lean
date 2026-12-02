@@ -392,3 +392,34 @@ warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `M
 warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.LinearAlgebra.Dual.Basis` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Algebra.Group.MinimalAxioms` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean: imports `Mathlib.Algebra.Module.MinimalAxioms` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3546/3547] Built BrauerCounterexample.DecoratedBrauerMatchingSet (123s)
+warning: BrauerCounterexample/DecoratedBrauerMatchingSet.lean: imports `Mathlib.LinearAlgebra.Eigenspace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/DecoratedBrauerMatchingSet.lean: imports `Mathlib.Data.Multiset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/DecoratedBrauerMatchingSet.lean:36:5: Variable name `plusHomogeneous` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _plusHomogeneous
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedBrauerMatchingSet.lean:37:5: Variable name `minusHomogeneous` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _minusHomogeneous
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedBrauerMatchingSet.lean:130:6: Variable name `marks` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _marks
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BrauerCounterexample/DecoratedBrauerMatchingSet.lean:246:2: Try this: intro Eigenspace BPlus BMinus plusHomogeneous minusHomogeneous r s Endpoint Matching StringOf component bottom
+  top Move Tile inputWires outputWires beforeTile afterTile connects bendOn crossingOf allowedTile NormalWord Label
+  labelValue Mark Bubble isCup isCap InBand Representative Cut Fits Decorations atCut withoutBubbles Diagram renderIn P
+  typeOf Hom identity cup cap cross dot token stack tensor evaluate representative
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [3547/3547] Ran BrauerCounterexample.DecoratedBrauerMatchingSet:irArts
+warning: BrauerCounterexample/DecoratedBrauerMatchingSet.lean: imports `Mathlib.LinearAlgebra.Eigenspace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/DecoratedBrauerMatchingSet.lean: imports `Mathlib.Data.Multiset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (3547 jobs).

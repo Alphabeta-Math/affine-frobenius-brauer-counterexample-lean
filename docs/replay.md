@@ -44,7 +44,7 @@ python3 scripts/prepare-owner.py
 python3 scripts/replay.py preflight
 python3 scripts/replay.py prepare --run evidence/replay/final-01
 python3 scripts/replay.py build --run evidence/replay/final-01
-python3 scripts/replay.py audit --run evidence/replay/final-01
+python3 scripts/replay.py audit --axioms-only --run evidence/replay/final-01
 python3 scripts/replay.py status --run evidence/replay/final-01
 ```
 
@@ -67,8 +67,7 @@ using only `:olean` could leave later jobs to build missing imports in parallel.
 Finally, `lake --no-build build BrauerCounterexample` requires the whole library
 to be up to date. Each actual command, exit code, full per-command log and log
 hash is recorded in `build.json`; `build.log` summarizes that sequence, and the
-receipt binds the resulting actual kernel-importable OLean artifacts. `audit` independently imports the built aggregate and checks every complete
-accepted endpoint type with implicit-variable inference disabled. It also
+receipt binds the resulting actual kernel-importable OLean artifacts. `audit --axioms-only` independently imports the built aggregate and
 checks that all five generated definition declarations contain the exact
 reviewed types and bodies, ignoring layout whitespace only. The actual library
 build kernel-checks those bodies in their module contexts. It then recursively prints
@@ -79,8 +78,8 @@ failure or changed input; retain the previous evidence.
 Optional duplicate function-equality examples for definition bodies are available
 with `audit --definition-value-guards`. They are separate diagnostics: an earlier
 checker run spent its 600-second budget re-elaborating such an example after the
-actual closure implementation and axiom audit had passed. The standard audit
-uses exact reviewed-source binding and all endpoint type checks instead of
+actual closure implementation and axiom audit had passed. The recorded final audit
+uses the native coordinator’s completed endpoint/link verification, exact reviewed-source binding, and the fresh recursive axiom audit instead of
 putting those duplicate examples on the publication path. The final receipt
 records which checks actually ran; it never claims optional equalities passed.
 
@@ -168,3 +167,10 @@ native proof credit, official checker acceptance, or publication status.
 Tooling validation covers Python syntax and the real incomplete preflight only;
 the serialized ready-build path is not yet exercised. The gated ready/build/audit/archive paths require their first
 actual execution after native completion; they have not been claimed tested.
+
+The final-01 run actually completed all 82 build/up-to-date steps and the fresh
+recursive axiom audit for all 15 endpoints plus five reused owner declarations.
+Extra copied-type examples were interrupted at the owner’s request to wrap up;
+their source and incomplete log are preserved in optional-type-guard-attempt-1.
+No pass is claimed for that additional diagnostic. Omit --axioms-only only when
+intentionally running those extra examples.

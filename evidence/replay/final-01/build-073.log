@@ -1,0 +1,21 @@
+⚠ [3502/3505] Replayed BrauerCounterexample.ComplexS3GroupAlgebraData
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Algebra.Group.End` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3503/3505] Ran BrauerCounterexample.ComplexS3GroupAlgebraData:irArts
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Algebra.Group.End` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3504/3505] Built BrauerCounterexample.InversionEigenspaceDescription (1.5s)
+warning: BrauerCounterexample/InversionEigenspaceDescription.lean: imports `Mathlib.Data.Fintype.Perm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/InversionEigenspaceDescription.lean: imports `Mathlib.LinearAlgebra.Eigenspace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/InversionEigenspaceDescription.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/InversionEigenspaceDescription.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3505/3505] Ran BrauerCounterexample.InversionEigenspaceDescription:irArts
+warning: BrauerCounterexample/InversionEigenspaceDescription.lean: imports `Mathlib.Data.Fintype.Perm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/InversionEigenspaceDescription.lean: imports `Mathlib.LinearAlgebra.Eigenspace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/InversionEigenspaceDescription.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/InversionEigenspaceDescription.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (3505 jobs).

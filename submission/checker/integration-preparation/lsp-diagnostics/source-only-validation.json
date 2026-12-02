@@ -1,6 +1,6 @@
 {
   "status": "source-only preparation and Python checks PASS; live Lean server NOT launched/tested",
-  "checked_utc": "2026-12-02T04:22:48.076957+00:00",
+  "checked_utc": "2026-12-02T04:49:07.404018+00:00",
   "python_unittest_cases_passed": 3,
   "checks": [
     "JSON-RPC UTF8 byte length and consecutive framed messages",
@@ -12,7 +12,7 @@
   "with_reducible_applied_to_proof_sources": false,
   "fresh_final_official_CLI_kernel_check_required": true,
   "files_sha256": {
-    "session.py": "4c4ac1023b9be6da7f4224e7b511fa8b9d2465edb85f885b9f293fb6b6f729db",
+    "session.py": "b58e43d9fafad5758994963bab8d3006e3a557ac0822cf4bea72598d8249b2c8",
     "enqueue.py": "2f298e685b0bcd4a36b44a8e9a2252cee1151743b98fbbd50474ceb98e9ed7c3",
     "prepare.py": "d92c5d66a679756184b215fdb8359bf84ce28cb98d0f07ac47c66692b6a57a36",
     "lsp_core.py": "92dc6773be0a34300ffab2158b01061762b3d227960026ef8879d31432abfef0",
@@ -20,6 +20,8 @@
     "README.md": "075abf8b4d5759fb6bd5ac7540d273577140926f57da06707fb123c28d795d27",
     "InitialDiagnostic.lean": "75d34f3ed203b18f446cd7e4a87e9979c4452a33518a22fd9c8a1260602bf7f6",
     "ProtectedPrefix.lean": "6dbadcddeaa4185b1300a853a9e68f24941935c6a1cc3671758da832501a6058",
-    "preparation.json": "bda96fd1d1b56124857d4eb334966f6bc02b6f204d40b7ea8abf8f51b1e48c3b"
-  }
+    "preparation.json": "bda96fd1d1b56124857d4eb334966f6bc02b6f204d40b7ea8abf8f51b1e48c3b",
+    "inspect_session.py": "03c434b18578f763f8a7a1596f94b526245ed17efddfef9ae2cd4504590e5813"
+  },
+  "120_second_marker_age_monitor_prepared": true
 }

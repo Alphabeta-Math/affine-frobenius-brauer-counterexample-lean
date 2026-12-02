@@ -1,0 +1,18 @@
+{
+  "checked_at_utc": "2026-12-02T04:33:44.327480+00:00",
+  "pdf_url": "https://getcurious.cc/downloads/affine-frobenius-brauer-counterexample.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "bytes": 286067,
+  "sha256": "84ae6ffca8e1a3a4fd4d8ac83e057efdb99e1b38d4596032401a050e47cfdc67",
+  "commit": "601e0c74462018551c80021195eae0cc429d3a5f",
+  "math_card_live": true,
+  "deployment_checks": [
+    {
+      "name": "Cloudflare Pages",
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://dash.cloudflare.com/?to=/614c120e77bc4a7e375a309430847d83/pages/view/getcurious/ebc88055-f86d-4704-9a2b-00826110320d"
+    }
+  ]
+}

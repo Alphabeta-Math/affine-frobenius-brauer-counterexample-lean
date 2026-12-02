@@ -1,0 +1,44 @@
+{
+  "status": "complete alternative source candidate only; no elaboration/proof credit; main route unchanged",
+  "inputs": {
+    "submission/checker/integration-preparation/current-closure/unverified-through/Through79b.pure-applications.policy-draft.lean": "15c66030ed9dac27dafb6fa74e12b29f698cf250f443d4b1d1804eac5a54de8d",
+    "submission/checker/integration-preparation/current-closure/refutation-pure/Refutation85c.pure-applications.policy-draft.lean": "8e5210c55277aa13fc947553ba0d06aca3ee8d55c27515e7509885edb9807f5a",
+    "submission/checker/integration-preparation/current-closure/drafts/Support.closed.canonical.lean": "d5a9ecd24839b9268c4de54e02ab11d3247e4848e3ed0ec231699c55339a749c",
+    "submission/checker/final-bridge/FinalBridge.fragment.lean": "ad582d45e64e5504f02392102850f88b60d0de0ea901551d81d71dd188c57856"
+  },
+  "outputs": {
+    "submission/checker/final-bridge/alternative-one-instance/CanonicalMember.core.draft.lean": {
+      "sha256": "331efce2e3dc1842c33f0122cb4303a77f517a02aed866e1eff4e2a97fb8c44f",
+      "bytes": 53201
+    },
+    "submission/checker/final-bridge/alternative-one-instance/CanonicalRefutation.draft.lean": {
+      "sha256": "02f0e657a0cad7520ba4b58ec55453195497ee1067e8e419e5b848653ea3887b",
+      "bytes": 21394
+    },
+    "submission/checker/final-bridge/alternative-one-instance/Final.one-instance.canonical.draft.lean": {
+      "sha256": "c46ffacd4f7757892cb83285b01c84ee960a8de74fe417e651afe86ddc2f16b2",
+      "bytes": 244077
+    }
+  },
+  "semantic_Through_adapter_terms": 4,
+  "original_Through_adapter_terms": 8,
+  "retained_Refutation_adapter_terms": 2,
+  "new_ordinary_membership_transport": 1,
+  "arbitrary_family_word_empty_proof_removed": true,
+  "complete_canonical_family_and_generic_renderer_reused": true,
+  "actual_D_and_checked_public_whole_positive_equality_preserved": true,
+  "full_reviewed_Refutation_type_byte_identical": true,
+  "zero_bubble_assumption_added": false,
+  "final_conditional_assumption_added": false,
+  "static_pattern_scan_pass": true,
+  "kernel_and_recursive_Std3_checked": false,
+  "compiler_jobs_launched": false,
+  "native_sources_state_or_registrations_changed": false,
+  "remaining_gaps": [
+    "canonical result representative emptyWord rfl must elaborate under exact4.33 public presentation/D aliases",
+    "four existing ordinary renderer/equality/reduction adapters must kernel-check under4.33",
+    "new canonicalZeroMember Eq transport must connect same canonical D and operations",
+    "modified concrete Refutation helper must kernel-check at exact accepted full endpoint",
+    "entire final candidate and OMA target require actual4.33 kernel/Std3 and official checker validation"
+  ]
+}

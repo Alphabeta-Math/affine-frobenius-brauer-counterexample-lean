@@ -1,0 +1,23 @@
+import BrauerCounterexample
+
+
+#print axioms SymmetricInvolutiveFrobeniusData
+#print axioms ComplexS3GroupAlgebraData
+#print axioms FiniteGroupAlgebraIdentityTrace
+#print axioms AffineFrobeniusBrauerPresentation
+#print axioms RightTokenClosure
+#print axioms DecoratedBrauerMatchingSet
+#print axioms CyclicTokenClosure
+#print axioms AllAlgebraAndBasisHypotheses
+#print axioms GroupBasisTraceDuality
+#print axioms InversionEigenspaceDescription
+#print axioms RefutationOfThePrintedUniversalConjecture
+#print axioms AdmissibleUndottedBubbleVanishes
+#print axioms DecoratedThroughStringWithZeroBubble
+#print axioms RegularInductionGroupDotAndInverseBend
+#print axioms TokenClosureFactorsThroughCommutatorQuotient
+#print axioms MackeyDiagrams.DotLabel.upDrawing_basis
+#print axioms MackeyDiagrams.DotLabel.downDrawing_basis
+#print axioms MackeyDiagrams.AlgebraUpDot.eval_apply
+#print axioms MackeyDiagrams.Dot.inverse
+#print axioms CupCapDotSlides
