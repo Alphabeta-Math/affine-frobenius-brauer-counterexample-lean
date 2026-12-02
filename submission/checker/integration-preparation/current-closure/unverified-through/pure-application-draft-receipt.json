@@ -1,0 +1,66 @@
+{
+  "status": "UNVERIFIED ordinary-term replacement draft only; not native/site proof credit",
+  "frozen_source_sha256": "f3a1fdff81e96937031c925bbe0f2e877d4d48d634ea01aa82200729d5c6bdf7",
+  "draft_source_sha256": "c5623b84a7e94ca52ffa549b1965ed318a2062c150253e9df8863b7be01f0295",
+  "semantic_blocks_replaced": [
+    {
+      "line": 671,
+      "old_block_sha256": "a3f19b85ef9bf054ba2c743dff28fa525e3fec52427565de753d1c8dfb76f6d9",
+      "replacement": "exact (without_expected_type (Eq.trans nativeEq calculation))",
+      "kind": "exact ordinary application of the same kernel term constructor"
+    },
+    {
+      "line": 691,
+      "old_block_sha256": "8721d57c912544ad2237ee02dc81be80c3fc785815deedc90a35d36f236bc5ef",
+      "replacement": "exact (without_expected_type (Eq.trans relabeledClosure reverseClosure))",
+      "kind": "exact ordinary application of the same kernel term constructor"
+    },
+    {
+      "line": 713,
+      "old_block_sha256": "3fb4a8a651c73f3e13849c43848af78354537cfbdbe0a07ef0afffaa5ebceab2",
+      "replacement": "exact (without_expected_type (@reduce_vertical_composite K A Hom op unitLaws openLabel bubbleValue disjoint))",
+      "kind": "exact ordinary application of the same kernel term constructor"
+    },
+    {
+      "line": 720,
+      "old_block_sha256": "be00baf1195d36216d75bebe9d11cac80b46f73dae0f32bd9086e8cc0bb2eecc",
+      "replacement": "exact (without_expected_type (Eq.trans drawn (Eq.trans reduced unitLabel)))",
+      "kind": "exact ordinary application of the same kernel term constructor"
+    },
+    {
+      "line": 770,
+      "old_block_sha256": "7e83e999aabb2ea1bc187edefa55bc388c9878d783c84948ab383c9b2117d7da",
+      "replacement": "exact (without_expected_type (@nativeThroughMember K A instField instRing instAlg F purelyEven JPlus JMinus positive negative hPlus hMinus givenRepresentative m partnerBottom partnerTop emptyWord bottomEq topEq a iOne iA evenZero oneLabel bubbleLabel))",
+      "kind": "exact ordinary application of the same kernel term constructor"
+    },
+    {
+      "line": 856,
+      "old_block_sha256": "56a9b86f8482b216f14142b04055261bf5dfaf347352dfd845e15c230b79c065",
+      "replacement": "exact (without_expected_type (@decorated_vertical K A instField instRing instAlg F purelyEven JPlus JMinus positive negative hPlus hMinus a iOne iA oneLabel bubbleLabel evenZero givenRepresentative))",
+      "kind": "exact ordinary application of the same kernel term constructor"
+    },
+    {
+      "line": 863,
+      "old_block_sha256": "69bcd00ce568c8a81a8bde8a7666695f37974dc150ab8b00c30a09c0fe342aba",
+      "replacement": "\u00b7 exact (without_expected_type (@evaluate_vertical K A instField instRing instAlg F purelyEven a vanishes))",
+      "kind": "exact ordinary application of the same kernel term constructor"
+    },
+    {
+      "line": 974,
+      "old_block_sha256": "acfe45447c360bac54275083bdaa5761ccb143a5ba05832ddefe1406def18e7e",
+      "replacement": "exact (without_expected_type (@ThroughStringWitness.assemble_witness _root_.Complex A complexField groupRing complexAlgebra F degreeZero purelyEven positive negative a iOne iA oneLabel bubbleLabel evenZero vanishes)))",
+      "kind": "exact ordinary application of the same kernel term constructor"
+    }
+  ],
+  "same_explicit_helper_argument_order": true,
+  "root_Complex_preserved": true,
+  "remaining_packaging_obligations": [
+    "inline exact checked GenericRendererOnly source under checker pins",
+    "remove Lean.Elab.Command diagnostic import after pure source check",
+    "localize numeric options and remove diagnostic boolean options/local irreducible attribute with recheck",
+    "replay exact accepted Through type and recursive Std3 under4.33; no theorem success from this draft"
+  ],
+  "axiom_or_stub_added": false,
+  "worker_or_native_state_changed": false,
+  "final_disproof_generated": false
+}

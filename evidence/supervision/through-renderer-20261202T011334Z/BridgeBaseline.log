@@ -1,0 +1,61 @@
+native eq inferred
+calc inferred
+checking start (255, 255)
+start: true
+checking end (127, 17)
+end: true
+checking midpoint (246, 176)
+midpoint: false
+Bridge.lean:111:6: warning: Variable name `marks` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _marks
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Bridge.lean:117:6: warning: Variable name `withoutBubbles` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _withoutBubbles
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Bridge.lean:209:6: warning: Variable name `evaluate` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _evaluate
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Bridge.lean:218:5: warning: Variable name `partnerBottom` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _partnerBottom
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Bridge.lean:218:33: warning: Variable name `partnerTop` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _partnerTop
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Bridge.lean:249:2: warning: Unused tactic linter: `run_tac
+  do
+    liftM do
+        IO.eprintln "native eq inferred"
+        (← IO.getStderr).flush` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Bridge.lean:257:2: warning: Unused tactic linter: `run_tac
+  do
+    liftM do
+        IO.eprintln "calc inferred"
+        (← IO.getStderr).flush` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Bridge.lean:238:2: warning: Try this: intro K A instField instRing instAlg F JPlus JMinus Eigenspace BPlus BMinus plusHomogeneous minusHomogeneous r
+  s Endpoint Matching StringOf component bottom top Move Tile inputWires outputWires beforeTile afterTile connects
+  bendOn crossingOf allowedTile NormalWord Label labelValue Mark Bubble isCup isCap InBand Representative Cut Fits
+  Decorations atCut withoutBubbles Diagram renderIn P typeOf Hom identity cup cap cross dot token stack tensor evaluate
+  constructD givenRepresentative result representative m partnerBottom partnerTop emptyWord bottomEq topEq iOne iA
+  evenZero marks bubble cut fits d mark closure
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+'actualNativeDThroughRenderer' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,40 @@
+{
+  "imports_lifted_to_header": [
+    "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+    "BrauerCounterexample.AllAlgebraAndBasisHypotheses",
+    "BrauerCounterexample.ComplexS3GroupAlgebraData",
+    "Lean.Elab.Command"
+  ],
+  "inlined_project_imports_removed": [
+    {
+      "module": "CyclicTokenClosure",
+      "inlined_dependency": "BrauerCounterexample.RightTokenClosure"
+    },
+    {
+      "module": "AdmissibleUndottedBubbleVanishes",
+      "inlined_dependency": "BrauerCounterexample.CyclicTokenClosure"
+    },
+    {
+      "module": "AdmissibleUndottedBubbleVanishes",
+      "inlined_dependency": "BrauerCounterexample.RightTokenClosure"
+    }
+  ],
+  "source_order": [
+    "RightTokenClosure",
+    "CyclicTokenClosure",
+    "AdmissibleUndottedBubbleVanishes"
+  ],
+  "source_api_edits": [],
+  "development_only": [
+    "flushed stderr markers",
+    "stderrAsMessages=false"
+  ],
+  "Elab_async_override": false,
+  "export_requested": false,
+  "Root_AXIOM_queries": [
+    "RightTokenClosure",
+    "CyclicTokenClosure",
+    "AdmissibleUndottedBubbleVanishes"
+  ],
+  "combined_source_sha256": "619ebbc11f504b0a23dc524166552c739b50afc1170597d3074d0bacb737460e"
+}

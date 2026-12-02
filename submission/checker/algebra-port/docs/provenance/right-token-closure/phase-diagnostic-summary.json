@@ -1,0 +1,25 @@
+{
+  "status": "inconclusive diagnostic; declarations complete, no exported artifact",
+  "exit_code": 124,
+  "time_bound_seconds": 120,
+  "diagnostic_source_sha256": "a54d01ef4bf942be82b0bf9cd818a44a01a2115299fa1c9b9c32626eca5a73c6",
+  "log_sha256": "6aca0b0481cbe896f07c22c7dcbbfeea4e216db56c70a46e4a77ac784238fd7b",
+  "markers_ms_from_first": {
+    "after_imports": 0,
+    "after_symbolic_bends": 279,
+    "before_even_component": 297,
+    "before_family_record": 625,
+    "after_family_record": 863,
+    "before_abstract_relations": 899,
+    "before_certificate_bridge": 1391,
+    "after_certificate_bridge": 1864,
+    "before_concrete_source_relations": 1873,
+    "before_final_definition": 22752,
+    "after_final_definition_before_export": 60310
+  },
+  "concrete_sourceRelations_interval_ms": 20879,
+  "final_definition_interval_ms": 37558,
+  "observed": "All synchronous declaration checks finish between first/last markers in60.310s; command does not return/export an olean before120s timeout. Post-declaration finalization/export remains unresolved.",
+  "unproven_hypothesis": "Persistent-extension export/AX-precomputation may contribute; no extension-level profiling establishes it.",
+  "next_check": "Original4.33 source without -o plus inline recursive endpoint AX, explicit180s, native priority."
+}

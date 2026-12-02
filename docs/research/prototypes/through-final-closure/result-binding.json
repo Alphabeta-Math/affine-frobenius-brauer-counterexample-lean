@@ -1,0 +1,13 @@
+{
+  "status": "actual single600 incomplete; no AX/export/native credit",
+  "files_sha256": {
+    "GenericWitnessFactoryTail.lean": "28210b551733514d0c6e024cc860a82c4b27624250af4de416a1ab1e2201cebb",
+    "candidate-binding.json": "0b66ca2247d5da725f39a08267bbc6f5b1ac81b9b3170ed377ed3880b6a26e14",
+    "check-receipt.json": "22aedeef354f4011e364ea04f17878cacb42d141cc42437a8e649f9c716a3f3b",
+    "acquired.json": "7bc0ab8708032baf328eee9a360b6a66295f57f4571035401c0477db1dab6005",
+    "logs/factory-check.log": "20d828e9c330b052b0788161c8355b37040719df4d9a22ce7986e085eb3aeb8c",
+    "result.md": "3b19f1adaf82d9feffc990823db0d9c06d99fd489e30ce5abdb284bf3decac72"
+  },
+  "unchanged_retry_launched": false,
+  "native_state_or_worker_changed": false
+}

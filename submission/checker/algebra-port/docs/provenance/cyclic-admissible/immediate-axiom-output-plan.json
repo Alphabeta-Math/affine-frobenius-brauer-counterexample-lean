@@ -1,0 +1,11 @@
+{
+  "status": "PREPARED_NOT_COMPILED",
+  "purpose": "Make actual recursive AX evidence durable before later work; isolate Cyclic prefix if required.",
+  "collector_definition": "Lean/Util/CollectAxioms.lean public Lean.collectAxioms, the same API called by Lean/Elab/Print.lean printAxiomsOf in Lean4.33.1",
+  "changes": "Only #print axioms commands replaced by same recursive collector, standard-three membership gate, and flushed stderr. Statements and proof bodies byte-preserved relative to staged candidate.",
+  "sources": {
+    "development/RightCyclicAdmissibleResultImmediateAX.lean": "d1ba71a2a237640dae3186e2c82e4ddb4a78982f1695e86ea73d84d71cc11ddf",
+    "development/RightCyclicResultPrefixImmediateAX.lean": "059a390b60b4d7441244d45474efdd82a79915d9dac3027003ebfcdff953d121"
+  },
+  "compiler_run": false
+}

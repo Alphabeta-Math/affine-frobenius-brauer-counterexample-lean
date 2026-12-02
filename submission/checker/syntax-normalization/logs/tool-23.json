@@ -1,0 +1,45 @@
+{
+  "target": "tool",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "/usr/bin/time",
+    "-v",
+    "flock",
+    "-w",
+    "600",
+    "-E",
+    "75",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=5s",
+    "120s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-j1",
+    "-o",
+    "tool/Normalize.olean",
+    "tool/Normalize.lean"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization",
+  "LEAN_PATH": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/mathlib/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/plausible/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/importGraph/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/aesop/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/Qq/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/batteries/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/Cli/.lake/build/lib/lean:/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+  "inputs_sha256": {
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization/tool/Normalize.lean": "3c6c89ddb8a6e3018b46772c478604f49190f88fde85d1a03d8d3d4e857c9d63"
+  },
+  "lock_wait_limit_seconds": 600,
+  "check_timeout_seconds_after_acquisition": 120,
+  "authorization": "root02:01UTC: one corrected blocking syntax-tool check after current native compiler release",
+  "no_nested_flock_or_lake": true,
+  "scope": "development-only syntax tool; no source theorem/AX/nativecredit",
+  "exit_code": 0,
+  "total_wall_seconds_including_lock_wait": 126.4607162475586,
+  "outputs_sha256": {
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization/tool/Normalize.olean": "b151ca869a1adf80d7bf96f429ab7723be48846c17843c64d44b826da0d1834f"
+  },
+  "log": "logs/tool-23.log",
+  "log_sha256": "6213c0a8128c9138f800f608ca0538e4deb56edf2e0634ab382e6202f096ec84",
+  "no_compiler_launched_when_busy": false
+}

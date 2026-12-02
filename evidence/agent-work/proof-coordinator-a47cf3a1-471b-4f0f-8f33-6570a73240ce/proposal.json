@@ -1,0 +1,166 @@
+{
+  "routes": [
+    {
+      "id": "DecoratedThroughStringWithZeroBubble",
+      "deps": [
+        "AllAlgebraAndBasisHypotheses",
+        "AdmissibleUndottedBubbleVanishes",
+        "DecoratedBrauerMatchingSet",
+        "RightTokenClosure",
+        "ComplexS3GroupAlgebraData",
+        "AffineFrobeniusBrauerPresentation"
+      ],
+      "available": [
+        {
+          "module": "WitnessPrefix",
+          "declaration": "ThroughStringWitness.decorated_vertical",
+          "revision": "sha256:04aca689c3fc6159c6c6b26c6aeecb445f0bc819a5c89785de40f6628d9d38b5",
+          "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-main-cb1b637d-6657-4952-9727-4e8c2ca383b3/witness-handoff/lean/WitnessPrefix.lean#L968",
+          "use": "Compiled and recursively audited. Given the exact F, purelyEven proof, full eigenspace bases and homogeneity arguments, the two label indices and equalities and Even 0, it proves membership of tensor (token 1) (β₀(a)) for every representative argument to the actual D constructor. Its proof calls the checked nativeThroughMember range witness, which already connects the generic renderer to the native D projection."
+        },
+        {
+          "module": "Mathlib.Data.Set.Insert",
+          "declaration": "Set.mem_insert",
+          "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Set/Insert.lean#L53",
+          "use": "Provides membership at the relevant inserted entry of the explicit positive range, after basis 1 is identified with the algebra unit."
+        },
+        {
+          "module": "Mathlib.Data.Set.Insert",
+          "declaration": "Set.mem_insert_of_mem",
+          "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Set/Insert.lean#L56",
+          "use": "Lifts membership of a past the three earlier insertions in the exact reviewed positive range."
+        },
+        {
+          "module": "WitnessPrefix",
+          "declaration": "ThroughStringWitness.evaluate_vertical",
+          "revision": "sha256:04aca689c3fc6159c6c6b26c6aeecb445f0bc819a5c89785de40f6628d9d38b5",
+          "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-main-cb1b637d-6657-4952-9727-4e8c2ca383b3/witness-handoff/lean/WitnessPrefix.lean#L1013",
+          "use": "Compiled and recursively audited. For the same K, A, F, purelyEven and a, given β₀(a) = the native Hom(0,0) zero, both the equality to the bare strand tensor and the equality to the native Hom(1,1) zero follow. Obtain its premise from the registered AdmissibleUndottedBubbleVanishes."
+        },
+        {
+          "module": "GenericRendererOnly",
+          "declaration": "genericSourceThroughRenderer",
+          "revision": "ff8d2a8894fd84dfb20c5e7eb387901a3252042f",
+          "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/ff8d2a8894fd84dfb20c5e7eb387901a3252042f/docs/research/prototypes/through-renderer/GenericRendererOnly.lean#L18",
+          "use": "Same Lean and mathlib pins. The exported and recursively audited symbolic evaluator has the exact source renderIn body and returns its five-stack term for an empty through word with one zero-dot strand mark and one zero-dot bubble. Hypotheses are the supplied matching, both partner equations, the empty word and singleton boundaries for its representative, indices and Even 0, and symbolic indexed Hom operations. It supplies no assertion about the native D renderer projection or membership."
+        },
+        {
+          "module": "BrauerCounterexample.DecoratedBrauerMatchingSet",
+          "declaration": "DecoratedBrauerMatchingSet",
+          "revision": "ff8d2a8894fd84dfb20c5e7eb387901a3252042f",
+          "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/ff8d2a8894fd84dfb20c5e7eb387901a3252042f/BrauerCounterexample/DecoratedBrauerMatchingSet.lean#L231-L251",
+          "use": "At (1,1), the input is the certified complete representative family. From the same result use cert.1 for render=d's exact source evaluation and cert.2.2.1 for the membership of the supplied typed atCut decoration. Both clauses are for the actual presentation."
+        },
+        {
+          "module": "BrauerCounterexample.AdmissibleUndottedBubbleVanishes",
+          "declaration": "AdmissibleUndottedBubbleVanishes",
+          "revision": "ff8d2a8894fd84dfb20c5e7eb387901a3252042f",
+          "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/ff8d2a8894fd84dfb20c5e7eb387901a3252042f/BrauerCounterexample/AdmissibleUndottedBubbleVanishes.lean#L18-L46",
+          "use": "For the specified complex S3 data and bases of the concrete star, obtains positive-label admissibility and β₀(a)=the exact native Hom(0,0) zero. Transport the bases using the equality of F.star with the concrete star before applying it."
+        },
+        {
+          "module": "Mathlib.Algebra.Module.Submodule.Equiv",
+          "declaration": "LinearEquiv.ofEq",
+          "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/Submodule/Equiv.lean#L32-L42",
+          "use": "Supplies the linear equivalence between equal eigenspace submodules obtained by rewriting the star equality."
+        },
+        {
+          "module": "Mathlib.Algebra.Module.Submodule.Equiv",
+          "declaration": "LinearEquiv.coe_ofEq_apply",
+          "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/Submodule/Equiv.lean#L42-L47",
+          "use": "The transported eigenspace vector has the same ambient group-algebra value, so both basis ranges and label equalities transfer."
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.Basis.Defs",
+          "declaration": "Module.Basis.map_apply",
+          "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Basis/Defs.lean#L163-L174",
+          "use": "A basis transported by a linear equivalence evaluates as that equivalence on each original vector."
+        },
+        {
+          "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+          "declaration": "AffineFrobeniusBrauerPresentation.RuleProjection.tensor_zero",
+          "revision": "bfb2d54d9bc0027740adf9789777cfc352bdee62",
+          "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/bfb2d54d9bc0027740adf9789777cfc352bdee62/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean#L452-L459",
+          "use": "Requires the raw right tensor-zero family. At (1,1) tensor (0,0), gives zero after the bubble is rewritten to the actual quotient zero."
+        },
+        {
+          "module": "BrauerCounterexample.RightTokenClosure",
+          "declaration": "RightTokenClosure",
+          "revision": "sha256:29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f",
+          "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/RightTokenClosure.lean#L645",
+          "use": "For the same F and purely-even proof, its certificate gives the right-leg closure with token below the dot power and the unit-token identity. The native compile and recursive axiom receipt and matching olean are now present. The closure certificate is an equality in the same presented quotient as the renderer."
+        }
+      ],
+      "approach": "Preserve the checked witnesses for Theorem 4.1 steps 2–3. The blockerArtifacts archive and the project copy of WitnessPrefix have matching source and olean hashes at the current pins. The coordinator imported this olean and reproduced the recursive standard-three audits for ThroughStringWitness.decorated_vertical, ThroughStringWitness.evaluate_vertical and ThroughStringWitness.completeThroughStringFamily. In this prefix nativeThroughMember already connects the audited generic evaluator to the actual D and uses D's range certificate at the empty-word singleton cut. Reuse it through decorated_vertical and keep the checked unit-token and tensor-zero proof in evaluate_vertical, conditional on the actual β₀(a)=0 premise. Preserve the public completeThroughStringFamily for the final item. The old renderer-specialization timeout and the canonical-family prototypes do not affect this route. The blocked CheckConcreteArguments file constructs the label arguments, transports the bases, applies AdmissibleUndottedBubbleVanishes and infers the concrete membership proof. Its timed-out check compares the resulting type to the reviewed membership goal. The ExactInstanceTail stage marker for goal assignment is unaudited endpoint work. The precise new connection is an application of the bundled witness at the original reviewed witnessStatement head, before splitting the concrete result. Use docs/research/prototypes/through-final-closure/GenericWitnessFactoryTail.lean as the focused candidate with its existing WitnessPrefix import. It implements the shared local predicate route from the previous update and the candidate binding matches the reviewed translation and the retained prefix. It is still source-level evidence at this snapshot. The next check is the bounded shared-slot tail alone. Keep the original proposition, introducing representativeFamilyType and witnessStatement before any concrete group-algebra lets. The local witnessFactory assembles under fresh K, A, explicit Field, Ring and Algebra parameters, F, the reviewed bases and grades, label witnesses, and the native zero-bubble premise. The return head is exactly the already-bound witnessStatement. Diagnose the generic assembly declaration, conversion into witnessFactory, and its concrete application as separate checks. If the duplicate assemble_witness return type still incurs the expensive comparison, move the assembly proof into witnessFactory itself, unfolding the shared predicate there only at the symbolic arguments. Instantiate decorated_vertical with the same homogeneity functions used by its constructD and the binder for that representative family. Apply evaluate_vertical to the same presented β₀ and the registered vanishing premise. At the final application use the exact five given arguments of the type of F as in the factory candidate, and the transported bases only when calling AdmissibleUndottedBubbleVanishes. Use the original bases of F for D. With the concrete goal still folded as witnessStatement, compare the predicate head and arguments before reducing D or its Hom carrier. If a diagnostic goal is a local let or an assigned metavariable, inspect that one binding first, keeping indexed carriers and the presentation folded. This avoids treating the approximate-depth measurement as evidence of a mathematical type mismatch. Once the symbolic and concrete checks close, integrate the checked source into the assigned native module and run the regular compile and recursive endpoint audit. Stage output alone does not establish export or audit. Avoid repeating the stalled full candidate, broad concrete zeta reduction, or a second run of the prototype in parallel with its supervisor check. Explain in the proof comments and provenance that symbolic packaging only keeps Lean from expanding the concrete presentation, while the checked singleton-cut range witness and its internal equalities are the original diagrammatic steps. The available helpers suffice for the route and the remaining check is local."
+    },
+    {
+      "id": "RefutationOfThePrintedUniversalConjecture",
+      "deps": [
+        "AllAlgebraAndBasisHypotheses",
+        "DecoratedThroughStringWithZeroBubble",
+        "DecoratedBrauerMatchingSet",
+        "ComplexS3GroupAlgebraData",
+        "AffineFrobeniusBrauerPresentation"
+      ],
+      "available": [
+        {
+          "module": "WitnessPrefix",
+          "declaration": "ThroughStringWitness.completeThroughStringFamily",
+          "revision": "sha256:04aca689c3fc6159c6c6b26c6aeecb445f0bc819a5c89785de40f6628d9d38b5",
+          "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-main-cb1b637d-6657-4952-9727-4e8c2ca383b3/witness-handoff/lean/WitnessPrefix.lean#L296",
+          "use": "Constructs the actual complete (1,1) representative-family argument of the given-family D. It assigns the empty normal word to each matching and certifies its shared singleton boundary. Applies for the given F, full bases and both homogeneity functions. The archive olean imports with the current pins and the focused standard-three audit passed."
+        },
+        {
+          "module": "ZeroInDecoratedSet",
+          "declaration": "zeroInDecoratedSet",
+          "revision": "ff8d2a8894fd84dfb20c5e7eb387901a3252042f",
+          "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/ff8d2a8894fd84dfb20c5e7eb387901a3252042f/evidence/supervision/ZeroInDecoratedSet.lean#L4-L51",
+          "use": "Exact reviewed operations tuple and independence and basis predicates, over a Type-0 field and carrier. Given membership of the tuple's presented zero, proves both negations. The separately exported helper passed recursive standard-three audit. The zero-membership hypothesis is supplied by the actual native through-string theorem."
+        },
+        {
+          "module": "Mathlib.Algebra.Module.Submodule.Equiv",
+          "declaration": "LinearEquiv.ofEq",
+          "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/Submodule/Equiv.lean#L32-L42",
+          "use": "Supplies the linear equivalence between equal eigenspace submodules obtained by rewriting the star equality."
+        },
+        {
+          "module": "Mathlib.Algebra.Module.Submodule.Equiv",
+          "declaration": "LinearEquiv.coe_ofEq_apply",
+          "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/Submodule/Equiv.lean#L42-L47",
+          "use": "The transported eigenspace vector has the same ambient group-algebra value, so both basis ranges and label equalities transfer."
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.Basis.Defs",
+          "declaration": "Module.Basis.map_apply",
+          "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Basis/Defs.lean#L163-L174",
+          "use": "A basis transported by a linear equivalence evaluates as that equivalence on each original vector."
+        },
+        {
+          "module": "BrauerCounterexample.AllAlgebraAndBasisHypotheses",
+          "declaration": "AllAlgebraAndBasisHypotheses",
+          "revision": "bfb2d54d9bc0027740adf9789777cfc352bdee62",
+          "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/bfb2d54d9bc0027740adf9789777cfc352bdee62/BrauerCounterexample/AllAlgebraAndBasisHypotheses.lean#L311-L351",
+          "use": "The compiled endpoint gives the permitted complex algebra, identifications of its trace, grading and star, and full bases with the exact required ranges. The returned bases use the concrete star, so transport to F's eigenspaces."
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.LinearIndependent.Defs",
+          "declaration": "LinearIndepOn.ne_zero",
+          "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/LinearIndependent/Defs.lean#L149-L164",
+          "use": "Import Mathlib.LinearAlgebra.LinearIndependent.Defs. Direct. Given [Semiring R], [Nontrivial R], [AddCommMonoid M], [Module R M], a LinearIndepOn R v s hypothesis and i ∈ s imply v i ≠ 0. Specialize to R=ℂ, v=id and i=0 in the set of Hom morphisms. This application compiles without any Nontrivial hypothesis on M."
+        }
+      ],
+      "approach": "Dispatch this item after the native DecoratedThroughStringWithZeroBubble connection. Prepare the logical finish independently of that application using the audited zeroInDecoratedSet helper. Its operation tuple and independence/basis predicates match the exact reviewed local definitions. Its two negations require H.2.1 ∈ D. The imported prototype audit confirms only this implication. Reuse its source under the final proof's support and cite that audit and LinearIndepOn.ne_zero as the library implementation of Theorem 4.1 step 4. From AllAlgebraAndBasisHypotheses extract the actual complex S3 F, all its grade, identity-trace and star equations, and its two full concrete-star bases and their specified ranges. Transport those bases once along F.star = concrete star with LinearEquiv.ofEq and Module.Basis.map_apply and use the unchanged ambient values. Bind the same degree-zero homogeneity functions, exact class arguments, and (1,1) constructor application before asking the compiler to compare any Hom-dependent predicates. Use ThroughStringWitness.completeThroughStringFamily from the registered through-string source, or adopt its exact checked WitnessPrefix source if needed. The archived olean audit gives a persistent source-backed supplier for the family, whose binder matches the original constructor domain. Preserve the concrete existential family and all original representative quantifiers. The checked family gives an example for that binder, and the Through endpoint must hold for every supplied family. Apply the verified native Through declaration to the assembled F, its original-form range proofs, and the same representative family passed to choicesD. Use the admitted morphism and its equality to the presented zero to obtain the zero-membership premise of zeroInDecoratedSet. For the first check, align the two representative-family domains and the exact set/zero projection arguments at symbolic constructor parameters before the C[S3] application. Keep the local homOperations and decoratedSet lets as shared expressions. A small helper over H, D, f and the equalities assembles membership and both negative predicates without reopening the native diagram renderer. Use the actual D and H in its one concrete application. Then return the certified data with the family and the three required conclusions, and contradict smallUniverseInstance at precisely those field/algebra, bases, homogeneity, boundary and family arguments. Preserve the Type-0 description and the concrete exhibit that falsifies the universal mathematical claim. Record the provenance for the reused family, actual Through proof and logical helper. Ordinary scheduled dependence on Through suffices while its local connection is pending."
+    }
+  ],
+  "repairs": [],
+  "holds": []
+}

@@ -1,0 +1,22 @@
+{
+  "scope": "exact body identity, distinct from actual specialization proof status",
+  "accepted_D_type_sha256": "0d987a8a9a2456397bdc1e3a44b5d846e8f29a60060054fe2b48b4f94490c71a",
+  "renderIn_program_sha256": "97b689fa6cf3870115670f07b4699e28c8dbd837b4a9b6ecc0b4516acfe1f344",
+  "files": [
+    {
+      "path": "docs/research/prototypes/through-renderer/GenericRendererOnly.lean",
+      "sha256": "e6cd3773630321dc691201c54a89fa912d453c88a53a12e35c530396076fce06",
+      "identical_source_program_occurrences": 1
+    },
+    {
+      "path": "docs/research/prototypes/through-renderer/ActualNativeRendererBridge.lean",
+      "sha256": "2149402f195668897ded0b81a67bb26ae16a80d8c78489ca64bda75babc986ba",
+      "identical_source_program_occurrences": 1
+    },
+    {
+      "path": "docs/research/prototypes/through-renderer/ActualNativeRendererBridgeFunction.lean",
+      "sha256": "9437f7ace6ae4556555dc0d6003851b07ce55f5f149527e3a61b06b0f1ee0bc8",
+      "identical_source_program_occurrences": 1
+    }
+  ]
+}

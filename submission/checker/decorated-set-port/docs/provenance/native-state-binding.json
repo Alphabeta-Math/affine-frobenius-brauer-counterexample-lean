@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-01T23:33:13.220827+00:00",
+  "id": "DecoratedBrauerMatchingSet",
+  "native_source_sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a",
+  "state_proved_sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a",
+  "state_file_sha256": "e7cb410a1006f0bbd05167e50c6a189d6ae23423a1bba77483c9de14dcfd3607",
+  "compile_receipt_sha256": "0d012611523e3ef1e836a077c379136042d92c6f81a886fab5482ba5e9a9173a",
+  "native_olean_sha256": "c1d8305cab4cc859f8f4def32480bb3e4ffb748ca77d6ad0bb3705cd37c3c292",
+  "accepted_type_matches_native": true,
+  "accepted_value_matches_native_modulo_whitespace_outer_parens": true,
+  "native_build_exit": 0,
+  "native_axiom_exit": 0,
+  "native_axiom_report": "'DecoratedBrauerMatchingSet' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,6 @@
+development/RightTokenClosureNoExport.lean:530:2: warning: Try this: intro K A _ _ _ F purelyEven grading star Boundary GeneratingArrow LinearOperation GluingOperation Operation
+  shape Inputs SortOf Tree inspect Raw make Operations identity cup cap cross dot token zero scale add odd stack tensor
+  raw Equation Hom op diagram rules descent valid surj checks hom
+development/RightTokenClosureNoExport.lean:637:2: warning: Try this: intro K A _ _ _ F purelyEven presentation apply zero Hom identity cup cap dot token add scale odd stack tensor
+  dotPower diagramClosure
+'RightTokenClosure' depends on axioms: [propext, Classical.choice, Quot.sound]

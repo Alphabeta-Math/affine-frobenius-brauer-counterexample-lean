@@ -1,0 +1,6 @@
+import WitnessPrefix
+import ZeroInDecoratedSet
+#print axioms ThroughStringWitness.completeThroughStringFamily
+#print axioms ThroughStringWitness.decorated_vertical
+#print axioms ThroughStringWitness.evaluate_vertical
+#print axioms zeroInDecoratedSet

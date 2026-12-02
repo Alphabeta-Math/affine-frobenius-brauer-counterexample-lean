@@ -1,0 +1,33 @@
+{
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "/usr/bin/time",
+    "-v",
+    "flock",
+    "-n",
+    "-E",
+    "75",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=5s",
+    "120s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+    "-j1",
+    "-o",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-renderer/GenericRendererOnly.olean",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-renderer/GenericRendererOnly.lean"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean",
+  "source_sha256": "e6cd3773630321dc691201c54a89fa912d453c88a53a12e35c530396076fce06",
+  "exit_code": 75,
+  "wall_seconds": 0.02840900421142578,
+  "log": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-renderer/GenericRendererOnly-attempt-3.log",
+  "no_Lean_if_exit75": true,
+  "blocking_authorization": false,
+  "no_export_diagnostic": false
+}

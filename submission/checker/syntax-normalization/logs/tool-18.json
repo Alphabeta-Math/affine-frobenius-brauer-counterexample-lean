@@ -1,0 +1,21 @@
+{
+  "target": "tool",
+  "command": [
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-j1",
+    "-o",
+    "tool/Normalize.olean",
+    "tool/Normalize.lean"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization",
+  "LEAN_PATH": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/mathlib/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/plausible/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/importGraph/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/aesop/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/Qq/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/batteries/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/Cli/.lake/build/lib/lean:/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+  "exit_code": 1,
+  "wall_seconds": 10.668731689453125,
+  "inputs_sha256": {
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization/tool/Normalize.lean": "53e735d5299f3513655972c23a84cd0c13ec9c42a8dea740da4880b5dc3195fa"
+  },
+  "outputs_sha256": {},
+  "single_authorized_outer_flock": true,
+  "no_inner_flock_or_lake": true,
+  "log": "logs/tool-18.log"
+}

@@ -1,0 +1,66 @@
+{
+  "scope": "source-only scheduling analysis; no concurrency benchmark or compiler call",
+  "pin": "leanprover/lean4:v4.36.0-rc2",
+  "files": [
+    {
+      "toolchain_source": "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/src/lean/lake/Lake/Build/Library.lean",
+      "archive": "docs/research/lake-serialization-source/lake/Lake/Build/Library.lean",
+      "sha256": "d7c818932b72763ba0defa045dddc1b4f18943e0410673601441fba9091625fe"
+    },
+    {
+      "toolchain_source": "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/src/lean/lake/Lake/Build/Module.lean",
+      "archive": "docs/research/lake-serialization-source/lake/Lake/Build/Module.lean",
+      "sha256": "5bdf258922fb5b630e7342f0b67add3093219a8ab7b42f1b52d971a0ecfa25fc"
+    },
+    {
+      "toolchain_source": "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/src/lean/lake/Lake/Build/Job/Monad.lean",
+      "archive": "docs/research/lake-serialization-source/lake/Lake/Build/Job/Monad.lean",
+      "sha256": "37e72e8c86410e64672e750aa77b92b947fa5028b061c38ae449aa9baaba3f8c"
+    },
+    {
+      "toolchain_source": "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/src/lean/lake/Lake/Util/Proc.lean",
+      "archive": "docs/research/lake-serialization-source/lake/Lake/Util/Proc.lean",
+      "sha256": "ac766e6c3ffd82923781cb302deee636d1d80018e72366f0cbcf6ad589f95097"
+    },
+    {
+      "toolchain_source": "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/src/lean/lake/Lake/CLI/Help.lean",
+      "archive": "docs/research/lake-serialization-source/lake/Lake/CLI/Help.lean",
+      "sha256": "ecbfacd3bfca0eabbe873f0b235f88058238d5ecc981c63db37c9fd09c65f826"
+    },
+    {
+      "toolchain_source": "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/src/lean/Init/Core.lean",
+      "archive": "docs/research/lake-serialization-source/Init/Core.lean",
+      "sha256": "c59ce725905c3878be557a5569ccbda9fa7affedfb28b2b930429eb245c1263c"
+    },
+    {
+      "toolchain_source": "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/src/lean/Init/System/IO.lean",
+      "archive": "docs/research/lake-serialization-source/Init/System/IO.lean",
+      "sha256": "409886ee25dd6ee5455dbb83269edbef98012dd22c5b6c45198b47514aeaca25"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/leanprover/lean4/v4.36.0-rc2/src/runtime/process.cpp",
+      "archive": "docs/research/lake-serialization-source/process.cpp",
+      "sha256": "9afd636fd49a2b67c3f90def4429c6198b457e4047c4112328cc4fd70408d0d2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/leanprover/lean4/v4.36.0-rc2/src/runtime/thread.cpp",
+      "archive": "docs/research/lake-serialization-source/thread.cpp",
+      "sha256": "9ceea2fd9789dd4775876ca8ce8d7b95dc9fb84bad8f4d94853f6c7807fe651d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/leanprover/lean4/v4.36.0-rc2/src/runtime/object.cpp",
+      "archive": "docs/research/lake-serialization-source/object.cpp",
+      "sha256": "8191f01219b25f6e5c2d31cec7484fb2af079376f2678f1ec9382760b10df2e7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/leanprover/lean4/v4.36.0-rc2/src/runtime/io.cpp",
+      "archive": "docs/research/lake-serialization-source/io.cpp",
+      "sha256": "59709db10ed03d94dd266b40731ea324d674efc0aa9c234379e6f51f3891e70e"
+    },
+    {
+      "toolchain_source": "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/src/lean/lake/Lake/Build/Actions.lean",
+      "archive": "docs/research/lake-serialization-source/lake/Lake/Build/Actions.lean",
+      "sha256": "8a58ef487257e2f709567a544867ee16503a95b41e560f865a5d373897f24b98"
+    }
+  ]
+}

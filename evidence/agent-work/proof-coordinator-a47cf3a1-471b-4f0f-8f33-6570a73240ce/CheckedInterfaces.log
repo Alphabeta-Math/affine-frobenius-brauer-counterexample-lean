@@ -1,0 +1,4 @@
+'ThroughStringWitness.completeThroughStringFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThroughStringWitness.decorated_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThroughStringWitness.evaluate_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'zeroInDecoratedSet' depends on axioms: [propext, Classical.choice, Quot.sound]

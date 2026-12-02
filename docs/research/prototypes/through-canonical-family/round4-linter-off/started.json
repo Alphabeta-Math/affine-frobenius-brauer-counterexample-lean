@@ -1,0 +1,24 @@
+{
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "/usr/bin/time",
+    "-v",
+    "flock",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=5s",
+    "120s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+    "-Dlinter.tacticAnalysis=false",
+    "-j1",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round2/EndpointCanonicalDiagnostic.lean"
+  ],
+  "source_sha256": "af3d6c2c59fb64fbe640f9f989868abef7e2ec139472885b7b9e86f7cd0ad19b",
+  "baseline_receipt_sha256": "fc9cdd3397e271b1b6087a8b7663a18948f766d234f60fe7f40bdae9483e342c",
+  "original_phase_sha256": "bc5fcf3aa5669aa3d7add86c1a479ff850505139c84355f0057f3f526616058e"
+}

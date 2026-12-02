@@ -1,0 +1,15 @@
+{
+  "reason": "Lean namespace-root search can select first existing package directory; ownout must expose checked Frob/P as well as local D. Links preserve actual4.33 artifacts and do not use native4.36.",
+  "links": [
+    {
+      "path": "submission/checker/decorated-set-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "target": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "sha256": "84a467384e54a20a69511eb9d20e4c3268e12c50c665d65988729dc3b9166338"
+    },
+    {
+      "path": "submission/checker/decorated-set-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "target": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "sha256": "88883db63d24c436e3d806d0965ba1df5ecd62eecf9aff0c14b09d5f3bff157c"
+    }
+  ]
+}

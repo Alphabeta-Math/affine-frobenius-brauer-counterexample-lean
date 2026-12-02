@@ -1,0 +1,256 @@
+{
+  "status": "COMPLETE actual native D checker4.33 compatibility port: definition/export and separate recursive standard-three AX PASS",
+  "scope": "actual complete verified native D compatibility port; no native or official proof credit",
+  "source_sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a",
+  "source_byte_identical_to_native": true,
+  "compatibility_edits": [],
+  "native_bindings_verified": true,
+  "compiler_launched": true,
+  "checker_pins": "leanprover/lean4:v4.33.1 / 0df444a360eaa60ab8c11dca51a86af692955474",
+  "all_five_certificates_preserved": true,
+  "given_representative_family_preserved": true,
+  "pairwise_fits_and_empty_chains_preserved": true,
+  "no_global_band_restriction": true,
+  "outputs": {
+    "D_source_sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a",
+    "D_olean_sha256": "e17bbb3d05d66e163a2a210ba2a3d15cd604aba4f486d31c99202c29438b729c",
+    "D_olean_bytes": 29853760,
+    "D_axiom_audit_source_sha256": "661cbc303024487c113c6ea3bd8e5747a9f0af2b64854596f79c5a0e752a767b",
+    "D_axiom_audit_olean_sha256": "19ea526d6e9891a16e4e1fe09d8efdbb391380dec6ddacb04e20bb1ae50cc590",
+    "D_axiom_audit_log_sha256": "4b50d172e22eee891c5ccd1d3f60fc197a38e300a846e1d12324a51162de5adf"
+  },
+  "attempts": [
+    {
+      "target": "DecoratedBrauerMatchingSet",
+      "source_sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a",
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "/usr/bin/time",
+        "-v",
+        "flock",
+        "-n",
+        "-E",
+        "75",
+        "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+        "timeout",
+        "--signal=TERM",
+        "--kill-after=5s",
+        "240s",
+        "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+        "-j1",
+        "-o",
+        "out/BrauerCounterexample/DecoratedBrauerMatchingSet.olean",
+        "BrauerCounterexample/DecoratedBrauerMatchingSet.lean"
+      ],
+      "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/decorated-set-port",
+      "exit_code": 75,
+      "elapsed_wall_seconds": 0.03587460517883301,
+      "log": "logs/DecoratedBrauerMatchingSet-attempt-1.log",
+      "no_lean_compiler_started_if_exit75": true
+    },
+    {
+      "target": "DecoratedBrauerMatchingSet",
+      "source_sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a",
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "/usr/bin/time",
+        "-v",
+        "flock",
+        "-n",
+        "-E",
+        "75",
+        "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+        "timeout",
+        "--signal=TERM",
+        "--kill-after=5s",
+        "240s",
+        "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+        "-j1",
+        "-o",
+        "out/BrauerCounterexample/DecoratedBrauerMatchingSet.olean",
+        "BrauerCounterexample/DecoratedBrauerMatchingSet.lean"
+      ],
+      "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/decorated-set-port",
+      "exit_code": 75,
+      "elapsed_wall_seconds": 0.03156757354736328,
+      "log": "logs/DecoratedBrauerMatchingSet-attempt-2.log",
+      "no_lean_compiler_started_if_exit75": true
+    },
+    {
+      "target": "DecoratedBrauerMatchingSet",
+      "source_sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a",
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "/usr/bin/time",
+        "-v",
+        "flock",
+        "-w",
+        "600",
+        "-E",
+        "75",
+        "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+        "timeout",
+        "--signal=TERM",
+        "--kill-after=5s",
+        "240s",
+        "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+        "-j1",
+        "-o",
+        "out/BrauerCounterexample/DecoratedBrauerMatchingSet.olean",
+        "BrauerCounterexample/DecoratedBrauerMatchingSet.lean"
+      ],
+      "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/decorated-set-port",
+      "exit_code": 0,
+      "elapsed_wall_seconds": 225.41468477249146,
+      "log": "logs/DecoratedBrauerMatchingSet-attempt-3.log",
+      "no_lean_compiler_started_if_exit75": false,
+      "blocking_once": true,
+      "lock_wait_limit_seconds": 600
+    }
+  ],
+  "definition_compile_pass": true,
+  "actual_resource_scope_at_call": "shared slice MemoryMax8GiB/MemoryHigh7GiB/swap1GiB per root runtime update; no parallel compiler",
+  "recursive_axiom_audit_pass": true,
+  "recursive_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "native_or_official_proof_credit": false,
+  "upstream_built": false,
+  "current_native_state_proved_binding_verified": true,
+  "audit_attempt": {
+    "target": "DecoratedSetAxiomAudit",
+    "source_sha256": "661cbc303024487c113c6ea3bd8e5747a9f0af2b64854596f79c5a0e752a767b",
+    "command": [
+      "systemd-run",
+      "--user",
+      "--scope",
+      "--quiet",
+      "--slice=leanworkflow-f8952ffa841e1be6.slice",
+      "/usr/bin/time",
+      "-v",
+      "flock",
+      "-n",
+      "-E",
+      "75",
+      "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+      "timeout",
+      "--signal=TERM",
+      "--kill-after=5s",
+      "240s",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+      "-j1",
+      "-o",
+      "out/DecoratedSetAxiomAudit.olean",
+      "DecoratedSetAxiomAudit.lean"
+    ],
+    "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/decorated-set-port",
+    "exit_code": 0,
+    "elapsed_wall_seconds": 11.951544284820557,
+    "log": "logs/DecoratedSetAxiomAudit-attempt-1.log",
+    "no_lean_compiler_started_if_exit75": false,
+    "blocking_once": false,
+    "lock_wait_limit_seconds": 0
+  },
+  "whole_positive_bridge": "prepared exact native-positive/public-positive equality; held for root factory600 native priority, not yet checked",
+  "evidence": [
+    {
+      "path": "BrauerCounterexample/DecoratedBrauerMatchingSet.lean",
+      "bytes": 15375,
+      "sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a"
+    },
+    {
+      "path": "out/BrauerCounterexample/DecoratedBrauerMatchingSet.olean",
+      "bytes": 29853760,
+      "sha256": "e17bbb3d05d66e163a2a210ba2a3d15cd604aba4f486d31c99202c29438b729c"
+    },
+    {
+      "path": "DecoratedSetAxiomAudit.lean",
+      "bytes": 97,
+      "sha256": "661cbc303024487c113c6ea3bd8e5747a9f0af2b64854596f79c5a0e752a767b"
+    },
+    {
+      "path": "out/DecoratedSetAxiomAudit.olean",
+      "bytes": 1504,
+      "sha256": "19ea526d6e9891a16e4e1fe09d8efdbb391380dec6ddacb04e20bb1ae50cc590"
+    },
+    {
+      "path": "docs/provenance/native-state-binding.json",
+      "bytes": 835,
+      "sha256": "b2bf36579cb3296bfd0bf1fcaff8fc8be167e415546a68de63d1e885d8edc169"
+    },
+    {
+      "path": "docs/provenance/native-state-proved-entry.json",
+      "bytes": 285,
+      "sha256": "6296500bae35655e6207de16844d08fc3d1d02d2263af1dd7fbb9745c5808f64"
+    },
+    {
+      "path": "docs/provenance/checker-pins.json",
+      "bytes": 868,
+      "sha256": "9e8f4d8bce803fb26a18b66a4ab6a073d046d2e3a1d3cb676c16013332445093"
+    },
+    {
+      "path": "docs/provenance/suppliers.json",
+      "bytes": 1258,
+      "sha256": "c210bde4063125b38845ab29ab3c9be3640e6ddbe03a7ccc5100223c155cb6d8"
+    },
+    {
+      "path": "docs/provenance/supplier-import-links.json",
+      "bytes": 1030,
+      "sha256": "31157746a75655f5f4e20014ba65d6fe4df15e8a7fae98592b61920d6ba981bd"
+    },
+    {
+      "path": "logs/DecoratedBrauerMatchingSet-attempt-1.json",
+      "bytes": 993,
+      "sha256": "ff8cace62de6d5d2d06c781cf7e3c8c4e7da1104c0d08da927c21bad2d28429e"
+    },
+    {
+      "path": "logs/DecoratedBrauerMatchingSet-attempt-2.json",
+      "bytes": 993,
+      "sha256": "9aa9b6bb18586b429f3ca65fb24e19cc7e34ae9941ca0dc15dbafac8cb5fca95"
+    },
+    {
+      "path": "logs/DecoratedBrauerMatchingSet-attempt-3.json",
+      "bytes": 1062,
+      "sha256": "183433bf40a7ddf277324ea970541b0e4866bef0e504d708c6a24fb4a48d5892"
+    },
+    {
+      "path": "logs/DecoratedSetAxiomAudit-attempt-1.json",
+      "bytes": 992,
+      "sha256": "d5f9f1fe67ef666c8bcb7e026dc43429fd6d9e7dd28c757279c01a7df8df20f3"
+    },
+    {
+      "path": "logs/DecoratedBrauerMatchingSet-attempt-1.log",
+      "bytes": 1058,
+      "sha256": "8a4afd034c58bec0a24c13709268a0af9977eef2a1010ed608132d63b08e20cd"
+    },
+    {
+      "path": "logs/DecoratedBrauerMatchingSet-attempt-2.log",
+      "bytes": 1057,
+      "sha256": "0003d46482e9d6a16ad42bc996d337a56e94b3142b7ef9acf50aff8244e52c86"
+    },
+    {
+      "path": "logs/DecoratedBrauerMatchingSet-attempt-3.log",
+      "bytes": 2701,
+      "sha256": "37e8d145cf5bb2976cab6fb383a46a00e1cb85917c1d742f41daa1dc604d880d"
+    },
+    {
+      "path": "logs/DecoratedSetAxiomAudit-attempt-1.log",
+      "bytes": 1078,
+      "sha256": "4b50d172e22eee891c5ccd1d3f60fc197a38e300a846e1d12324a51162de5adf"
+    }
+  ]
+}

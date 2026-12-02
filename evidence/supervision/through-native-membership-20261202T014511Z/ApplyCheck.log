@@ -1,0 +1,20 @@
+STAGE imports
+STAGE geometry and laws checked
+STAGE native signature
+STAGE native cut
+STAGE native cut evaluator certified
+STAGE native flattened
+STAGE closure called
+STAGE closure connected
+STAGE evenness and interchange projected
+STAGE interchange applied
+STAGE placed bubble congruence
+STAGE unit laws individually inferred
+STAGE vertical laws reduction
+STAGE renderEq established
+STAGE range membership certificate
+STAGE native cut membership checked
+STAGE native vertical invoked
+STAGE zero evaluation statement
+STAGE zero evaluation checked
+STAGE assembly statement

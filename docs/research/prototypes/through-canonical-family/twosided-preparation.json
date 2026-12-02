@@ -1,0 +1,8 @@
+{
+  "status": "prepared uncompiled, no further compiler call queued",
+  "reason": "Avoid delta-reducing canonical constructor in final value equality; use existing native_word_empty on both endpoints of transitivity",
+  "original_bounded_result": "check-receipt.json exit124 at family proof start; exact internal substep not localized",
+  "candidate_source_sha256": "6b9dee965d5cbf8736b2d2bff687078bc92a5122a4e3d552e083cce548e897b6",
+  "geometry_only_sha256": "3f66cdda61a99a62f55d4c965c75c87339c1aafae855977a2afc80460c97fdf6",
+  "native_state_worker_edits": false
+}

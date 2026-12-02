@@ -1,0 +1,11 @@
+--- Endpoint.original.lean
++++ EndpointClearR.lean
+@@ -440,6 +440,8 @@
+       let D := constructD givenRepresentative
+       isMember (Hom (1, 1)) D.2.2.1 f := by
+   intro presentation apply Hom R b tokenOne tensorOnUnit f isMember constructD givenRepresentative D
++  -- Prototype hypothesis: keep certified closure data symbolic in this lemma only.
++  clear_value R
+   let op : DiagramOperations K A Hom := verticalOperations K A F
+   let cert := D.2.2.2
+   let m := throughMatching

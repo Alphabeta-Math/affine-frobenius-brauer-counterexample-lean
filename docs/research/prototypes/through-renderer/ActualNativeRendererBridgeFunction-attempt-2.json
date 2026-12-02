@@ -1,0 +1,28 @@
+{
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "/usr/bin/time",
+    "-v",
+    "flock",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=5s",
+    "120s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+    "-j1",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-renderer/ActualNativeRendererBridgeFunction.lean"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean",
+  "source_sha256": "9437f7ace6ae4556555dc0d6003851b07ce55f5f149527e3a61b06b0f1ee0bc8",
+  "exit_code": 124,
+  "wall_seconds": 718.9984164237976,
+  "log": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-renderer/ActualNativeRendererBridgeFunction-attempt-2.log",
+  "no_Lean_if_exit75": false,
+  "blocking_authorization": true,
+  "no_export_diagnostic": true
+}

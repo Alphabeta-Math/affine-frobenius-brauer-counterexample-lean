@@ -1,0 +1,7 @@
+{
+  "status": "source-only, no elaboration or native connection claimed",
+  "source_D_type_sha256": "0d987a8a9a2456397bdc1e3a44b5d846e8f29a60060054fe2b48b4f94490c71a",
+  "source_renderIn_block_sha256": "97b689fa6cf3870115670f07b4699e28c8dbd837b4a9b6ecc0b4516acfe1f344",
+  "transformation": "Original body after its header is copied verbatim with uniform indentation shift only. New local aliases reference the named pure geometry declarations; no op, branch, list order, cast or composition changed.",
+  "not_yet_verified": "Named/global implicit parameters and predicate-decision elaboration; oldD equivalence/transport; full candidate compile."
+}

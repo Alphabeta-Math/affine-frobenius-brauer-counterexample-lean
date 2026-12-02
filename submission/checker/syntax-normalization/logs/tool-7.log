@@ -1,0 +1,6 @@
+tool/Normalize.lean:59:26: error: typeclass instance problem is stuck
+  MonadLiftT IO (?m.219 args __r✝³ __r✝² tag __r✝¹ __do_lift✝ __r✝)
+
+Note: Lean will not try to resolve this typeclass instance problem because the second type argument to `MonadLiftT` contains metavariables. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.

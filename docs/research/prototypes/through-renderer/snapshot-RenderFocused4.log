@@ -1,0 +1,10 @@
+RenderFocused.lean:275:36: error: Type mismatch
+  d.snd.snd.fst
+has type
+  List
+    { mark //
+      match mark.1 with
+      | Sum.inl val => Even mark.2
+      | Sum.inr val => Odd mark.2 }
+but is expected to have type
+  Multiset (bubbleType ⋯)

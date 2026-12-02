@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-01T23:08:12.508521+00:00",
+  "endpoint": "RightTokenClosure",
+  "native_source_sha256": "29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f",
+  "native_state_proved_sha256": "29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f",
+  "native_olean_sha256": "cc90bd994b3f703757ceecb8f18790c9c169628ef2e35ad2be1dc40bb224ce9c",
+  "native_successful_receipt_sha256": "c6b6ffd159d76af9a4633be2539d02ea47bc52f72177678908e5a0455a6f605f",
+  "native_axiom_script_sha256": "af3e3f7f107b8a5e9986cf60e30e52de6bd05f055d179932bca39dc5f181f656",
+  "native_recursive_axiom_output_sha256": "15107fba787bb388a3e801bfc7f706ed9cd8e46142525796f597956dd51d9b07",
+  "historical_six_module_receipt_sha256": "e1d47b05be0606f5e266e6210b8c2195144f683c8aa30a5b1055e53c1cadc808",
+  "historical_presentation_receipt_sha256": "aad943e3ad11571431a3bbcc389f1046e4efb9ace6e5878ef4c0bc806cf3aa4b",
+  "supplier_source_sha256": "6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+  "supplier_olean_sha256": "88883db63d24c436e3d806d0965ba1df5ecd62eecf9aff0c14b09d5f3bff157c",
+  "checker_pins_sha256": "9e8f4d8bce803fb26a18b66a4ab6a073d046d2e3a1d3cb676c16013332445093",
+  "search_path_sha256": "58b8e7164f103c3c5ed3d115fd2ea25f36fd57cb53fb4ae234e44fcc9fa068e5"
+}

@@ -1,0 +1,9 @@
+{
+  "compiler_pid": 308282,
+  "proc_start_ticks": 3239104,
+  "timeout_total_wall_seconds": 900,
+  "elapsed_at_watchdog_install_seconds": 580.65,
+  "installed_utc": "2026-12-01T23:17:55.257260+00:00",
+  "timeout_issued": true,
+  "watchdog_finished_utc": "2026-12-01T23:23:19.606001+00:00"
+}

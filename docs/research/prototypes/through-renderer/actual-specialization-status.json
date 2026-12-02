@@ -1,0 +1,40 @@
+{
+  "scope": "Optional helper prototype, not native or official proof credit",
+  "status": "generic calculation verified; actual native D specialization still unverified",
+  "checked_supplier_receipt": "docs/research/prototypes/through-renderer/generic-checked-receipt.json",
+  "actual_specialization_calls": [
+    {
+      "declaration_candidate": "ActualNativeRendererBridge",
+      "attempt": 2,
+      "source_sha256": "cf33e2516ae5ebcff7e50499c907766d76d85a71346f0dc4de5828f48b6bee54",
+      "exit_code": 124,
+      "log": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-renderer/ActualNativeRendererBridge-attempt-2.log",
+      "log_sha256": "d8e51f540f12719006fb45038789d0948f7335d01104dff246ce9eced4c61003",
+      "source_snapshot": "docs/research/prototypes/through-renderer/ActualNativeRendererBridge-attempt-2.source.lean"
+    },
+    {
+      "declaration_candidate": "ActualNativeRendererBridge",
+      "attempt": 3,
+      "source_sha256": "2149402f195668897ded0b81a67bb26ae16a80d8c78489ca64bda75babc986ba",
+      "exit_code": 124,
+      "log": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-renderer/ActualNativeRendererBridge-attempt-3.log",
+      "log_sha256": "da3a01a015bf82474cf31792d7f9a8bbb3afbd37cd1767f920dc04ef20e26180",
+      "source_snapshot": "docs/research/prototypes/through-renderer/ActualNativeRendererBridge-attempt-3.source.lean"
+    },
+    {
+      "declaration_candidate": "ActualNativeRendererBridgeFunction",
+      "attempt": 2,
+      "source_sha256": "9437f7ace6ae4556555dc0d6003851b07ce55f5f149527e3a61b06b0f1ee0bc8",
+      "exit_code": 124,
+      "log": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-renderer/ActualNativeRendererBridgeFunction-attempt-2.log",
+      "log_sha256": "96279240274280656a4a91dd7d8401b678943eee36a41bfd92d3842ca67b54da",
+      "source_snapshot": "docs/research/prototypes/through-renderer/ActualNativeRendererBridgeFunction-attempt-2.source.lean"
+    }
+  ],
+  "last_reliable_checkpoint": "imports/signature/result generalization complete; whole evaluator agreement conversion not complete",
+  "artifact_or_recursive_AXIOM_credit_for_actual_specialization": false,
+  "mathematical_defect_found": false,
+  "remaining_connection": "Exact original native D evaluator certificate must be connected to the verified abstract source renderIn computation in a completed Lean proof. Textual program identity alone is not proof credit.",
+  "compiler_queued": false,
+  "native_worker_state_edits": false
+}

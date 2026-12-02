@@ -1,0 +1,31 @@
+{
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "/usr/bin/time",
+    "-v",
+    "flock",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=5s",
+    "120s",
+    "python3",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization/wave_inner.py"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization",
+  "tool_source_sha256": "53e735d5299f3513655972c23a84cd0c13ec9c42a8dea740da4880b5dc3195fa",
+  "inner_runner_sha256": "a7552a732589674c1444ce12d83d12cfde641ccf4ad5f9327703d4e986b35f4f",
+  "timeout_seconds_after_shared_lock": 120,
+  "single_blocking_call_authorization": "root resumed compatibility task: after Quantum primary and Counter stagedCyclic wave",
+  "no_nested_flock": true,
+  "native_state_or_sources_changed": false,
+  "scope": "tool and source production only; no theorem/AX credit",
+  "exit_code": 1,
+  "total_wall_seconds_including_lock_wait": 215.36075687408447,
+  "last_phase": "tool\n",
+  "log_sha256": "550685984cae6cfa2b750a077a47da477e9e051285e1a07313946eeffd71c915"
+}

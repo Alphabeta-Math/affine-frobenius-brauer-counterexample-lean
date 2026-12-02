@@ -1,0 +1,12 @@
+{
+  "source_path": "submission/checker/algebra-port/BrauerCounterexample/RightTokenClosure.lean",
+  "source_sha256": "9afa27e3bf479e6b2b02c3fe62a478d995ebd356269c64b35f5626ba3fe9d936",
+  "original_port_receipt_path": "submission/checker/algebra-port/right-token-closure-receipt.json",
+  "original_port_receipt_sha256": "0a55657d666833d264984899d0aebd3140fc51ea29900f74a98a81511ba1745f",
+  "original_port_verified": false,
+  "original_port_exit_code": 143,
+  "original_port_timeout_seconds": 900,
+  "native_source_artifact_credit_binding_path": "submission/checker/algebra-port/docs/provenance/right-token-closure/statement-value-binding.json",
+  "native_source_artifact_credit_binding_sha256": "977e7230b4daa40f26e8f4876b9e330d0a5ecf907e276c40366ff08e9100d9fe",
+  "status": "source bound; normalized replay and audit pending"
+}

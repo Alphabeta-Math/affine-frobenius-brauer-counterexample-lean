@@ -1,0 +1,35 @@
+RenderFocused.lean:197:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  op.tensor (op.identity 0) (op.stack (op.token label) (op.identity 1))
+in the target expression
+  let I := op.identity;
+  let S := op.stack;
+  let T := op.tensor;
+  let L := op.tensor;
+  let U := op.tensor;
+  S (S (S (S (L (I 0) (S (op.token label) (I 1))) (I 1)) (T (I 1) (U bubble (I 0)))) (I 1)) (L (I 0) (I 1)) =
+    T (op.token label) bubble
+
+K A : Type
+H : ℕ × ℕ → Type
+op : DiagramOperations K A H
+laws : VerticalLaws op
+label : A
+bubble : H (0, 0)
+interchange :
+  op.stack (op.tensor (op.token label) (op.identity 0)) (op.tensor (op.identity 1) bubble) =
+    op.tensor (op.stack (op.token label) (op.identity 1)) (op.stack (op.identity 0) bubble)
+⊢ let I := op.identity;
+  let S := op.stack;
+  let T := op.tensor;
+  let L := op.tensor;
+  let U := op.tensor;
+  S (S (S (S (L (I 0) (S (op.token label) (I 1))) (I 1)) (T (I 1) (U bubble (I 0)))) (I 1)) (L (I 0) (I 1)) =
+    T (op.token label) bubble
+RenderFocused.lean:233:10: error(lean.unknownIdentifier): Unknown identifier `liftIO`
+RenderFocused.lean:302:8: error: Type mismatch
+  IO.FS.writeFile { toString := "stage.txt" }
+has type
+  String → IO Unit
+but is expected to have type
+  Lean.Elab.Command.CommandElabM ?m.2
+RenderFocused.lean:302:36: error: unterminated string literal

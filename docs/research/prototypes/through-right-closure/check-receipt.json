@@ -1,0 +1,43 @@
+{
+  "scope": "focused whole-Through clear_value-R prototype only; no native proof credit or site acceptance",
+  "status": "not completed/failed; no proof success claimed",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "/usr/bin/time",
+    "-v",
+    "flock",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=5s",
+    "120s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+    "-j1",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-right-closure/EndpointClearRDiagnostic.lean"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-right-closure",
+  "LEAN_PATH": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/Cli/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/batteries/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/Qq/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/aesop/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/importGraph/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/plausible/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/mathlib/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/.lake/build/lib/lean:/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/lib/lean",
+  "source_inputs_sha256": {
+    "EndpointClearRDiagnostic.lean": "566a96cfb93d3732c2113060de15e2209d263e99111f8cf4c818b4f657bc61be",
+    "EndpointClearR.lean": "69284af2fd45c9c2c2fabddabfb0ac017c6061721fe777639d230df14f807843",
+    "Endpoint.original.lean": "7c2e5759135caeb2fbc133b7044d30007bb4b9a7cd3c130cc99160658b97af7b",
+    "source-binding.json": "697b17299dc74af786b5a16689f6e7c6862f8d50241238b0b931e003b42c594f",
+    "native-lean-path.txt": "9b741a4072650eb74d6b164eec84c3187e1469eaa55110281d14ca3e390dc240"
+  },
+  "blocking_authorization": "root primary repair task; one native120 check after already queued Quantum bridge",
+  "timeout_seconds_after_shared_lock_acquisition": 120,
+  "shared_slice": "leanworkflow-f8952ffa841e1be6.slice (6GiB)",
+  "exit_code": 124,
+  "total_wall_seconds_including_lock_wait": 342.8512382507324,
+  "last_phase": "after_rightClosure",
+  "recursive_axioms": [],
+  "recursive_std3_audit_pass": false,
+  "log_sha256": "a77ecdfc897fc2c19587790def8681e3ca7553bfdac9fb772b803439d6cc3801",
+  "source_binding_sha256": "697b17299dc74af786b5a16689f6e7c6862f8d50241238b0b931e003b42c594f",
+  "worker_or_native_state_changed": false,
+  "site_meta_removal_claimed": false
+}

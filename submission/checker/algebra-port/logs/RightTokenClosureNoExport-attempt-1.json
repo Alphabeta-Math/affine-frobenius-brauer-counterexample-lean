@@ -1,0 +1,28 @@
+{
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "flock",
+    "-n",
+    "-E",
+    "75",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=10s",
+    "180s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-j1",
+    "development/RightTokenClosureNoExport.lean"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port",
+  "exit_code": 0,
+  "elapsed_wall_seconds": 71.186,
+  "log": "logs/RightTokenClosureNoExport-attempt-1.log",
+  "source_sha256": "1d89578818cd8e4cf1362bcc4fcc468746aeeebcadfb541446b2bca58b7e05f7",
+  "export_requested": false,
+  "compiler_launched": true
+}

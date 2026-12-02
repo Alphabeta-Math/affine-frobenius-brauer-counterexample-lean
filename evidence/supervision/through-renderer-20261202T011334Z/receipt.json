@@ -1,0 +1,234 @@
+{
+  "observed_at": "2026-12-02T01:22:50.514895+00:00",
+  "scope": "Current Step 4 supervision and existing native proof receipt audit",
+  "context_sha256": "cd72b1677425f1c15dec5edbe659bb19cbf5d96567d2316b1103121033dfa3b0",
+  "project_revision": "ff8d2a8894fd84dfb20c5e7eb387901a3252042f",
+  "coordination": {
+    "verified": false,
+    "input_hash": "6c92fc2755dbcae17e8cbffe1bf24faaf9e78e68f5b117ce27e57b7231cd5df6",
+    "outstanding_routes": {
+      "DecoratedThroughStringWithZeroBubble": [
+        "AllAlgebraAndBasisHypotheses",
+        "AdmissibleUndottedBubbleVanishes",
+        "DecoratedBrauerMatchingSet",
+        "RightTokenClosure",
+        "ComplexS3GroupAlgebraData",
+        "AffineFrobeniusBrauerPresentation"
+      ],
+      "RefutationOfThePrintedUniversalConjecture": [
+        "AllAlgebraAndBasisHypotheses",
+        "DecoratedThroughStringWithZeroBubble",
+        "DecoratedBrauerMatchingSet",
+        "ComplexS3GroupAlgebraData",
+        "AffineFrobeniusBrauerPresentation"
+      ]
+    }
+  },
+  "registered": {
+    "ComplexS3GroupAlgebraData": {
+      "receipt_sha256": "b824d3f4b29653497845e0c240add353713e962e190ce1978ea29f13288ca1ca",
+      "source_sha256": "5dc7447f49485c1be1d5746fda484d55953e1c1e8a95059201222c91835477bb",
+      "olean_sha256": "a1b9f1dc9c3cad37438403b931add170421f516812dc19ca84ec48ae15605801",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "SymmetricInvolutiveFrobeniusData": {
+      "receipt_sha256": "43571fd20224452b767baf6e13061f5e4fd84efcedb1e0ed3ebd35859add294b",
+      "source_sha256": "b39b1452fe5f58004dab073bb9d2923512b93bb78bda465391f4065706f457df",
+      "olean_sha256": "ba319bbf0d8af380a645ab3298efd1062f01af9ddc4d71288df0dacefb399479",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "FiniteGroupAlgebraIdentityTrace": {
+      "receipt_sha256": "f852b602fdfb2d4720e10a7c81bd553f73bff1aa9615b7c9ddc5a61995119189",
+      "source_sha256": "748138469e564bfe34ab88e725e51404ffd6fe274fe89cebc96574b09ab7de45",
+      "olean_sha256": "6707fcc8fdfc03f4a16ab63fcf5a92c0dfb486c2137c3178ce80fc2e4a39b181",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "InversionEigenspaceDescription": {
+      "receipt_sha256": "e0c0c5e8a33af1031afaac6fe6d6542314138efd4e920c8b075157e8d2485f09",
+      "source_sha256": "8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037",
+      "olean_sha256": "82e1a742a305eef7d223c6d34e7a0198b44b3962cb63c55fe11e76521f65d8e6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "GroupBasisTraceDuality": {
+      "receipt_sha256": "5a66a7ac4a2f373319190cc7a574d9c5ede44aab3726b513f7c88171acdd827c",
+      "source_sha256": "c36d8b2729b3158ba7090e1e6b0223e79c3884f53d820b5177693c66a55ada52",
+      "olean_sha256": "7f3b82175b53078b36c645820dec537784e311be06eebf9153d6b6f13d18cca3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "RegularInductionGroupDotAndInverseBend": {
+      "receipt_sha256": "1b12bd626689f10ab9f883c4d7fa34a0c117b4ce7ce8ce8e81077a892dbabd72",
+      "source_sha256": "3986dcc6f41b9d3cfbb4538124828a266cb03ffb0193412abc7ad1ce41c0548e",
+      "olean_sha256": "cabc92bc532b5628adbdef538af915add6853ba0a9d0fad8e58ff410c651e654",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "AllAlgebraAndBasisHypotheses": {
+      "receipt_sha256": "fc8aa291d2efd7d806f36f7322e2afd315b3fd22206d08a26e6b42bf1ffd0093",
+      "source_sha256": "4438624f51fb3e0844e33ad81f7b17c40b3546d31838d6e66154d3061917b3ad",
+      "olean_sha256": "d18096478dcf0b072d205c89f5e087473b424b9bcf09279c61f6162364b9845d",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "AffineFrobeniusBrauerPresentation": {
+      "receipt_sha256": "aa4c2e970aab4117fda3daec79d25b4522dd53b35beeb3cc3553afd7c67f746a",
+      "source_sha256": "6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+      "olean_sha256": "cc3ad06c8ecc1e4b5dc5db4d8225b205dc9c2cd9c5774776b18faa575730021b",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "RightTokenClosure": {
+      "receipt_sha256": "c6b6ffd159d76af9a4633be2539d02ea47bc52f72177678908e5a0455a6f605f",
+      "source_sha256": "29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f",
+      "olean_sha256": "cc90bd994b3f703757ceecb8f18790c9c169628ef2e35ad2be1dc40bb224ce9c",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "DecoratedBrauerMatchingSet": {
+      "receipt_sha256": "0d012611523e3ef1e836a077c379136042d92c6f81a886fab5482ba5e9a9173a",
+      "source_sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a",
+      "olean_sha256": "c1d8305cab4cc859f8f4def32480bb3e4ffb748ca77d6ad0bb3705cd37c3c292",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "CyclicTokenClosure": {
+      "receipt_sha256": "9d248ad20f9542ee7336d17526d57e5574cd8b47dc64423ac542b68644c27427",
+      "source_sha256": "0fe26dc2382e099d6b9df45612bd12eee4cf4c87c5730d1a5ab3eb783d4a4d45",
+      "olean_sha256": "d3f856983d775d56757f2bbe45359dce79cca2b52b808228b73b8810ae563016",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "AdmissibleUndottedBubbleVanishes": {
+      "receipt_sha256": "e5895ec6b805076970285899878368337dd55a85d3504c4e57f77de283e5718c",
+      "source_sha256": "b845ca0d73192514f6824978fc871a9f55d3124e75282e07d029e2d434b65340",
+      "olean_sha256": "387d118496996b316edaf1eef20fe0aa336c0dccc5beba7149e9e0cf3c5ea76f",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "TokenClosureFactorsThroughCommutatorQuotient": {
+      "receipt_sha256": "225eac418691215ffd673b5e27d75ecba167a8e1d881c6eaa499ca8de1e6a314",
+      "source_sha256": "c290cd203214dfe16b937c4dc00c413feb1bef83bde0c91322f9f3cbf41e66fa",
+      "olean_sha256": "c5ec050d8f6fbf885d25788c7925365ec3746937f51809c597e926ebac5c0b9a",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "renderer_bridge": {
+    "declaration": "actualNativeDThroughRenderer",
+    "worker": "leanworker-7a9f40ba-17d4-4165-a4ec-daaae1d3c675.scope",
+    "check_kind": "isolated source compile with inline recursive axiom audit",
+    "exit_code": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "source_sha256": "f74ce5ab3f6ecba6a83d19ac9e6322bcabf59530e45ded7a118e79e263cd2889",
+    "log_sha256": "e92b08719e427202e20a8decf473288c948e20f072237ff0c9057202758100e9",
+    "native_endpoint_credit": false
+  },
+  "right_closure_diagnostic": {
+    "receipt": "docs/research/prototypes/through-right-closure/check-receipt.json",
+    "receipt_sha256": "d7835f80dd84f57642407c303628326e8e715ddca9cecd3ce6200a4ab87585b6",
+    "last_phase": "after_rightClosure",
+    "exit_code": 124,
+    "compiler_user_cpu_seconds": 115.34,
+    "wall_seconds_including_lock_wait": 342.8512382507324
+  },
+  "journal": {
+    "service": "brauer-counterexample-20261202.service",
+    "controller": "lean-controller-f8952ffa841e1be6.scope",
+    "historical_alert": "2026-12-02T00:25:14.278Z",
+    "coordinator_update_started": "2026-12-02T00:52:20.823Z",
+    "replacement_author_started": "2026-12-02T01:08:51.936Z"
+  },
+  "shared_compile_lock": "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+  "plan_changed": false,
+  "controller_restarted": false,
+  "last_live_check": {
+    "observed_at": "2026-12-02T01:24:50.786529+00:00",
+    "translated": 15,
+    "registered": 13,
+    "planned": 15,
+    "graph_verified": false,
+    "holds": {},
+    "stalls": {},
+    "scope_population": {
+      "lean-controller-f8952ffa841e1be6.scope": "1",
+      "leanworker-7a9f40ba-17d4-4165-a4ec-daaae1d3c675.scope": "1"
+    },
+    "worker_cpu_usage_usec": 433205365,
+    "project_memory_events": {
+      "low": "0",
+      "high": "112523",
+      "max": "322351",
+      "oom": "7",
+      "oom_kill": "6",
+      "oom_group_kill": "0"
+    },
+    "controller_journal_tail": [
+      "lean-workflow: 2026-12-02T01:21:51.952Z running proof-main DecoratedThroughStringWithZeroBubble",
+      "lean-workflow: 2026-12-02T01:22:21.953Z running proof-main DecoratedThroughStringWithZeroBubble",
+      "lean-workflow: 2026-12-02T01:22:51.953Z running proof-main DecoratedThroughStringWithZeroBubble",
+      "lean-workflow: 2026-12-02T01:23:21.953Z running proof-main DecoratedThroughStringWithZeroBubble",
+      "lean-workflow: 2026-12-02T01:23:51.954Z running proof-main DecoratedThroughStringWithZeroBubble",
+      "lean-workflow: 2026-12-02T01:24:21.954Z running proof-main DecoratedThroughStringWithZeroBubble"
+    ]
+  },
+  "final_refutation_assembly_probe": {
+    "scope": "Conditional assembly from the exact reviewed Through proposition, the certified complex S3 data, the native (1,1) family constructor and audited zero-membership argument",
+    "wall_timeout_seconds": 65,
+    "reported_wall_seconds": 65.17,
+    "user_cpu_seconds": 61.18,
+    "peak_rss_kib": 3589736,
+    "exit_code": 124,
+    "validated": false,
+    "instrumented_retry_exit_code": 75,
+    "basis_transport_probe_exit_code": 75,
+    "retry_exit_75_meaning": "Shared lock acquisition timed out before invoking Lean",
+    "endpoint_submitted": false
+  }
+}

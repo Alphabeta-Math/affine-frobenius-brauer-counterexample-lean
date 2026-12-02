@@ -1,0 +1,98 @@
+{
+  "scope": "authorized read-only source/log diagnostic; no compile, worker edit or proof/review credit",
+  "utc": "2026-12-02T00:23:26.067453+00:00",
+  "files": [
+    {
+      "read_source": "/tmp/lean-agent-qU5uGm/RenderFocused.lean",
+      "snapshot": "docs/research/prototypes/through-renderer/snapshot-RenderFocused.lean",
+      "bytes": 17288,
+      "sha256": "ef17bb9677a47c59c86843d5ea02e414fcf79f0f2f0354edb714c22a06b0a46e"
+    },
+    {
+      "read_source": "/tmp/lean-agent-qU5uGm/proof-stage.txt",
+      "snapshot": "docs/research/prototypes/through-renderer/snapshot-proof-stage.txt",
+      "bytes": 14,
+      "sha256": "3fb6b16c20a81bfe3b9dd9510e4534b1b6533bcba6ce7746e9c056ab40ae1752"
+    },
+    {
+      "read_source": "/tmp/lean-agent-qU5uGm/meta-stage.txt",
+      "snapshot": "docs/research/prototypes/through-renderer/snapshot-meta-stage.txt",
+      "bytes": 13,
+      "sha256": "d060a154b673688c5500f4c92205bc25c9cbe8f4674e7ff73b5e68b095190b47"
+    },
+    {
+      "read_source": "/tmp/lean-agent-qU5uGm/RenderFocused.log",
+      "snapshot": "docs/research/prototypes/through-renderer/snapshot-RenderFocused.log",
+      "bytes": 1354,
+      "sha256": "ca9cc8a8f53a255ec79525a78217fc083a98ee12354244b45a122b15b42c4de7"
+    },
+    {
+      "read_source": "/tmp/lean-agent-qU5uGm/RenderFocused10.log",
+      "snapshot": "docs/research/prototypes/through-renderer/snapshot-RenderFocused10.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "read_source": "/tmp/lean-agent-qU5uGm/RenderFocused11.log",
+      "snapshot": "docs/research/prototypes/through-renderer/snapshot-RenderFocused11.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "read_source": "/tmp/lean-agent-qU5uGm/RenderFocused2.log",
+      "snapshot": "docs/research/prototypes/through-renderer/snapshot-RenderFocused2.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "read_source": "/tmp/lean-agent-qU5uGm/RenderFocused3.log",
+      "snapshot": "docs/research/prototypes/through-renderer/snapshot-RenderFocused3.log",
+      "bytes": 1195,
+      "sha256": "b2d4ef93869b8a578900d6fb18f03f22a8bcc776a08a09b511a428cb7cb34040"
+    },
+    {
+      "read_source": "/tmp/lean-agent-qU5uGm/RenderFocused4.log",
+      "snapshot": "docs/research/prototypes/through-renderer/snapshot-RenderFocused4.log",
+      "bytes": 246,
+      "sha256": "4151e260a26a84bb5d1fcdb16810b672c5ec7d14182e417706bd66bcc9e98906"
+    },
+    {
+      "read_source": "/tmp/lean-agent-qU5uGm/RenderFocused5.log",
+      "snapshot": "docs/research/prototypes/through-renderer/snapshot-RenderFocused5.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "read_source": "/tmp/lean-agent-qU5uGm/RenderFocused6.log",
+      "snapshot": "docs/research/prototypes/through-renderer/snapshot-RenderFocused6.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "read_source": "/tmp/lean-agent-qU5uGm/RenderFocused7.log",
+      "snapshot": "docs/research/prototypes/through-renderer/snapshot-RenderFocused7.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "read_source": "/tmp/lean-agent-qU5uGm/RenderFocused8.log",
+      "snapshot": "docs/research/prototypes/through-renderer/snapshot-RenderFocused8.log",
+      "bytes": 81,
+      "sha256": "8e12f2598e08fab74f346b94a281eb76f5de153957cd0a868659a54b5197b923"
+    },
+    {
+      "read_source": "/tmp/lean-agent-qU5uGm/RenderFocused9.log",
+      "snapshot": "docs/research/prototypes/through-renderer/snapshot-RenderFocused9.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "read_source": "BrauerCounterexample/DecoratedBrauerMatchingSet.lean",
+      "sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a"
+    },
+    {
+      "read_source": "translations/DecoratedBrauerMatchingSet.json",
+      "sha256": "941d3052b435e0de4750631151c12cdf465a299433c592cadb983150e43e1bf9"
+    }
+  ]
+}

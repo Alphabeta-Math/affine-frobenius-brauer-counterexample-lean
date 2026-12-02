@@ -1,0 +1,8 @@
+{
+  "status": "uncompiled paused fallback source only",
+  "source_sha256": "48dbc6c0b7545eaec2a99f673faf4cf1ee69a142ffe3403bdaba5dd9cf2e837a",
+  "compiler_launched": false,
+  "native_or_official_credit": false,
+  "original_D_substitution_or_installation": false,
+  "current_priority": "exact byte-identical nativeD checker4.33 port after Counter360; actual nativeMain continues"
+}

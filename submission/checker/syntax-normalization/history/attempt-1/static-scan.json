@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "scope": "support-only banned-syntax scan; imports/full terminal submission rules not tested",
+  "source_sha256": "379cc3a988da98d62a450c75eba918d29050bfbb32c7d0abf8d8571f08935516",
+  "official_policy_sha256": "5a5dc580e29a3cab0bca9094f77480545baa07dab2f3431c7a02370291b1814c",
+  "source_edit_replay_exact": true,
+  "tensor_without_expected_type_count": 61,
+  "owned_macro_counts": {
+    "identity": 94,
+    "tensor": 61,
+    "stack": 25
+  },
+  "errors": [],
+  "public_endpoint_type_and_value_source_unchanged": true
+}

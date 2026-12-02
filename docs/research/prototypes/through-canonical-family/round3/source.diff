@@ -1,0 +1,46 @@
+--- round2/GeometryCanonicalOnlyDiagnostic.lean
++++ round3/GeometryCanonicalAbbrev.lean
+@@ -1,6 +1,6 @@
+ import BrauerCounterexample.DecoratedBrauerMatchingSet
+ 
+-run_cmd IO.FS.writeFile "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round2/phase.txt" "imports complete"
++run_cmd IO.FS.writeFile "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round3/phase.txt" "imports complete"
+ 
+ set_option maxHeartbeats 2000000
+ 
+@@ -50,7 +50,7 @@
+   rw [partner_top]
+   rfl
+ 
+-private def representativeFamilyType {I : Type} {Output : I → Type}
++private abbrev representativeFamilyType {I : Type} {Output : I → Type}
+     (_constructor : (i : I) → Output i) : Type := I
+ 
+ /-- Supply the complete family of vertical representatives to the native D constructor. -/
+@@ -120,20 +120,20 @@
+     ∀ rep : representativeFamilyType constructD,
+       rep = completeThroughStringFamily K A F JPlus JMinus positive negative hPlus hMinus := by
+   intro constructD rep
+-  run_tac liftM (IO.FS.writeFile "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round2/phase.txt" "family proof introduced")
++  run_tac liftM (IO.FS.writeFile "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round3/phase.txt" "family proof introduced")
+   let canonical : representativeFamilyType constructD :=
+     completeThroughStringFamily K A F JPlus JMinus positive negative hPlus hMinus
+   change rep = canonical
+   -- Keep the chosen value abstract: the empty-word theorem applies to every family.
+-  run_tac liftM (IO.FS.writeFile "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round2/phase.txt" "before canonical value abstraction")
++  run_tac liftM (IO.FS.writeFile "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round3/phase.txt" "before canonical value abstraction")
+   clear_value canonical
+-  run_tac liftM (IO.FS.writeFile "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round2/phase.txt" "before family type wrapper reduction")
++  run_tac liftM (IO.FS.writeFile "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round3/phase.txt" "before family type wrapper reduction")
+   dsimp only [representativeFamilyType] at rep canonical ⊢
+-  run_tac liftM (IO.FS.writeFile "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round2/phase.txt" "before funext")
++  run_tac liftM (IO.FS.writeFile "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round3/phase.txt" "before funext")
+   funext m
+-  run_tac liftM (IO.FS.writeFile "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round2/phase.txt" "after funext before subtype ext")
++  run_tac liftM (IO.FS.writeFile "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round3/phase.txt" "after funext before subtype ext")
+   apply Subtype.ext
+-  run_tac liftM (IO.FS.writeFile "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round2/phase.txt" "after subtype ext before empty trans")
++  run_tac liftM (IO.FS.writeFile "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round3/phase.txt" "after subtype ext before empty trans")
+   exact (native_word_empty K A F JPlus JMinus positive negative hPlus hMinus rep m).trans
+     (native_word_empty K A F JPlus JMinus positive negative hPlus hMinus canonical m).symm
+ 

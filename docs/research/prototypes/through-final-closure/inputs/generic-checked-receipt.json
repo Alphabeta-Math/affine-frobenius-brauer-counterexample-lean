@@ -1,0 +1,66 @@
+{
+  "scope": "Optional checked helper only; no native endpoint credit or fullThrough completion",
+  "declaration": "genericSourceThroughRenderer",
+  "status": "compiled artifact and inline recursive standard-three audit PASS",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "actual_compile_receipt": "docs/research/prototypes/through-renderer/GenericRendererOnly-attempt-4.json",
+  "actual_CPU_seconds": 2.61,
+  "files": [
+    {
+      "path": "docs/research/prototypes/through-renderer/GenericRendererOnly.lean",
+      "bytes": 14306,
+      "sha256": "e6cd3773630321dc691201c54a89fa912d453c88a53a12e35c530396076fce06"
+    },
+    {
+      "path": "docs/research/prototypes/through-renderer/GenericRendererOnly.olean",
+      "bytes": 1020640,
+      "sha256": "ca93a8f96443580d3c5d0dbb48c64cf3d2b8001589024d6bd99338cd0c8ccef4"
+    },
+    {
+      "path": "docs/research/prototypes/through-renderer/GenericRendererOnly-attempt-4.log",
+      "bytes": 6308,
+      "sha256": "68576fe11bee006ea865ac054dba2ca732448b31d519154dfef44de5f56c47d5"
+    },
+    {
+      "path": "docs/research/prototypes/through-renderer/GenericRendererOnly-attempt-4.json",
+      "bytes": 1198,
+      "sha256": "fc968ac6a56b1f4c94ea9bfabff3ce74c679cf866eb44272885902460c6deaf2"
+    },
+    {
+      "path": "docs/research/prototypes/through-renderer/GenericRendererOnly-attempt-4.source.lean",
+      "bytes": 14306,
+      "sha256": "e6cd3773630321dc691201c54a89fa912d453c88a53a12e35c530396076fce06"
+    },
+    {
+      "path": "docs/research/prototypes/through-renderer/native-lean-path.txt",
+      "bytes": 1099,
+      "sha256": "9b741a4072650eb74d6b164eec84c3187e1469eaa55110281d14ca3e390dc240"
+    },
+    {
+      "path": "docs/research/prototypes/through-renderer/direct-environment-binding.json",
+      "bytes": 1465,
+      "sha256": "db5def3a6b9e489bd9433a8174d951158dcd61593009549e435f6ed55e4b39c6"
+    },
+    {
+      "path": "BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean",
+      "bytes": 2397,
+      "sha256": "b39b1452fe5f58004dab073bb9d2923512b93bb78bda465391f4065706f457df"
+    },
+    {
+      "path": ".lake/build/lib/lean/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "bytes": 64568,
+      "sha256": "ba319bbf0d8af380a645ab3298efd1062f01af9ddc4d71288df0dacefb399479"
+    },
+    {
+      "path": "evidence/SymmetricInvolutiveFrobeniusData-compile.json",
+      "bytes": 1303,
+      "sha256": "43571fd20224452b767baf6e13061f5e4fd84efcedb1e0ed3ebd35859add294b"
+    }
+  ]
+}

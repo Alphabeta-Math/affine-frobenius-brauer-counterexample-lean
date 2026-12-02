@@ -1,0 +1,33 @@
+{
+  "status": "UNCOMPILED source-only generic factory candidate; no native credit",
+  "candidate_path": "docs/research/prototypes/through-final-closure/GenericWitnessFactoryTail.lean",
+  "candidate_sha256": "28210b551733514d0c6e024cc860a82c4b27624250af4de416a1ab1e2201cebb",
+  "public_endpoint_type_whitespace_identical": true,
+  "accepted_translation_sha256": "1e33813fd7ea8bce44b0239d9ebf9f5de0a7aa871be5ae2b6c6e4ec95ddb9383",
+  "generic_factory_returns_same_local_witnessStatement_head": true,
+  "factory_proved_before_concrete_C_S3_lets_introduced": true,
+  "actual_zero_supplier_preserved": "AdmissibleUndottedBubbleVanishes F hF with transported complete bases",
+  "exact_instance_args": "extract K,A,Field,Ring,Algebra from F.type; no new inferred diamond",
+  "checked_prefix_input_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "support_files_sha256": {
+    "docs/research/prototypes/through-final-closure/inputs/DirectTail.lean": "ee44b7b43be0998d3d727bbc8efc1007c8de91e825a60d1ab07d75d06c39c71e",
+    "docs/research/prototypes/through-final-closure/inputs/ExactInstanceTail.lean": "6495db7491d12c7e58a6c193ae7405d232422b8cc4a592c1c6701fafa9b683ed",
+    "docs/research/prototypes/through-final-closure/inputs/FinalTailDetail.lean": "38ee29f76ed53be2b70e85f89948d2f3f276b446f05c56b2720716a564e606f6",
+    "docs/research/prototypes/through-final-closure/inputs/GenericRendererOnly.lean": "e6cd3773630321dc691201c54a89fa912d453c88a53a12e35c530396076fce06",
+    "docs/research/prototypes/through-final-closure/inputs/GenericRendererOnly.olean": "ca93a8f96443580d3c5d0dbb48c64cf3d2b8001589024d6bd99338cd0c8ccef4",
+    "docs/research/prototypes/through-final-closure/inputs/WitnessPrefix.lean": "04aca689c3fc6159c6c6b26c6aeecb445f0bc819a5c89785de40f6628d9d38b5",
+    "docs/research/prototypes/through-final-closure/inputs/WitnessPrefix.log": "0c0dac024c5653e6258c3dfb8e7203889f64ca21262d23e102ab89dfeb22dc2d",
+    "docs/research/prototypes/through-final-closure/inputs/WitnessPrefix.olean": "ac38994f86856b1a601a818f0e71193731910d3207167c0fb4b8f5c152629e38",
+    "docs/research/prototypes/through-final-closure/inputs/generic-checked-receipt.json": "669062085b34719fac1f4da8e3f346b621ec376f94561d7297a3c00a91e44433"
+  },
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+  "worker_or_native_state_changed": false,
+  "axiom_or_stub_added": false,
+  "site_pure_code_claimed": false,
+  "launch_policy": "send root candidate first; only root may authorize600 after sharedlock after QuantumD240"
+}

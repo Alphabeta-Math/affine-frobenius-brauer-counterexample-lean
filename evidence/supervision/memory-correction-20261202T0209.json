@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-12-02T02:09:17.161384+00:00",
+  "scope": "Reversible resource correction for this proof project only",
+  "evidence": "journalctl --user -u leanworker-7a9f40ba-17d4-4165-a4ec-daaae1d3c675.scope: The kernel OOM killer killed some processes in this unit.",
+  "old_memory_max_bytes": 6442450944,
+  "new_memory_max_bytes": 8589934592,
+  "new_memory_high_bytes": 7516192768,
+  "host_mem_available_kib_at_check": 13098408,
+  "compiler_slots": 1,
+  "command": [
+    "systemctl",
+    "--user",
+    "set-property",
+    "--runtime",
+    "leanworkflow-f8952ffa841e1be6.slice",
+    "MemoryHigh=7G",
+    "MemoryMax=8G"
+  ],
+  "post_change": "MemoryHigh=7516192768\nMemoryMax=8589934592\nMemorySwapMax=1073741824\n",
+  "limits": "No native proof or review credit; no source or mathematical statement changed. Other projects untouched.",
+  "service_restart_environment": "LEAN_WORKFLOW_TOTAL_MEMORY_MIB=8192",
+  "service_config_updated": "brauer-counterexample-20261202.service only; daemon-reload, no restart"
+}

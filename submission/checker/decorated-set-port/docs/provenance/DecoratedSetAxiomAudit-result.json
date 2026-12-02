@@ -1,0 +1,10 @@
+[
+  {
+    "declaration": "DecoratedBrauerMatchingSet",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+]

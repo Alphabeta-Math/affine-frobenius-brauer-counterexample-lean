@@ -1,0 +1,124 @@
+WitnessPrefix.lean:27:5: warning: Variable name `plusHomogeneous` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _plusHomogeneous
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:28:5: warning: Variable name `minusHomogeneous` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _minusHomogeneous
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:122:6: warning: Variable name `marks` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _marks
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:128:6: warning: Variable name `withoutBubbles` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _withoutBubbles
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:206:5: warning: Variable name `partnerBottom` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _partnerBottom
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:206:33: warning: Variable name `partnerTop` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _partnerTop
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:231:2: warning: Try this: intro K A instField instRing instAlg F JPlus JMinus Eigenspace BPlus BMinus plusHomogeneous minusHomogeneous r
+  s Endpoint Matching StringOf component bottom top Move Tile inputWires outputWires beforeTile afterTile connects
+  bendOn crossingOf allowedTile NormalWord Label labelValue Mark Bubble isCup isCap InBand Representative Cut Fits
+  Decorations atCut withoutBubbles Diagram renderIn representative m partnerBottom partnerTop emptyWord bottomEq topEq
+  iOne iA evenZero marks bubble cut fits d H identity cup cap cross dot token stack tensor mark closure
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+WitnessPrefix.lean:394:23: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:394:25: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:502:2: warning: Try this: intro K A _ _ _ Boundary GeneratingArrow LinearOperation GluingOperation Operation shape Inputs SortOf Tree
+  inspect Raw make Operations identity cup cap cross dot token zero scale add odd stack tensor raw Equation Hom op
+  diagram rules descent valid surj checks hom
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+WitnessPrefix.lean:755:6: warning: Variable name `marks` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _marks
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:761:6: warning: Variable name `withoutBubbles` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _withoutBubbles
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:853:6: warning: Variable name `evaluate` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _evaluate
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:862:5: warning: Variable name `partnerBottom` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _partnerBottom
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:862:33: warning: Variable name `partnerTop` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _partnerTop
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:866:5: warning: Variable name `oneLabel` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _oneLabel
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:866:39: warning: Variable name `bubbleLabel` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _bubbleLabel
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:873:6: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:878:6: warning: Variable name `flat` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _flat
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WitnessPrefix.lean:886:2: warning: Try this: intro K A instField instRing instAlg F purelyEven JPlus JMinus Eigenspace BPlus BMinus plusHomogeneous
+  minusHomogeneous r s Endpoint Matching StringOf component bottom top Move Tile inputWires outputWires beforeTile
+  afterTile connects bendOn crossingOf allowedTile NormalWord Label labelValue Mark Bubble isCup isCap InBand
+  Representative Cut Fits Decorations atCut withoutBubbles Diagram renderIn P typeOf Hom identity cup cap cross dot
+  token stack tensor evaluate constructD givenRepresentative result representative m partnerBottom partnerTop emptyWord
+  bottomEq topEq a iOne iA evenZero oneLabel bubbleLabel marks bubble cut fits d mark closure flat R f
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+'ThroughStringWitness.decorated_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThroughStringWitness.evaluate_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]

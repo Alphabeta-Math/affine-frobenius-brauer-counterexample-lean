@@ -1,0 +1,42 @@
+{
+  "scope": "focused minimal type-extractor abbrev diagnostic only; no native proof credit or site acceptance",
+  "status": "not completed/failed; no proof success claimed",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "/usr/bin/time",
+    "-v",
+    "flock",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=5s",
+    "120s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+    "-j1",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round3/GeometryCanonicalAbbrev.lean"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round3",
+  "LEAN_PATH": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/Cli/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/batteries/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/Qq/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/aesop/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/importGraph/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/plausible/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/mathlib/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/.lake/build/lib/lean:/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/lib/lean",
+  "source_inputs_sha256": {
+    "GeometryCanonicalAbbrev.lean": "1fb468b2674a8259f610639b4cbcb2f21662a73e38461ab14f621fe209cebd41",
+    "GeometryCanonicalOnlyDiagnostic.original.lean": "4727578fb00bcb1a549cf0c0843cbc3eca27fca62f026c975a4876568588a5ff",
+    "source-binding.json": "2efed51cc031a7fb9f0c26cd53394e3821003079626ee1f9d160a5d78efc5a33",
+    "native-lean-path.txt": "9b741a4072650eb74d6b164eec84c3187e1469eaa55110281d14ca3e390dc240"
+  },
+  "blocking_authorization": "root-authorized actual type-extractor def-to-abbrev minimal diagnostic",
+  "timeout_seconds_after_shared_lock_acquisition": 120,
+  "shared_slice": "leanworkflow-f8952ffa841e1be6.slice (6GiB)",
+  "exit_code": 124,
+  "total_wall_seconds_including_lock_wait": 205.25523114204407,
+  "last_phase": "family proof introduced",
+  "recursive_axioms": [],
+  "recursive_std3_audit_pass": false,
+  "log_sha256": "4a894c1ff97ed27b2ee1a2e784a8674bdcc93b324f1ec69ec22360959f3169f4",
+  "source_binding_sha256": "2efed51cc031a7fb9f0c26cd53394e3821003079626ee1f9d160a5d78efc5a33",
+  "worker_or_native_state_changed": false,
+  "site_meta_removal_claimed": false
+}

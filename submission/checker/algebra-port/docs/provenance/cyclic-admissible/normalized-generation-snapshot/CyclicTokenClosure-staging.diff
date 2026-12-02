@@ -1,0 +1,14 @@
+--- normalized-native-Cyclic
++++ normalized-staged-Cyclic
+@@ -611,8 +611,9 @@
+   have relations := (_root_.RightTokenClosure K A F purelyEven).2
+   have starStar : Function.Involutive (fun a : A => F.2.2.1 a) :=
+     F.2.2.2.2.2.2.2.2.2.2.2.1
+-  exact CyclicTokenClosure.of_relations op laws (fun a => F.2.2.1 a) starStar β
++  have checked := CyclicTokenClosure.of_relations op laws (fun a => F.2.2.1 a) starStar β
+     relations.1 relations.2.1 relations.2.2.2.1 relations.2.2.2.2.1
+     relations.2.2.2.2.2.1 relations.2.2.2.2.2.2.1 (relations.2.2.2.2.2.2.2.1 1)
+     relations.2.2.2.2.2.2.2.2.2.2.2.1 relations.2.2.2.2.2.2.2.2.2.2.2.2.1
+-    (relations.2.2.2.2.2.2.2.2.2.2.2.2.2.2 1 1 1 1 1 1))
++    (relations.2.2.2.2.2.2.2.2.2.2.2.2.2.2 1 1 1 1 1 1)
++  exact checked)

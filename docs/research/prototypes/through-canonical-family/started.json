@@ -1,0 +1,28 @@
+{
+  "started_epoch": 1796174417.7322202,
+  "source_inputs_sha256": {
+    "EndpointCanonicalDiagnostic.lean": "7e3a869a34817f49e2243477e817f428ca7c700a9f5da4e9e16e37a060a9c697",
+    "EndpointCanonical.lean": "ce0b2eb2ead947fed201f3c80977230f0b46b231913c15a34af07f99eb974f7f",
+    "EndpointClearR.baseline.lean": "69284af2fd45c9c2c2fabddabfb0ac017c6061721fe777639d230df14f807843",
+    "source-binding.json": "e6b96a1ba701eb62b045785df1cd0defb5071fa166dde396709b566d8da0da40",
+    "native-lean-path.txt": "9b741a4072650eb74d6b164eec84c3187e1469eaa55110281d14ca3e390dc240"
+  },
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "/usr/bin/time",
+    "-v",
+    "flock",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=5s",
+    "120s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+    "-j1",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/EndpointCanonicalDiagnostic.lean"
+  ]
+}

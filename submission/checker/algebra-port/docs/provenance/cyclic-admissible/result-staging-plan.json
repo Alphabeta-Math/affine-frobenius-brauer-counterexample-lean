@@ -1,0 +1,11 @@
+{
+  "status": "prepared; not compiled",
+  "reason": "Actual180s check stalls in concrete public Cyclic phase after earlier methods/native laws complete. Avoid propagating the expanded public goal as expected type through every helper argument.",
+  "change": "Infer unchanged of_relations application into local proof checked; exact checked afterward.",
+  "logical_type_or_hypothesis_changes": false,
+  "English_method_change": false,
+  "canonical_Cyclic_source_untouched": true,
+  "candidate_source_sha256": "c343eaadbe72d1217b8f5d95c74b158a5c5bb5eca068305e18a6a32c985d8ce8",
+  "combined_candidate_sha256": "0accb0809a080f85f2d87fa196481a0bab157290527fc557a993f0b3380d3eaa",
+  "time_bound_seconds": 180
+}

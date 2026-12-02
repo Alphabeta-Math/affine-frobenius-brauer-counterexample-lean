@@ -1,0 +1,4 @@
+tool/Normalize.lean:62:65: error: unexpected token '⟨'; expected '}'
+tool/Normalize.lean:90:94: error: unexpected identifier; expected '}'
+tool/Normalize.lean:101:16: error: unexpected token ':='; expected '=>'
+tool/Normalize.lean:106:15: error: unexpected token 'then'; expected '=>'

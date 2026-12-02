@@ -1,0 +1,27 @@
+{
+  "started_epoch": 1796175926.4068801,
+  "source_inputs_sha256": {
+    "GeometryCanonicalAbbrev.lean": "1fb468b2674a8259f610639b4cbcb2f21662a73e38461ab14f621fe209cebd41",
+    "GeometryCanonicalOnlyDiagnostic.original.lean": "4727578fb00bcb1a549cf0c0843cbc3eca27fca62f026c975a4876568588a5ff",
+    "source-binding.json": "2efed51cc031a7fb9f0c26cd53394e3821003079626ee1f9d160a5d78efc5a33",
+    "native-lean-path.txt": "9b741a4072650eb74d6b164eec84c3187e1469eaa55110281d14ca3e390dc240"
+  },
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "/usr/bin/time",
+    "-v",
+    "flock",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=5s",
+    "120s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+    "-j1",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round3/GeometryCanonicalAbbrev.lean"
+  ]
+}

@@ -1,0 +1,12 @@
+FACTORY_CHECK shared lock acquired; native Through still uncredited; launching exact candidate
+STAGE assembly intro
+STAGE assembly member branch
+STAGE assembly zero branch
+STAGE assembly proof checked
+STAGE concrete intro
+FACTORY_STAGE before generic named-statement factory
+FACTORY_STAGE generic named-statement factory checked
+STAGE basis transport checked
+STAGE concrete bubble applied
+FACTORY_STAGE concrete application (16, 17) expected_fvar=false expected_mvar=false same_head=false
+FACTORY_STAGE concrete goal assigned

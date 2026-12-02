@@ -1,0 +1,12 @@
+[
+  {
+    "link": "out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+    "target": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+    "sha256": "84a467384e54a20a69511eb9d20e4c3268e12c50c665d65988729dc3b9166338"
+  },
+  {
+    "link": "out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+    "target": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+    "sha256": "88883db63d24c436e3d806d0965ba1df5ecd62eecf9aff0c14b09d5f3bff157c"
+  }
+]

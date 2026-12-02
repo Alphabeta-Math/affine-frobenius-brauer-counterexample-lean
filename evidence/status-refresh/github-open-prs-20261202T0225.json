@@ -1,0 +1,22 @@
+{
+  "args": {
+    "query": "\"arxiv-2403.09103\" in:title base:main",
+    "repository_full_name": "lefttosolve2/open-math-agents",
+    "state": "open",
+    "topn": 20
+  },
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "issues": []
+    },
+    "isError": false
+  },
+  "retrieved_at_utc": "2026-12-02 02:24:55 UTC",
+  "limits": "Best-effort exact-ID open PR title search; unusual titles and indexing delays may be missed."
+}

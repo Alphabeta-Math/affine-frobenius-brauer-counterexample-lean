@@ -1,0 +1,79 @@
+{
+  "status": "unverified final worker draft snapshot only; excluded from credited13-module support until native completion",
+  "worker_path": "/tmp/lean-agent-hvbdiH/EndpointFinal.lean",
+  "sha256": "f3a1fdff81e96937031c925bbe0f2e877d4d48d634ea01aa82200729d5c6bdf7",
+  "bytes": 53545,
+  "run_tac_count": 8,
+  "observed_site_packaging_items": [
+    {
+      "line": 1,
+      "text": "import BrauerCounterexample.AllAlgebraAndBasisHypotheses"
+    },
+    {
+      "line": 2,
+      "text": "import BrauerCounterexample.AdmissibleUndottedBubbleVanishes"
+    },
+    {
+      "line": 3,
+      "text": "import BrauerCounterexample.DecoratedBrauerMatchingSet"
+    },
+    {
+      "line": 4,
+      "text": "import BrauerCounterexample.RightTokenClosure"
+    },
+    {
+      "line": 5,
+      "text": "import BrauerCounterexample.ComplexS3GroupAlgebraData"
+    },
+    {
+      "line": 6,
+      "text": "import BrauerCounterexample.AffineFrobeniusBrauerPresentation"
+    },
+    {
+      "line": 8,
+      "text": "import GenericRendererOnly"
+    },
+    {
+      "line": 9,
+      "text": "import Lean.Elab.Command"
+    },
+    {
+      "line": 411,
+      "text": "attribute [local irreducible] _root_.AffineFrobeniusBrauerPresentation"
+    },
+    {
+      "line": 671,
+      "text": "    run_tac do"
+    },
+    {
+      "line": 691,
+      "text": "    run_tac do"
+    },
+    {
+      "line": 713,
+      "text": "    run_tac do"
+    },
+    {
+      "line": 720,
+      "text": "    run_tac do"
+    },
+    {
+      "line": 770,
+      "text": "  run_tac do"
+    },
+    {
+      "line": 856,
+      "text": "    run_tac do"
+    },
+    {
+      "line": 863,
+      "text": "  \u00b7 run_tac do"
+    },
+    {
+      "line": 974,
+      "text": "  run_tac do"
+    }
+  ],
+  "source_or_worker_edits": false,
+  "native_credit_claimed": false
+}

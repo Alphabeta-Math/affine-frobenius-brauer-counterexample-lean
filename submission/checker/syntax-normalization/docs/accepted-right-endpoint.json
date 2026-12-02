@@ -1,0 +1,8 @@
+{
+  "translation_path": "translations/RightTokenClosure.json",
+  "translation_sha256": "395055dba8b859b05a1d6feb8a819969194ec94233d13015f033cb0910432b0b",
+  "type_sha256": "4ad9fe7c2f6cbb275b9ae121561604aa68f7de58fdf845eb1c84ada2b51d6fbc",
+  "value_sha256": "20372097c3bcb5dc93858ddd9b95d0ab9a4af0c6ab52d2d297cd7b3069a140d4",
+  "connection_source_sha256": "9c4f2e7e70d2a0c83b6de56742813f2d549adadbbcd0d794f4a427083b9a77bb",
+  "status": "diagnostic prepared; not compiled"
+}

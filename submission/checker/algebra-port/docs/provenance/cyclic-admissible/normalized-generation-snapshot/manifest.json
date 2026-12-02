@@ -1,0 +1,22 @@
+{
+  "status": "PREPARED_NOT_COMPILED",
+  "normalized_inputs": {
+    "RightTokenClosure": {
+      "path_relative_to_repo": "submission/checker/syntax-normalization/normalized/BrauerCounterexample/RightTokenClosure.lean",
+      "sha256": "bd6f927a2c1b9b2b5302fa9ecae70149a73cb8c3d1fbcdedfe08ccc6297b088f"
+    },
+    "CyclicTokenClosure": {
+      "path_relative_to_repo": "submission/checker/integration-preparation/current-closure/normalized/CyclicTokenClosure.0fe26dc2382e099d6b9df45612bd12eee4cf4c87c5730d1a5ab3eb783d4a4d45.lean",
+      "sha256": "9b9ead6df66c4d5396f1102b2a2ba2604cac811302edf28b02f7e5044543cbee"
+    },
+    "AdmissibleUndottedBubbleVanishes": {
+      "path_relative_to_repo": "submission/checker/integration-preparation/current-closure/normalized/AdmissibleUndottedBubbleVanishes.b845ca0d73192514f6824978fc871a9f55d3124e75282e07d029e2d434b65340.lean",
+      "sha256": "2fffd4d011b74c0081dd1c1408a74c6e31c220677da7a89753cc795217692660"
+    }
+  },
+  "Cyclic_delta": "exact application -> inferred local checked proof then exact checked; same measured delta as authorized360source",
+  "compiled_source_relative_to_algebra_port": "development/NormalizedRightCyclicAdmissibleResultImmediateAX.lean",
+  "compiled_source_sha256": "6b81808fb916b1cbd82ccf7d0ea79dcdd7ea4c27d0359e12f2aee3aa039f750c",
+  "proof_or_artifact_credit": false,
+  "assembly": "Remove only redundant imports of inlined Right/Cyclic; lift actual verified algebra imports; inject development-only flushed phase and actual recursive AX gates. Global numeric source options have already been localized by actual parser-normalization generation."
+}

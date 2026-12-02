@@ -1,0 +1,19 @@
+{
+  "status": "hypothesis only: not compiled; no native proof credit",
+  "worker_source_path": "/tmp/lean-agent-qU5uGm/Endpoint.lean",
+  "worker_source_sha256": "7c2e5759135caeb2fbc133b7044d30007bb4b9a7cd3c130cc99160658b97af7b",
+  "clean_candidate_sha256": "69284af2fd45c9c2c2fabddabfb0ac017c6061721fe777639d230df14f807843",
+  "diagnostic_candidate_sha256": "566a96cfb93d3732c2113060de15e2209d263e99111f8cf4c818b4f657bc61be",
+  "accepted_translation_path": "translations/DecoratedThroughStringWithZeroBubble.json",
+  "accepted_translation_sha256": "1e33813fd7ea8bce44b0239d9ebf9f5de0a7aa871be5ae2b6c6e4ec95ddb9383",
+  "accepted_type_whitespace_equal": true,
+  "clear_value_R_count": 1,
+  "clear_value_scope": "decorated_vertical only; evaluate_vertical and fixed vanishing supplier unchanged",
+  "semantic_meta_proof_blocks_preserved": true,
+  "semantic_change": "none intended; closure data retains its full certified subtype, with value hidden only during this proof",
+  "native_import_path_sha256": "9b741a4072650eb74d6b164eec84c3187e1469eaa55110281d14ca3e390dc240",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+  "worker_or_native_state_changed": false,
+  "site_compatibility_claimed": false
+}

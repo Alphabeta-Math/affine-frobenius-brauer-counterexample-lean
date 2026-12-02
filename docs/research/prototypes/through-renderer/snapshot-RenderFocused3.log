@@ -1,0 +1,30 @@
+RenderFocused.lean:264:26: error: Application type mismatch: The argument
+  admittedAtCut cut
+has type
+  ∀
+    (fits :
+      (fun m rep cut bubbles =>
+          bubbles ≠ [] →
+            (fun lower upper =>
+                ∀ cupTile ∈ lower ++ upper,
+                  ∀ capTile ∈ lower ++ upper,
+                    (fun tile =>
+                          match tile.2.2 with
+                          | Sum.inr (Sum.inr val) => True
+                          | x => False)
+                        cupTile →
+                      (fun tile =>
+                            match tile.2.2 with
+                            | Sum.inr (Sum.inl val) => True
+                            | x => False)
+                          capTile →
+                        cupTile ∈ lower ∧ capTile ∈ upper ∨ cupTile ∈ upper ∧ capTile ∈ lower)
+              (↑cut.snd).1 (↑cut.snd).2)
+        m (D.fst m) cut [bubble]),
+    D.snd.fst
+        ⟨m, (fun m rep marks bubbles cut fits => ⟨marks, ⟨bubbles, ⟨cut, fits⟩⟩⟩) m (D.fst m) marks [bubble] cut fits⟩ ∈
+      ↑D.snd.snd
+but is expected to have type
+  ?m.399 → ?m.400
+in the application
+  premiseType ⋯

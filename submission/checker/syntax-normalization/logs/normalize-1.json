@@ -1,0 +1,38 @@
+{
+  "target": "normalize",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "flock",
+    "-n",
+    "-E",
+    "75",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=10s",
+    "120s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-j1",
+    "tool/Run.lean"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization",
+  "LEAN_PATH": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/mathlib/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/plausible/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/importGraph/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/aesop/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/Qq/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/batteries/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/Cli/.lake/build/lib/lean:/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+  "exit_code": 0,
+  "wall_seconds_including_native_priority_delay": 3.7515382766723633,
+  "inputs_sha256": {
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization/tool/Run.lean": "5de68b2900750160c730a896f2273d8e4d9ab70b80ba6be8dfe691c8422a4f3c",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization/tool/Normalize.olean": "3a7b6296c4b24d1728e1b172aa0f3fdd95f19a0f9bde3269e49428ab91d5cf2a",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/BrauerCounterexample/RightTokenClosure.lean": "9afa27e3bf479e6b2b02c3fe62a478d995ebd356269c64b35f5626ba3fe9d936"
+  },
+  "outputs_sha256": {
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization/normalized/BrauerCounterexample/RightTokenClosure.lean": "379cc3a988da98d62a450c75eba918d29050bfbb32c7d0abf8d8571f08935516",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization/docs/edits.json": "5e7d32c18da037a7955c76338eb4c435c498ef55dd60f2e1ab901c00e7a8e04f"
+  },
+  "no_compiler_launched_when_busy": false,
+  "log": "logs/normalize-1.log",
+  "resource_scope": "shared 6GiB native slice, -j1, nonblocking shared compiler flock"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "timeout; no combined proof credit",
+  "exit_code": 124,
+  "elapsed_wall_seconds": 180.318,
+  "markers_ms_from_first": {
+    "after_imports": 0,
+    "before_RightTokenClosure": 9,
+    "after_RightTokenClosure_declarations": 66617,
+    "after_RightTokenClosure_AX": 66959,
+    "before_CyclicTokenClosure": 66968,
+    "cyclic_before_abstract_cyclicity": 67143,
+    "cyclic_before_rule_families": 67428,
+    "cyclic_before_certificate_bridge": 67793,
+    "cyclic_before_native_operations": 68119,
+    "cyclic_before_native_laws": 74929,
+    "cyclic_before_public_theorem": 114146
+  },
+  "last_marker": "cyclic_before_public_theorem",
+  "API_errors_emitted": false,
+  "Right_recursive_AX": "standard3 printed",
+  "Cyclic_recursive_AX": "not reached",
+  "Admissible": "not reached",
+  "scope_of_localization": "Concrete public CyclicTokenClosure phase; does not distinguish type elaboration, proof matching, deferred checking within that phase."
+}

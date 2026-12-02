@@ -1,0 +1,13 @@
+{
+  "status": "prepared uncompiled hypothesis",
+  "scope": "minimal geometry/family-equality diagnostic, not fullThrough proofcredit",
+  "keyword_changes": [
+    "representativeFamilyType"
+  ],
+  "same_declaration_bodies": true,
+  "public_statement_kernel_defeq_unchanged": true,
+  "original_source_sha256": "4727578fb00bcb1a549cf0c0843cbc3eca27fca62f026c975a4876568588a5ff",
+  "source_sha256": "1fb468b2674a8259f610639b4cbcb2f21662a73e38461ab14f621fe209cebd41",
+  "resource": "root-authorized one120s aftersharedblockinglock,6GiB,-j1",
+  "native_state_worker_edits": false
+}

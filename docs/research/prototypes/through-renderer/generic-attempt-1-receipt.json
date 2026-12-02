@@ -1,0 +1,8 @@
+{
+  "scope": "failed development call only",
+  "source_sha256": "51ad1f67929e329964a02a958cfde593c2fedf87fd734f6401d4ead10764887c",
+  "observed_output": "final tactic: simp made no progress",
+  "wrapper_exit_code_not_retained": true,
+  "compiler_artifact": false,
+  "axiom_credit": false
+}

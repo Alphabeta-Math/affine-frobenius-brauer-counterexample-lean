@@ -1,0 +1,11 @@
+{
+  "checked_at_utc": "2026-12-02T02:38:20.217670+00:00",
+  "scope": "This project only; one compiler unchanged",
+  "host_mem_available_kib": 7989092,
+  "prior_memory_max_bytes": 8589934592,
+  "new_memory_max_bytes": 10737418240,
+  "new_memory_high_bytes": 9663676416,
+  "reason": "The bounded600s exact factory check reached the prior7GiB high watermark with about7.6GiB host memory available. Allow2GiB more bounded project memory so the actual check can complete; no proof or statement change.",
+  "service_restart_environment": "LEAN_WORKFLOW_TOTAL_MEMORY_MIB=10240",
+  "native_credit_changed": false
+}

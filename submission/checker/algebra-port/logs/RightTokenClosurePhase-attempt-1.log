@@ -1,0 +1,42 @@
+RIGHT_PHASE after_imports 34408122
+RIGHT_PHASE after_symbolic_bends 34408401
+RIGHT_PHASE before_even_component 34408419
+tactic execution of Lean.Parser.Tactic.obtain took 196ms
+RIGHT_PHASE before_family_record 34408747
+elaboration took 105ms
+RIGHT_PHASE after_family_record 34408985
+RIGHT_PHASE before_abstract_relations 34409021
+tactic execution of Lean.Parser.Tactic.obtain took 190ms
+RIGHT_PHASE before_certificate_bridge 34409513
+RIGHT_PHASE after_certificate_bridge 34409986
+RIGHT_PHASE before_concrete_source_relations 34409995
+instantiate metavars took 205ms
+tactic execution of Lean.Parser.Tactic.intro took 148ms
+tactic execution of Lean.Parser.Tactic.exact took 5s
+instantiate metavars took 166ms
+share common exprs took 545ms
+let-to-have transformation took 452ms
+type checking took 769ms
+process pre-definitions took 128ms
+tactic execution of Lean.Parser.Tactic.intro took 179ms
+tactic execution of Lean.Parser.Tactic.exact took 5.22s
+tactic execution of Lean.Parser.Tactic.intro took 220ms
+tacticAnalysis took 196ms
+elaboration took 7.17s
+RIGHT_PHASE before_final_definition 34430874
+instantiate metavars took 213ms
+tactic execution of Lean.Parser.Tactic.intro took 107ms
+tactic execution of Lean.Parser.Tactic.exact took 1.68s
+share common exprs took 456ms
+type checking took 146ms
+type checking took 171ms
+type checking took 232ms
+type checking took 797ms
+type checking took 7.19s
+let-to-have transformation took 521ms
+let-to-have transformation took 4.42s
+type checking took 4.19s
+process pre-definitions took 2.68s
+overlappingInstancesLinter took 511ms
+elaboration took 11.8s
+RIGHT_PHASE after_final_definition_before_export 34468432

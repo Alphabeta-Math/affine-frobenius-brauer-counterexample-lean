@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-02T00:05:20.711583+00:00",
+  "items": {
+    "CyclicTokenClosure": {
+      "native_source_sha256": "0fe26dc2382e099d6b9df45612bd12eee4cf4c87c5730d1a5ab3eb783d4a4d45",
+      "state_proved_sha256": "0fe26dc2382e099d6b9df45612bd12eee4cf4c87c5730d1a5ab3eb783d4a4d45",
+      "native_successful_compile_receipt_sha256": "9d248ad20f9542ee7336d17526d57e5574cd8b47dc64423ac542b68644c27427",
+      "native_axiom_script_sha256": "1d0278ee5e92db7f7d9a094639e10451a30d99d5761409f42638f681bc676f57",
+      "native_recursive_axiom_output_sha256": "1343dd21be4c20efd23f41dfa395adbf728ec1de51cef0e28fee57be81102d54",
+      "native_olean_sha256": "d3f856983d775d56757f2bbe45359dce79cca2b52b808228b73b8810ae563016",
+      "ported_source_byte_identical": true,
+      "port_source_sha256": "0fe26dc2382e099d6b9df45612bd12eee4cf4c87c5730d1a5ab3eb783d4a4d45",
+      "accepted_type_whitespace_equal": true,
+      "translation_sha256": "cbc8ea2cc16c3ae0aa6e9cad533f017463e0ed76690bb872286195c0c459f0ea"
+    },
+    "AdmissibleUndottedBubbleVanishes": {
+      "native_source_sha256": "b845ca0d73192514f6824978fc871a9f55d3124e75282e07d029e2d434b65340",
+      "state_proved_sha256": "b845ca0d73192514f6824978fc871a9f55d3124e75282e07d029e2d434b65340",
+      "native_successful_compile_receipt_sha256": "e5895ec6b805076970285899878368337dd55a85d3504c4e57f77de283e5718c",
+      "native_axiom_script_sha256": "96b4a1fa3d06f9230ee5896684222f2c2873466fa7078990f9ea04f931059993",
+      "native_recursive_axiom_output_sha256": "eb9889e5cbc48e46549bbdacc9cebb39e57be69a291a9db90043e3c50e1a3091",
+      "native_olean_sha256": "387d118496996b316edaf1eef20fe0aa336c0dccc5beba7149e9e0cf3c5ea76f",
+      "ported_source_byte_identical": true,
+      "port_source_sha256": "b845ca0d73192514f6824978fc871a9f55d3124e75282e07d029e2d434b65340",
+      "accepted_type_whitespace_equal": true,
+      "translation_sha256": "e4e26b071350a10a293b11f5bf8f1b76cf6aa8a56815e34b923c6739c14eb0da"
+    }
+  },
+  "Right_source_check_receipt_sha256": "a6b0694a827a5f1ebca8d47a1f06c1d2fc4e627862e2ed607c1a94ca36ec2980",
+  "pins_sha256": "9e8f4d8bce803fb26a18b66a4ab6a073d046d2e3a1d3cb676c16013332445093",
+  "search_path_sha256": "58b8e7164f103c3c5ed3d115fd2ea25f36fd57cb53fb4ae234e44fcc9fa068e5"
+}

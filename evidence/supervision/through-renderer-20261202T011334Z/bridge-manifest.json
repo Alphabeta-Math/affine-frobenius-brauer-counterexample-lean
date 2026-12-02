@@ -1,0 +1,33 @@
+{
+  "scope": "Isolated checked native renderer bridge against the registered project inputs",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+  "project_revision": "ff8d2a8894fd84dfb20c5e7eb387901a3252042f",
+  "compiled_module_paths": {
+    "GenericRendererOnly": "lean/GenericRendererOnly.olean"
+  },
+  "module_source_paths": {
+    "GenericRendererOnly": "lean/GenericRendererOnly.lean"
+  },
+  "module_check_receipt": "evidence/generic-checked-receipt.json",
+  "core_project_imports": [
+    "BrauerCounterexample.DecoratedBrauerMatchingSet",
+    "BrauerCounterexample.SymmetricInvolutiveFrobeniusData"
+  ],
+  "bridge_check_source": "evidence/BridgeBaseline.lean",
+  "bridge_check_output": "evidence/BridgeBaseline.log",
+  "bridge_check_exit_code": 0,
+  "bridge_check_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "bridge_check_command": [
+    "bash",
+    "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+    "-j1",
+    "Bridge.lean"
+  ]
+}

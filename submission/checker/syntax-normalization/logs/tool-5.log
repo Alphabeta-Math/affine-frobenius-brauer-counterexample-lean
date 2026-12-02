@@ -1,0 +1,1 @@
+tool/Normalize.lean:1:0: error: object file '/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean' of module BrauerCounterexample.AffineFrobeniusBrauerPresentation does not exist

@@ -1,0 +1,87 @@
+{
+  "status": "TIMEOUT_PARTIAL_NO_PORT_SUCCESS",
+  "source_sha256": "0accb0809a080f85f2d87fa196481a0bab157290527fc557a993f0b3380d3eaa",
+  "log_sha256": "e632e2a92abe86f0a419bc2dedd2757196bfa40c495c2e4012fdc2637fc1c388",
+  "receipt": "logs/RightCyclicAdmissibleResult-authorized360.json",
+  "compiler_exit": 124,
+  "compiler_bound_seconds": 360,
+  "phases": [
+    {
+      "phase": "after_imports",
+      "monotonic_ms": 43348835,
+      "seconds_since_after_imports": 0.0
+    },
+    {
+      "phase": "before_RightTokenClosure",
+      "monotonic_ms": 43348844,
+      "seconds_since_after_imports": 0.009
+    },
+    {
+      "phase": "after_RightTokenClosure_declarations",
+      "monotonic_ms": 43414250,
+      "seconds_since_after_imports": 65.415
+    },
+    {
+      "phase": "after_RightTokenClosure_AX",
+      "monotonic_ms": 43414599,
+      "seconds_since_after_imports": 65.764
+    },
+    {
+      "phase": "before_CyclicTokenClosure",
+      "monotonic_ms": 43414608,
+      "seconds_since_after_imports": 65.773
+    },
+    {
+      "phase": "cyclic_before_abstract_cyclicity",
+      "monotonic_ms": 43414790,
+      "seconds_since_after_imports": 65.955
+    },
+    {
+      "phase": "cyclic_before_rule_families",
+      "monotonic_ms": 43415072,
+      "seconds_since_after_imports": 66.237
+    },
+    {
+      "phase": "cyclic_before_certificate_bridge",
+      "monotonic_ms": 43415416,
+      "seconds_since_after_imports": 66.581
+    },
+    {
+      "phase": "cyclic_before_native_operations",
+      "monotonic_ms": 43415731,
+      "seconds_since_after_imports": 66.896
+    },
+    {
+      "phase": "cyclic_before_native_laws",
+      "monotonic_ms": 43422170,
+      "seconds_since_after_imports": 73.335
+    },
+    {
+      "phase": "cyclic_before_public_theorem",
+      "monotonic_ms": 43461814,
+      "seconds_since_after_imports": 112.979
+    },
+    {
+      "phase": "after_CyclicTokenClosure_declarations",
+      "monotonic_ms": 43686616,
+      "seconds_since_after_imports": 337.781
+    },
+    {
+      "phase": "after_CyclicTokenClosure_AX",
+      "monotonic_ms": 43687484,
+      "seconds_since_after_imports": 338.649
+    },
+    {
+      "phase": "before_AdmissibleUndottedBubbleVanishes",
+      "monotonic_ms": 43687499,
+      "seconds_since_after_imports": 338.664
+    }
+  ],
+  "observed_recursive_axiom_text": {
+    "RightTokenClosure": "[propext, Classical.choice, Quot.sound]",
+    "CyclicTokenClosure": null,
+    "AdmissibleUndottedBubbleVanishes": null
+  },
+  "interpretation": "Full Cyclic declarations and post-#print marker reached; the actual Cyclic axiom message was not flushed to the interrupted log. No standalone Cyclic audit or Admissible check success inferred. No export requested.",
+  "next_diagnostic": "Immediate collector output and a phase-isolated Cyclic prefix are prepared without a compiler run; future full check budget is 600 seconds only after native/Quantum priority release."
+}

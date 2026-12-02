@@ -1,0 +1,12 @@
+{
+  "recorded_at_utc": "2026-12-02T01:49:39.236216+00:00",
+  "endpoint": "DecoratedThroughStringWithZeroBubble",
+  "native_author_started_utc": "2026-12-02T01:08:51.936Z",
+  "native_alert": "40-minute investigation at 2026-12-02T01:48:51.940Z",
+  "verified_count": 13,
+  "observed_active_check": "ApplyCheck.lean, direct pinned native Lean -j1 with requested OLean output; CPU active",
+  "action": "Continue native author while independent focused type-alias/canonicalization tests and checker compatibility work run through the shared bounded compiler slot. Preserve all failed sources/diagnostics.",
+  "mathematical_error_found": false,
+  "english_or_plan_changed": false,
+  "proof_credit_conferred": false
+}

@@ -1,0 +1,22 @@
+{
+  "scope": "same existing full Through endpoint; optional prototype only",
+  "status": "prepared uncompiled",
+  "baseline": "docs/research/prototypes/through-right-closure/EndpointClearR.lean",
+  "baseline_sha256": "69284af2fd45c9c2c2fabddabfb0ac017c6061721fe777639d230df14f807843",
+  "source_sha256": "ce0b2eb2ead947fed201f3c80977230f0b46b231913c15a34af07f99eb974f7f",
+  "diagnostic_source_sha256": "7e3a869a34817f49e2243477e817f428ca7c700a9f5da4e9e16e37a060a9c697",
+  "accepted_type_whitespace_identical": true,
+  "accepted_translation_sha256": "1e33813fd7ea8bce44b0239d9ebf9f5de0a7aa871be5ae2b6c6e4ec95ddb9383",
+  "geometry_source": "evidence/agent-work/proof-main-4d35d7ad-472f-4910-8e92-5955a076b559/GeometryVerified.lean",
+  "geometry_source_sha256": "57f9accfb7b4ad51707111dbdac65badce3e8d220d14ff1ee8c95ba8d6c0ea03",
+  "geometry_std3_evidence": "evidence/supervision/through-renderer-20261202T004130Z.json worker.geometry_check",
+  "geometry_existing_declarations_reused_verbatim": true,
+  "changes": [
+    "new funext/Subtype.ext equality lemma using existing native_word_empty",
+    "substitute given representative family before D introduction",
+    "unpack certified D, substitute returned representative family and reconstruct same render/set/certificates before diagrams"
+  ],
+  "baseline_clear_R_retained": true,
+  "native_state_worker_edits": false,
+  "native_or_official_credit": false
+}

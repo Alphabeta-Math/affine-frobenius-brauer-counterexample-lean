@@ -1,0 +1,11 @@
+{
+  "status": "prepared uncompiled CLI-only diagnostic",
+  "actual_source": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round2/EndpointCanonicalDiagnostic.lean",
+  "actual_source_sha256": "af3d6c2c59fb64fbe640f9f989868abef7e2ec139472885b7b9e86f7cd0ad19b",
+  "baseline_receipt": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round2/check-receipt.json",
+  "sole_Lean_option_change": "-Dlinter.tacticAnalysis=false",
+  "no_Lean_source_option_added": true,
+  "proof_statement_and_source_identical_to_default_on": true,
+  "scope": "native performance isolation only; no official checker compatibility or native credit",
+  "phase_handling": "Byte-identical source writes its existing owned phase path; preserve default-on snapshot, capture diagnostic final checkpoint separately, restore previous scratch value afterward."
+}

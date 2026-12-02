@@ -1,0 +1,20 @@
+--- round1/EndpointCanonical.lean
++++ round2/EndpointCanonical.lean
+@@ -123,9 +123,16 @@
+     ∀ rep : representativeFamilyType constructD,
+       rep = completeThroughStringFamily K A F JPlus JMinus positive negative hPlus hMinus := by
+   intro constructD rep
++  let canonical : representativeFamilyType constructD :=
++    completeThroughStringFamily K A F JPlus JMinus positive negative hPlus hMinus
++  change rep = canonical
++  -- Keep the chosen value abstract: the empty-word theorem applies to every family.
++  clear_value canonical
++  dsimp only [representativeFamilyType] at rep canonical ⊢
+   funext m
+   apply Subtype.ext
+-  exact native_word_empty K A F JPlus JMinus positive negative hPlus hMinus rep m
++  exact (native_word_empty K A F JPlus JMinus positive negative hPlus hMinus rep m).trans
++    (native_word_empty K A F JPlus JMinus positive negative hPlus hMinus canonical m).symm
+ 
+ #print axioms family_eq_canonical
+ 

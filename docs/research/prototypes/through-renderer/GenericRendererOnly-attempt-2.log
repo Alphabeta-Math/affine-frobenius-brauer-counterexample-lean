@@ -1,0 +1,231 @@
+GENERIC_ONLY imports complete
+GENERIC_ONLY signature elaborated
+GENERIC_ONLY intros complete
+GENERIC_ONLY declaration and recursive AX complete
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-renderer/GenericRendererOnly.lean:228:4: error: unsolved goals
+K : Type u_1
+A : Type u_2
+instField : Field K
+instRing : Ring A
+instAlg : Algebra K A
+F : SymmetricInvolutiveFrobeniusData K A
+JPlus : Type u_3
+JMinus : Type u_4
+Eigenspace : K → Submodule K A := fun eigenvalue => Module.End.eigenspace (↑F.snd.snd) eigenvalue
+BPlus : Module.Basis JPlus K ↥(Eigenspace 1)
+BMinus : Module.Basis JMinus K ↥(Eigenspace (-1))
+plusHomogeneous : ∀ (i : JPlus), ∃ p, ↑(BPlus i) ∈ F.fst p
+minusHomogeneous : ∀ (i : JMinus), ∃ p, ↑(BMinus i) ∈ F.fst p
+r : ℕ := 1
+s : ℕ := 1
+Endpoint : Type := Fin (r + s)
+Matching : Type := { p // Function.Involutive ⇑p ∧ ∀ (i : Endpoint), p i ≠ i }
+StringOf : Matching → Type := fun m => { i // i < ↑m i }
+component : (m : Matching) → Endpoint → StringOf m := fun m i => ⟨min i (↑m i), ⋯⟩
+bottom : Matching → List Endpoint := fun m => List.map (fun i => ↑(component m (Fin.castAdd s i))) (List.finRange r)
+top : Matching → List Endpoint := fun m => List.map (fun i => ↑(component m (Fin.natAdd r i))) (List.finRange s)
+Move : Type := Endpoint × Endpoint ⊕ Endpoint ⊕ Endpoint
+Tile : Type := List Endpoint × List Endpoint × Move
+inputWires : Move → List Endpoint :=
+  fun x =>
+    match x with
+    | Sum.inl (a, b) => [a, b]
+    | Sum.inr (Sum.inl a) => [a, a]
+    | Sum.inr (Sum.inr val) => []
+outputWires : Move → List Endpoint :=
+  fun x =>
+    match x with
+    | Sum.inl (a, b) => [b, a]
+    | Sum.inr (Sum.inl val) => []
+    | Sum.inr (Sum.inr a) => [a, a]
+beforeTile : Tile → List Endpoint := fun tile => tile.1 ++ inputWires tile.2.2 ++ tile.2.1
+afterTile : Tile → List Endpoint := fun tile => tile.1 ++ outputWires tile.2.2 ++ tile.2.1
+connects : List Endpoint → List Endpoint → List Tile → Prop :=
+  fun first last word =>
+    List.rec (motive := fun x => List Endpoint → Prop) (fun here => here = last)
+      (fun tile x rest here => here = beforeTile tile ∧ rest (afterTile tile)) word first
+bendOn : Endpoint → Tile → Prop :=
+  fun a tile =>
+    match tile.2.2 with
+    | Sum.inl val => False
+    | Sum.inr (Sum.inl b) => b = a
+    | Sum.inr (Sum.inr b) => b = a
+crossingOf : Endpoint → Endpoint → Tile → Prop :=
+  fun a b tile =>
+    match tile.2.2 with
+    | Sum.inl (x, y) => x = a ∧ y = b ∨ x = b ∧ y = a
+    | Sum.inr val => False
+allowedTile : Matching → Tile → Prop :=
+  fun m tile =>
+    match tile.2.2 with
+    | Sum.inl (a, b) => a ≠ b
+    | Sum.inr (Sum.inl a) => a < ↑m a ∧ ↑a < r ∧ ↑(↑m a) < r
+    | Sum.inr (Sum.inr a) => a < ↑m a ∧ r ≤ ↑a ∧ r ≤ ↑(↑m a)
+NormalWord : Matching → List Tile → Prop :=
+  fun m word =>
+    (∀ tile ∈ word, allowedTile m tile) ∧
+      (∀ (a : Endpoint), (List.filter (fun tile => decide (bendOn a tile)) word).length ≤ 1) ∧
+        ∀ (a b : Endpoint), (List.filter (fun tile => decide (crossingOf a b tile)) word).length ≤ 1
+Label : Type (max u_3 u_4) := JPlus ⊕ JMinus
+labelValue : Label → A :=
+  fun x =>
+    match x with
+    | Sum.inl i => ↑(BPlus i)
+    | Sum.inr i => ↑(BMinus i)
+Mark : Type (max (max u_3 u_4) 0) := Label × ℕ
+Bubble : Type (max 0 u_3 u_4) :=
+  { mark //
+    match mark.1 with
+    | Sum.inl val => Even mark.2
+    | Sum.inr val => Odd mark.2 }
+isCup : Tile → Prop :=
+  fun tile =>
+    match tile.2.2 with
+    | Sum.inr (Sum.inr val) => True
+    | x => False
+isCap : Tile → Prop :=
+  fun tile =>
+    match tile.2.2 with
+    | Sum.inr (Sum.inl val) => True
+    | x => False
+InBand : List Tile → List Tile → Prop :=
+  fun lower upper =>
+    ∀ cupTile ∈ lower ++ upper,
+      ∀ capTile ∈ lower ++ upper,
+        isCup cupTile → isCap capTile → cupTile ∈ lower ∧ capTile ∈ upper ∨ cupTile ∈ upper ∧ capTile ∈ lower
+Representative : Matching → Type := fun m => { word // connects (bottom m) (top m) word ∧ NormalWord m word }
+Cut : (m : Matching) → Representative m → Type :=
+  fun m rep =>
+    (middle : List Endpoint) ×
+      { halves // ↑rep = halves.1 ++ halves.2 ∧ connects (bottom m) middle halves.1 ∧ connects middle (top m) halves.2 }
+Fits : (m : Matching) → (rep : Representative m) → Cut m rep → List Bubble → Prop :=
+  fun m rep cut bubbles => bubbles ≠ [] → InBand (↑cut.snd).1 (↑cut.snd).2
+Decorations : (m : Matching) → Representative m → Type (max u_3 u_4) :=
+  fun m rep => (_ : StringOf m → Mark) × (bubbles : List Bubble) × { cut // Fits m rep cut bubbles }
+atCut : (m : Matching) →
+  (rep : Representative m) →
+    (StringOf m → Mark) → (bubbles : List Bubble) → (cut : Cut m rep) → Fits m rep cut bubbles → Decorations m rep :=
+  fun m rep marks bubbles cut fits => ⟨marks, ⟨bubbles, ⟨cut, fits⟩⟩⟩
+withoutBubbles : (m : Matching) → (rep : Representative m) → (StringOf m → Mark) → Decorations m rep :=
+  fun m rep marks =>
+    let lastCut := ⟨top m, ⟨(↑rep, []), ⋯⟩⟩;
+    atCut m rep marks [] lastCut ⋯
+Diagram : ((m : Matching) → Representative m) → Type (max 0 u_3 u_4) :=
+  fun representative => (m : Matching) × Decorations m (representative m)
+renderIn : {H : ℕ × ℕ → Type u_5} →
+  ((n : ℕ) → H (n, n)) →
+    H (0, 2) →
+      H (2, 0) →
+        H (2, 2) →
+          H (1, 1) →
+            (A → H (1, 1)) →
+              ({a b c : ℕ} → H (a, b) → H (b, c) → H (a, c)) →
+                ({a b c d : ℕ} → H (a, b) → H (c, d) → H (a + c, b + d)) →
+                  (representative : (m : Matching) → Representative m) → Diagram representative → H (r, s) :=
+  fun {H} identity cup cap cross dot token stack tensor representative d =>
+    let shift := fun {a b c d} h k f => ⋯.mp (⋯.mp f);
+    let frame := fun {a b} left right f => tensor (tensor (identity left.length) f) (identity right.length);
+    let width := ⋯;
+    let drawTile := fun tile =>
+      match tile with
+      | (left, right, Sum.inl (a, b)) => shift ⋯ ⋯ (frame left right cross)
+      | (left, right, Sum.inr (Sum.inl a)) => shift ⋯ ⋯ (frame left right cap)
+      | (left, right, Sum.inr (Sum.inr a)) => shift ⋯ ⋯ (frame left right cup);
+    let drawWord := fun last word =>
+      List.rec (motive := fun word =>
+        (first : List Endpoint) → connects first last word → H (first.length, last.length))
+        (fun first h => shift ⋯ ⋯ (identity last.length))
+        (fun tile x drawRest first h => stack (shift ⋯ ⋯ (drawTile tile)) (drawRest (afterTile tile) ⋯)) word;
+    let dotPower := fun t => Nat.rec (identity 1) (fun x power => stack power dot) t;
+    let tokenWithDots := fun mark => stack (token (labelValue mark.1)) (dotPower mark.2);
+    let row := fun t =>
+      Nat.rec (motive := fun x => (Fin x → H (1, 1)) → H (x, x)) (fun x => identity 0)
+        (fun n preceding atPosition => tensor (preceding fun i => atPosition i.castSucc) (atPosition (Fin.last n))) t;
+    let bubbleMorphism := fun b => stack (stack cup (tensor (identity 1) (tokenWithDots ↑b))) cap;
+    let bubbleRow := fun bubbles => List.foldr (fun b rest => tensor (bubbleMorphism b) rest) (identity 0) bubbles;
+    let m := d.fst;
+    let marks := d.snd.fst;
+    let bubbles := (↑d.snd.snd.fst).toList;
+    let cut := ↑d.snd.snd.snd;
+    let middle := cut.fst;
+    let halves := cut.snd;
+    let lowerMarks :=
+      row r fun i =>
+        let j := Fin.castAdd s i;
+        let partner := ↑m j;
+        if r ≤ ↑partner ∨ partner < j then tokenWithDots (marks (component m j)) else identity 1;
+    let upperMarks :=
+      row s fun i =>
+        let j := Fin.natAdd r i;
+        let partner := ↑m j;
+        if r ≤ ↑partner ∧ j < partner then tokenWithDots (marks (component m j)) else identity 1;
+    let lowerWord := shift ⋯ ⋯ (drawWord middle (↑halves).1 (bottom m) ⋯);
+    let upperWord := shift ⋯ ⋯ (drawWord (top m) (↑halves).2 middle ⋯);
+    stack (stack (stack (stack lowerMarks lowerWord) (tensor (identity middle.length) (bubbleRow bubbles))) upperWord)
+      upperMarks
+representative : (m : Matching) → Representative m
+m : Matching
+partnerBottom : ↑m 0 = 1
+partnerTop : ↑m 1 = 0
+emptyWord : ↑(representative m) = []
+bottomEq : bottom m = [0]
+topEq : top m = [0]
+iOne iA : JPlus
+evenZero : Even 0
+marks : StringOf m → Mark := fun x => (Sum.inl iOne, 0)
+bubble : Bubble := ⟨(Sum.inl iA, 0), evenZero⟩
+cut : Cut m (representative m) := ⟨[0], ⟨([], []), ⋯⟩⟩
+fits : Fits m (representative m) cut [bubble] := fun x x_1 member => False.elim (List.not_mem_nil member)
+d : Diagram representative := ⟨m, ⟨marks, ⟨[bubble], ⟨cut, fits⟩⟩⟩⟩
+H : ℕ × ℕ → Type u_5
+identity : (n : ℕ) → H (n, n)
+cup : H (0, 2)
+cap : H (2, 0)
+cross : H (2, 2)
+dot : H (1, 1)
+token : A → H (1, 1)
+stack : {a b c : ℕ} → H (a, b) → H (b, c) → H (a, c)
+tensor : {a b c d : ℕ} → H (a, b) → H (c, d) → H (a + c, b + d)
+mark : H (1, 1) := stack (token ↑(BPlus iOne)) (identity 1)
+closure : H (0, 0) := stack (stack cup (tensor (identity 1) (stack (token ↑(BPlus iA)) (identity 1)))) cap
+⊢ stack
+      (stack
+        (stack (stack (tensor (identity 0) (stack (token ↑(BPlus iOne)) (identity 1))) (identity 1))
+          (tensor (identity 1)
+            (tensor (stack (stack cup (tensor (identity 1) (stack (token ↑(BPlus iA)) (identity 1)))) cap)
+              (identity 0))))
+        (cast ⋯ (identity (List.map (fun i => min (Fin.natAdd 1 i) (↑m (Fin.natAdd 1 i))) (List.finRange 1)).length)))
+      (tensor (identity 0) (identity 1)) =
+    stack
+      (stack
+        (stack (stack (tensor (identity 0) (stack (token ↑(BPlus iOne)) (identity 1))) (identity 1))
+          (tensor (identity 1)
+            (tensor (stack (stack cup (tensor (identity 1) (stack (token ↑(BPlus iA)) (identity 1)))) cap)
+              (identity 0))))
+        (identity 1))
+      (tensor (identity 0) (identity 1))
+'genericSourceThroughRenderer' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Command exited with non-zero status 1
+	Command being timed: "flock /run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock timeout --signal=TERM --kill-after=5s 120s /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean -j1 -o /home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-renderer/GenericRendererOnly.olean /home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-renderer/GenericRendererOnly.lean"
+	User time (seconds): 1.23
+	System time (seconds): 1.19
+	Percent of CPU this job got: 6%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:35.57
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2359676
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3105
+	Minor (reclaiming a frame) page faults: 71748
+	Voluntary context switches: 4412
+	Involuntary context switches: 16
+	Swaps: 0
+	File system inputs: 942568
+	File system outputs: 56
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

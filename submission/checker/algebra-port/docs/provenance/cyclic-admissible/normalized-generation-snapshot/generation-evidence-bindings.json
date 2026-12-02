@@ -1,0 +1,10 @@
+{
+  "status": "generation evidence only, not proof-check evidence",
+  "files_sha256": {
+    "submission/checker/syntax-normalization/docs/corrected-tool-queued-receipt.json": "6799c0f53123150e88dde0a390d1a68139b376400daa4d0fe114a1935b219082",
+    "submission/checker/syntax-normalization/docs/sourcegen-queued-receipt.json": "b12b547f5ed239fedc14d535c3f9222cd8aa6b0169ecb928ad3b07a6dcc475a8",
+    "submission/checker/syntax-normalization/tool/Normalize.lean": "3c6c89ddb8a6e3018b46772c478604f49190f88fde85d1a03d8d3d4e857c9d63",
+    "submission/checker/syntax-normalization/tool/Normalize.olean": "b151ca869a1adf80d7bf96f429ab7723be48846c17843c64d44b826da0d1834f",
+    "submission/checker/integration-preparation/current-closure/inputs-manifest.json": "b8e253acf5dfcdecf38ebd96c37174c3ce3dd0346690e6e32e11d67424f1f607"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "read-only source/supplier bindings revalidated; no compiler launched",
+  "native_and_port_source_bytes_identical": true,
+  "source_sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a",
+  "public_full_scope_source_sha256": "6309d09d9a9a5debb143dd95c951a7d1e5540c388df820ede897a87211fdf74e",
+  "checked4_33_supplier_import_links_validated": true,
+  "no_export_fallback": "Entire identical source plus recursive AX, prepared only for a justified post-export diagnostic",
+  "native_state_edits": false
+}

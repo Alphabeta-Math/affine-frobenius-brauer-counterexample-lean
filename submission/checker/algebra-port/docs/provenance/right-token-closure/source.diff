@@ -1,0 +1,11 @@
+--- native/BrauerCounterexample/RightTokenClosure.lean
++++ checker433/BrauerCounterexample/RightTokenClosure.lean
+@@ -352,7 +352,7 @@
+       change a ∈ F.1 0
+       rw [even_component K A F purelyEven]
+       exact Submodule.mem_top
+-    simpa only [Even, ite_eq_right (show (0 : ZMod 2) ≠ 1 by decide)] using
++    simpa only [Even, if_neg (show (0 : ZMod 2) ≠ 1 by decide)] using
+       P.odd_token 0 a (member_of_rule checks.ruleOddToken ⟨0, ⟨a, ha⟩⟩)
+   have evenPart {b : Nat × Nat} {f : Hom b} (hf : Even hom f) : hom.part false f = f := by
+     change hom.add f (hom.scale (-1) (hom.odd f)) = f

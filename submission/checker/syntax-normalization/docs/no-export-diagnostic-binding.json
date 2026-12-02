@@ -1,0 +1,10 @@
+{
+  "normalized_source_sha256": "bd6f927a2c1b9b2b5302fa9ecae70149a73cb8c3d1fbcdedfe08ccc6297b088f",
+  "connection_source_sha256": "9c4f2e7e70d2a0c83b6de56742813f2d549adadbbcd0d794f4a427083b9a77bb",
+  "outputs_sha256": {
+    "diagnostics/ClosedAudit.lean": "8b6a85bd9578a9c03917a07a2273ff4c53425bef54941284a7e3bb0c1d4a4fb9",
+    "diagnostics/ClosedConnection.lean": "fd3c81b9901894415c4f560998e9e8540886002bd8d9e1bb5162c176f2e74e77"
+  },
+  "scope": "development diagnostics only; no final proof or native credit",
+  "closed_audit_includes_exact_accepted_type_and_value_connection": true
+}

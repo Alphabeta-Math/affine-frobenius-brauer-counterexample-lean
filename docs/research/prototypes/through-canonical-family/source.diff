@@ -1,0 +1,55 @@
+--- EndpointClearR.baseline.lean
++++ EndpointCanonical.lean
+@@ -106,6 +106,28 @@
+       have ha : a.val < (m.1 a).val := allowed.1
+       have hb := (m.1 a).isLt
+       omega
++
++
++/-- All source-certified (1,1) representative families have the same empty words.
++Reuses the checked GeometryVerified empty-word proof; no rendering assumption. -/
++private theorem family_eq_canonical
++    (K A : Type) [Field K] [Ring A] [Algebra K A]
++    (F : _root_.SymmetricInvolutiveFrobeniusData K A)
++    (JPlus JMinus : Type)
++    (positive : Module.Basis JPlus K (Module.End.eigenspace F.2.2.1 1))
++    (negative : Module.Basis JMinus K (Module.End.eigenspace F.2.2.1 (-1)))
++    (hPlus : ∀ i : JPlus, ∃ p : ZMod 2, (positive i : A) ∈ F.1 p)
++    (hMinus : ∀ i : JMinus, ∃ p : ZMod 2, (negative i : A) ∈ F.1 p) :
++    let constructD := _root_.DecoratedBrauerMatchingSet K A F JPlus JMinus
++      positive negative hPlus hMinus 1 1
++    ∀ rep : representativeFamilyType constructD,
++      rep = completeThroughStringFamily K A F JPlus JMinus positive negative hPlus hMinus := by
++  intro constructD rep
++  funext m
++  apply Subtype.ext
++  exact native_word_empty K A F JPlus JMinus positive negative hPlus hMinus rep m
++
++#print axioms family_eq_canonical
+ 
+ end ThroughStringWitness
+ namespace ThroughStringWitness
+@@ -439,7 +461,22 @@
+     ∀ givenRepresentative : representativeFamilyType constructD,
+       let D := constructD givenRepresentative
+       isMember (Hom (1, 1)) D.2.2.1 f := by
+-  intro presentation apply Hom R b tokenOne tensorOnUnit f isMember constructD givenRepresentative D
++  intro presentation apply Hom R b tokenOne tensorOnUnit f isMember constructD givenRepresentative
++  let canonical := completeThroughStringFamily K A F JPlus JMinus
++    positive negative hPlus hMinus
++  have givenEq : givenRepresentative = canonical :=
++    family_eq_canonical K A F JPlus JMinus positive negative hPlus hMinus givenRepresentative
++  subst givenRepresentative
++  intro D
++  -- Preserve the actual returned data and certificates while making its
++  -- representative component canonical before forming any decorated diagram.
++  let ResultType := type_of% D
++  clear_value D
++  rcases D with ⟨returned, render, admissible, certificate⟩
++  have returnedEq : returned = canonical :=
++    family_eq_canonical K A F JPlus JMinus positive negative hPlus hMinus returned
++  subst returned
++  let D : ResultType := ⟨canonical, render, admissible, certificate⟩
+   -- Prototype hypothesis: keep certified closure data symbolic in this lemma only.
+   clear_value R
+   let op : DiagramOperations K A Hom := verticalOperations K A F

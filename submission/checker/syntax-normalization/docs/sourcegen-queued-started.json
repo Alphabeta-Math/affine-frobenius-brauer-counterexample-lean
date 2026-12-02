@@ -1,0 +1,32 @@
+{
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "/usr/bin/time",
+    "-v",
+    "flock",
+    "-w",
+    "600",
+    "-E",
+    "75",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=5s",
+    "120s",
+    "python3",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization/sourcegen_inner.py"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/syntax-normalization",
+  "tool_source_sha256": "3c6c89ddb8a6e3018b46772c478604f49190f88fde85d1a03d8d3d4e857c9d63",
+  "tool_artifact_sha256": "b151ca869a1adf80d7bf96f429ab7723be48846c17843c64d44b826da0d1834f",
+  "runner_sha256": "aa048bc251de316f7761b2a88a363ae5dbcf45183212b1e3f8638df178f2e7bc",
+  "lock_wait_limit_seconds": 600,
+  "check_timeout_after_acquisition": 120,
+  "authorization": "root immediate sourcegeneration before QuantumD240 if ready; no theorem/AX credit",
+  "no_nested_flock": true,
+  "native_source_or_state_changed": false
+}

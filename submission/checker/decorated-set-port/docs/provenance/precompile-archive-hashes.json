@@ -1,0 +1,75 @@
+{
+  "scope": "Precompile archived source/native/checker supplier evidence only; not checker compile credit",
+  "files": [
+    {
+      "path": "docs/provenance/checker-pins.json",
+      "bytes": 868,
+      "sha256": "9e8f4d8bce803fb26a18b66a4ab6a073d046d2e3a1d3cb676c16013332445093"
+    },
+    {
+      "path": "docs/provenance/lean-path.txt",
+      "bytes": 1521,
+      "sha256": "00b604bc431cc28fb229b94c5033e2f25ea1079befb1ec87614ade5522d6d9a2"
+    },
+    {
+      "path": "docs/provenance/native-snapshot/DecoratedBrauerMatchingSet-axioms.lean",
+      "bytes": 96,
+      "sha256": "b8e8e245b2bb040f464325ece16db9fc728c23c9083dd207bcb0308b8d5a76d7"
+    },
+    {
+      "path": "docs/provenance/native-snapshot/DecoratedBrauerMatchingSet-compile.json",
+      "bytes": 3042,
+      "sha256": "0d012611523e3ef1e836a077c379136042d92c6f81a886fab5482ba5e9a9173a"
+    },
+    {
+      "path": "docs/provenance/native-snapshot/DecoratedBrauerMatchingSet.lean",
+      "bytes": 15375,
+      "sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a"
+    },
+    {
+      "path": "docs/provenance/native-snapshot/DecoratedBrauerMatchingSet.olean",
+      "bytes": 29824440,
+      "sha256": "c1d8305cab4cc859f8f4def32480bb3e4ffb748ca77d6ad0bb3705cd37c3c292"
+    },
+    {
+      "path": "docs/provenance/native-snapshot/accepted-translation.json",
+      "bytes": 17374,
+      "sha256": "941d3052b435e0de4750631151c12cdf465a299433c592cadb983150e43e1bf9"
+    },
+    {
+      "path": "docs/provenance/native-snapshot/native-build.log",
+      "bytes": 1739,
+      "sha256": "07eb397f0b17cfc532b369f6fe9ef4f33cee9340e93d8c8a9101d72ebf1b0d3b"
+    },
+    {
+      "path": "docs/provenance/native-snapshot/native-recursive-axioms.log",
+      "bytes": 88,
+      "sha256": "550a365d20faf2f2dad47951c890171dd65c8e8efadc9acdf1c80406d00adc2f"
+    },
+    {
+      "path": "docs/provenance/native-state-binding.json",
+      "bytes": 835,
+      "sha256": "b2bf36579cb3296bfd0bf1fcaff8fc8be167e415546a68de63d1e885d8edc169"
+    },
+    {
+      "path": "docs/provenance/source.diff",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/provenance/supplier-presentation-receipt.json",
+      "bytes": 5327,
+      "sha256": "aad943e3ad11571431a3bbcc389f1046e4efb9ace6e5878ef4c0bc806cf3aa4b"
+    },
+    {
+      "path": "docs/provenance/supplier-receipt.json",
+      "bytes": 15142,
+      "sha256": "e1d47b05be0606f5e266e6210b8c2195144f683c8aa30a5b1055e53c1cadc808"
+    },
+    {
+      "path": "docs/provenance/suppliers.json",
+      "bytes": 1258,
+      "sha256": "c210bde4063125b38845ab29ab3c9be3640e6ddbe03a7ccc5100223c155cb6d8"
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "scope": "Full-scope update from accepted normal-word/conditional-cut D; no submission, proof or native credit",
+  "recorded_at_utc": "2026-12-01T23:05:04.879613+00:00",
+  "candidate": {
+    "path": "submission/checker/prototype/full-scope/statements/arxiv-2403.09103.lean",
+    "bytes": 39226,
+    "sha256": "6309d09d9a9a5debb143dd95c951a7d1e5540c388df820ede897a87211fdf74e"
+  },
+  "generator": {
+    "path": "submission/checker/prototype/full-scope/generate_statement.py",
+    "bytes": 6387,
+    "sha256": "f14d086756347dcdcd5f104d3dd9f4c9fe97af9082dd070611a96923c7c544cd"
+  },
+  "accepted_endpoints_snapshot": {
+    "path": "submission/checker/prototype/full-scope/accepted-endpoints-snapshot.json",
+    "bytes": 91431,
+    "sha256": "47983bf4892aeaacdb703427b438e3d6d2c9d28cecf11db7d0dbd723261af2f4"
+  },
+  "read_endpoint_ids": [
+    "FiniteGroupAlgebraIdentityTrace",
+    "ComplexS3GroupAlgebraData",
+    "SymmetricInvolutiveFrobeniusData",
+    "GroupBasisTraceDuality",
+    "InversionEigenspaceDescription",
+    "RegularInductionGroupDotAndInverseBend",
+    "AllAlgebraAndBasisHypotheses",
+    "AffineFrobeniusBrauerPresentation",
+    "RightTokenClosure",
+    "CyclicTokenClosure",
+    "DecoratedBrauerMatchingSet",
+    "TokenClosureFactorsThroughCommutatorQuotient",
+    "AdmissibleUndottedBubbleVanishes",
+    "DecoratedThroughStringWithZeroBubble",
+    "RefutationOfThePrintedUniversalConjecture"
+  ],
+  "reused_definitions": {
+    "SymmetricInvolutiveFrobeniusData": {
+      "type_utf8_sha256": "2c2b17978ff9a9ba1393dce767f88a63194b12fe92c525110a0d65ed930cf02c",
+      "value_utf8_sha256": "3936ace2a9296faed77779f3dcc0eb2e03c5cccfc37ed8d097c3026e9dc79d69"
+    },
+    "AffineFrobeniusBrauerPresentation": {
+      "type_utf8_sha256": "39d2cd3e37a7fd26968ed41ee1c87ee9b71206c515447c4b709f28c7e8b6f55e",
+      "value_utf8_sha256": "8837fa9f116e30a57b91dc2a33d0402b791a13283a886cb745366c1280e3de5a"
+    },
+    "DecoratedBrauerMatchingSet": {
+      "type_utf8_sha256": "0d987a8a9a2456397bdc1e3a44b5d846e8f29a60060054fe2b48b4f94490c71a",
+      "value_utf8_sha256": "8a53c2ba75be5306dc7b1e5c228326fdb8f1d865939995735415fee25bb59c6b"
+    }
+  },
+  "universe_family": "OMA.S_arxiv_2403_09103.Conjecture44.{u,v,w,x}",
+  "registered_target": "OMA.S_arxiv_2403_09103.Conjecture44.{0,0,0,0}",
+  "main_placeholder": "Exactly one required main-body placeholder; not proof evidence and never a native supplier",
+  "static_lint": {
+    "script": {
+      "path": "evidence/submission-policy/lint.py",
+      "bytes": 35906,
+      "sha256": "5a5dc580e29a3cab0bca9094f77480545baa07dab2f3431c7a02370291b1814c"
+    },
+    "result": {
+      "file": "statements/arxiv-2403.09103.lean",
+      "type": "statement",
+      "problem": "arxiv-2403.09103",
+      "module": "OMAStatements.S_arxiv_2403_09103",
+      "ok": true,
+      "kind": "statement",
+      "polarity": "proof",
+      "theorem": "OMA.S_arxiv_2403_09103.main",
+      "imports": "Mathlib",
+      "errors": [],
+      "target": ""
+    },
+    "verdict_file": {
+      "path": "submission/checker/prototype/full-scope/lint-verdict.json",
+      "bytes": 289,
+      "sha256": "d13b1bd61ab6da5dd86761277cd07949132c7393ab5c696331fea4b245cebac0"
+    },
+    "fixture_limit": "Minimal isolated catalogue fixture identifies the already-listed unformalized id; no official catalogue decision or official checker result"
+  },
+  "elaboration": {
+    "exit_code": 0,
+    "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "toolchain": {
+      "path": "submission/checker/lean-toolchain",
+      "bytes": 25,
+      "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+    },
+    "manifest": {
+      "path": "submission/checker/lake-manifest.json",
+      "bytes": 3559,
+      "sha256": "6be11c8f45779424034a0536140b5030f26d48efdce37a94e98449aad8acd4f5"
+    },
+    "log": {
+      "path": "submission/checker/prototype/full-scope/compile-attempt-7.log",
+      "bytes": 21834,
+      "sha256": "aa17f3960257c893923dffa80898988f96940c49a8bf2741c80d223ff4d99e3c"
+    },
+    "artifact": {
+      "path": "submission/checker/prototype/full-scope/Statement.olean",
+      "bytes": 22837992,
+      "sha256": "9893e434c685aa23e32533ec9f3f7d077fc8ce0222b491d2ff9fdab28a99a8c4"
+    },
+    "command": [
+      "systemd-run",
+      "--user",
+      "--wait",
+      "--pipe",
+      "--quiet",
+      "--unit=brauer-fullscope-elaboration-7",
+      "--slice=leanworkflow-f8952ffa841e1be6.slice",
+      "--property=MemoryMax=6G",
+      "--property=MemorySwapMax=0",
+      "--working-directory=/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker",
+      "flock",
+      "-n",
+      "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+      "timeout",
+      "--kill-after=5s",
+      "150s",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lake",
+      "env",
+      "lean",
+      "-j1",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "prototype/full-scope/Statement.olean",
+      "prototype/full-scope/statements/arxiv-2403.09103.lean"
+    ],
+    "attempts": [
+      {
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--quiet",
+          "--unit=brauer-fullscope-elaboration-1",
+          "--slice=leanworkflow-f8952ffa841e1be6.slice",
+          "--property=MemoryMax=6G",
+          "--property=MemorySwapMax=0",
+          "--working-directory=/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker",
+          "flock",
+          "-n",
+          "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+          "timeout",
+          "--kill-after=5s",
+          "150s",
+          "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lake",
+          "env",
+          "lean",
+          "-j1",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false",
+          "-o",
+          "prototype/full-scope/Statement.olean",
+          "prototype/full-scope/statements/arxiv-2403.09103.lean"
+        ],
+        "started_at_utc": "2026-12-01T22:35:56.288819+00:00",
+        "finished_at_utc": "2026-12-01T22:35:56.348079+00:00",
+        "exit_code": 1
+      },
+      {
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--quiet",
+          "--unit=brauer-fullscope-elaboration-2",
+          "--slice=leanworkflow-f8952ffa841e1be6.slice",
+          "--property=MemoryMax=6G",
+          "--property=MemorySwapMax=0",
+          "--working-directory=/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker",
+          "flock",
+          "-n",
+          "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+          "timeout",
+          "--kill-after=5s",
+          "150s",
+          "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lake",
+          "env",
+          "lean",
+          "-j1",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false",
+          "-o",
+          "prototype/full-scope/Statement.olean",
+          "prototype/full-scope/statements/arxiv-2403.09103.lean"
+        ],
+        "started_at_utc": "2026-12-01T22:37:08.824609+00:00",
+        "finished_at_utc": "2026-12-01T22:37:08.880219+00:00",
+        "exit_code": 1
+      },
+      {
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--quiet",
+          "--unit=brauer-fullscope-elaboration-3",
+          "--slice=leanworkflow-f8952ffa841e1be6.slice",
+          "--property=MemoryMax=6G",
+          "--property=MemorySwapMax=0",
+          "--working-directory=/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker",
+          "flock",
+          "-n",
+          "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+          "timeout",
+          "--kill-after=5s",
+          "150s",
+          "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lake",
+          "env",
+          "lean",
+          "-j1",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false",
+          "-o",
+          "prototype/full-scope/Statement.olean",
+          "prototype/full-scope/statements/arxiv-2403.09103.lean"
+        ],
+        "started_at_utc": "2026-12-01T22:38:54.073229+00:00",
+        "finished_at_utc": "2026-12-01T22:38:54.109585+00:00",
+        "exit_code": 1
+      },
+      {
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--quiet",
+          "--unit=brauer-fullscope-elaboration-4",
+          "--slice=leanworkflow-f8952ffa841e1be6.slice",
+          "--property=MemoryMax=6G",
+          "--property=MemorySwapMax=0",
+          "--working-directory=/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker",
+          "flock",
+          "-n",
+          "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+          "timeout",
+          "--kill-after=5s",
+          "150s",
+          "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lake",
+          "env",
+          "lean",
+          "-j1",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false",
+          "-o",
+          "prototype/full-scope/Statement.olean",
+          "prototype/full-scope/statements/arxiv-2403.09103.lean"
+        ],
+        "started_at_utc": "2026-12-01T22:40:10.731811+00:00",
+        "finished_at_utc": "2026-12-01T22:40:10.765786+00:00",
+        "exit_code": 1
+      },
+      {
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--quiet",
+          "--unit=brauer-fullscope-elaboration-5",
+          "--slice=leanworkflow-f8952ffa841e1be6.slice",
+          "--property=MemoryMax=6G",
+          "--property=MemorySwapMax=0",
+          "--working-directory=/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker",
+          "flock",
+          "-n",
+          "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+          "timeout",
+          "--kill-after=5s",
+          "150s",
+          "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lake",
+          "env",
+          "lean",
+          "-j1",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false",
+          "-o",
+          "prototype/full-scope/Statement.olean",
+          "prototype/full-scope/statements/arxiv-2403.09103.lean"
+        ],
+        "started_at_utc": "2026-12-01T22:41:54.462741+00:00",
+        "finished_at_utc": "2026-12-01T22:41:54.506844+00:00",
+        "exit_code": 1
+      },
+      {
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--quiet",
+          "--unit=brauer-fullscope-elaboration-6",
+          "--slice=leanworkflow-f8952ffa841e1be6.slice",
+          "--property=MemoryMax=6G",
+          "--property=MemorySwapMax=0",
+          "--working-directory=/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker",
+          "flock",
+          "-n",
+          "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+          "timeout",
+          "--kill-after=5s",
+          "150s",
+          "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lake",
+          "env",
+          "lean",
+          "-j1",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false",
+          "-o",
+          "prototype/full-scope/Statement.olean",
+          "prototype/full-scope/statements/arxiv-2403.09103.lean"
+        ],
+        "started_at_utc": "2026-12-01T22:46:58.402957+00:00",
+        "finished_at_utc": "2026-12-01T22:46:58.430281+00:00",
+        "exit_code": 1
+      },
+      {
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--quiet",
+          "--unit=brauer-fullscope-elaboration-7",
+          "--slice=leanworkflow-f8952ffa841e1be6.slice",
+          "--property=MemoryMax=6G",
+          "--property=MemorySwapMax=0",
+          "--working-directory=/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker",
+          "flock",
+          "-n",
+          "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+          "timeout",
+          "--kill-after=5s",
+          "150s",
+          "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lake",
+          "env",
+          "lean",
+          "-j1",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false",
+          "-o",
+          "prototype/full-scope/Statement.olean",
+          "prototype/full-scope/statements/arxiv-2403.09103.lean"
+        ],
+        "started_at_utc": "2026-12-01T22:51:07.187819+00:00",
+        "finished_at_utc": "2026-12-01T22:52:38.291322+00:00",
+        "exit_code": 0
+      }
+    ],
+    "resource_limit_bytes": 6442450944,
+    "resource_scope": "Successful elaboration uses the exact shared project slice, 6GiB cap, nonblocking native compiler flock and -j1; busy calls yield before Lean starts.",
+    "errors": [],
+    "warnings": "Unused variables/intro style from exact source terms, plus the expected one main-placeholder warning."
+  },
+  "recursive_audit": {
+    "status": "complete",
+    "log": {
+      "path": "submission/checker/prototype/full-scope/axiom-audit-imported.log",
+      "bytes": 705,
+      "sha256": "c33f7915d9178ef8a02f22cfa4c2f9dabd03cb8a14157ca99ba4919823e856db"
+    },
+    "command": [
+      "systemd-run",
+      "--user",
+      "--wait",
+      "--pipe",
+      "--quiet",
+      "--unit=brauer-fullscope-definition-audit-3",
+      "--slice=leanworkflow-f8952ffa841e1be6.slice",
+      "--property=MemoryMax=6G",
+      "--property=MemorySwapMax=0",
+      "--working-directory=/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker",
+      "--setenv=LEAN_PATH=/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/prototype/full-scope:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/Cli/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/batteries/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/Qq/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/aesop/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/importGraph/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/plausible/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/packages/mathlib/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/.lake/build/lib/lean:/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+      "--setenv=LEAN_SYSROOT=/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1",
+      "flock",
+      "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+      "timeout",
+      "--kill-after=5s",
+      "45s",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+      "-j1",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "prototype/full-scope/AuditImported.lean"
+    ],
+    "exit": {
+      "command": "import-audit-command.json",
+      "exit_code": 0,
+      "nonblocking": false
+    },
+    "diagnostic_source": {
+      "path": "submission/checker/prototype/full-scope/AuditImported.lean",
+      "bytes": 483,
+      "sha256": "38e1bffdedf85db5cd62d535d51676194cf4fb57fd1edde67bf23e67e94f1bd8"
+    },
+    "checks": [
+      {
+        "declaration": "OMA.S_arxiv_2403_09103.SymmetricInvolutiveFrobeniusData",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "OMA.S_arxiv_2403_09103.AffineFrobeniusBrauerPresentation",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "OMA.S_arxiv_2403_09103.homOperations",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "OMA.S_arxiv_2403_09103.hasLinearStructure",
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "OMA.S_arxiv_2403_09103.isBasis",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "OMA.S_arxiv_2403_09103.Conjecture44",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "OMA.S_arxiv_2403_09103.main",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ],
+    "resource_scope": "Diagnostic command uses the exact resulting full-scope 4.33 artifact within leanworkflow-f8952ffa841e1be6.slice, MemoryMax=6GiB, shared nonblocking compiler flock and -j1. Check status/exit for actual completion; busy-lock attempts yield before starting Lean.",
+    "interpretation": "Definitions must use only propext, Classical.choice, Quot.sound. main must include the registration placeholder and is not proof evidence."
+  },
+  "resource_observation": {
+    "path": "submission/checker/prototype/full-scope/resource-observation.txt",
+    "bytes": 206,
+    "sha256": "00c86ff23cf64313cb5b746afa9939198b4cd339c9a55631081c94a8c651c812"
+  },
+  "fresh_source_first_review": [
+    {
+      "path": "docs/research/submission-statement-full-scope-independent-review.md",
+      "bytes": 10929,
+      "sha256": "5d4025d0071f4806e430804b58facad34180fcff25d2a9b43cde83ef5e8a73e9"
+    },
+    {
+      "path": "docs/research/submission-statement-full-scope-independent-review.json",
+      "bytes": 4264,
+      "sha256": "407e57832038a1d8f7efb0c95c3a4676dbfc0b4a9c59e3bc6ef804377e1b8eae"
+    }
+  ],
+  "direct_mathlib_dependencies": [
+    {
+      "module": "Mathlib.Algebra.Algebra.Bilinear",
+      "source": {
+        "path": "submission/checker/.lake/packages/mathlib/Mathlib/Algebra/Algebra/Bilinear.lean",
+        "bytes": 6684,
+        "sha256": "9944855bcaf12e77cb47a68d27eb69b99d5756277b8ada04cafe8a16d96c9af4"
+      },
+      "cached_artifact": {
+        "path": "submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Bilinear.olean",
+        "bytes": 371912,
+        "sha256": "ce968ae6ac1c27597dc1f178b9da9612777fbbdf22147a303418e40d55a5a1ff"
+      }
+    },
+    {
+      "module": "Mathlib.Algebra.DirectSum.Module",
+      "source": {
+        "path": "submission/checker/.lake/packages/mathlib/Mathlib/Algebra/DirectSum/Module.lean",
+        "bytes": 24374,
+        "sha256": "e748191414e93fa9f31301ac03846fa3a01422eb484154a866b1589ff97f010c"
+      },
+      "cached_artifact": {
+        "path": "submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/DirectSum/Module.olean",
+        "bytes": 791488,
+        "sha256": "8f0eaca49346fe4bcb05aa284d1ceddfc78e63a3dc64b289deaa23fb92127bc5"
+      }
+    },
+    {
+      "module": "Mathlib.Algebra.GradedMonoid",
+      "source": {
+        "path": "submission/checker/.lake/packages/mathlib/Mathlib/Algebra/GradedMonoid.lean",
+        "bytes": 25851,
+        "sha256": "2b04306117986c837a8bfaa0330259f00fa649d58ff671f1419e2fa152a3c66f"
+      },
+      "cached_artifact": {
+        "path": "submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/GradedMonoid.olean",
+        "bytes": 717264,
+        "sha256": "8662b1e522c857ce4ba1fcb3197d912e0669513637335613bd303ea5340e1b48"
+      }
+    },
+    {
+      "module": "Mathlib.Algebra.Ring.Parity",
+      "source": {
+        "path": "submission/checker/.lake/packages/mathlib/Mathlib/Algebra/Ring/Parity.lean",
+        "bytes": 15574,
+        "sha256": "c710e4b51d5ffc9df4e2cc16bad357ab152b1ae5ff05e8fb68a1e3812e6a3b68"
+      },
+      "cached_artifact": {
+        "path": "submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Ring/Parity.olean",
+        "bytes": 177896,
+        "sha256": "49b9a8225d2cfc69c4717c88673c87b7fc8c6d70f22c999101cc6a633c5fd7c7"
+      }
+    },
+    {
+      "module": "Mathlib.Data.Fintype.Sigma",
+      "source": {
+        "path": "submission/checker/.lake/packages/mathlib/Mathlib/Data/Fintype/Sigma.lean",
+        "bytes": 1504,
+        "sha256": "dbf8a3d3c567c2c63c51c166e27c3e89875f40118b51843cf1e9965b53ac82aa"
+      },
+      "cached_artifact": {
+        "path": "submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/Sigma.olean",
+        "bytes": 34880,
+        "sha256": "48dcd08eba9701b9c4c89a64d5527183105f36af1c1541df02d476c546aa0474"
+      }
+    },
+    {
+      "module": "Mathlib.Data.Finset.Dedup",
+      "source": {
+        "path": "submission/checker/.lake/packages/mathlib/Mathlib/Data/Finset/Dedup.lean",
+        "bytes": 5934,
+        "sha256": "c8cd09e68f014b981b789789b30b9c1f9b5e12a3d6babcca5866e7e2a8036f0f"
+      },
+      "cached_artifact": {
+        "path": "submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Dedup.olean",
+        "bytes": 62992,
+        "sha256": "0a30ba3fad8ed5eec394de8c390ebc9aac7573d0211588da0efe2750401a31ee"
+      }
+    },
+    {
+      "module": "Mathlib.Data.Multiset.Basic",
+      "source": {
+        "path": "submission/checker/.lake/packages/mathlib/Mathlib/Data/Multiset/Basic.lean",
+        "bytes": 6203,
+        "sha256": "a2be01e9001e2b935c72e96a8eaf35face44375893c8b3d7456a8884dce8a1cf"
+      },
+      "cached_artifact": {
+        "path": "submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Multiset/Basic.olean",
+        "bytes": 92760,
+        "sha256": "8469887331437a983644df63510ab7268854f31a9f893e99f3148e77fad708a9"
+      }
+    },
+    {
+      "module": "Mathlib.Data.W.Basic",
+      "source": {
+        "path": "submission/checker/.lake/packages/mathlib/Mathlib/Data/W/Basic.lean",
+        "bytes": 7087,
+        "sha256": "c7651f163f1125668a31a74a119e6ccf947ac4a9162e3c756b4ec6a94938b491"
+      },
+      "cached_artifact": {
+        "path": "submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/W/Basic.olean",
+        "bytes": 167440,
+        "sha256": "eeb7afe4347e315b91fb3e0c62d7cea0d5cfa6eea165f0001d54798c3caba8ad"
+      }
+    },
+    {
+      "module": "Mathlib.Data.ZMod.Basic",
+      "source": {
+        "path": "submission/checker/.lake/packages/mathlib/Mathlib/Data/ZMod/Basic.lean",
+        "bytes": 49148,
+        "sha256": "c910cf5089e3f961c495763c0a6c9609bcb8033f500faa1e7e4f0666f7eb5f99"
+      },
+      "cached_artifact": {
+        "path": "submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.olean",
+        "bytes": 492264,
+        "sha256": "08fcfca016098813513f9728b64fa56c05747b1fd4721309a1e654345c8c7a9d"
+      }
+    },
+    {
+      "module": "Mathlib.LinearAlgebra.BilinearForm.Properties",
+      "source": {
+        "path": "submission/checker/.lake/packages/mathlib/Mathlib/LinearAlgebra/BilinearForm/Properties.lean",
+        "bytes": 19419,
+        "sha256": "ee248bb19f48210eed364dd2788568774446d97755c8c6ee4cf27ff6152629af"
+      },
+      "cached_artifact": {
+        "path": "submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/BilinearForm/Properties.olean",
+        "bytes": 363384,
+        "sha256": "751c0803279d99014ff304f560976803c067bcca96f2dc8a023106749c4522c1"
+      }
+    },
+    {
+      "module": "Mathlib.LinearAlgebra.Dimension.Free",
+      "source": {
+        "path": "submission/checker/.lake/packages/mathlib/Mathlib/LinearAlgebra/Dimension/Free.lean",
+        "bytes": 19360,
+        "sha256": "b397ec5589984e2705973863705657bcbd82f4c9826670b3b1bf878cd795970a"
+      },
+      "cached_artifact": {
+        "path": "submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.olean",
+        "bytes": 226536,
+        "sha256": "71a7e68b3fde98993d5516afd0f3563320ede2dd24659bdaa8507ac2480f54d2"
+      }
+    },
+    {
+      "module": "Mathlib.LinearAlgebra.Dual.Basis",
+      "source": {
+        "path": "submission/checker/.lake/packages/mathlib/Mathlib/LinearAlgebra/Dual/Basis.lean",
+        "bytes": 11179,
+        "sha256": "fe764092ff649ade619c62e8227d4695f35e141145781d59f31f4e097b8bb40e"
+      },
+      "cached_artifact": {
+        "path": "submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dual/Basis.olean",
+        "bytes": 338776,
+        "sha256": "ffe0966e7109af989bc19de80110c12f7107c4f9eeadcaeaace368b9e271f2b9"
+      }
+    },
+    {
+      "module": "Mathlib.LinearAlgebra.Eigenspace.Basic",
+      "source": {
+        "path": "submission/checker/.lake/packages/mathlib/Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
+        "bytes": 44568,
+        "sha256": "35b37f40517c1ad2038fbfeb26887ecaa801d2e16d886d856074935a5904bd33"
+      },
+      "cached_artifact": {
+        "path": "submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Eigenspace/Basic.olean",
+        "bytes": 385296,
+        "sha256": "0a74d78ce0a0e87313c8c433ef26cb26019d1e84d4d72e58acad661f04e53fe5"
+      }
+    },
+    {
+      "module": "Mathlib.LinearAlgebra.LinearIndependent.Defs",
+      "source": {
+        "path": "submission/checker/.lake/packages/mathlib/Mathlib/LinearAlgebra/LinearIndependent/Defs.lean",
+        "bytes": 43235,
+        "sha256": "a52ccf21d86a16e690674f4a978da5a2a531f602c659d661c7d21586bb9994d1"
+      },
+      "cached_artifact": {
+        "path": "submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/LinearIndependent/Defs.olean",
+        "bytes": 423856,
+        "sha256": "1be891aed1802b88043b497d64a6d9324d8e0d5adca1fb64aec6c0a75e944c3d"
+      }
+    },
+    {
+      "module": "Mathlib.RingTheory.Finiteness.Defs",
+      "source": {
+        "path": "submission/checker/.lake/packages/mathlib/Mathlib/RingTheory/Finiteness/Defs.lean",
+        "bytes": 6392,
+        "sha256": "a9cf62b9d655a6d2cbed10626815b89f557059d3e5069f726d331011c965b96a"
+      },
+      "cached_artifact": {
+        "path": "submission/checker/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Finiteness/Defs.olean",
+        "bytes": 63712,
+        "sha256": "4776c884b264c99ba2639c2cd0121214fba0b34c889e925a35a43f437d434184"
+      }
+    }
+  ],
+  "clean_cache_provenance_read": [
+    "docs/provenance/checker-cache-source-status.json",
+    "docs/provenance/checker-clean-workspaces.json",
+    "docs/provenance/official-checker-workspace.json"
+  ],
+  "upstream_built": false,
+  "network_installs": false,
+  "native_state_changed": false,
+  "publication_or_pr": false,
+  "remaining_connections": [
+    "Independent/human registration source review, especially certified representative parameterization",
+    "Same-given-family native image-set specialization connection; no canonical matching normalization is assumed",
+    "Exact concrete counterexample source port and disproof under checker version",
+    "Real official catalogue/checker validation and statement-review acceptance"
+  ]
+}

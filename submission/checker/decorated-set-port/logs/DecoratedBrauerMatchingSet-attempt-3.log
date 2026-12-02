@@ -1,0 +1,45 @@
+BrauerCounterexample/DecoratedBrauerMatchingSet.lean:36:5: warning: Variable name `plusHomogeneous` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _plusHomogeneous
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedBrauerMatchingSet.lean:37:5: warning: Variable name `minusHomogeneous` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _minusHomogeneous
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedBrauerMatchingSet.lean:130:6: warning: Variable name `marks` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _marks
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedBrauerMatchingSet.lean:246:2: warning: Try this: intro Eigenspace BPlus BMinus plusHomogeneous minusHomogeneous r s Endpoint Matching StringOf component bottom
+  top Move Tile inputWires outputWires beforeTile afterTile connects bendOn crossingOf allowedTile NormalWord Label
+  labelValue Mark Bubble isCup isCap InBand Representative Cut Fits Decorations atCut withoutBubbles Diagram renderIn P
+  typeOf Hom identity cup cap cross dot token stack tensor evaluate representative
+	Command being timed: "flock -w 600 -E 75 /run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock timeout --signal=TERM --kill-after=5s 240s /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean -j1 -o out/BrauerCounterexample/DecoratedBrauerMatchingSet.olean BrauerCounterexample/DecoratedBrauerMatchingSet.lean"
+	User time (seconds): 184.48
+	System time (seconds): 10.14
+	Percent of CPU this job got: 86%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:45.37
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4576564
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 23795
+	Minor (reclaiming a frame) page faults: 2255292
+	Voluntary context switches: 43302
+	Involuntary context switches: 1958
+	Swaps: 0
+	File system inputs: 5401096
+	File system outputs: 58320
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

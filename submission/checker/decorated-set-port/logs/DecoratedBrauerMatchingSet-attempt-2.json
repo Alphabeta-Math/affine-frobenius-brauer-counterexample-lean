@@ -1,0 +1,32 @@
+{
+  "target": "DecoratedBrauerMatchingSet",
+  "source_sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "/usr/bin/time",
+    "-v",
+    "flock",
+    "-n",
+    "-E",
+    "75",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=5s",
+    "240s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-j1",
+    "-o",
+    "out/BrauerCounterexample/DecoratedBrauerMatchingSet.olean",
+    "BrauerCounterexample/DecoratedBrauerMatchingSet.lean"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/decorated-set-port",
+  "exit_code": 75,
+  "elapsed_wall_seconds": 0.03156757354736328,
+  "log": "logs/DecoratedBrauerMatchingSet-attempt-2.log",
+  "no_lean_compiler_started_if_exit75": true
+}

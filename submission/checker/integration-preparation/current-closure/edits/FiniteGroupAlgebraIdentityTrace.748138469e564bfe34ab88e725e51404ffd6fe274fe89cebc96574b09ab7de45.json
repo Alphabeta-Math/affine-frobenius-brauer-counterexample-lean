@@ -1,0 +1,13 @@
+{"setup": [],
+ "kinds": [],
+ "expansions": [],
+ "edits":
+ [{"text": "",
+   "stop": 130,
+   "start": 98,
+   "reason": "removed global numeric option; localized on every declaration"},
+  {"text": "set_option maxHeartbeats 2000000 in\n",
+   "stop": 132,
+   "start": 132,
+   "reason": "localized original numeric option"}],
+ "counts": []}

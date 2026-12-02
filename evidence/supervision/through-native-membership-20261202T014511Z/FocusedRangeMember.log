@@ -1,0 +1,68 @@
+STAGE member imports complete
+STAGE native member type
+STAGE native certificate and generic calc
+STAGE renderer bridge connected
+STAGE native range membership projected
+FocusedRangeMember.lean:124:6: warning: Variable name `marks` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _marks
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FocusedRangeMember.lean:130:6: warning: Variable name `withoutBubbles` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _withoutBubbles
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FocusedRangeMember.lean:222:6: warning: Variable name `evaluate` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _evaluate
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FocusedRangeMember.lean:231:5: warning: Variable name `partnerBottom` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _partnerBottom
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FocusedRangeMember.lean:231:33: warning: Variable name `partnerTop` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _partnerTop
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FocusedRangeMember.lean:241:6: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FocusedRangeMember.lean:252:2: warning: Unused tactic linter: `run_tac
+  liftM (IO.eprintln "STAGE native member type")` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FocusedRangeMember.lean:270:2: warning: Unused tactic linter: `run_tac
+  liftM (IO.eprintln "STAGE native certificate and generic calc")` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FocusedRangeMember.lean:278:2: warning: Unused tactic linter: `run_tac
+  liftM (IO.eprintln "STAGE renderer bridge connected")` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FocusedRangeMember.lean:280:2: warning: Unused tactic linter: `run_tac
+  liftM (IO.eprintln "STAGE native range membership projected")` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FocusedRangeMember.lean:253:2: warning: Try this: intro K A instField instRing instAlg F JPlus JMinus Eigenspace BPlus BMinus plusHomogeneous minusHomogeneous r
+  s Endpoint Matching StringOf component bottom top Move Tile inputWires outputWires beforeTile afterTile connects
+  bendOn crossingOf allowedTile NormalWord Label labelValue Mark Bubble isCup isCap InBand Representative Cut Fits
+  Decorations atCut withoutBubbles Diagram renderIn P typeOf Hom identity cup cap cross dot token stack tensor evaluate
+  constructD givenRepresentative result representative m partnerBottom partnerTop emptyWord bottomEq topEq iOne iA
+  evenZero marks bubble cut fits d mark closure flat
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+'_private.FocusedRangeMember.0.ThroughStringWitness.nativeThroughMember' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

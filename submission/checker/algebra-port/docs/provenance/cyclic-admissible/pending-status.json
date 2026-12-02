@@ -1,0 +1,22 @@
+{
+  "status": "prepared; first nonblocking attempt yielded before Lean",
+  "source_sha256": "619ebbc11f504b0a23dc524166552c739b50afc1170597d3074d0bacb737460e",
+  "planned_command": "commands/RightCyclicAdmissible.json",
+  "bound_seconds": 180,
+  "export_requested": false,
+  "native_verified_inputs": [
+    "CyclicTokenClosure",
+    "AdmissibleUndottedBubbleVanishes"
+  ],
+  "Right_prior_source_kernel_RootAX_check": "right-token-closure-source-check-receipt.json",
+  "checker_credit": false,
+  "imports_for_inlined_Right_and_Cyclic_removed": true,
+  "source_api_edits": [],
+  "queue": "Explicitly yielded current wave to root-authorized Quantum phased renderer helper120; then ready Brauer short tooling and this combined180, native priority throughout.",
+  "latest_probe": {
+    "exit_code": 75,
+    "elapsed_wall_seconds": 0.025,
+    "compiler_launched": false,
+    "record": "logs/RightCyclicAdmissible-attempt-1.json"
+  }
+}

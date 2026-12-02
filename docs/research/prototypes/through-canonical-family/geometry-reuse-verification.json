@@ -1,0 +1,16 @@
+[
+  {
+    "declaration": "completeThroughStringFamily",
+    "exact_source_equal": true,
+    "whitespace_equal": true,
+    "geometry_fragment_sha256": "4cd50e231226b6592efee32d2e1572c33865c2575f84b69046f315e9eb611a19",
+    "candidate_fragment_sha256": "4cd50e231226b6592efee32d2e1572c33865c2575f84b69046f315e9eb611a19"
+  },
+  {
+    "declaration": "native_word_empty",
+    "exact_source_equal": true,
+    "whitespace_equal": true,
+    "geometry_fragment_sha256": "ca9f42c0667d1080e0041ef74da1c6fb1735f0af70427e8d83fff6db8a8df438",
+    "candidate_fragment_sha256": "ca9f42c0667d1080e0041ef74da1c6fb1735f0af70427e8d83fff6db8a8df438"
+  }
+]

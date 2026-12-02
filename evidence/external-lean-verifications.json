@@ -55,5 +55,30 @@
         "verificationUrl": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/b79466287cd5dae6cd03293ff11aa8d2b8848d19/docs/research/prototypes/presented-core-receipt.json"
       }
     ]
+  },
+  "DecoratedThroughStringWithZeroBubble": {
+    "status": "Optional generic evaluator of the exact source renderIn program compiled/exported and recursively audited; actual native specialization and endpoint still pending",
+    "localIntegration": "Reuse genericSourceThroughRenderer in docs/research/prototypes/through-renderer/GenericRendererOnly.lean (minimal Frobenius/eigenspace/multiset imports, no P/D constants in its evaluator proof). It evaluates the exact source program with abstract H/eight operations and explicit geometric inputs, including the corrected generic identity transport. Preserve the existing verified geometry and vertical-composite laws. The actual D renderer certificate must still be connected by a checked specialization; do not assume an evaluation relation, replace the actual quotient, or grant membership/full-Through credit from this helper alone. The separate actual-native bridge is being checked by the supervisor assistant. Strip diagnostic IO/AX commands only in consuming support, then compile/audit the consuming proof.",
+    "sources": [
+      {
+        "declaration": "genericSourceThroughRenderer",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "ff8d2a8894fd84dfb20c5e7eb387901a3252042f",
+        "sourceUrl": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/ff8d2a8894fd84dfb20c5e7eb387901a3252042f/docs/research/prototypes/through-renderer/GenericRendererOnly.lean",
+        "verificationUrl": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/ff8d2a8894fd84dfb20c5e7eb387901a3252042f/docs/research/prototypes/through-renderer/generic-checked-receipt.json"
+      }
+    ],
+    "receipt": "docs/research/prototypes/through-renderer/generic-checked-receipt.json",
+    "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+    "sourceSha256": "e6cd3773630321dc691201c54a89fa912d453c88a53a12e35c530396076fce06",
+    "oleanSha256": "ca93a8f96443580d3c5d0dbb48c64cf3d2b8001589024d6bd99338cd0c8ccef4",
+    "supervisoryGuidance": {
+      "recorded_at_utc": "2026-12-02T02:28:41.592817+00:00",
+      "status": "Source-only proposed adaptation, not a verified endpoint or extra hypothesis",
+      "retained_native_helper_directory": "evidence/agent-work/proof-main-cb1b637d-6657-4952-9727-4e8c2ca383b3",
+      "observed_progress": "WitnessPrefix.olean was exported and WitnessPrefix.log prints standard-three axioms for ThroughStringWitness.decorated_vertical and evaluate_vertical. The full concrete endpoint remains unverified. CheckConcreteArguments reached inferType of the actual membership proof then timed out comparing its type with the concrete goal.",
+      "proposed_local_route": "After introducing ONLY the two initial let binders representativeFamilyType and witnessStatement, prove a local generic witnessFactory returning THIS SAME local witnessStatement K A F degreeZero purelyEven positive negative a. Keep K, A, and all dictionaries abstract while proving it from the checked generic helpers / assemble_witness. Only then introduce G/A/data and the concrete S3 data and apply witnessFactory. This shares the identical local predicate head in the concrete target and inferred proof, and may avoid expanding the anonymous decorated-set type at C[S3]. Ordinary local proof decomposition only: no new plan ID, statement, axiom, membership premise, or category substitution. The factory itself must compile/audit; this is unmeasured guidance.",
+      "compiler_budget": "A timeout around check.sh also counts shared-slot waiting. Give the final bounded check a budget AFTER acquiring the compiler slot so lock wait is not mistaken for failed proof elaboration. Keep one compiler and normal native checks."
+    }
   }
 }

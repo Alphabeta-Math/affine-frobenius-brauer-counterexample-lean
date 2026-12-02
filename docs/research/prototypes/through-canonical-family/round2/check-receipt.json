@@ -1,0 +1,43 @@
+{
+  "scope": "focused whole-Through canonical representative-family prototype only; no native proof credit or site acceptance",
+  "status": "not completed/failed; no proof success claimed",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "/usr/bin/time",
+    "-v",
+    "flock",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=5s",
+    "120s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+    "-j1",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round2/EndpointCanonicalDiagnostic.lean"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-canonical-family/round2",
+  "LEAN_PATH": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/Cli/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/batteries/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/Qq/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/aesop/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/importGraph/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/plausible/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/mathlib/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/.lake/build/lib/lean:/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/lib/lean",
+  "source_inputs_sha256": {
+    "EndpointCanonicalDiagnostic.lean": "af3d6c2c59fb64fbe640f9f989868abef7e2ec139472885b7b9e86f7cd0ad19b",
+    "EndpointCanonical.lean": "afe4564b262e84c2c6992ec28ca8ed3fbf61a17119ea9954a46d488787fc1132",
+    "EndpointClearR.baseline.lean": "69284af2fd45c9c2c2fabddabfb0ac017c6061721fe777639d230df14f807843",
+    "source-binding.json": "dddba991340ab0d27a7988e47fdaa01ba6a1ca7cdc573700683e56b6a868a066",
+    "native-lean-path.txt": "9b741a4072650eb74d6b164eec84c3187e1469eaa55110281d14ca3e390dc240"
+  },
+  "blocking_authorization": "root primary two-sided canonical equality repair; one native120 after current Counter/Brauer wave",
+  "timeout_seconds_after_shared_lock_acquisition": 120,
+  "shared_slice": "leanworkflow-f8952ffa841e1be6.slice (6GiB)",
+  "exit_code": 124,
+  "total_wall_seconds_including_lock_wait": 217.01970744132996,
+  "last_phase": "family proof introduced",
+  "recursive_axioms": [],
+  "recursive_std3_audit_pass": false,
+  "log_sha256": "258ad89117563a780c03ba6ec562cc44dc3e459403b9e8dfbdb60901ce32552c",
+  "source_binding_sha256": "dddba991340ab0d27a7988e47fdaa01ba6a1ca7cdc573700683e56b6a868a066",
+  "worker_or_native_state_changed": false,
+  "site_meta_removal_claimed": false
+}

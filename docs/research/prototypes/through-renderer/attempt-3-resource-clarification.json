@@ -1,0 +1,10 @@
+{
+  "scope": "Correction based on root direct process observation; no new check",
+  "root_observed_at_utc": "2026-12-02T00:33:29Z",
+  "actual_Lean_pid": 356742,
+  "actual_Lean_elapsed": "1:44",
+  "actual_Lean_CPU": "1:44",
+  "actual_Lean_RSS_GiB": 2.89,
+  "child_gone_observed_at_utc": "2026-12-02T00:34:46Z",
+  "interpretation": "Actual source did run CPU. Outer time wrapper rusage is not reliable evidence about grandchild CPU; no nested-lock or pre-elaboration stall established. Attempt3 remains timeout124, no diagnostics/artifact/AX."
+}

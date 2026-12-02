@@ -1,0 +1,10 @@
+{
+  "status": "source-only prepared; child NOT launched; no proof/native credit",
+  "candidate_path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-final-closure/GenericWitnessFactoryTail.lean",
+  "candidate_sha256": "28210b551733514d0c6e024cc860a82c4b27624250af4de416a1ab1e2201cebb",
+  "candidate_binding_sha256": "0b66ca2247d5da725f39a08267bbc6f5b1ac81b9b3170ed377ed3880b6a26e14",
+  "gdb_script_sha256": "c5413b5789caf1a2303ce0a6910e37d0442409084307e22ce14887a6c375a3b4",
+  "method": "GDB launches Lean child; watches unchanged factory concrete-assigned output; interrupts, samples highestCPU worker and allthreads bt20, then kills only its child. Hard180s after sharedlock.",
+  "skip_if_native_through_credited": true,
+  "current_task_gate": "Wait positive bridge actual outcome, then recheck native Through; do not launch while nativeclosing verified."
+}

@@ -1,0 +1,8 @@
+{
+  "read_utc": "2026-12-02T02:36:00.154289+00:00",
+  "state_file_sha256": "0b2252f8430d63cefaecad38901ac20896348df1c3b3950c0546c5a863efc3ac",
+  "proved": {
+    "DecoratedBrauerMatchingSet": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a"
+  },
+  "read_only": true
+}

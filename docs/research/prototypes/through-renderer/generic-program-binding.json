@@ -1,0 +1,10 @@
+{
+  "status": "Historical paired prototype attempts3/4 timed out; exact program identity only, no completed native specialization",
+  "accepted_D_type_sha256": "0d987a8a9a2456397bdc1e3a44b5d846e8f29a60060054fe2b48b4f94490c71a",
+  "source_sha256": "46aa038c8dcdff58cb4c035a93f3d329ed34b9812c5f714940645a344b481dab",
+  "renderIn_program_sha256": "97b689fa6cf3870115670f07b4699e28c8dbd837b4a9b6ecc0b4516acfe1f344",
+  "identical_program_occurrences_in_helper_file": 2,
+  "program_range": "exact accepted renderIn body under same generic eight-operation interface; r=s1 surrounding binder specialization; native certificate connection separate",
+  "attempt_snapshots": "GenericThroughRenderer-attempt-*.source.lean",
+  "native_state_unchanged": true
+}

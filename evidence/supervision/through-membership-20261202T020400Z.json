@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-02T02:04:00.537974+00:00",
+  "native_proved_count": 13,
+  "plan_count": 15,
+  "graph_verified": false,
+  "endpoint": "DecoratedThroughStringWithZeroBubble",
+  "source_workspace": "/tmp/lean-agent-hvbdiH",
+  "observations": [
+    "Current main is producing staged witness/assembly proofs; source file names alone grant no proof credit.",
+    "AssembledCheck log reaches renderer equality, membership certificate and both assembly branches, then reports malformed generated final tail (unknown identifier apply / unexpected let). Its printed sorryAx is from this failed check and is not accepted.",
+    "Main has subsequently written corrected EndpointFinal and proposal files and is checking WitnessPrefix. No original-article mathematical defect beyond the recorded Conjecture 4.4 counterexample is inferred."
+  ],
+  "publication": "withheld pending native full Step4 and final audits",
+  "native_credit_changed": false,
+  "observed_files_sha256": {
+    "/tmp/lean-agent-hvbdiH/AssembledCheck.log": "d717ce56651aef8569c5d8d844bc5b1345f71e8ca868a03a2fc08416bcb5550f",
+    "/tmp/lean-agent-hvbdiH/WitnessPrefix.lean": "04aca689c3fc6159c6c6b26c6aeecb445f0bc819a5c89785de40f6628d9d38b5",
+    "/tmp/lean-agent-hvbdiH/EndpointFinal.lean": "f3a1fdff81e96937031c925bbe0f2e877d4d48d634ea01aa82200729d5c6bdf7"
+  }
+}

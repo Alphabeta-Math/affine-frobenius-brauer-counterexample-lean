@@ -1,0 +1,10 @@
+{
+  "status": "PREPARED_NOT_COMPILED",
+  "connection_source_path": "submission/checker/syntax-normalization/Connection.lean",
+  "connection_source_sha256": "9c4f2e7e70d2a0c83b6de56742813f2d549adadbbcd0d794f4a427083b9a77bb",
+  "connection_source_snapshot": "docs/provenance/cyclic-admissible/normalized-generation-snapshot/RightTokenClosure-Connection.lean",
+  "candidate_source": "development/NormalizedRightCyclicAdmissibleResultImmediateAXGuards.lean",
+  "candidate_source_sha256": "21ee3b5c10aadbe2167e82ef14f4a3d8825c466fc59cc01e061cacd8db1ad37d",
+  "delta_to_previous_prepared_candidate": "Inline existing two exact accepted Right type/value guard examples, removing its redundant import; add before/after phase markers. No existing declaration statement or proof edited.",
+  "compiler_ran": false
+}

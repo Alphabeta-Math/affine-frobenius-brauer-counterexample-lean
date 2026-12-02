@@ -1,0 +1,6 @@
+{
+  "endpoint_type_whitespace_equal_to_accepted_translation": true,
+  "native_and_port_public_declarations_byte_identical": true,
+  "whole_port_source_equals_native_after_one_required_conditional_name_substitution": true,
+  "accepted_value_equals_port_modulo_whitespace_and_one_outer_parenthesis_pair": true
+}

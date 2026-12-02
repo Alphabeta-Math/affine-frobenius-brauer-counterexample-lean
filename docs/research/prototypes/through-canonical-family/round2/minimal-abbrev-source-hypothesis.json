@@ -1,0 +1,8 @@
+{
+  "status": "source-only uncompiled hypothesis; no compiler queued",
+  "change": "private type-returning wrapper def to abbrev, identical body I; public endpoint unchanged",
+  "reason": "Expose I before possible comparison of ignored Output/constructor arguments. Full round2 stopped during canonical alias or change-to-alias; this mechanism has not been measured.",
+  "source_sha256": "bd6b06dd588571406e35b59b81f0b5d3e3437c3ba714ad46b9321c2a2da4ca13",
+  "no_native_state_worker_edits": true,
+  "no_proof_or_axiom_credit": true
+}
