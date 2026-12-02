@@ -1,0 +1,41 @@
+{
+  "status": "prepared source only; complete checker-version kernel/Std3 audit PENDING",
+  "native_source_sha256": "79b700d31bae104f8a40e43c89084bbd7ef9e5c9ef1da43b1abed997251cc805",
+  "core_source_sha256": "0249a668029a802b92fa35ede1873280e18c900be58ebf8308a952702cd31d52",
+  "policy_source_sha256": "15c66030ed9dac27dafb6fa74e12b29f698cf250f443d4b1d1804eac5a54de8d",
+  "policy_source_path": "submission/checker/integration-preparation/current-closure/unverified-through/Through79b.pure-applications.policy-draft.lean",
+  "removed_commands": [
+    {
+      "text": "import BrauerCounterexample.AdmissibleUndottedBubbleVanishes\n",
+      "reason": "unused source import; exact compiled native dependency closure audit PASS"
+    },
+    {
+      "text": "set_option maxHeartbeats 2000000\n",
+      "reason": "replace global heartbeat limit by declaration-local limits"
+    },
+    {
+      "text": "set_option Elab.async false\n",
+      "reason": "development scheduling option absent from proof support"
+    },
+    {
+      "text": "attribute [local irreducible] _root_.AffineFrobeniusBrauerPresentation\n  _root_.RightTokenClosure _root_.DecoratedBrauerMatchingSet\n",
+      "reason": "remove local irreducibility attribute; complete elaboration recheck required"
+    }
+  ],
+  "declarations_inventoried": 30,
+  "new_declaration_local_heartbeat_limits": 29,
+  "original_declaration_local_4M_limit_retained": true,
+  "public_endpoint_statement_byte_identical": true,
+  "official_policy_pattern_scan_passed": true,
+  "official_full_lint_claimed": false,
+  "local_irreducibility_removed_requires_reelaboration": true,
+  "kernel_checked": false,
+  "source_imports_are_development_support_only": true,
+  "final_site_source_emitted": false,
+  "native_state_or_canonical_source_changed": false,
+  "unused_Admissible_import_omission_native_audit": {
+    "path": "evidence/proof-closure-audit/receipt.json",
+    "sha256": "b095829f95de3fd3dc94d346759cce8e7d64b95b66d47f6ddfd4b6e40ec4be58",
+    "native_scope_unchanged": true
+  }
+}

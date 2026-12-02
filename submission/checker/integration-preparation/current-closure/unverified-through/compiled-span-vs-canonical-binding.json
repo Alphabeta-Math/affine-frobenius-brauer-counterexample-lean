@@ -1,0 +1,22 @@
+{
+  "status": "compiled-span source/artifact evidence frozen; canonical engine credit still separate",
+  "source_sha256": "4bcb604919781b8827567ce8bd93e095cc1e09bf70d328fe09f3852f22df3647",
+  "artifact_path": "evidence/agent-work/proof-main-cb7911a0-1ff6-451b-a9f9-5962c5e92401/symbolic/BrauerCounterexample/DecoratedThroughStringWithZeroBubble.olean",
+  "artifact_sha256": "66ca96567b18eb346852e7c59fb2ff226e6b013b353ac12c0c5e4c7349777fad",
+  "log_sha256": "04f40d98b0a883da2166c3f5944a6f1f0edd5af8843018ab3f648fd2dee36ea8",
+  "public_accepted_type_full_prefix_and_terminal_delimiter_equal": {
+    "compiled_span": true,
+    "canonical": true
+  },
+  "canonical_sha256": "79b700d31bae104f8a40e43c89084bbd7ef9e5c9ef1da43b1abed997251cc805",
+  "source_equal_ignoring_whitespace": true,
+  "source_level_code_refs_excluding_comments_imports": {
+    "AdmissibleUndottedBubbleVanishes": 0,
+    "CyclicTokenClosure": 1,
+    "RegularInductionGroupDotAndInverseBend": 0
+  },
+  "compiled_proof_constant_dependencies_audited_here": false,
+  "root_log_confirms_export_and_fresh_import_std3": true,
+  "native_credit_claimed_here": false,
+  "worker_or_state_edits": false
+}

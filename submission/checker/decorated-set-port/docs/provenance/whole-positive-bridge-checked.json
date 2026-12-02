@@ -1,0 +1,54 @@
+{
+  "status": "actual full native-positive/public-positive equality compiled/exported and inline recursive AX PASS",
+  "scope": "whole reviewed Type0 positive family; no native/official proof credit; no disproof imported or publicmain used",
+  "declarations": [
+    {
+      "name": "NativeConjecture44",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "nativeConjecture44_eq_public",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "proof_method": "rfl on exact accepted Refutation positive prefix using actualD output set vs full-scope public Conjecture44.{0,0,0,0}",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "inputs": "docs/provenance/bridge-inputs.json",
+  "command_receipt": "logs/StatementRangeBridge-attempt-1.json",
+  "files": [
+    {
+      "path": "StatementRangeBridge.lean",
+      "bytes": 4084,
+      "sha256": "fcb130214707a602727d706c7b74473799beddb5f8bee8a4c4b238001f816c56"
+    },
+    {
+      "path": "out/StatementRangeBridge.olean",
+      "bytes": 14778768,
+      "sha256": "f4e0d0d1e765b5f4c540a98711b3ed8737fa0379edacb76296cf4067a95da4d4"
+    },
+    {
+      "path": "logs/StatementRangeBridge-attempt-1.log",
+      "bytes": 1519,
+      "sha256": "9eb05ff2fe16ddb717d91f7deab4298e85279b17828fda0ceff4455f82642f72"
+    },
+    {
+      "path": "logs/StatementRangeBridge-attempt-1.json",
+      "bytes": 994,
+      "sha256": "b9afd702d8877fb6141b42a3f84fb7b4c278448b646cdc0d16cc2034dfc3c288"
+    },
+    {
+      "path": "docs/provenance/bridge-actual-authorization.json",
+      "bytes": 1181,
+      "sha256": "053f7375e09aa7237537f21b415be7466d911c3ae8d94c7b85f5bc7584d4a985"
+    }
+  ]
+}

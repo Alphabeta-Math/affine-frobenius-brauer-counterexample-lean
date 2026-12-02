@@ -40,11 +40,11 @@ graph TD
   ComplexS3GroupAlgebraData --> AdmissibleUndottedBubbleVanishes
   DecoratedThroughStringWithZeroBubble["DecoratedThroughStringWithZeroBubble"]
   AllAlgebraAndBasisHypotheses --> DecoratedThroughStringWithZeroBubble
-  AdmissibleUndottedBubbleVanishes --> DecoratedThroughStringWithZeroBubble
   DecoratedBrauerMatchingSet --> DecoratedThroughStringWithZeroBubble
   RightTokenClosure --> DecoratedThroughStringWithZeroBubble
   ComplexS3GroupAlgebraData --> DecoratedThroughStringWithZeroBubble
   AffineFrobeniusBrauerPresentation --> DecoratedThroughStringWithZeroBubble
+  CyclicTokenClosure --> DecoratedThroughStringWithZeroBubble
   RegularInductionGroupDotAndInverseBend["RegularInductionGroupDotAndInverseBend"]
   ComplexS3GroupAlgebraData --> RegularInductionGroupDotAndInverseBend
   TokenClosureFactorsThroughCommutatorQuotient["TokenClosureFactorsThroughCommutatorQuotient"]

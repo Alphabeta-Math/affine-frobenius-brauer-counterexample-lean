@@ -1,0 +1,34 @@
+{
+  "source_sha256": "c290cd203214dfe16b937c4dc00c413feb1bef83bde0c91322f9f3cbf41e66fa",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/BrauerCounterexample/TokenClosureFactorsThroughCommutatorQuotient.olean",
+      "BrauerCounterexample/TokenClosureFactorsThroughCommutatorQuotient.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/TokenClosureFactorsThroughCommutatorQuotient-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": "BrauerCounterexample/TokenClosureFactorsThroughCommutatorQuotient.lean:169:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nBrauerCounterexample/TokenClosureFactorsThroughCommutatorQuotient.lean:174:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n"
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'TokenClosureFactorsThroughCommutatorQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "80fbdabd46488d049d2752a9801b80e95ae2dc7f5f5b7c2acf3446c3629d7fe3",
+  "olean_sha256": "c5ec050d8f6fbf885d25788c7925365ec3746937f51809c597e926ebac5c0b9a"
+}

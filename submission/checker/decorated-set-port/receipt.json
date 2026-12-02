@@ -165,7 +165,7 @@
     "blocking_once": false,
     "lock_wait_limit_seconds": 0
   },
-  "whole_positive_bridge": "prepared exact native-positive/public-positive equality; held for root factory600 native priority, not yet checked",
+  "whole_positive_bridge": "PASS actual whole claim equality under checker4.33, exported artifact + recursiveStd3",
   "evidence": [
     {
       "path": "BrauerCounterexample/DecoratedBrauerMatchingSet.lean",
@@ -251,6 +251,36 @@
       "path": "logs/DecoratedSetAxiomAudit-attempt-1.log",
       "bytes": 1078,
       "sha256": "4b50d172e22eee891c5ccd1d3f60fc197a38e300a846e1d12324a51162de5adf"
+    }
+  ],
+  "whole_positive_bridge_receipt": "docs/provenance/whole-positive-bridge-checked.json",
+  "whole_positive_bridge_source_sha256": "fcb130214707a602727d706c7b74473799beddb5f8bee8a4c4b238001f816c56",
+  "whole_positive_bridge_olean_sha256": "f4e0d0d1e765b5f4c540a98711b3ed8737fa0379edacb76296cf4067a95da4d4",
+  "bridge_evidence": [
+    {
+      "path": "StatementRangeBridge.lean",
+      "bytes": 4084,
+      "sha256": "fcb130214707a602727d706c7b74473799beddb5f8bee8a4c4b238001f816c56"
+    },
+    {
+      "path": "out/StatementRangeBridge.olean",
+      "bytes": 14778768,
+      "sha256": "f4e0d0d1e765b5f4c540a98711b3ed8737fa0379edacb76296cf4067a95da4d4"
+    },
+    {
+      "path": "logs/StatementRangeBridge-attempt-1.log",
+      "bytes": 1519,
+      "sha256": "9eb05ff2fe16ddb717d91f7deab4298e85279b17828fda0ceff4455f82642f72"
+    },
+    {
+      "path": "logs/StatementRangeBridge-attempt-1.json",
+      "bytes": 994,
+      "sha256": "b9afd702d8877fb6141b42a3f84fb7b4c278448b646cdc0d16cc2034dfc3c288"
+    },
+    {
+      "path": "docs/provenance/whole-positive-bridge-checked.json",
+      "bytes": 1789,
+      "sha256": "af8f2b6aed1c49e192391508880d799349dbf966b2c1c6eaaa2c723bd38b0921"
     }
   ]
 }

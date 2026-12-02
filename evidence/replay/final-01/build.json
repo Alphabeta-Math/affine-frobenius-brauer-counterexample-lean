@@ -1,0 +1,1582 @@
+{
+  "exit_code": null,
+  "steps": [
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "--no-build",
+        "build",
+        "+Mathlib.Algebra.Algebra.Bilinear",
+        "+Mathlib.Algebra.Algebra.Subalgebra.Basic",
+        "+Mathlib.Algebra.Algebra.TransferInstance",
+        "+Mathlib.Algebra.BigOperators.Finprod",
+        "+Mathlib.Algebra.Category.ModuleCat.ChangeOfRings",
+        "+Mathlib.Algebra.DirectSum.Basic",
+        "+Mathlib.Algebra.DirectSum.Module",
+        "+Mathlib.Algebra.FreeAlgebra",
+        "+Mathlib.Algebra.GradedMonoid",
+        "+Mathlib.Algebra.Group.End",
+        "+Mathlib.Algebra.Group.MinimalAxioms",
+        "+Mathlib.Algebra.Module.MinimalAxioms",
+        "+Mathlib.Algebra.Module.Opposite",
+        "+Mathlib.Algebra.MonoidAlgebra.Basic",
+        "+Mathlib.Algebra.MonoidAlgebra.Module",
+        "+Mathlib.Basic.Complex.Basic",
+        "+Mathlib.Data.Finset.Dedup",
+        "+Mathlib.Data.Fintype.Perm",
+        "+Mathlib.Data.Fintype.Sigma",
+        "+Mathlib.Data.Multiset.Basic",
+        "+Mathlib.Data.Set.Card",
+        "+Mathlib.Data.W.Basic",
+        "+Mathlib.Data.ZMod.Basic",
+        "+Mathlib.GroupTheory.Coset.Basic",
+        "+Mathlib.GroupTheory.GroupAction.Basic",
+        "+Mathlib.GroupTheory.Index",
+        "+Mathlib.GroupTheory.Perm.Support",
+        "+Mathlib.GroupTheory.Subgroup.Centralizer",
+        "+Mathlib.LinearAlgebra.BilinearForm.Properties",
+        "+Mathlib.LinearAlgebra.BilinearMap",
+        "+Mathlib.LinearAlgebra.DFinsupp",
+        "+Mathlib.LinearAlgebra.Dimension.Free",
+        "+Mathlib.LinearAlgebra.Dual.Basis",
+        "+Mathlib.LinearAlgebra.Eigenspace.Basic",
+        "+Mathlib.LinearAlgebra.Finsupp.LSum",
+        "+Mathlib.LinearAlgebra.Isomorphisms",
+        "+Mathlib.LinearAlgebra.SesquilinearForm.Basic",
+        "+Mathlib.LinearAlgebra.Span.Basic",
+        "+Mathlib.RepresentationTheory.Coinduced",
+        "+Mathlib.RepresentationTheory.Induced",
+        "+Mathlib.RepresentationTheory.Rep.Iso",
+        "+Mathlib.RingTheory.Congruence.Hom",
+        "+Mathlib.RingTheory.Finiteness.Defs",
+        "+Mathlib.Tactic.FinCases",
+        "+Mathlib.Tactic.Group",
+        "+Mathlib.Tactic.LinearCombination"
+      ],
+      "exit_code": 0,
+      "log_sha256": "a3a3a4b24154e215d78082d3ad64442ac333fd2dae8ca630c5525593932bf60b",
+      "log": "evidence/replay/final-01/build-000.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "external-cache-preflight"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Embedding"
+      ],
+      "exit_code": 0,
+      "log_sha256": "decbd4b35c2d6cb178c0e50ba1c8e0d1c287ffb716a0a70b9b3155183b8b6ab5",
+      "log": "evidence/replay/final-01/build-001.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Embedding"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Biset"
+      ],
+      "exit_code": 0,
+      "log_sha256": "919a454da1be3f508e0950054a9a47de1d0664870ba3d42fe56621ff0d6a28a9",
+      "log": "evidence/replay/final-01/build-002.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Biset"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Linear"
+      ],
+      "exit_code": 0,
+      "log_sha256": "796a8e09fdb18742588a6e20176bb085c560ad4e97e37502762584e0d59d709f",
+      "log": "evidence/replay/final-01/build-003.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Linear"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Balanced"
+      ],
+      "exit_code": 0,
+      "log_sha256": "626d9a1a256b2424bfeb0010b7a400485c8ac38cfa0a94e097c3514a71f76c0c",
+      "log": "evidence/replay/final-01/build-004.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Balanced"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Dot"
+      ],
+      "exit_code": 0,
+      "log_sha256": "3b9d6af454d956afc14f8831ed2466b03c079a48abfd384f58864cf1f8180ada",
+      "log": "evidence/replay/final-01/build-005.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Dot"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Generators"
+      ],
+      "exit_code": 0,
+      "log_sha256": "c0b8a26716c874f88cc0c4eded6451a3c57bda2abe947143ad8d27bc40ae452d",
+      "log": "evidence/replay/final-01/build-006.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Generators"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Trace"
+      ],
+      "exit_code": 0,
+      "log_sha256": "f80cb520ad9c280bd4c4842f869f9d4612dee45b2ce674a393aa713c805cd961",
+      "log": "evidence/replay/final-01/build-007.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Trace"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Transfer"
+      ],
+      "exit_code": 0,
+      "log_sha256": "6761e0c20fbd8d2ab20ed925cbd0e354a7d20a2eb1f8434e5a50caf81e9690ed",
+      "log": "evidence/replay/final-01/build-008.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Transfer"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Mixed"
+      ],
+      "exit_code": 0,
+      "log_sha256": "af335be786ea247389ce7d6cbd7cafbeecde891c01259c2a3888bb7cb1522f2c",
+      "log": "evidence/replay/final-01/build-009.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Mixed"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Associator"
+      ],
+      "exit_code": 0,
+      "log_sha256": "f0db0b9a673bff0a8f989db1faf39603963d9a4a5cb635f93ec7d48901986066",
+      "log": "evidence/replay/final-01/build-010.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Associator"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Unitors"
+      ],
+      "exit_code": 0,
+      "log_sha256": "a23a3b9fbe1bb4321ac8762e135f16fd3709f423f60380cdc3e65c6443da82a2",
+      "log": "evidence/replay/final-01/build-011.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Unitors"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Diagram"
+      ],
+      "exit_code": 0,
+      "log_sha256": "10cf56f2bfb82188f456023bc26fb1d73d008a5947adf80eba951ca8a035e67a",
+      "log": "evidence/replay/final-01/build-012.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Diagram"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Identities"
+      ],
+      "exit_code": 0,
+      "log_sha256": "8abd72a1468f9e9a1e2cba9138b2cf546e6750b716b974390718355f2b3a8688",
+      "log": "evidence/replay/final-01/build-013.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Identities"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.MixedIdentities"
+      ],
+      "exit_code": 0,
+      "log_sha256": "4ee81f79fe4e89f1b7ec5f311693b588a325276f6e512aa6a3648c59ecc1ddd9",
+      "log": "evidence/replay/final-01/build-014.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.MixedIdentities"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Parallel"
+      ],
+      "exit_code": 0,
+      "log_sha256": "31e4001e6aa5b2d8f67e85a21ded964e8e533901a00690bd05c85c6a212b4185",
+      "log": "evidence/replay/final-01/build-015.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Parallel"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.ParallelDown"
+      ],
+      "exit_code": 0,
+      "log_sha256": "9fc4fa9cce4c0aa741f9dc161fd512e9614b60c4efdae81b803464c57cc71472",
+      "log": "evidence/replay/final-01/build-016.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.ParallelDown"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.CupCapIdentities"
+      ],
+      "exit_code": 0,
+      "log_sha256": "546b9999fcc9811dc466de299b8c62f788af9e0fe996d1e5669f5d79c5891b36",
+      "log": "evidence/replay/final-01/build-017.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.CupCapIdentities"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.LinearDots"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e22603c3853214c7bfe772667e2db26b2ceae775b87104c4ae7a5cc88e99ae85",
+      "log": "evidence/replay/final-01/build-018.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.LinearDots"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.AlgebraDot"
+      ],
+      "exit_code": 0,
+      "log_sha256": "a1270a998b02b3048359ae3822fb20b4a0a9b0e986dd926385fe937be60d441f",
+      "log": "evidence/replay/final-01/build-019.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.AlgebraDot"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.BentVertices"
+      ],
+      "exit_code": 0,
+      "log_sha256": "65a4a22674122e90b1b8c632ec94739fc2b6e603db2c78e59900ebbad88b180e",
+      "log": "evidence/replay/final-01/build-020.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.BentVertices"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.ScopedCup"
+      ],
+      "exit_code": 0,
+      "log_sha256": "1b86ac27b50bb6eb6762c6df596393b1c4acc15ae38669490584f7bb70721da6",
+      "log": "evidence/replay/final-01/build-021.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.ScopedCup"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.ScopedCupEquivariance"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b3b203260b1ec240368f5aed49ee07d3d82925acf8959f870ace42988f666ce3",
+      "log": "evidence/replay/final-01/build-022.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.ScopedCupEquivariance"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.ScopedCupFinite"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ad0f164149340c1afc047daf76e9e4b8eb5ee2b2dfc2c4d766ec162cba59d3df",
+      "log": "evidence/replay/final-01/build-023.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.ScopedCupFinite"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Boundary"
+      ],
+      "exit_code": 0,
+      "log_sha256": "65f088a6a8b66ea84d66b93899fc7987a55de6c6795dbf570af4458ac9425731",
+      "log": "evidence/replay/final-01/build-024.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Boundary"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.HorizontalComposition"
+      ],
+      "exit_code": 0,
+      "log_sha256": "038d246c165062d51a282f24b1f27e5b6b2c1eebfb7659979a579dd8cc967714",
+      "log": "evidence/replay/final-01/build-025.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.HorizontalComposition"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.BoundaryEvaluation"
+      ],
+      "exit_code": 0,
+      "log_sha256": "bf67b4e29a2eb222f82fdc6f0f108ab799cd0078dd0cc09c5ad8391f9c8a8121",
+      "log": "evidence/replay/final-01/build-026.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.BoundaryEvaluation"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Replacement"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b1c5bae0df543d37d958fe11376a314ca15c5e8c824104f8d83773d7b7791b6f",
+      "log": "evidence/replay/final-01/build-027.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Replacement"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.DotSlideObstruction"
+      ],
+      "exit_code": 0,
+      "log_sha256": "c57771d0dcd7bfcbf9f73b6b503e5a220b4b0c2479a98518d76dc59a6deb6d1a",
+      "log": "evidence/replay/final-01/build-028.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.DotSlideObstruction"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.MixedProjectionExpansion"
+      ],
+      "exit_code": 0,
+      "log_sha256": "c9a735026b4505829c90f99d59bb9b35d1930bca2eabf7320e88647f0de1fba8",
+      "log": "evidence/replay/final-01/build-029.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.MixedProjectionExpansion"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.StructuralBasis"
+      ],
+      "exit_code": 0,
+      "log_sha256": "7f638aa2f209dd84de8466767bad13f27afc1a7f5aabb6b10b36282e91970fa0",
+      "log": "evidence/replay/final-01/build-030.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.StructuralBasis"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.ProjectionFiber"
+      ],
+      "exit_code": 0,
+      "log_sha256": "3a46d6682d2af674e43a0456204bc3e6165536d3733026af93a9c82871481cef",
+      "log": "evidence/replay/final-01/build-031.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.ProjectionFiber"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.DotChain"
+      ],
+      "exit_code": 0,
+      "log_sha256": "91987da93de09100b60c154bfdb9d6ed4ad0351763344cc29d894fd26a5faad1",
+      "log": "evidence/replay/final-01/build-032.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.DotChain"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.ParallelDotChain"
+      ],
+      "exit_code": 0,
+      "log_sha256": "097b7e961f947ef283e7f6f7c83b7ac5acda1466dc12c74addbcb60e85b11d14",
+      "log": "evidence/replay/final-01/build-033.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.ParallelDotChain"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.ProjectionDotChain"
+      ],
+      "exit_code": 0,
+      "log_sha256": "d7eb6bba3a15010ba05727e5cb4071ef36ac037f2e8e1f8644102ec287903bf1",
+      "log": "evidence/replay/final-01/build-034.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.ProjectionDotChain"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.RightCurlLabels"
+      ],
+      "exit_code": 0,
+      "log_sha256": "40254fe31583a56783a52548b4c5da0488f7f12a6211768362f2530a5c848176",
+      "log": "evidence/replay/final-01/build-035.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.RightCurlLabels"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.Trivalent"
+      ],
+      "exit_code": 0,
+      "log_sha256": "40ce0725c0e4193e8f45461ccb53fea0398b20eba8309cc52b7c3a3a4ca18100",
+      "log": "evidence/replay/final-01/build-036.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.Trivalent"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.DrawingShape"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ca813b7fa975575d071658a588d6bd48348b2566495b24d3ef2167157f7feb5f",
+      "log": "evidence/replay/final-01/build-037.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.DrawingShape"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.OrdinaryCupTrace"
+      ],
+      "exit_code": 0,
+      "log_sha256": "7d83dcb67bf8ab2afbeb4db1b9b1a872b2f250602469db850eeacf2a38c9d52b",
+      "log": "evidence/replay/final-01/build-038.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.OrdinaryCupTrace"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.LinearDotComposition"
+      ],
+      "exit_code": 0,
+      "log_sha256": "24934950e9bf538b1a1287554c5840b9a5462a5658c2abc9c825bc791f83f63a",
+      "log": "evidence/replay/final-01/build-039.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.LinearDotComposition"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.ParallelComposition"
+      ],
+      "exit_code": 0,
+      "log_sha256": "1421893395f051d061dc6cbbd2142226ba54fad319b763285d5154881fb7255b",
+      "log": "evidence/replay/final-01/build-040.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.ParallelComposition"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.ParallelUnit"
+      ],
+      "exit_code": 0,
+      "log_sha256": "6b12d2f5446495babf54bcf28907577f68d24e513f8695ed05adb14eac15386d",
+      "log": "evidence/replay/final-01/build-041.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.ParallelUnit"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.MackeySummand"
+      ],
+      "exit_code": 0,
+      "log_sha256": "4bd322d90b7907f162be847b021d857478d34b8c8bb481ee283930b156a79906",
+      "log": "evidence/replay/final-01/build-042.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.MackeySummand"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.MackeyOrthogonality"
+      ],
+      "exit_code": 0,
+      "log_sha256": "3492c80b82e43314022d2d9ccd20fb54fbae68019b03575be3360edf952d4655",
+      "log": "evidence/replay/final-01/build-043.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.MackeyOrthogonality"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.MackeyDirectSum"
+      ],
+      "exit_code": 0,
+      "log_sha256": "86a985218bc155033bdb1e503f922b238003496db444e1291df269a787ff15f3",
+      "log": "evidence/replay/final-01/build-044.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.MackeyDirectSum"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.DotLabels"
+      ],
+      "exit_code": 0,
+      "log_sha256": "a2a331c6eaf3c3b915b4907ace745373d907c6d25ce9ddc5e9558a0d13aa3c67",
+      "log": "evidence/replay/final-01/build-045.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.DotLabels"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.PlanarShape"
+      ],
+      "exit_code": 0,
+      "log_sha256": "6f852c05c55983969ea6d374642d2b2c982aab484dcbe165811ea00d17b6de87",
+      "log": "evidence/replay/final-01/build-046.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.PlanarShape"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.LanguageChecks"
+      ],
+      "exit_code": 0,
+      "log_sha256": "c80742f005b6956ff65455f8948603c2477993f86d44520f5a72b1f0221251e2",
+      "log": "evidence/replay/final-01/build-047.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.LanguageChecks"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.IndexedDrawing"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ad0ab0ac4e2efebbb780f34ab59c2d3ca0792179f1d4440c8fb5ce69e1886662",
+      "log": "evidence/replay/final-01/build-048.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.IndexedDrawing"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.PointwiseIndexedDrawing"
+      ],
+      "exit_code": 0,
+      "log_sha256": "1268f0ed3b88bc69df718df11282809ef07a8a7e3c1a38e37bf3db71e9167e63",
+      "log": "evidence/replay/final-01/build-049.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.PointwiseIndexedDrawing"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.PointwiseIndexedBimodule"
+      ],
+      "exit_code": 0,
+      "log_sha256": "8e35aa4a2c697ead22dd4fd36696edc8b4dbaeb305ba8a9730339e060f087f38",
+      "log": "evidence/replay/final-01/build-050.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.PointwiseIndexedBimodule"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.DiagramVectorSpace"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ad59f61775cba640be9bec4a159d24002bf192f9902a245c7c7bb7309e066aad",
+      "log": "evidence/replay/final-01/build-051.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.DiagramVectorSpace"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.DiagramAlgebra"
+      ],
+      "exit_code": 0,
+      "log_sha256": "2ac8e98fd9a4a4594f9b40e1a5465efca45d453110feea380ea716d7dcbfd2b2",
+      "log": "evidence/replay/final-01/build-052.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.DiagramAlgebra"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.IndexedQuotient"
+      ],
+      "exit_code": 0,
+      "log_sha256": "2e9c7c7a4632dae3e12619ebe05022e645524df2fd25b2de2078d3496e3b2e21",
+      "log": "evidence/replay/final-01/build-053.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.IndexedQuotient"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.DiagramComposition"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ae5288efca40fd3f6adcc15d5dea603ae5c3640ac4b64b53b0c9cb40d9080d5e",
+      "log": "evidence/replay/final-01/build-054.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.DiagramComposition"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams.BlockAlgebra"
+      ],
+      "exit_code": 0,
+      "log_sha256": "2426e25dfb6db9b72a9f21c75991a3c31f7392d0288af5d9f6188e1cc621487f",
+      "log": "evidence/replay/final-01/build-055.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams.BlockAlgebra"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+MackeyDiagrams"
+      ],
+      "exit_code": 0,
+      "log_sha256": "8b21e104a31e33e527ad721a9b48a022ee27bbba3e9f78d42f3c3ee7ac018d7b",
+      "log": "evidence/replay/final-01/build-056.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "MackeyDiagrams"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+Proofs.Bimodule"
+      ],
+      "exit_code": 0,
+      "log_sha256": "bbabd95b5de566f05d6148e2fae6121ceab58835c9f41ac3bf9e8bc69ef83931",
+      "log": "evidence/replay/final-01/build-057.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "Proofs.Bimodule"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+Proofs.ConjugationEmbeddingCentralizerCoset"
+      ],
+      "exit_code": 0,
+      "log_sha256": "0d0d2f49c7103af6af2fb1b84c41b29bd202ebb51bf3734f5586e922fc6b6d08",
+      "log": "evidence/replay/final-01/build-058.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "Proofs.ConjugationEmbeddingCentralizerCoset"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+Proofs.ModuleTensorUniversalProperty"
+      ],
+      "exit_code": 0,
+      "log_sha256": "91d5395172fada7b0433daa25a7d803f245fc08fa8b85061f91417e7df16a75e",
+      "log": "evidence/replay/final-01/build-059.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "Proofs.ModuleTensorUniversalProperty"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+Proofs.InductionRestrictionBimoduleStrands"
+      ],
+      "exit_code": 0,
+      "log_sha256": "2980a20bd3909d60bbcefa05db4ea0c401d07f2e38af0629866e2ad91f223e2b",
+      "log": "evidence/replay/final-01/build-060.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "Proofs.InductionRestrictionBimoduleStrands"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+Proofs.GroupElementDotCriterion"
+      ],
+      "exit_code": 0,
+      "log_sha256": "054cdda0c036e479bbc6aad4a03c6cc07d553b4d2d5e5968d28a589feadeb697",
+      "log": "evidence/replay/final-01/build-061.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "Proofs.GroupElementDotCriterion"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+Proofs.InductionRestrictionAdjunction"
+      ],
+      "exit_code": 0,
+      "log_sha256": "2e36f19d1358f996a1c8e5521eca96a2bdf7d69ab5d4ae76f122716b5d8eb5a1",
+      "log": "evidence/replay/final-01/build-062.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "Proofs.InductionRestrictionAdjunction"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+Proofs.FiniteIndexReverseAdjunction"
+      ],
+      "exit_code": 0,
+      "log_sha256": "9b0eea09bd616fc88e6a256acc3e9220f83e1e73921ae73d24635ee9ea696b0b",
+      "log": "evidence/replay/final-01/build-063.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "Proofs.FiniteIndexReverseAdjunction"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+Proofs.CupCapDotSlides"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ec58abe4967057bb77a208eee84ad19253c4873dd87a7de99c56d1f2101dbb92",
+      "log": "evidence/replay/final-01/build-064.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "Proofs.CupCapDotSlides"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+BrauerCounterexample.SymmetricInvolutiveFrobeniusData"
+      ],
+      "exit_code": 0,
+      "log_sha256": "9d80eb5eac5ab94713cc811ea6aaeb9aa90de4b381fdafd266d2dccf62c680f1",
+      "log": "evidence/replay/final-01/build-065.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "BrauerCounterexample.SymmetricInvolutiveFrobeniusData"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+BrauerCounterexample.ComplexS3GroupAlgebraData"
+      ],
+      "exit_code": 0,
+      "log_sha256": "9159bd2a0051e6f69d5fb2d937090b8c66b7f8e15f7d88881a4ad57143dc1e29",
+      "log": "evidence/replay/final-01/build-066.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "BrauerCounterexample.ComplexS3GroupAlgebraData"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+BrauerCounterexample.FiniteGroupAlgebraIdentityTrace"
+      ],
+      "exit_code": 0,
+      "log_sha256": "f96389de78021188027433a8970d048feaf0e93712f7fa0b51718520fcc24ba6",
+      "log": "evidence/replay/final-01/build-067.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "BrauerCounterexample.FiniteGroupAlgebraIdentityTrace"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+BrauerCounterexample.AffineFrobeniusBrauerPresentation"
+      ],
+      "exit_code": 0,
+      "log_sha256": "5a7a67e06d980145f1da4ce2f470f5180544116ec9cb2256f89af9d30d9b52ac",
+      "log": "evidence/replay/final-01/build-068.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "BrauerCounterexample.AffineFrobeniusBrauerPresentation"
+    },
+    {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--slice=leanworkflow-f8952ffa841e1be6.slice",
+        "lake",
+        "build",
+        "+BrauerCounterexample.RightTokenClosure"
+      ],
+      "exit_code": 0,
+      "log_sha256": "f9d12a5e7fdafab6d0ae09e7d0e35b4f0ab2e90157ea2351cde7d9b4434bc21c",
+      "log": "evidence/replay/final-01/build-069.log",
+      "cwd": ".",
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "target": "BrauerCounterexample.RightTokenClosure"
+    }
+  ],
+  "module_order": [
+    "MackeyDiagrams.Embedding",
+    "MackeyDiagrams.Biset",
+    "MackeyDiagrams.Linear",
+    "MackeyDiagrams.Balanced",
+    "MackeyDiagrams.Dot",
+    "MackeyDiagrams.Generators",
+    "MackeyDiagrams.Trace",
+    "MackeyDiagrams.Transfer",
+    "MackeyDiagrams.Mixed",
+    "MackeyDiagrams.Associator",
+    "MackeyDiagrams.Unitors",
+    "MackeyDiagrams.Diagram",
+    "MackeyDiagrams.Identities",
+    "MackeyDiagrams.MixedIdentities",
+    "MackeyDiagrams.Parallel",
+    "MackeyDiagrams.ParallelDown",
+    "MackeyDiagrams.CupCapIdentities",
+    "MackeyDiagrams.LinearDots",
+    "MackeyDiagrams.AlgebraDot",
+    "MackeyDiagrams.BentVertices",
+    "MackeyDiagrams.ScopedCup",
+    "MackeyDiagrams.ScopedCupEquivariance",
+    "MackeyDiagrams.ScopedCupFinite",
+    "MackeyDiagrams.Boundary",
+    "MackeyDiagrams.HorizontalComposition",
+    "MackeyDiagrams.BoundaryEvaluation",
+    "MackeyDiagrams.Replacement",
+    "MackeyDiagrams.DotSlideObstruction",
+    "MackeyDiagrams.MixedProjectionExpansion",
+    "MackeyDiagrams.StructuralBasis",
+    "MackeyDiagrams.ProjectionFiber",
+    "MackeyDiagrams.DotChain",
+    "MackeyDiagrams.ParallelDotChain",
+    "MackeyDiagrams.ProjectionDotChain",
+    "MackeyDiagrams.RightCurlLabels",
+    "MackeyDiagrams.Trivalent",
+    "MackeyDiagrams.DrawingShape",
+    "MackeyDiagrams.OrdinaryCupTrace",
+    "MackeyDiagrams.LinearDotComposition",
+    "MackeyDiagrams.ParallelComposition",
+    "MackeyDiagrams.ParallelUnit",
+    "MackeyDiagrams.MackeySummand",
+    "MackeyDiagrams.MackeyOrthogonality",
+    "MackeyDiagrams.MackeyDirectSum",
+    "MackeyDiagrams.DotLabels",
+    "MackeyDiagrams.PlanarShape",
+    "MackeyDiagrams.LanguageChecks",
+    "MackeyDiagrams.IndexedDrawing",
+    "MackeyDiagrams.PointwiseIndexedDrawing",
+    "MackeyDiagrams.PointwiseIndexedBimodule",
+    "MackeyDiagrams.DiagramVectorSpace",
+    "MackeyDiagrams.DiagramAlgebra",
+    "MackeyDiagrams.IndexedQuotient",
+    "MackeyDiagrams.DiagramComposition",
+    "MackeyDiagrams.BlockAlgebra",
+    "MackeyDiagrams",
+    "Proofs.Bimodule",
+    "Proofs.ConjugationEmbeddingCentralizerCoset",
+    "Proofs.ModuleTensorUniversalProperty",
+    "Proofs.InductionRestrictionBimoduleStrands",
+    "Proofs.GroupElementDotCriterion",
+    "Proofs.InductionRestrictionAdjunction",
+    "Proofs.FiniteIndexReverseAdjunction",
+    "Proofs.CupCapDotSlides",
+    "BrauerCounterexample.SymmetricInvolutiveFrobeniusData",
+    "BrauerCounterexample.ComplexS3GroupAlgebraData",
+    "BrauerCounterexample.FiniteGroupAlgebraIdentityTrace",
+    "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+    "BrauerCounterexample.RightTokenClosure",
+    "BrauerCounterexample.DecoratedBrauerMatchingSet",
+    "BrauerCounterexample.CyclicTokenClosure",
+    "BrauerCounterexample.GroupBasisTraceDuality",
+    "BrauerCounterexample.InversionEigenspaceDescription",
+    "BrauerCounterexample.AllAlgebraAndBasisHypotheses",
+    "BrauerCounterexample.AdmissibleUndottedBubbleVanishes",
+    "BrauerCounterexample.DecoratedThroughStringWithZeroBubble",
+    "BrauerCounterexample.RefutationOfThePrintedUniversalConjecture",
+    "BrauerCounterexample.RegularInductionGroupDotAndInverseBend",
+    "BrauerCounterexample.TokenClosureFactorsThroughCommutatorQuotient",
+    "BrauerCounterexample"
+  ],
+  "external_default_facet_preflight": [
+    "Mathlib.Algebra.Algebra.Bilinear",
+    "Mathlib.Algebra.Algebra.Subalgebra.Basic",
+    "Mathlib.Algebra.Algebra.TransferInstance",
+    "Mathlib.Algebra.BigOperators.Finprod",
+    "Mathlib.Algebra.Category.ModuleCat.ChangeOfRings",
+    "Mathlib.Algebra.DirectSum.Basic",
+    "Mathlib.Algebra.DirectSum.Module",
+    "Mathlib.Algebra.FreeAlgebra",
+    "Mathlib.Algebra.GradedMonoid",
+    "Mathlib.Algebra.Group.End",
+    "Mathlib.Algebra.Group.MinimalAxioms",
+    "Mathlib.Algebra.Module.MinimalAxioms",
+    "Mathlib.Algebra.Module.Opposite",
+    "Mathlib.Algebra.MonoidAlgebra.Basic",
+    "Mathlib.Algebra.MonoidAlgebra.Module",
+    "Mathlib.Basic.Complex.Basic",
+    "Mathlib.Data.Finset.Dedup",
+    "Mathlib.Data.Fintype.Perm",
+    "Mathlib.Data.Fintype.Sigma",
+    "Mathlib.Data.Multiset.Basic",
+    "Mathlib.Data.Set.Card",
+    "Mathlib.Data.W.Basic",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.GroupTheory.Coset.Basic",
+    "Mathlib.GroupTheory.GroupAction.Basic",
+    "Mathlib.GroupTheory.Index",
+    "Mathlib.GroupTheory.Perm.Support",
+    "Mathlib.GroupTheory.Subgroup.Centralizer",
+    "Mathlib.LinearAlgebra.BilinearForm.Properties",
+    "Mathlib.LinearAlgebra.BilinearMap",
+    "Mathlib.LinearAlgebra.DFinsupp",
+    "Mathlib.LinearAlgebra.Dimension.Free",
+    "Mathlib.LinearAlgebra.Dual.Basis",
+    "Mathlib.LinearAlgebra.Eigenspace.Basic",
+    "Mathlib.LinearAlgebra.Finsupp.LSum",
+    "Mathlib.LinearAlgebra.Isomorphisms",
+    "Mathlib.LinearAlgebra.SesquilinearForm.Basic",
+    "Mathlib.LinearAlgebra.Span.Basic",
+    "Mathlib.RepresentationTheory.Coinduced",
+    "Mathlib.RepresentationTheory.Induced",
+    "Mathlib.RepresentationTheory.Rep.Iso",
+    "Mathlib.RingTheory.Congruence.Hom",
+    "Mathlib.RingTheory.Finiteness.Defs",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.Group",
+    "Mathlib.Tactic.LinearCombination"
+  ],
+  "log_sha256": "59951fc414d00a41a6cb3b907d5b02282a82fca2f3827f2dae05340b4961933a"
+}

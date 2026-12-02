@@ -1,0 +1,34 @@
+--- GenericWitnessFactoryTail.lean
++++ GenericWitnessFactoryNoOuterLets.lean
+@@ -155,16 +155,13 @@
+         (positive : Module.Basis (Fin 5) K (Module.End.eigenspace F.2.2.1 1))
+         (negative : Module.Basis (Fin 1) K (Module.End.eigenspace F.2.2.1 (-1)))
+         (a : A) (iOne iA : Fin 5) (oneLabel : (positive iOne : A) = 1)
+-        (bubbleLabel : (positive iA : A) = a) (evenZero : Even (0 : Nat)),
+-        let presentation := _root_.AffineFrobeniusBrauerPresentation K A F
+-        let apply := presentation.1
+-        let zero (boundary : Nat × Nat) := apply (.inr (.inl (.inl boundary))) (fun j => Fin.elim0 j)
+-        let Hom : Nat × Nat → Type := fun boundary => type_of% (zero boundary)
+-        let b : Hom (0, 0) := (_root_.RightTokenClosure K A F purelyEven).1 0 a
+-        b = zero (0, 0) →
++        (bubbleLabel : (positive iA : A) = a) (evenZero : Even (0 : Nat))
++        (vanishes : (_root_.RightTokenClosure K A F purelyEven).1 0 a =
++          (_root_.AffineFrobeniusBrauerPresentation K A F).1
++            (.inr (.inl (.inl (0, 0)))) (fun j => Fin.elim0 j)),
+           witnessStatement K A F degreeZero purelyEven positive negative a := by
+     intro K A instField instRing instAlg F degreeZero purelyEven positive negative
+-      a iOne iA oneLabel bubbleLabel evenZero presentation apply zero Hom b vanishes
++      a iOne iA oneLabel bubbleLabel evenZero vanishes
+     exact (without_expected_type
+       (@ThroughStringWitness.assemble_witness K A instField instRing instAlg F
+         degreeZero purelyEven positive negative a iOne iA oneLabel bubbleLabel evenZero vanishes))
+@@ -213,6 +210,9 @@
+       let goal ← Lean.Elab.Tactic.getMainGoal
+       let actual ← Lean.Meta.inferType proof
+       let expected ← goal.getType
++      let actualZetaOnly ← Lean.Meta.zetaReduce actual (zetaDelta := false)
++      let expectedZetaOnly ← Lean.Meta.zetaReduce expected (zetaDelta := false)
++      liftM (IO.eprintln s!"FACTORY_SHAPE actual(let={actual.isLet},app={actual.isApp},fvar={actual.isFVar},mvar={actual.isMVar},args={actual.getAppNumArgs}) expected(let={expected.isLet},app={expected.isApp},fvar={expected.isFVar},mvar={expected.isMVar},args={expected.getAppNumArgs}) zetaOnly(actualLet={actualZetaOnly.isLet},actualArgs={actualZetaOnly.getAppNumArgs},expectedLet={expectedZetaOnly.isLet},expectedArgs={expectedZetaOnly.getAppNumArgs},sameHead={actualZetaOnly.getAppFn == expectedZetaOnly.getAppFn})")
+       liftM (IO.eprintln s!"FACTORY_STAGE concrete application ({actual.approxDepth}, {expected.approxDepth}) expected_fvar={expected.isFVar} expected_mvar={expected.isMVar} same_head={actual.getAppFn == expected.getAppFn}")
+       Lean.Elab.Tactic.closeMainGoal `concreteNamedWitness proof
+   run_tac liftM (IO.eprintln "FACTORY_STAGE concrete goal assigned"))

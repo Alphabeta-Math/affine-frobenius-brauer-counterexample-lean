@@ -1,0 +1,7 @@
+⚠ [3446/3447] Built BrauerCounterexample.FiniteGroupAlgebraIdentityTrace (947ms)
+warning: BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean: imports `Mathlib.LinearAlgebra.BilinearForm.Properties` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3447/3447] Ran BrauerCounterexample.FiniteGroupAlgebraIdentityTrace:irArts
+warning: BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean: imports `Mathlib.LinearAlgebra.BilinearForm.Properties` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (3447 jobs).

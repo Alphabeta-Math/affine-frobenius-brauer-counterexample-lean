@@ -354,8 +354,8 @@ def verified_build_logs(build):
             raise ValueError('Changed sequential build log: ' + step['log'])
 
 
-def exact_endpoint_guards(state):
-    """Check complete accepted types and definition bodies, without inference holes."""
+def exact_endpoint_guards(state, include_definition_values=False):
+    """Generate strict accepted-type guards and optional duplicate body equalities."""
     lines = ['set_option autoImplicit false',
              'set_option relaxedAutoImplicit false',
              'set_option maxHeartbeats 2000000',
@@ -371,7 +371,7 @@ def exact_endpoint_guards(state):
         endpoint = statement['type']
         lines.append('-- Exact accepted endpoint: ' + name)
         lines.append('example : (' + endpoint + ') := @_root_.' + name)
-        if item['kind'] == 'definition':
+        if item['kind'] == 'definition' and include_definition_values:
             if statement.get('value') is None:
                 raise ValueError('Missing accepted definition body: ' + name)
             lines.append('example : @_root_.' + name + ' = (show (' + endpoint +
@@ -379,6 +379,33 @@ def exact_endpoint_guards(state):
             definitions += 1
     lines.append('end')
     return '\n\n'.join(lines) + '\n', definitions
+
+
+def reviewed_definition_source_matches(state):
+    """Bind every generated definition to its reviewed type and body verbatim.
+
+    Ignore layout whitespace only. Kernel compilation checks these bodies in
+    their actual module context; separate function-equality examples are optional.
+    """
+    result = {}
+    for item in state['plan']['items']:
+        if item['kind'] != 'definition':
+            continue
+        name = item['id']
+        statement = state['translations'][name]
+        source = ROOT / state['input'].get('moduleRoot', 'Proofs') / (name + '.lean')
+        text = source.read_text()
+        start = re.search(r'\bdef\s+' + re.escape(name) + r'\s*:', text)
+        if start is None or statement.get('value') is None:
+            raise ValueError('Missing reviewed definition declaration: ' + name)
+        expected = 'def ' + name + ' : (' + statement['type'] + ') := (' + statement['value'] + ')'
+        if re.sub(r'\s+', '', text[start.start():]) != re.sub(r'\s+', '', expected):
+            raise ValueError('Definition type/body differs from reviewed source: ' + name)
+        result[name] = {'source': str(source.relative_to(ROOT)), 'source_sha256': sha(source),
+                        'type_sha256': hashlib.sha256(statement['type'].encode()).hexdigest(),
+                        'value_sha256': hashlib.sha256(statement['value'].encode()).hexdigest(),
+                        'match': 'exact declaration suffix, ignoring layout whitespace only'}
+    return result
 
 
 def execute(command, log, resource_slice):
@@ -404,6 +431,8 @@ def main():
     parser.add_argument('--output', help='new project-relative archive path')
     parser.add_argument('--slice', default='', help='optional existing user systemd resource slice')
     parser.add_argument('--json', action='store_true')
+    parser.add_argument('--definition-value-guards', action='store_true',
+                        help='optional audit-only duplicate kernel equality examples for definition bodies')
     args = parser.parse_args()
     if args.command == 'preflight':
         _, _, report = inspect_native()
@@ -486,7 +515,8 @@ def main():
         module = state['input'].get('moduleRoot', 'Proofs')
         names = [i['id'] for i in state['plan']['items']] + OWNER_NAMES
         audit = run / 'AX.lean'
-        guards, definition_count = exact_endpoint_guards(state)
+        definition_sources = reviewed_definition_source_matches(state)
+        guards, definition_count = exact_endpoint_guards(state, args.definition_value_guards)
         audit.write_text('import ' + module + '\n\n' + guards + '\n' +
                          ''.join('#print axioms ' + n + '\n' for n in names))
         command = ['lake', 'env', 'lean', '-j1', '-o', str((run / 'AX.olean').relative_to(ROOT)), str(audit.relative_to(ROOT))]
@@ -503,6 +533,7 @@ def main():
                   'audit_declarations': names, 'permitted_axioms': sorted(ALLOWED),
                   'exact_accepted_types': len(state['plan']['items']),
                   'exact_accepted_definition_values': definition_count,
+                  'reviewed_definition_source_matches': definition_sources,
                   'strict_auto_implicit': True,
                   'evidence': hashes([run / 'native-ready.json', run / 'build.json', run / 'build.log',
                                       run / 'audit.json', audit, run / 'AX.log', run / 'AX.olean'] +

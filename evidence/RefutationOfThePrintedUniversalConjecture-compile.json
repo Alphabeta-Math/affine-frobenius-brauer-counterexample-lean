@@ -1,0 +1,34 @@
+{
+  "source_sha256": "6c72a085a5255e701d508bd229282244c9b60cd1992c3446c9bf2bfe04feac48",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/BrauerCounterexample/RefutationOfThePrintedUniversalConjecture.olean",
+      "BrauerCounterexample/RefutationOfThePrintedUniversalConjecture.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/RefutationOfThePrintedUniversalConjecture-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": "BrauerCounterexample/RefutationOfThePrintedUniversalConjecture.lean:42:4: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nBrauerCounterexample/RefutationOfThePrintedUniversalConjecture.lean:43:4: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n"
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'RefutationOfThePrintedUniversalConjecture' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "80fbdabd46488d049d2752a9801b80e95ae2dc7f5f5b7c2acf3446c3629d7fe3",
+  "olean_sha256": "4bd01df66cf979b1235b7bba823d88e46f2763574b3405d5052b557fcb7931f3"
+}

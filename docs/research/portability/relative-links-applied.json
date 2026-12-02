@@ -1,0 +1,31 @@
+{
+  "status": "applied and target bytes verified unchanged",
+  "time_utc": "2026-12-02T03:22:15.093394+00:00",
+  "rows": [
+    {
+      "path": "submission/checker/decorated-set-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "old_target": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "new_target": "../../../algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "unchanged_target_sha256": "88883db63d24c436e3d806d0965ba1df5ecd62eecf9aff0c14b09d5f3bff157c"
+    },
+    {
+      "path": "submission/checker/decorated-set-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "old_target": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "new_target": "../../../algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "unchanged_target_sha256": "84a467384e54a20a69511eb9d20e4c3268e12c50c665d65988729dc3b9166338"
+    },
+    {
+      "path": "submission/checker/syntax-normalization/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "old_target": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "new_target": "../../../algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "unchanged_target_sha256": "88883db63d24c436e3d806d0965ba1df5ecd62eecf9aff0c14b09d5f3bff157c"
+    },
+    {
+      "path": "submission/checker/syntax-normalization/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "old_target": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "new_target": "../../../algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "unchanged_target_sha256": "84a467384e54a20a69511eb9d20e4c3268e12c50c665d65988729dc3b9166338"
+    }
+  ],
+  "native_or_proof_credit_changed": false
+}

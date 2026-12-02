@@ -1,0 +1,10 @@
+{
+  "status": "static source-fragment check only; no elaboration or official lint claim",
+  "ok": true,
+  "errors": [],
+  "source_sha256": "ad582d45e64e5504f02392102850f88b60d0de0ea901551d81d71dd188c57856",
+  "policy_sha256": "5a5dc580e29a3cab0bca9094f77480545baa07dab2f3431c7a02370291b1814c",
+  "checked_positive_body_equal": true,
+  "public_main_only_under_type_of": true,
+  "final_theorem_exact": true
+}

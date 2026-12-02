@@ -1,0 +1,22 @@
+{
+  "acquired_epoch": 1796180307.7747707,
+  "command": [
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/.lake/diagnostics/gdb/root/usr/bin/gdb",
+    "-q",
+    "-nx",
+    "--batch",
+    "-x",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/factory-child-gdb/sample.gdb",
+    "--args",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+    "-j1",
+    "-o",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/factory-child-gdb/diagnostic-only.olean",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-final-closure/GenericWitnessFactoryTail.lean"
+  ],
+  "source_sha256": "28210b551733514d0c6e024cc860a82c4b27624250af4de416a1ab1e2201cebb",
+  "gdb_script_sha256": "6255062b5839158fbb70288a96e74d9309eaa5442e5ade573c8d637207e6deba",
+  "compiler_launched": true,
+  "proof_credit": false,
+  "LEAN_PATH": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-final-closure/inputs:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/Cli/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/batteries/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/Qq/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/aesop/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/importGraph/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/plausible/.lake/build/lib/lean:/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/mathlib/.lake/build/lib/lean:/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/.lake/build/lib/lean:/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/lib/lean"
+}

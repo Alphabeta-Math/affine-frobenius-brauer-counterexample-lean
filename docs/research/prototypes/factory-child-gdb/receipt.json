@@ -1,0 +1,36 @@
+{
+  "scope": "diagnostic only, no native/official/proof credit",
+  "exit_code": 0,
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "/usr/bin/time",
+    "-v",
+    "flock",
+    "-w",
+    "600",
+    "-E",
+    "75",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=5s",
+    "180s",
+    "python3",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/factory-child-gdb/profile_inner.py"
+  ],
+  "wall_seconds_including_lock_wait": 48.97806262969971,
+  "outer_log_sha256": "4dee40adfff9e371a538db49696bf07848810c8171c31106666f4c3d3083d2d1",
+  "inner": {
+    "status": "diagnostic child sampled/terminated or debugger returned; NO proof credit",
+    "gdb_exit_code": 0,
+    "compiler_launched": true,
+    "gdb_log_sha256": "d884e32cd00bd337b7bbe11d1dcd80cde46b624faa637e61917856c30541d18f",
+    "source_sha256": "28210b551733514d0c6e024cc860a82c4b27624250af4de416a1ab1e2201cebb",
+    "child_source_unchanged": true,
+    "proof_credit": false
+  }
+}

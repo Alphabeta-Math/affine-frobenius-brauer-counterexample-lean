@@ -1,0 +1,110 @@
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+STAGE assembly intro
+STAGE assembly member branch
+STAGE assembly zero branch
+STAGE assembly proof checked
+STAGE concrete intro
+FACTORY_STAGE before generic named-statement factory
+FACTORY_STAGE generic named-statement factory checked
+STAGE basis transport checked
+STAGE concrete bubble applied
+FACTORY_STAGE concrete application (16, 17) expected_fvar=false expected_mvar=false same_head=false
+FACTORY_STAGE concrete goal assigned
+
+Thread 1 "lean" received signal SIGINT, Interrupt.
+0x00007fffedaac7c2 in ?? () from /usr/lib/x86_64-linux-gnu/libc.so.6
+DIAGNOSTIC inferior PID 427431
+  Id   Target Id                                 Frame 
+* 1    Thread 0x7ffff7e64800 (LWP 427431) "lean" 0x00007fffedaac7c2 in ?? () from /usr/lib/x86_64-linux-gnu/libc.so.6
+  2    Thread 0x7fffed7bf6c0 (LWP 427435) "lean" 0x00007fffedaac7c2 in ?? () from /usr/lib/x86_64-linux-gnu/libc.so.6
+  3    Thread 0x7fffa7fff6c0 (LWP 427436) "lean" 0x00007fffedaac7c2 in ?? () from /usr/lib/x86_64-linux-gnu/libc.so.6
+  4    Thread 0x7fff5ffff6c0 (LWP 427437) "lean" 0x00007ffff781a84a in lean::get_app_fn(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+DIAGNOSTIC highest-CPU worker thread 4 ticks 4498
+#0  0x00007ffff781a84a in lean::get_app_fn(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#1  0x00007ffff78725ee in lean::instantiate_delayed_fn::visit_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#2  0x00007ffff787209f in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#3  0x00007ffff78746f3 in lean::instantiate_delayed_fn::visit_nonmvar_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#4  0x00007ffff7874717 in lean::instantiate_delayed_fn::visit_nonmvar_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#5  0x00007ffff7874717 in lean::instantiate_delayed_fn::visit_nonmvar_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#6  0x00007ffff7872667 in lean::instantiate_delayed_fn::visit_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#7  0x00007ffff787209f in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#8  0x00007ffff78746f3 in lean::instantiate_delayed_fn::visit_nonmvar_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#9  0x00007ffff7874717 in lean::instantiate_delayed_fn::visit_nonmvar_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#10 0x00007ffff7872667 in lean::instantiate_delayed_fn::visit_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#11 0x00007ffff787209f in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#12 0x00007ffff7871f25 in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#13 0x00007ffff7871f25 in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#14 0x00007ffff7871f25 in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#15 0x00007ffff7871f25 in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#16 0x00007ffff7871f25 in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#17 0x00007ffff7871f25 in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#18 0x00007ffff78746f3 in lean::instantiate_delayed_fn::visit_nonmvar_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#19 0x00007ffff7874717 in lean::instantiate_delayed_fn::visit_nonmvar_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+
+Thread 4 (Thread 0x7fff5ffff6c0 (LWP 427437) "lean"):
+#0  0x00007ffff781a84a in lean::get_app_fn(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#1  0x00007ffff78725ee in lean::instantiate_delayed_fn::visit_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#2  0x00007ffff787209f in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#3  0x00007ffff78746f3 in lean::instantiate_delayed_fn::visit_nonmvar_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#4  0x00007ffff7874717 in lean::instantiate_delayed_fn::visit_nonmvar_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#5  0x00007ffff7874717 in lean::instantiate_delayed_fn::visit_nonmvar_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#6  0x00007ffff7872667 in lean::instantiate_delayed_fn::visit_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#7  0x00007ffff787209f in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#8  0x00007ffff78746f3 in lean::instantiate_delayed_fn::visit_nonmvar_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#9  0x00007ffff7874717 in lean::instantiate_delayed_fn::visit_nonmvar_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#10 0x00007ffff7872667 in lean::instantiate_delayed_fn::visit_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#11 0x00007ffff787209f in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#12 0x00007ffff7871f25 in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#13 0x00007ffff7871f25 in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#14 0x00007ffff7871f25 in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#15 0x00007ffff7871f25 in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#16 0x00007ffff7871f25 in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#17 0x00007ffff7871f25 in lean::instantiate_delayed_fn::visit(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#18 0x00007ffff78746f3 in lean::instantiate_delayed_fn::visit_nonmvar_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#19 0x00007ffff7874717 in lean::instantiate_delayed_fn::visit_nonmvar_app(lean::expr const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+
+Thread 3 (Thread 0x7fffa7fff6c0 (LWP 427436) "lean"):
+#0  0x00007fffedaac7c2 in ?? () from /usr/lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007fffedaa02cc in ?? () from /usr/lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007fffedaa06a7 in ?? () from /usr/lib/x86_64-linux-gnu/libc.so.6
+#3  0x00007fffedaa3087 in pthread_cond_wait () from /usr/lib/x86_64-linux-gnu/libc.so.6
+#4  0x00007ffff799338f in std::__1::condition_variable::wait(std::__1::unique_lock<std::__1::mutex>&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#5  0x00007ffff78889eb in lean::task_manager::wait_for(lean_task*) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#6  0x00007ffff787f4c5 in lean_task_get () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#7  0x00007ffff1d262a2 in l_Lean_Language_SnapshotTask_get___redArg () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#8  0x00007ffff1d2baf7 in l___private_Init_Data_Array_Basic_0__Array_foldlMUnsafe_fold___at___00Lean_Language_SnapshotTree_foldM___at___00Lean_Language_SnapshotTree_runAndReport_spec__0_spec__0 () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#9  0x00007ffff1d2b94f in l_Lean_Language_SnapshotTree_foldM___at___00Lean_Language_SnapshotTree_runAndReport_spec__0 () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#10 0x00007ffff1d2bb0c in l___private_Init_Data_Array_Basic_0__Array_foldlMUnsafe_fold___at___00Lean_Language_SnapshotTree_foldM___at___00Lean_Language_SnapshotTree_runAndReport_spec__0_spec__0 () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#11 0x00007ffff1d2b94f in l_Lean_Language_SnapshotTree_foldM___at___00Lean_Language_SnapshotTree_runAndReport_spec__0 () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#12 0x00007ffff1d2bb0c in l___private_Init_Data_Array_Basic_0__Array_foldlMUnsafe_fold___at___00Lean_Language_SnapshotTree_foldM___at___00Lean_Language_SnapshotTree_runAndReport_spec__0_spec__0 () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#13 0x00007ffff1d2b94f in l_Lean_Language_SnapshotTree_foldM___at___00Lean_Language_SnapshotTree_runAndReport_spec__0 () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#14 0x00007ffff1d2bb0c in l___private_Init_Data_Array_Basic_0__Array_foldlMUnsafe_fold___at___00Lean_Language_SnapshotTree_foldM___at___00Lean_Language_SnapshotTree_runAndReport_spec__0_spec__0 () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#15 0x00007ffff1d2b94f in l_Lean_Language_SnapshotTree_foldM___at___00Lean_Language_SnapshotTree_runAndReport_spec__0 () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#16 0x00007ffff1d2bda0 in l_Lean_Language_SnapshotTree_runAndReport () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#17 0x00007ffff4475708 in l_Lean_Elab_runFrontend () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#18 0x00007ffff777cc96 in lean_shell_main () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#19 0x00007ffff1431abc in lean::run_shell_main(int, char**, lean::object_ref const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+
+Thread 2 (Thread 0x7fffed7bf6c0 (LWP 427435) "lean"):
+#0  0x00007fffedaac7c2 in ?? () from /usr/lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007fffedaa035c in ?? () from /usr/lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007fffedb37815 in epoll_pwait () from /usr/lib/x86_64-linux-gnu/libc.so.6
+#3  0x00007ffff7a45aed in uv.io_poll () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#4  0x00007ffff7a32bdb in uv_run () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#5  0x00007ffff78b20bf in std::__1::__function::__func<lean::event_loop::start()::$_0, void ()>::operator()[abi:nqe230101]() () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#6  0x00007ffff787c905 in lean::lthread::imp::_main(void*) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#7  0x00007fffedaa3dba in ?? () from /usr/lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007fffedb3758c in ?? () from /usr/lib/x86_64-linux-gnu/libc.so.6
+
+Thread 1 (Thread 0x7ffff7e64800 (LWP 427431) "lean"):
+#0  0x00007fffedaac7c2 in ?? () from /usr/lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007fffedaa02cc in ?? () from /usr/lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007fffedaa06a7 in ?? () from /usr/lib/x86_64-linux-gnu/libc.so.6
+#3  0x00007fffedaa5d99 in ?? () from /usr/lib/x86_64-linux-gnu/libc.so.6
+#4  0x00007ffff787bf51 in lean::run_with_thread_stack(std::__1::function<void ()> const&) () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#5  0x00007ffff1431f69 in lean_main () from /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/../lib/lean/libleanshared.so
+#6  0x00007fffeda2a601 in ?? () from /usr/lib/x86_64-linux-gnu/libc.so.6
+#7  0x00007fffeda2a718 in __libc_start_main () from /usr/lib/x86_64-linux-gnu/libc.so.6
+#8  0x00005555555558da in _start () at ../sysdeps/x86_64/start.S:120
+[Inferior 1 (process 427431) killed]

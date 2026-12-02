@@ -1,0 +1,20 @@
+[
+  "systemd-run",
+  "--user",
+  "--scope",
+  "--quiet",
+  "--slice=leanworkflow-f8952ffa841e1be6.slice",
+  "flock",
+  "--timeout",
+  "600",
+  "-E",
+  "75",
+  "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+  "timeout",
+  "--signal=TERM",
+  "--kill-after=10s",
+  "600s",
+  "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+  "-j1",
+  "development/NormalizedRightAcceptedGuardDiagnosticsStagedProofCall.lean"
+]

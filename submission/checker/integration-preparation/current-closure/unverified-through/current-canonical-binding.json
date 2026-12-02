@@ -1,0 +1,8 @@
+{
+  "status": "CURRENT canonical native source snapshot; UNVERIFIED until exact matching engine credit",
+  "sha256": "79b700d31bae104f8a40e43c89084bbd7ef9e5c9ef1da43b1abed997251cc805",
+  "source_path": "BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean",
+  "native_credit_at_snapshot": null,
+  "bytes": 68461,
+  "source_or_worker_edits": false
+}

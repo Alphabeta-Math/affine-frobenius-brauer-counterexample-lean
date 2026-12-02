@@ -1,0 +1,189 @@
+{
+  "status": "complete source preparation only; combined checker kernel and Std3 verification PENDING",
+  "dependency_order": [
+    "SymmetricInvolutiveFrobeniusData",
+    "ComplexS3GroupAlgebraData",
+    "FiniteGroupAlgebraIdentityTrace",
+    "GroupBasisTraceDuality",
+    "InversionEigenspaceDescription",
+    "AllAlgebraAndBasisHypotheses",
+    "AffineFrobeniusBrauerPresentation",
+    "RightTokenClosure",
+    "CyclicTokenClosure",
+    "DecoratedBrauerMatchingSet",
+    "DecoratedThroughStringWithZeroBubble",
+    "RefutationOfThePrintedUniversalConjecture"
+  ],
+  "modules": [
+    {
+      "id": "ComplexS3GroupAlgebraData",
+      "source_path": "submission/checker/integration-preparation/current-closure/normalized/ComplexS3GroupAlgebraData.c7fbc83d8c35035e0bd4a89899c7ca75dacab51dd86b1567602f18e8141997e0.lean",
+      "source_sha256": "ae5befe23589285c77701706ae5e29310d49adfd4ec92bd6885520a825cb6068",
+      "native_credit_sha256": "5dc7447f49485c1be1d5746fda484d55953e1c1e8a95059201222c91835477bb",
+      "accepted_type_sha256": "57fbe763f1019c2d3c9e359bc5e48413bbc88ac42ce0bcbbf4daa98d3ea1e978",
+      "original_imports": [
+        "Mathlib.Algebra.MonoidAlgebra.Module",
+        "Mathlib.Algebra.Group.End",
+        "Mathlib.Data.Complex.Basic",
+        "Mathlib.Data.ZMod.Basic"
+      ]
+    },
+    {
+      "id": "FiniteGroupAlgebraIdentityTrace",
+      "source_path": "submission/checker/integration-preparation/current-closure/normalized/FiniteGroupAlgebraIdentityTrace.748138469e564bfe34ab88e725e51404ffd6fe274fe89cebc96574b09ab7de45.lean",
+      "source_sha256": "0f29f492b2554d169983d56527ed3a9e76b3769390695bf6316d2326ad009a3b",
+      "native_credit_sha256": "748138469e564bfe34ab88e725e51404ffd6fe274fe89cebc96574b09ab7de45",
+      "accepted_type_sha256": "79550906de65232754f4eece9db6bfc687076f6f9633cc7604e445ac183ed0e6",
+      "original_imports": [
+        "Mathlib.Algebra.MonoidAlgebra.Module",
+        "Mathlib.LinearAlgebra.BilinearForm.Properties"
+      ]
+    },
+    {
+      "id": "GroupBasisTraceDuality",
+      "source_path": "submission/checker/integration-preparation/current-closure/normalized/GroupBasisTraceDuality.c36d8b2729b3158ba7090e1e6b0223e79c3884f53d820b5177693c66a55ada52.lean",
+      "source_sha256": "20904dbe57df0da746023eb91bf3cb889f47c09d2814bcd04585931120da3ae0",
+      "native_credit_sha256": "c36d8b2729b3158ba7090e1e6b0223e79c3884f53d820b5177693c66a55ada52",
+      "accepted_type_sha256": "6414bb72d0878365cb4cc7d9d5b7fc7c4ed96affa9e8fa9796faf44e177a0440",
+      "original_imports": [
+        "BrauerCounterexample.ComplexS3GroupAlgebraData",
+        "BrauerCounterexample.FiniteGroupAlgebraIdentityTrace"
+      ]
+    },
+    {
+      "id": "InversionEigenspaceDescription",
+      "source_path": "submission/checker/integration-preparation/current-closure/normalized/InversionEigenspaceDescription.8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037.lean",
+      "source_sha256": "42b9a474267cbd1bf38724f9de460a99c30d0ba55b698be02308dc05f3eb6edd",
+      "native_credit_sha256": "8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037",
+      "accepted_type_sha256": "76aed405c77f72f4eb9bf3f0c045e578f90d39347e0e2ece682e09d1299b85d4",
+      "original_imports": [
+        "Mathlib.Data.Fintype.Perm",
+        "Mathlib.LinearAlgebra.Eigenspace.Basic",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.LinearCombination",
+        "BrauerCounterexample.ComplexS3GroupAlgebraData"
+      ]
+    },
+    {
+      "id": "AllAlgebraAndBasisHypotheses",
+      "source_path": "submission/checker/integration-preparation/current-closure/normalized/AllAlgebraAndBasisHypotheses.4d26bd7c0974fe82d97b5d1def57313b5ca153d54cf3059225f94c849cfa862b.lean",
+      "source_sha256": "5962a76d8cf3fdd6d36f00698f08578bdfd2443b6af6d93b8c8f2f66e80b2121",
+      "native_credit_sha256": "4438624f51fb3e0844e33ad81f7b17c40b3546d31838d6e66154d3061917b3ad",
+      "accepted_type_sha256": "0cc4ec748b5a5875907dda561fe5c77a3b17e5631d8884c9c8da055b5236a1db",
+      "original_imports": [
+        "BrauerCounterexample.SymmetricInvolutiveFrobeniusData",
+        "BrauerCounterexample.ComplexS3GroupAlgebraData",
+        "BrauerCounterexample.GroupBasisTraceDuality",
+        "BrauerCounterexample.InversionEigenspaceDescription",
+        "BrauerCounterexample.FiniteGroupAlgebraIdentityTrace"
+      ]
+    },
+    {
+      "id": "AffineFrobeniusBrauerPresentation",
+      "source_path": "submission/checker/integration-preparation/current-closure/normalized/AffineFrobeniusBrauerPresentation.976e612adb618bee1f483c156ee1df09e3cc5a1f6a166d83704b34db50f895f5.lean",
+      "source_sha256": "d0a2b4433d61fea53b8be24420d8c0443482268fe99d9b052b612b29ce4d1095",
+      "native_credit_sha256": "6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+      "accepted_type_sha256": "39d2cd3e37a7fd26968ed41ee1c87ee9b71206c515447c4b709f28c7e8b6f55e",
+      "original_imports": [
+        "Mathlib.Data.W.Basic",
+        "Mathlib.Data.Fintype.Sigma",
+        "Mathlib.Data.Finset.Dedup",
+        "Mathlib.Algebra.DirectSum.Module",
+        "Mathlib.LinearAlgebra.BilinearForm.Properties",
+        "Mathlib.LinearAlgebra.Dimension.Free",
+        "Mathlib.LinearAlgebra.Dual.Basis",
+        "Mathlib.Algebra.Group.MinimalAxioms",
+        "Mathlib.Algebra.Module.MinimalAxioms",
+        "BrauerCounterexample.SymmetricInvolutiveFrobeniusData"
+      ]
+    },
+    {
+      "id": "RightTokenClosure",
+      "source_path": "submission/checker/syntax-normalization/normalized/BrauerCounterexample/RightTokenClosure.lean",
+      "source_sha256": "bd6f927a2c1b9b2b5302fa9ecae70149a73cb8c3d1fbcdedfe08ccc6297b088f",
+      "native_credit_sha256": "29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f",
+      "accepted_type_sha256": "4ad9fe7c2f6cbb275b9ae121561604aa68f7de58fdf845eb1c84ada2b51d6fbc",
+      "original_imports": [
+        "BrauerCounterexample.AffineFrobeniusBrauerPresentation"
+      ]
+    },
+    {
+      "id": "CyclicTokenClosure",
+      "source_path": "submission/checker/integration-preparation/current-closure/normalized/CyclicTokenClosure.0fe26dc2382e099d6b9df45612bd12eee4cf4c87c5730d1a5ab3eb783d4a4d45.lean",
+      "source_sha256": "9b9ead6df66c4d5396f1102b2a2ba2604cac811302edf28b02f7e5044543cbee",
+      "native_credit_sha256": "0fe26dc2382e099d6b9df45612bd12eee4cf4c87c5730d1a5ab3eb783d4a4d45",
+      "accepted_type_sha256": "c1b31e8615f873615324a9469eac41f2c1700eaa9aca4f9b6355a341b2ab0736",
+      "original_imports": [
+        "BrauerCounterexample.RightTokenClosure",
+        "BrauerCounterexample.AffineFrobeniusBrauerPresentation"
+      ]
+    },
+    {
+      "id": "DecoratedBrauerMatchingSet",
+      "source_path": "submission/checker/integration-preparation/current-closure/normalized/DecoratedBrauerMatchingSet.f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a.lean",
+      "source_sha256": "f11c2593b8bddfe1b9fdb9988c419359898222eba6db8f9af86c8f9309baf02b",
+      "native_credit_sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a",
+      "accepted_type_sha256": "0d987a8a9a2456397bdc1e3a44b5d846e8f29a60060054fe2b48b4f94490c71a",
+      "original_imports": [
+        "Mathlib.LinearAlgebra.Eigenspace.Basic",
+        "Mathlib.Data.Multiset.Basic",
+        "BrauerCounterexample.AffineFrobeniusBrauerPresentation"
+      ]
+    },
+    {
+      "id": "DecoratedThroughStringWithZeroBubble",
+      "source_path": "submission/checker/integration-preparation/current-closure/unverified-through/Through79b.pure-applications.policy-draft.lean",
+      "source_sha256": "15c66030ed9dac27dafb6fa74e12b29f698cf250f443d4b1d1804eac5a54de8d",
+      "native_credit_sha256": "79b700d31bae104f8a40e43c89084bbd7ef9e5c9ef1da43b1abed997251cc805",
+      "accepted_type_sha256": "a35295b85e3c30fff806ad77a111076989225f72b4b9b0a7af174c4c9431164b",
+      "original_imports": [
+        "BrauerCounterexample.AllAlgebraAndBasisHypotheses",
+        "BrauerCounterexample.DecoratedBrauerMatchingSet",
+        "BrauerCounterexample.RightTokenClosure",
+        "BrauerCounterexample.ComplexS3GroupAlgebraData",
+        "BrauerCounterexample.AffineFrobeniusBrauerPresentation"
+      ]
+    },
+    {
+      "id": "RefutationOfThePrintedUniversalConjecture",
+      "source_path": "submission/checker/integration-preparation/current-closure/refutation-pure/Refutation85c.pure-applications.policy-draft.lean",
+      "source_sha256": "8e5210c55277aa13fc947553ba0d06aca3ee8d55c27515e7509885edb9807f5a",
+      "native_credit_sha256": "85c31e871b569d22ccc00bfaf5e8b72f3736452c159bfd5b8a18f6b96776d6a0",
+      "accepted_type_sha256": "57280967120b487781b451e69ecf3013eab4f2e7bf919f45d281d7dee33a7c3d",
+      "original_imports": [
+        "BrauerCounterexample.AllAlgebraAndBasisHypotheses",
+        "BrauerCounterexample.DecoratedThroughStringWithZeroBubble",
+        "BrauerCounterexample.DecoratedBrauerMatchingSet",
+        "BrauerCounterexample.ComplexS3GroupAlgebraData",
+        "BrauerCounterexample.AffineFrobeniusBrauerPresentation"
+      ]
+    }
+  ],
+  "native_credits_bound": true,
+  "unused_Admissible_omitted_using_native_audit": {
+    "path": "evidence/proof-closure-audit/receipt.json",
+    "sha256": "b095829f95de3fd3dc94d346759cce8e7d64b95b66d47f6ddfd4b6e40ec4be58"
+  },
+  "public_data_and_quotient_reused_transparently": true,
+  "complete_actual_D_preserved": true,
+  "all_Through_and_Refutation_helpers_retained": true,
+  "owner_regular_or_cocenter_endpoint_emitted": false,
+  "banned_syntax_scan_passed": true,
+  "terminal_OMA_disproof_emitted": false,
+  "final_closed_root_guard_remains_mandatory": true,
+  "official_lint_claimed": false,
+  "native_state_or_canonical_sources_changed": false,
+  "compiler_launched": false,
+  "outputs": {
+    "submission/checker/integration-preparation/current-closure/drafts/Support.closed.development.lean": {
+      "sha256": "14af49f39728adc834af67b5bfc92426e44a64714e8c26bddc13c7929619cd27",
+      "bytes": 252571,
+      "kernel_checked": false
+    },
+    "submission/checker/integration-preparation/current-closure/drafts/Support.closed.canonical.lean": {
+      "sha256": "d5a9ecd24839b9268c4de54e02ab11d3247e4848e3ed0ec231699c55339a749c",
+      "bytes": 252594,
+      "kernel_checked": false
+    }
+  }
+}

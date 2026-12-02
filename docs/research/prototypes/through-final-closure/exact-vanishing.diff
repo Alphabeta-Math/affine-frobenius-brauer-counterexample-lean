@@ -1,0 +1,23 @@
+--- GenericWitnessFactoryTail.lean
++++ GenericWitnessFactoryExactVanishing.lean
+@@ -156,15 +156,13 @@
+         (negative : Module.Basis (Fin 1) K (Module.End.eigenspace F.2.2.1 (-1)))
+         (a : A) (iOne iA : Fin 5) (oneLabel : (positive iOne : A) = 1)
+         (bubbleLabel : (positive iA : A) = a) (evenZero : Even (0 : Nat)),
+-        let presentation := _root_.AffineFrobeniusBrauerPresentation K A F
+-        let apply := presentation.1
+-        let zero (boundary : Nat × Nat) := apply (.inr (.inl (.inl boundary))) (fun j => Fin.elim0 j)
+-        let Hom : Nat × Nat → Type := fun boundary => type_of% (zero boundary)
+-        let b : Hom (0, 0) := (_root_.RightTokenClosure K A F purelyEven).1 0 a
+-        b = zero (0, 0) →
++        (let β := (_root_.RightTokenClosure K A F purelyEven).1
++         let apply := (_root_.AffineFrobeniusBrauerPresentation K A F).1
++         let zero := apply (.inr (.inl (.inl (0, 0)))) (fun j => Fin.elim0 j)
++         β 0 a = zero) →
+           witnessStatement K A F degreeZero purelyEven positive negative a := by
+     intro K A instField instRing instAlg F degreeZero purelyEven positive negative
+-      a iOne iA oneLabel bubbleLabel evenZero presentation apply zero Hom b vanishes
++      a iOne iA oneLabel bubbleLabel evenZero vanishes
+     exact (without_expected_type
+       (@ThroughStringWitness.assemble_witness K A instField instRing instAlg F
+         degreeZero purelyEven positive negative a iOne iA oneLabel bubbleLabel evenZero vanishes))

@@ -68,11 +68,21 @@ Finally, `lake --no-build build BrauerCounterexample` requires the whole library
 to be up to date. Each actual command, exit code, full per-command log and log
 hash is recorded in `build.json`; `build.log` summarizes that sequence, and the
 receipt binds the resulting actual kernel-importable OLean artifacts. `audit` independently imports the built aggregate and checks every complete
-accepted endpoint type, plus equality to every accepted definition body by
-`rfl`, with implicit-variable inference disabled. It then recursively prints
+accepted endpoint type with implicit-variable inference disabled. It also
+checks that all five generated definition declarations contain the exact
+reviewed types and bodies, ignoring layout whitespace only. The actual library
+build kernel-checks those bodies in their module contexts. It then recursively prints
 axioms for every endpoint and the used owner declarations, and permits only
 `propext`, `Classical.choice`, and `Quot.sound`. Use a new run name after a
 failure or changed input; retain the previous evidence.
+
+Optional duplicate function-equality examples for definition bodies are available
+with `audit --definition-value-guards`. They are separate diagnostics: an earlier
+checker run spent its 600-second budget re-elaborating such an example after the
+actual closure implementation and axiom audit had passed. The standard audit
+uses exact reviewed-source binding and all endpoint type checks instead of
+putting those duplicate examples on the publication path. The final receipt
+records which checks actually ran; it never claims optional equalities passed.
 
 Native historical compile receipts are copied into the run and left unchanged.
 Lake's outputs can differ from direct native compilation. The new `build.json`

@@ -1,0 +1,16 @@
+{
+  "status": "prepared only; root authorization and Right+Cyclic prefix PASS required before launch",
+  "source_sha256": "478c8df04d9300d149aff8428cda857440512fe48e85caa767383c5d4e91711e",
+  "prefix_source_sha256": "deda7791f9dd07ad04732e1db67c759b328c2af8fac728442b6311f7591aca3d",
+  "through_policy_source_sha256": "15c66030ed9dac27dafb6fa74e12b29f698cf250f443d4b1d1804eac5a54de8d",
+  "native_Through_credit_sha256": "79b700d31bae104f8a40e43c89084bbd7ef9e5c9ef1da43b1abed997251cc805",
+  "accepted_Through_type_sha256": "a35295b85e3c30fff806ad77a111076989225f72b4b9b0a7af174c4c9431164b",
+  "checker_pins": "lean4.33.1/mathlib0df444a360eaa60ab8c11dca51a86af692955474",
+  "actual_D_4_33_artifact_sha256": "e17bbb3d05d66e163a2a210ba2a3d15cd604aba4f486d31c99202c29438b729c",
+  "shared_lock_wait_limit_seconds": 600,
+  "candidate_timeout_after_lock_seconds": 900,
+  "no_export_requested": true,
+  "compiler_launched": false,
+  "native_state_or_canonical_sources_changed": false,
+  "final_site_source_emitted": false
+}

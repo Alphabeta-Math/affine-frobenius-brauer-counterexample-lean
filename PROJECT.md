@@ -1297,7 +1297,7 @@ Files: [reviewed translation](translations/InversionEigenspaceDescription.json),
 
 ## RefutationOfThePrintedUniversalConjecture: Refutation of the printed universal conjecture
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1427,7 +1427,7 @@ Immediate internal dependencies: AllAlgebraAndBasisHypotheses, DecoratedThroughS
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MathlibZeroPrecludesSetIndependence (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibZeroPrecludesSetIndependence, CheckedZeroInDecoratedSet (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/RefutationOfThePrintedUniversalConjecture.json), [proof](BrauerCounterexample/RefutationOfThePrintedUniversalConjecture.lean), [compilation evidence](evidence/RefutationOfThePrintedUniversalConjecture-compile.json).
 
@@ -1494,7 +1494,7 @@ Files: [reviewed translation](translations/AdmissibleUndottedBubbleVanishes.json
 
 ## DecoratedThroughStringWithZeroBubble: Admitted decorated through-string with a zero bubble
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1580,11 +1580,11 @@ let grading : _root_.ZMod 2 → _root_.Submodule _root_.Complex A := data.2.2.2.
   witnessStatement _root_.Complex A F degreeZero purelyEven positive negative a
 ```
 
-Immediate internal dependencies: AllAlgebraAndBasisHypotheses, AdmissibleUndottedBubbleVanishes, DecoratedBrauerMatchingSet, RightTokenClosure, ComplexS3GroupAlgebraData, AffineFrobeniusBrauerPresentation.
+Immediate internal dependencies: AllAlgebraAndBasisHypotheses, AdmissibleUndottedBubbleVanishes, DecoratedBrauerMatchingSet, RightTokenClosure, ComplexS3GroupAlgebraData, AffineFrobeniusBrauerPresentation, CyclicTokenClosure.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: VerifiedSourceThroughRenderer (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/DecoratedThroughStringWithZeroBubble.json), [proof](BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean), [compilation evidence](evidence/DecoratedThroughStringWithZeroBubble-compile.json).
 

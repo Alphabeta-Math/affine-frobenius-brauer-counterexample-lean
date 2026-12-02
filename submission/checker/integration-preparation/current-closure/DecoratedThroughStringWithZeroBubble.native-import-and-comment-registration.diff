@@ -1,0 +1,23 @@
+--- submission/checker/integration-preparation/current-closure/unverified-through/79b700d31bae104f8a40e43c89084bbd7ef9e5c9ef1da43b1abed997251cc805.lean
++++ BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean
+@@ -4,6 +4,7 @@
+ import BrauerCounterexample.RightTokenClosure
+ import BrauerCounterexample.ComplexS3GroupAlgebraData
+ import BrauerCounterexample.AffineFrobeniusBrauerPresentation
++import BrauerCounterexample.CyclicTokenClosure
+ 
+ set_option maxHeartbeats 2000000
+ 
+@@ -1197,8 +1198,10 @@
+           witnessStatement K A F degreeZero purelyEven positive negative a := by
+     intro K A instField instRing instAlg F degreeZero purelyEven positive negative
+       a iOne iA oneLabel bubbleLabel evenZero inSpan
+-    -- Use the same registered span-vanishing clause as
+-    -- AdmissibleUndottedBubbleVanishes, with the presentation still symbolic.
++    -- Discharge the bubble-zero equality via the registered CyclicTokenClosure
++    -- span clause at zero dots, using the same F and purelyEven certificate.
++    -- Applying the clause inside the symbolic factory avoids normalizing the
++    -- concrete presentation. The concrete commutator below supplies inSpan.
+     have vanishes := (_root_.CyclicTokenClosure K A F purelyEven 0).2.2 a inSpan
+     exact (without_expected_type
+       (@ThroughStringWitness.assemble_witness K A instField instRing instAlg F

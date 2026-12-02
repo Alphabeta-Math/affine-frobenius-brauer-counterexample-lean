@@ -1,0 +1,34 @@
+{
+  "source_sha256": "b845ca0d73192514f6824978fc871a9f55d3124e75282e07d029e2d434b65340",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/BrauerCounterexample/AdmissibleUndottedBubbleVanishes.olean",
+      "BrauerCounterexample/AdmissibleUndottedBubbleVanishes.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/AdmissibleUndottedBubbleVanishes-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'AdmissibleUndottedBubbleVanishes' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "80fbdabd46488d049d2752a9801b80e95ae2dc7f5f5b7c2acf3446c3629d7fe3",
+  "olean_sha256": "387d118496996b316edaf1eef20fe0aa336c0dccc5beba7149e9e0cf3c5ea76f"
+}

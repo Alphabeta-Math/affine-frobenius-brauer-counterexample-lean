@@ -1,0 +1,37 @@
+{
+  "status": "source-only-uncompiled",
+  "native_credit": false,
+  "endpoint_type_sha256": "57280967120b487781b451e69ecf3013eab4f2e7bf919f45d281d7dee33a7c3d",
+  "files": [
+    {
+      "path": "state.json",
+      "sha256": "3aef087eb542f6c5702db63f935c2e004cd36cc9d706e2f1e3f58b7eb245dfee",
+      "bytes": 590494
+    },
+    {
+      "path": "BrauerCounterexample/AllAlgebraAndBasisHypotheses.lean",
+      "sha256": "4438624f51fb3e0844e33ad81f7b17c40b3546d31838d6e66154d3061917b3ad",
+      "bytes": 15757
+    },
+    {
+      "path": "evidence/supervision/ZeroInDecoratedSet.lean",
+      "sha256": "243f53f69f62182acba257cab85652b4d163417de2376c233c342ae430b5f95a",
+      "bytes": 2300
+    },
+    {
+      "path": "evidence/agent-work/proof-main-cb7911a0-1ff6-451b-a9f9-5962c5e92401/symbolic/BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean",
+      "sha256": "4bcb604919781b8827567ce8bd93e095cc1e09bf70d328fe09f3852f22df3647",
+      "bytes": 68458
+    },
+    {
+      "path": "evidence/agent-work/proof-main-cb7911a0-1ff6-451b-a9f9-5962c5e92401/symbolic/BrauerCounterexample/DecoratedThroughStringWithZeroBubble.olean",
+      "sha256": "66ca96567b18eb346852e7c59fb2ff226e6b013b353ac12c0c5e4c7349777fad",
+      "bytes": 28442080
+    },
+    {
+      "path": "docs/research/prototypes/final-refutation/FinalRefutationCandidate.lean",
+      "sha256": "ea49ae0b4e93b2d04fc2c18d5c3914c6f6da7fbd10e3be4d339aef56d093687a",
+      "bytes": 10090
+    }
+  ]
+}

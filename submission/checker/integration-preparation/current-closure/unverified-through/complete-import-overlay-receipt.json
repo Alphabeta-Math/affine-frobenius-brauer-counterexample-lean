@@ -1,0 +1,58 @@
+{
+  "status": "complete checked4.33 supplier symlink package prepared; no compiler launched",
+  "reason": "Lean resolves a module package prefix from one directory; per-file fallback is insufficient",
+  "lean_path_file": "submission/checker/integration-preparation/current-closure/unverified-through/combined-no-optional-guards-complete-lean-path.txt",
+  "suppliers": [
+    {
+      "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+      "link_path": "submission/checker/integration-preparation/current-closure/unverified-through/checker-4.33-imports/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "supplier_path": "submission/checker/algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "sha256": "88883db63d24c436e3d806d0965ba1df5ecd62eecf9aff0c14b09d5f3bff157c"
+    },
+    {
+      "module": "BrauerCounterexample.AllAlgebraAndBasisHypotheses",
+      "link_path": "submission/checker/integration-preparation/current-closure/unverified-through/checker-4.33-imports/BrauerCounterexample/AllAlgebraAndBasisHypotheses.olean",
+      "supplier_path": "submission/checker/algebra-port/out/BrauerCounterexample/AllAlgebraAndBasisHypotheses.olean",
+      "sha256": "a6b30eac097694a939254fefef19fe72f7ae83c0e09b603d896a30cf03327262"
+    },
+    {
+      "module": "BrauerCounterexample.ComplexS3GroupAlgebraData",
+      "link_path": "submission/checker/integration-preparation/current-closure/unverified-through/checker-4.33-imports/BrauerCounterexample/ComplexS3GroupAlgebraData.olean",
+      "supplier_path": "submission/checker/algebra-port/out/BrauerCounterexample/ComplexS3GroupAlgebraData.olean",
+      "sha256": "6fb8c78aa036212d42299353ff700a283cb636eb2d4da75caebd5000ff2a5131"
+    },
+    {
+      "module": "BrauerCounterexample.FiniteGroupAlgebraIdentityTrace",
+      "link_path": "submission/checker/integration-preparation/current-closure/unverified-through/checker-4.33-imports/BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.olean",
+      "supplier_path": "submission/checker/algebra-port/out/BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.olean",
+      "sha256": "ed2add910c896ad3d29eaf69e3dade3b08b0bd90c0d2a4dd1c32a5833c60d0a8"
+    },
+    {
+      "module": "BrauerCounterexample.GroupBasisTraceDuality",
+      "link_path": "submission/checker/integration-preparation/current-closure/unverified-through/checker-4.33-imports/BrauerCounterexample/GroupBasisTraceDuality.olean",
+      "supplier_path": "submission/checker/algebra-port/out/BrauerCounterexample/GroupBasisTraceDuality.olean",
+      "sha256": "1c33e27e27e98f3d29a4f31b261fddcc54ebfbe710dd16d2bc87647c17880523"
+    },
+    {
+      "module": "BrauerCounterexample.InversionEigenspaceDescription",
+      "link_path": "submission/checker/integration-preparation/current-closure/unverified-through/checker-4.33-imports/BrauerCounterexample/InversionEigenspaceDescription.olean",
+      "supplier_path": "submission/checker/algebra-port/out/BrauerCounterexample/InversionEigenspaceDescription.olean",
+      "sha256": "f64d343c6473d062f70ba59a3162f007079cad3a1efbc822190666292acf4153"
+    },
+    {
+      "module": "BrauerCounterexample.SymmetricInvolutiveFrobeniusData",
+      "link_path": "submission/checker/integration-preparation/current-closure/unverified-through/checker-4.33-imports/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "supplier_path": "submission/checker/algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "sha256": "84a467384e54a20a69511eb9d20e4c3268e12c50c665d65988729dc3b9166338"
+    },
+    {
+      "module": "BrauerCounterexample.DecoratedBrauerMatchingSet",
+      "link_path": "submission/checker/integration-preparation/current-closure/unverified-through/checker-4.33-imports/BrauerCounterexample/DecoratedBrauerMatchingSet.olean",
+      "supplier_path": "submission/checker/decorated-set-port/out/BrauerCounterexample/DecoratedBrauerMatchingSet.olean",
+      "sha256": "e17bbb3d05d66e163a2a210ba2a3d15cd604aba4f486d31c99202c29438b729c"
+    }
+  ],
+  "supplier_artifact_bytes_changed": false,
+  "native_artifacts_included": false,
+  "combined_source_sha256": "783a61fc7ffc9196b55790f343bc494b65afb6e3ee32a2067482ceb05afa9573"
+}

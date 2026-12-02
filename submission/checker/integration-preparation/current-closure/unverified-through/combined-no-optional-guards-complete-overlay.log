@@ -1,0 +1,272 @@
+RCA_PHASE after_imports 49500149
+RCA_PHASE before_RightTokenClosure 49500159
+RCA_PHASE after_RightTokenClosure_declarations 49565093
+RCA_AXIOMS RightTokenClosure #[propext, Classical.choice, Quot.sound]
+RCA_PHASE after_RightTokenClosure_AX 49565545
+RCA_PHASE before_CyclicTokenClosure 49565557
+RCA_PHASE cyclic_before_abstract_cyclicity 49565826
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:564:2: warning: Try this: intro K A _ _ _ F purelyEven grading star Boundary GeneratingArrow LinearOperation GluingOperation Operation
+  shape Inputs SortOf Tree inspect Raw make Operations identity cup cap cross dot token zero scale add odd stack tensor
+  raw Equation Hom op diagram rules descent valid surj checks hom
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:672:2: warning: Try this: intro K A _ _ _ F purelyEven presentation apply zero Hom identity cup cap dot token add scale odd stack tensor
+  dotPower diagramClosure
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:974:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:976:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1021:11: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1025:11: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1037:11: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1041:18: warning: Variable name `f` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _f
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1045:18: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1049:18: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1053:15: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1057:15: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1061:12: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1065:11: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1065:14: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1065:17: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1065:20: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1069:11: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1069:14: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1069:17: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1073:11: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1073:14: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1073:17: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1077:11: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1077:14: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1077:17: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1081:11: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1081:14: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1081:17: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1085:14: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1089:11: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1089:14: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCycRCA_PHASE cyclic_before_native_operations 49567007
+RCA_PHASE cyclic_before_native_laws 49573503
+RCA_PHASE cyclic_before_public_theorem 49612600
+RCA_PHASE after_CyclicTokenClosure_declarations 49832904
+RCA_AXIOMS CyclicTokenClosure #[propext, Classical.choice, Quot.sound]
+RCA_PHASE after_CyclicTokenClosure_AX 49833711
+PURE_THROUGH_PHASE before_declarations 49833725
+licPureThrough.NoOptionalGuards.lean:1089:17: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1089:20: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1093:11: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1093:14: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1093:17: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1093:20: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1259:2: warning: Try this: intro K A _ _ _ Boundary GeneratingArrow LinearOperation GluingOperation Operation shape Inputs SortOf Tree
+  inspect Raw make Operations identity cup cap cross dot token zero scale add odd stack tensor raw Equation Hom op
+  diagram rules descent valid surj checks hom
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1474:5: warning: Variable name `plusHomogeneous` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _plusHomogeneous
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCycCommand exited with non-zero status 124
+	Command being timed: "flock -w 600 -E 75 /run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock timeout --signal=TERM --kill-after=10s 900s /home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean -j1 /home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean"
+	User time (seconds): 876.54
+	System time (seconds): 17.09
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 15:00.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6314824
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 21142
+	Minor (reclaiming a frame) page faults: 4083698
+	Voluntary context switches: 30879
+	Involuntary context switches: 7683
+	Swaps: 0
+	File system inputs: 10624568
+	File system outputs: 72
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 124

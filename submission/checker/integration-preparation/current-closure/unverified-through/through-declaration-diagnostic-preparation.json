@@ -1,0 +1,222 @@
+{
+  "status": "prepared source diagnostic only; no compiler authorized/launched",
+  "source_sha256": "75d34f3ed203b18f446cd7e4a87e9979c4452a33518a22fd9c8a1260602bf7f6",
+  "base_combined_source_sha256": "783a61fc7ffc9196b55790f343bc494b65afb6e3ee32a2067482ceb05afa9573",
+  "unchanged_policy_Through_sha256": "15c66030ed9dac27dafb6fa74e12b29f698cf250f443d4b1d1804eac5a54de8d",
+  "declarations": [
+    {
+      "name": "ThroughStringWitness.genericSourceThroughRenderer",
+      "unchanged_source_chunk_sha256": "f389402ed96892bdbccede788e1999417c61b5dc603efd6469e71ced4e98a32d",
+      "original_start": 440,
+      "original_stop": 12875,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.Endpoint",
+      "unchanged_source_chunk_sha256": "f361f3d37cc214541fe8fd8699be5af6b985790d9452385a5c0391d58278e224",
+      "original_start": 12875,
+      "original_stop": 12936,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.Matching",
+      "unchanged_source_chunk_sha256": "218803136818160ac347ebb4437efe8df5c1e581d11ec4c4d8a32fa29f391ff3",
+      "original_start": 12936,
+      "original_stop": 13058,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.partner_bottom",
+      "unchanged_source_chunk_sha256": "7a73753beba2d3acb309d3f6463f54edbabf901545647fd48b1d7e0d2f5b2fcd",
+      "original_start": 13058,
+      "original_stop": 13198,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.partner_top",
+      "unchanged_source_chunk_sha256": "fa4dcdb375b7036da625b0cdbb77e2bae6220d42b640b15da90b1f8ca643a14d",
+      "original_start": 13198,
+      "original_stop": 13350,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.through_match_involutive",
+      "unchanged_source_chunk_sha256": "813d81175e6639e38d5049bedd920b40269bf2506699c2ab0a262ceaf3396bbc",
+      "original_start": 13350,
+      "original_stop": 13572,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.throughMatching",
+      "unchanged_source_chunk_sha256": "b7460a1d2db0dfc67b7b8e73f499f6619a20c717548134d808c2eafc069df653",
+      "original_start": 13572,
+      "original_stop": 13873,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.StringOf",
+      "unchanged_source_chunk_sha256": "ba6df6dcecebc87ed35cfa05152bcd714768f1395a0bc0d87ec3745b5852408a",
+      "original_start": 13873,
+      "original_stop": 13971,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.component",
+      "unchanged_source_chunk_sha256": "fa01fd5a97888fc013607aa0cbb03889cda42d12585e6bce7a37d1d3496c5bf8",
+      "original_start": 13971,
+      "original_stop": 14324,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.bottom",
+      "unchanged_source_chunk_sha256": "6502eed1d8f87db39e1b4e0e6ccee0a4fb73926bdf80e513016c40d3eb6def6f",
+      "original_start": 14324,
+      "original_stop": 14500,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.top",
+      "unchanged_source_chunk_sha256": "eebbcfac918882e5071b2dcefc7b64df808f2306deb5514a5d903c8ebf6a88f0",
+      "original_start": 14500,
+      "original_stop": 14812,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.bottom_eq",
+      "unchanged_source_chunk_sha256": "8cc5de41463b7f689569842cc5214c8118017fc149312370f786acb0cf54f90c",
+      "original_start": 14812,
+      "original_stop": 14972,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.top_eq",
+      "unchanged_source_chunk_sha256": "78cfd99d83e6361ed039bd585d3bd6229ebfb7a1bd753bda56b4bce350d1456b",
+      "original_start": 14972,
+      "original_stop": 15123,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.representativeFamilyType",
+      "unchanged_source_chunk_sha256": "5d6b80150cc68bfefeb4827413c5fa53209e2559381b6d25c99b7fd6dd3907c2",
+      "original_start": 15123,
+      "original_stop": 15272,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.completeThroughStringFamily",
+      "unchanged_source_chunk_sha256": "35a89843165c806ae48ef5c96a064f75cb671219c315bbba8ffbf6d4e2bac614",
+      "original_start": 15272,
+      "original_stop": 16191,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.native_word_empty",
+      "unchanged_source_chunk_sha256": "ab72e61e1c93daa05f3d20da895e996e5ec9944e0c4e70d3dfff86d0face0ade",
+      "original_start": 16191,
+      "original_stop": 17765,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.VerticalLaws",
+      "unchanged_source_chunk_sha256": "01facccc71ee6bacdb0efa0214e9ec397b6defa306d1ce0aee54ee5b556064bd",
+      "original_start": 17765,
+      "original_stop": 18389,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.equation",
+      "unchanged_source_chunk_sha256": "baf5953522d049a904add6b035cc6683b7e3b0a8bc1d5d23af70e123cf129912",
+      "original_start": 18389,
+      "original_stop": 18547,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.memberAt",
+      "unchanged_source_chunk_sha256": "a561f988e2700b7b5e9ff895b6f2d51b4527f77b098579819f16e176b62aba51",
+      "original_start": 18547,
+      "original_stop": 19043,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.VerticalFamilies",
+      "unchanged_source_chunk_sha256": "04edfe43f8ad34023e6c2522dda7a1cddf7070325cf7f75a15e88dc90b38abfb",
+      "original_start": 19043,
+      "original_stop": 20306,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.verticalLaws_of_families",
+      "unchanged_source_chunk_sha256": "9c8f51a7e7ec5671d9e0daa814db3cd6a346a5ca27c80081758444430a7a784f",
+      "original_start": 20306,
+      "original_stop": 21310,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.verticalLaws_from_certificates",
+      "unchanged_source_chunk_sha256": "c989f54f3a811b88ca96860723ce628a315b30d4940a85722663304e7686b26a",
+      "original_start": 21310,
+      "original_stop": 29196,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.verticalOperations",
+      "unchanged_source_chunk_sha256": "a6e3900bcfc2e89afc0ce407e23b7ecf40764ae43f785931c7260d931b959c51",
+      "original_start": 29196,
+      "original_stop": 31261,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.verticalLaws",
+      "unchanged_source_chunk_sha256": "65b6fd5ba13e80c0163c575ba368047da48275ac4d2f78361781bee8e251402a",
+      "original_start": 31261,
+      "original_stop": 32172,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.reduce_vertical_composite",
+      "unchanged_source_chunk_sha256": "19114d0dcd56431e601be4e33f917e0d9a3e5328eb045c00751107bd662fbab6",
+      "original_start": 32172,
+      "original_stop": 33673,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.nativeThroughMember",
+      "unchanged_source_chunk_sha256": "ad9632c445371d7e2b3b4a3cc8e145bbc340fc1efdafe2550f64fd4af05c2af3",
+      "original_start": 33673,
+      "original_stop": 50212,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.decorated_vertical",
+      "unchanged_source_chunk_sha256": "ee7d1356890d898d216f9e80fcae90b3ba5fb03dbce46e2b4fa75be1bfdb262a",
+      "original_start": 50212,
+      "original_stop": 52609,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.evaluate_vertical",
+      "unchanged_source_chunk_sha256": "7aaedb5caf143f6355aaecc64def3f2945b471b2d634e81331e5b5484e8fb60e",
+      "original_start": 52609,
+      "original_stop": 54457,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "ThroughStringWitness.assemble_witness",
+      "unchanged_source_chunk_sha256": "020d7588527d3be1df1ce14aed2a0cc2e2be649295b6a47b86d5c166e2c4be41",
+      "original_start": 54457,
+      "original_stop": 57672,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    },
+    {
+      "name": "DecoratedThroughStringWithZeroBubble",
+      "unchanged_source_chunk_sha256": "a6904a4513f815169599b189902df067eef95e450ff356b8b4b872a4d18eac5c",
+      "original_start": 57672,
+      "original_stop": 65214,
+      "recursive_Std3_traversal_forces_value_before_after_marker": true
+    }
+  ],
+  "actual_Through_proof_chunks_byte_identical": true,
+  "optional_type_examples_added": false,
+  "final_site_source_changed": false,
+  "Lean_Meta_IO_diagnostics_development_only": true
+}

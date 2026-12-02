@@ -1,0 +1,68 @@
+{
+  "status": "NOT PASS",
+  "authorization": "root explicit release after native15/15 verified, 2026-12-02; exact783a source only",
+  "started_utc": "2026-12-02T03:50:56.714417+00:00",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "/usr/bin/time",
+    "-v",
+    "flock",
+    "-w",
+    "600",
+    "-E",
+    "75",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=10s",
+    "900s",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean",
+    "-j1",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean"
+  ],
+  "source_sha256": "783a61fc7ffc9196b55790f343bc494b65afb6e3ee32a2067482ceb05afa9573",
+  "prefix_sha256": "4e48ef45a5ebf11685d99b2c1df66f1d95bac51fe80c4e90c9ea8b26f9d0a0e2",
+  "through_policy_sha256": "15c66030ed9dac27dafb6fa74e12b29f698cf250f443d4b1d1804eac5a54de8d",
+  "import_artifact_bindings": {
+    "BrauerCounterexample.DecoratedBrauerMatchingSet": {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/decorated-set-port/out/BrauerCounterexample/DecoratedBrauerMatchingSet.olean",
+      "sha256": "e17bbb3d05d66e163a2a210ba2a3d15cd604aba4f486d31c99202c29438b729c"
+    },
+    "BrauerCounterexample.AffineFrobeniusBrauerPresentation": {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "sha256": "88883db63d24c436e3d806d0965ba1df5ecd62eecf9aff0c14b09d5f3bff157c"
+    },
+    "BrauerCounterexample.AllAlgebraAndBasisHypotheses": {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/AllAlgebraAndBasisHypotheses.olean",
+      "sha256": "a6b30eac097694a939254fefef19fe72f7ae83c0e09b603d896a30cf03327262"
+    },
+    "BrauerCounterexample.ComplexS3GroupAlgebraData": {
+      "path": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/ComplexS3GroupAlgebraData.olean",
+      "sha256": "6fb8c78aa036212d42299353ff700a283cb636eb2d4da75caebd5000ff2a5131"
+    },
+    "Lean.Elab.Command": {
+      "path": "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.33.1/lib/lean/Lean/Elab/Command.olean",
+      "sha256": "fd56797f05c27aa4d103055d8405872b8b36e46e4d47c61ea9cf9a5fb584d628"
+    }
+  },
+  "shared_lock_wait_limit_seconds": 600,
+  "timeout_after_lock_seconds": 900,
+  "no_export_requested": true,
+  "optional_examples_checked": false,
+  "native_state_or_sources_changed": false,
+  "exit_code": 1,
+  "elapsed_wall_seconds_including_lock_wait": 6.927908211997419,
+  "completed_utc": "2026-12-02T03:51:03.642951+00:00",
+  "durable_phases": [],
+  "recursive_axiom_outputs": [],
+  "actual_root_Through_Std3_gate_reached": false,
+  "full_exit0_and_root_Std3_passed": false,
+  "diagnostic_error_lines": [
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/integration-preparation/current-closure/unverified-through/CombinedRightCyclicPureThrough.NoOptionalGuards.lean:1:0: error: object file '/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/decorated-set-port/out/BrauerCounterexample/AllAlgebraAndBasisHypotheses.olean' of module BrauerCounterexample.AllAlgebraAndBasisHypotheses does not exist"
+  ],
+  "log_sha256": "b0911d3014d294242923218c8b0fe1483194ff495d9f12a31072f5605fd03cb5"
+}

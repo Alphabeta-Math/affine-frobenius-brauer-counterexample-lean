@@ -1,0 +1,42 @@
+PROBE accepted type elaborated
+PROBE local symbolic factory elaborated
+PROBE same predicate head true; argument counts 11, 11
+PROBE predicate argument 0: structurally equal true
+PROBE predicate argument 1: structurally equal true
+PROBE predicate argument 2: structurally equal true
+PROBE predicate argument 3: structurally equal true
+PROBE predicate argument 4: structurally equal true
+PROBE predicate argument 5: structurally equal true
+PROBE predicate argument 6: structurally equal true
+PROBE predicate argument 7: structurally equal true
+PROBE predicate argument 8: structurally equal true
+PROBE predicate argument 9: structurally equal true
+PROBE predicate argument 10: structurally equal true
+PROBE factory argument 0 structurally equal true
+PROBE factory argument 1 structurally equal true
+PROBE factory argument 2 structurally equal false
+PROBE factory argument 3 structurally equal false
+PROBE factory argument 4 structurally equal false
+PROBE factory argument 5 structurally equal false
+PROBE factory argument 6 structurally equal false
+PROBE factory argument 7 structurally equal false
+PROBE factory argument 8 structurally equal false
+PROBE factory argument 9 structurally equal false
+PROBE factory argument 10 structurally equal true
+PROBE factory argument 11 structurally equal false
+PROBE factory argument 12 structurally equal false
+PROBE factory argument 13 structurally equal false
+PROBE factory argument 14 structurally equal false
+PROBE factory argument 15 structurally equal false
+PROBE factory argument 16 structurally equal false
+PROBE factory arguments checked
+PROBE target conversion checked
+InspectGoal.lean:150:2: warning: Unused tactic linter: `run_tac
+  liftM (IO.eprintln "PROBE accepted type elaborated")` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+InspectGoal.lean:170:2: warning: Unused tactic linter: `run_tac
+  liftM (IO.eprintln "PROBE local symbolic factory elaborated")` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'DecoratedThroughStringWithZeroBubble' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+{
+  "status": "DISMISSED leading-Phi explanation: actual/native probe has same predicate head and all11 arguments structurallyequal",
+  "old_variant_binding_sha256": "b1d80440c80dfa0fef89523e0b8e07d399c87069fe3e041e549eb42242fdf8b9",
+  "independent_new_carrier_hypothesis": "direct Eq infers carrier from R; must be evaluated separately if authorized",
+  "compiler_launched": false
+}

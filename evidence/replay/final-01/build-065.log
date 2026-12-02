@@ -1,0 +1,15 @@
+⚠ [2804/2805] Built BrauerCounterexample.SymmetricInvolutiveFrobeniusData (908ms)
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.Algebra.Bilinear` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.DirectSum.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.GradedMonoid` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.LinearAlgebra.SesquilinearForm.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.RingTheory.Finiteness.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2805/2805] Ran BrauerCounterexample.SymmetricInvolutiveFrobeniusData:irArts
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.Algebra.Bilinear` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.DirectSum.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Algebra.GradedMonoid` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.LinearAlgebra.SesquilinearForm.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean: imports `Mathlib.RingTheory.Finiteness.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (2805 jobs).

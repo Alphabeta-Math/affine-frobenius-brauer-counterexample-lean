@@ -1,0 +1,51 @@
+{
+  "status": "prepared source only; checker4.33 kernel/Std3 verification PENDING",
+  "native_credit_sha256": "85c31e871b569d22ccc00bfaf5e8b72f3736452c159bfd5b8a18f6b96776d6a0",
+  "native_source_snapshot": "submission/checker/integration-preparation/current-closure/refutation-pure/85c31e871b569d22ccc00bfaf5e8b72f3736452c159bfd5b8a18f6b96776d6a0.lean",
+  "accepted_type_sha256": "57280967120b487781b451e69ecf3013eab4f2e7bf919f45d281d7dee33a7c3d",
+  "core_source_sha256": "201fdb89ee42d20505ef83ce55706a3da8a8863ae597f591ac242752dae934ca",
+  "policy_source_sha256": "8e5210c55277aa13fc947553ba0d06aca3ee8d55c27515e7509885edb9807f5a",
+  "policy_source_path": "submission/checker/integration-preparation/current-closure/refutation-pure/Refutation85c.pure-applications.policy-draft.lean",
+  "semantic_blocks_replaced": [
+    {
+      "source_line": 239,
+      "old_block_sha256": "e0ba200f4ebb3a02a1365fc7d559313cb73a7b2f194cfaa34076d176d2499462",
+      "ordinary_replacement": "exact (without_expected_type (nativeZeroMember))",
+      "kind": "same proof term with ordinary Lean syntax; expected target inferred only at exact"
+    },
+    {
+      "source_line": 361,
+      "old_block_sha256": "4ff418dde18b91bf824d35ebfdbb2fb37e69d0b59193f5e283482556fb6e3f87",
+      "ordinary_replacement": "exact (without_expected_type (@And.intro refutationConcrete (\u00ac refutationBasisForAll) refutationConcreteProof refutationDisproof)))",
+      "kind": "same proof term with ordinary Lean syntax; expected target inferred only at exact"
+    }
+  ],
+  "private_helpers_retained_in_original_order": 14,
+  "public_endpoint_statement_byte_identical": true,
+  "removed_commands": [
+    {
+      "text": "set_option maxHeartbeats 2000000\n",
+      "reason": "localize original numeric heartbeat limit per declaration"
+    },
+    {
+      "text": "set_option Elab.async false\n",
+      "reason": "remove development scheduling option"
+    },
+    {
+      "text": "set_option linter.unusedVariables false\n",
+      "reason": "remove development linter option"
+    },
+    {
+      "text": "attribute [local irreducible] AffineFrobeniusBrauerPresentation DecoratedBrauerMatchingSet\n  ComplexS3GroupAlgebraData\n",
+      "reason": "remove local irreducibility attributes; full re-elaboration required"
+    }
+  ],
+  "declaration_local_numeric_heartbeat_limits": 15,
+  "official_policy_pattern_scan_passed": true,
+  "official_full_lint_claimed": false,
+  "source_imports_are_development_support_only": true,
+  "kernel_checked": false,
+  "compiler_launched": false,
+  "native_state_or_canonical_source_changed": false,
+  "final_site_source_emitted": false
+}

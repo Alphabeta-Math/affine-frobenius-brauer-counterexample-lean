@@ -1,0 +1,341 @@
+{
+  "status": "actual native supplier binding and source-only final negative-projection/closure audit; no new Lean check",
+  "actual_native_source": {
+    "path": "BrauerCounterexample/RefutationOfThePrintedUniversalConjecture.lean",
+    "sha256": "85c31e871b569d22ccc00bfaf5e8b72f3736452c159bfd5b8a18f6b96776d6a0",
+    "bytes": 21605
+  },
+  "native_compile_receipt": {
+    "path": "evidence/RefutationOfThePrintedUniversalConjecture-compile.json",
+    "sha256": "67e54d56d40bede0be78e790465acea2480345c1cfd19bbd5e89635daf314481",
+    "build_exit": 0,
+    "recursive_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "actual_native_artifact": {
+    "path": ".lake/build/lib/lean/BrauerCounterexample/RefutationOfThePrintedUniversalConjecture.olean",
+    "sha256": "8642e20cb79b961c944bad0a6c068109e0c96ed167f4e3aae631ad686857be26"
+  },
+  "accepted_type_sha256": "57280967120b487781b451e69ecf3013eab4f2e7bf919f45d281d7dee33a7c3d",
+  "source_endpoint_type_byte_exact_to_accepted": true,
+  "native_positive_body_byte_exact_to_checked_whole_positive_bridge": true,
+  "negative_component": "RefutationOfThePrintedUniversalConjecture.2 : \u00ac NativeConjecture44 by exact endpoint let reduction",
+  "wrapper_fragment": {
+    "path": "submission/checker/final-bridge/FinalBridge.fragment.lean",
+    "sha256": "ad582d45e64e5504f02392102850f88b60d0de0ea901551d81d71dd188c57856",
+    "changed": false
+  },
+  "plan_dependency_closure_count": 13,
+  "actual_source_import_closure_count": 13,
+  "actual_source_closure_equals_planned": true,
+  "actual_source_dependency_order": [
+    "SymmetricInvolutiveFrobeniusData",
+    "ComplexS3GroupAlgebraData",
+    "FiniteGroupAlgebraIdentityTrace",
+    "GroupBasisTraceDuality",
+    "InversionEigenspaceDescription",
+    "AllAlgebraAndBasisHypotheses",
+    "AffineFrobeniusBrauerPresentation",
+    "RightTokenClosure",
+    "CyclicTokenClosure",
+    "AdmissibleUndottedBubbleVanishes",
+    "DecoratedBrauerMatchingSet",
+    "DecoratedThroughStringWithZeroBubble",
+    "RefutationOfThePrintedUniversalConjecture"
+  ],
+  "owner_regular_and_optional_cocenter_absent": true,
+  "modules": [
+    {
+      "id": "SymmetricInvolutiveFrobeniusData",
+      "source_path": "BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean",
+      "source_sha256": "b39b1452fe5f58004dab073bb9d2923512b93bb78bda465391f4065706f457df",
+      "imports": [
+        "Mathlib.Algebra.Algebra.Bilinear",
+        "Mathlib.Algebra.DirectSum.Basic",
+        "Mathlib.Algebra.GradedMonoid",
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.LinearAlgebra.SesquilinearForm.Basic",
+        "Mathlib.RingTheory.Finiteness.Defs"
+      ],
+      "native_compile_receipt": "evidence/SymmetricInvolutiveFrobeniusData-compile.json",
+      "receipt_sha256": "43571fd20224452b767baf6e13061f5e4fd84efcedb1e0ed3ebd35859add294b"
+    },
+    {
+      "id": "ComplexS3GroupAlgebraData",
+      "source_path": "BrauerCounterexample/ComplexS3GroupAlgebraData.lean",
+      "source_sha256": "5dc7447f49485c1be1d5746fda484d55953e1c1e8a95059201222c91835477bb",
+      "imports": [
+        "Mathlib.Algebra.MonoidAlgebra.Module",
+        "Mathlib.Algebra.Group.End",
+        "Mathlib.Basic.Complex.Basic",
+        "Mathlib.Data.ZMod.Basic"
+      ],
+      "native_compile_receipt": "evidence/ComplexS3GroupAlgebraData-compile.json",
+      "receipt_sha256": "b824d3f4b29653497845e0c240add353713e962e190ce1978ea29f13288ca1ca"
+    },
+    {
+      "id": "FiniteGroupAlgebraIdentityTrace",
+      "source_path": "BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean",
+      "source_sha256": "748138469e564bfe34ab88e725e51404ffd6fe274fe89cebc96574b09ab7de45",
+      "imports": [
+        "Mathlib.Algebra.MonoidAlgebra.Module",
+        "Mathlib.LinearAlgebra.BilinearForm.Properties"
+      ],
+      "native_compile_receipt": "evidence/FiniteGroupAlgebraIdentityTrace-compile.json",
+      "receipt_sha256": "f852b602fdfb2d4720e10a7c81bd553f73bff1aa9615b7c9ddc5a61995119189"
+    },
+    {
+      "id": "GroupBasisTraceDuality",
+      "source_path": "BrauerCounterexample/GroupBasisTraceDuality.lean",
+      "source_sha256": "c36d8b2729b3158ba7090e1e6b0223e79c3884f53d820b5177693c66a55ada52",
+      "imports": [
+        "BrauerCounterexample.ComplexS3GroupAlgebraData",
+        "BrauerCounterexample.FiniteGroupAlgebraIdentityTrace"
+      ],
+      "native_compile_receipt": "evidence/GroupBasisTraceDuality-compile.json",
+      "receipt_sha256": "5a66a7ac4a2f373319190cc7a574d9c5ede44aab3726b513f7c88171acdd827c"
+    },
+    {
+      "id": "InversionEigenspaceDescription",
+      "source_path": "BrauerCounterexample/InversionEigenspaceDescription.lean",
+      "source_sha256": "8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037",
+      "imports": [
+        "Mathlib.Data.Fintype.Perm",
+        "Mathlib.LinearAlgebra.Eigenspace.Basic",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.LinearCombination",
+        "BrauerCounterexample.ComplexS3GroupAlgebraData"
+      ],
+      "native_compile_receipt": "evidence/InversionEigenspaceDescription-compile.json",
+      "receipt_sha256": "e0c0c5e8a33af1031afaac6fe6d6542314138efd4e920c8b075157e8d2485f09"
+    },
+    {
+      "id": "AllAlgebraAndBasisHypotheses",
+      "source_path": "BrauerCounterexample/AllAlgebraAndBasisHypotheses.lean",
+      "source_sha256": "4438624f51fb3e0844e33ad81f7b17c40b3546d31838d6e66154d3061917b3ad",
+      "imports": [
+        "BrauerCounterexample.SymmetricInvolutiveFrobeniusData",
+        "BrauerCounterexample.ComplexS3GroupAlgebraData",
+        "BrauerCounterexample.GroupBasisTraceDuality",
+        "BrauerCounterexample.InversionEigenspaceDescription",
+        "BrauerCounterexample.FiniteGroupAlgebraIdentityTrace"
+      ],
+      "native_compile_receipt": "evidence/AllAlgebraAndBasisHypotheses-compile.json",
+      "receipt_sha256": "fc8aa291d2efd7d806f36f7322e2afd315b3fd22206d08a26e6b42bf1ffd0093"
+    },
+    {
+      "id": "AffineFrobeniusBrauerPresentation",
+      "source_path": "BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+      "source_sha256": "6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+      "imports": [
+        "Mathlib.Data.W.Basic",
+        "Mathlib.Data.Fintype.Sigma",
+        "Mathlib.Data.Finset.Dedup",
+        "Mathlib.Algebra.DirectSum.Module",
+        "Mathlib.LinearAlgebra.BilinearForm.Properties",
+        "Mathlib.LinearAlgebra.Dimension.Free",
+        "Mathlib.LinearAlgebra.Dual.Basis",
+        "Mathlib.Algebra.Group.MinimalAxioms",
+        "Mathlib.Algebra.Module.MinimalAxioms",
+        "BrauerCounterexample.SymmetricInvolutiveFrobeniusData"
+      ],
+      "native_compile_receipt": "evidence/AffineFrobeniusBrauerPresentation-compile.json",
+      "receipt_sha256": "aa4c2e970aab4117fda3daec79d25b4522dd53b35beeb3cc3553afd7c67f746a"
+    },
+    {
+      "id": "RightTokenClosure",
+      "source_path": "BrauerCounterexample/RightTokenClosure.lean",
+      "source_sha256": "29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f",
+      "imports": [
+        "BrauerCounterexample.AffineFrobeniusBrauerPresentation"
+      ],
+      "native_compile_receipt": "evidence/RightTokenClosure-compile.json",
+      "receipt_sha256": "c6b6ffd159d76af9a4633be2539d02ea47bc52f72177678908e5a0455a6f605f"
+    },
+    {
+      "id": "CyclicTokenClosure",
+      "source_path": "BrauerCounterexample/CyclicTokenClosure.lean",
+      "source_sha256": "0fe26dc2382e099d6b9df45612bd12eee4cf4c87c5730d1a5ab3eb783d4a4d45",
+      "imports": [
+        "BrauerCounterexample.RightTokenClosure",
+        "BrauerCounterexample.AffineFrobeniusBrauerPresentation"
+      ],
+      "native_compile_receipt": "evidence/CyclicTokenClosure-compile.json",
+      "receipt_sha256": "9d248ad20f9542ee7336d17526d57e5574cd8b47dc64423ac542b68644c27427"
+    },
+    {
+      "id": "AdmissibleUndottedBubbleVanishes",
+      "source_path": "BrauerCounterexample/AdmissibleUndottedBubbleVanishes.lean",
+      "source_sha256": "b845ca0d73192514f6824978fc871a9f55d3124e75282e07d029e2d434b65340",
+      "imports": [
+        "BrauerCounterexample.AllAlgebraAndBasisHypotheses",
+        "BrauerCounterexample.CyclicTokenClosure",
+        "BrauerCounterexample.RightTokenClosure",
+        "BrauerCounterexample.ComplexS3GroupAlgebraData"
+      ],
+      "native_compile_receipt": "evidence/AdmissibleUndottedBubbleVanishes-compile.json",
+      "receipt_sha256": "e5895ec6b805076970285899878368337dd55a85d3504c4e57f77de283e5718c"
+    },
+    {
+      "id": "DecoratedBrauerMatchingSet",
+      "source_path": "BrauerCounterexample/DecoratedBrauerMatchingSet.lean",
+      "source_sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a",
+      "imports": [
+        "Mathlib.LinearAlgebra.Eigenspace.Basic",
+        "Mathlib.Data.Multiset.Basic",
+        "BrauerCounterexample.AffineFrobeniusBrauerPresentation"
+      ],
+      "native_compile_receipt": "evidence/DecoratedBrauerMatchingSet-compile.json",
+      "receipt_sha256": "0d012611523e3ef1e836a077c379136042d92c6f81a886fab5482ba5e9a9173a"
+    },
+    {
+      "id": "DecoratedThroughStringWithZeroBubble",
+      "source_path": "BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean",
+      "source_sha256": "79b700d31bae104f8a40e43c89084bbd7ef9e5c9ef1da43b1abed997251cc805",
+      "imports": [
+        "BrauerCounterexample.AllAlgebraAndBasisHypotheses",
+        "BrauerCounterexample.AdmissibleUndottedBubbleVanishes",
+        "BrauerCounterexample.DecoratedBrauerMatchingSet",
+        "BrauerCounterexample.RightTokenClosure",
+        "BrauerCounterexample.ComplexS3GroupAlgebraData",
+        "BrauerCounterexample.AffineFrobeniusBrauerPresentation"
+      ],
+      "native_compile_receipt": "evidence/DecoratedThroughStringWithZeroBubble-compile.json",
+      "receipt_sha256": "f5ad2f9ca9e2637d2619adb661b4352e715d08463fedf4248e47534ba8981062"
+    },
+    {
+      "id": "RefutationOfThePrintedUniversalConjecture",
+      "source_path": "BrauerCounterexample/RefutationOfThePrintedUniversalConjecture.lean",
+      "source_sha256": "85c31e871b569d22ccc00bfaf5e8b72f3736452c159bfd5b8a18f6b96776d6a0",
+      "imports": [
+        "BrauerCounterexample.AllAlgebraAndBasisHypotheses",
+        "BrauerCounterexample.DecoratedThroughStringWithZeroBubble",
+        "BrauerCounterexample.DecoratedBrauerMatchingSet",
+        "BrauerCounterexample.ComplexS3GroupAlgebraData",
+        "BrauerCounterexample.AffineFrobeniusBrauerPresentation"
+      ],
+      "native_compile_receipt": "evidence/RefutationOfThePrintedUniversalConjecture-compile.json",
+      "receipt_sha256": "67e54d56d40bede0be78e790465acea2480345c1cfd19bbd5e89635daf314481"
+    }
+  ],
+  "refutation_private_helpers": [
+    {
+      "name": "zeroInDecoratedSet",
+      "line": 15,
+      "prior_local_helper_references": []
+    },
+    {
+      "name": "refutationFamilyType",
+      "line": 59,
+      "prior_local_helper_references": []
+    },
+    {
+      "name": "RefutationOperations",
+      "line": 62,
+      "prior_local_helper_references": []
+    },
+    {
+      "name": "refutationHomOperations",
+      "line": 64,
+      "prior_local_helper_references": [
+        "RefutationOperations"
+      ]
+    },
+    {
+      "name": "refutationHasLinearStructure",
+      "line": 76,
+      "prior_local_helper_references": [
+        "RefutationOperations"
+      ]
+    },
+    {
+      "name": "refutationIndependent",
+      "line": 84,
+      "prior_local_helper_references": [
+        "RefutationOperations",
+        "refutationHasLinearStructure"
+      ]
+    },
+    {
+      "name": "refutationIsBasis",
+      "line": 90,
+      "prior_local_helper_references": [
+        "RefutationOperations",
+        "refutationHasLinearStructure"
+      ]
+    },
+    {
+      "name": "refutationFamily",
+      "line": 96,
+      "prior_local_helper_references": [
+        "refutationFamilyType"
+      ]
+    },
+    {
+      "name": "refutationDecoratedSet",
+      "line": 106,
+      "prior_local_helper_references": [
+        "refutationHomOperations",
+        "refutationFamily"
+      ]
+    },
+    {
+      "name": "refutationBasisForAll",
+      "line": 119,
+      "prior_local_helper_references": [
+        "refutationFamilyType",
+        "refutationHomOperations",
+        "refutationIsBasis",
+        "refutationDecoratedSet"
+      ]
+    },
+    {
+      "name": "refutationSetProp",
+      "line": 133,
+      "prior_local_helper_references": []
+    },
+    {
+      "name": "refutationConcrete",
+      "line": 136,
+      "prior_local_helper_references": [
+        "refutationFamilyType",
+        "refutationHomOperations",
+        "refutationIndependent",
+        "refutationIsBasis",
+        "refutationDecoratedSet",
+        "refutationSetProp"
+      ]
+    },
+    {
+      "name": "refutationConcreteProof",
+      "line": 170,
+      "prior_local_helper_references": [
+        "zeroInDecoratedSet",
+        "refutationFamilyType",
+        "refutationDecoratedSet",
+        "refutationSetProp",
+        "refutationConcrete"
+      ]
+    },
+    {
+      "name": "refutationDisproof",
+      "line": 248,
+      "prior_local_helper_references": [
+        "refutationBasisForAll",
+        "refutationConcreteProof"
+      ]
+    }
+  ],
+  "pure_packaging_work_owned_by_brauer": [
+    "retain all 14 private helpers in source order",
+    "replace 2 expected-proposition-hint run_tac blocks by ordinary proof terms",
+    "remove local irreducible attribute and forbidden options; scope permitted options",
+    "retain full reviewed endpoint and actual completeThroughStringFamily supplier"
+  ],
+  "compiler_launched": false,
+  "graph_verification_credit_claimed": false,
+  "new_checker4_33_elaboration_credit_claimed": false
+}

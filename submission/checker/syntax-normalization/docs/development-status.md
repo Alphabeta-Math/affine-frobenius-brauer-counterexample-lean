@@ -1,5 +1,26 @@
 # Actual development status
 
+Current checkpoint after restart: the corrected tool compile and corrected
+source generation both passed (see `corrected-tool-queued-receipt.json` and
+`sourcegen-queued-receipt.json`). The current normalized Right source is
+SHA-256 `bd6f927a2c1b9b2b5302fa9ecae70149a73cb8c3d1fbcdedfe08ccc6297b088f`.
+Its replayed edit scan passed, including 94 identity, 61 tensor and 25 stack
+expansions, with all 61 required `without_expected_type` wrappers retained.
+The guarded Right+Cyclic source check is owned by the checker-cyclic worker;
+its running/check receipts, rather than the historical attempts below, decide
+whether that proof source has passed. This file does not claim its result.
+
+The current verified native Through source has a separate ordinary-application
+and policy-clean draft under
+`integration-preparation/current-closure/unverified-through/`. Its eight
+semantic metaprogram blocks have ordinary term replacements. The policy draft
+removes development options and irreducibility attributes, with its exact
+statement retained and static scan passed. Complete checker-version elaboration
+and recursive standard-three axiom validation remain pending. The directory
+name preserves its earlier history; it does not override current native credit.
+
+The following paragraphs preserve the earlier diagnostic history.
+
 The immutable input port is bound in `input-binding.json`: source SHA-256
 `9afa27e3bf479e6b2b02c3fe62a478d995ebd356269c64b35f5626ba3fe9d936`.
 Its original 4.33 exported-artifact check timed out at900 seconds without an

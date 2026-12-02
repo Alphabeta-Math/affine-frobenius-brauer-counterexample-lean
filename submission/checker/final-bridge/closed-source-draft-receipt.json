@@ -1,0 +1,53 @@
+{
+  "status": "complete closed-source drafts with exact OMA terminal wrapper; kernel and standard-three audit PENDING",
+  "support_source_receipt": {
+    "path": "submission/checker/integration-preparation/current-closure/closed-support-source-receipt.json",
+    "sha256": "5c371d0e82a49f2542ee0a8003130a837c0a70298e934c2affbd899411853ac6"
+  },
+  "fragment": {
+    "path": "submission/checker/final-bridge/FinalBridge.fragment.lean",
+    "sha256": "ad582d45e64e5504f02392102850f88b60d0de0ea901551d81d71dd188c57856"
+  },
+  "scanner_policy_sha256": "5a5dc580e29a3cab0bca9094f77480545baa07dab2f3431c7a02370291b1814c",
+  "source_closure_endpoint_count": 12,
+  "native_source_hashes_are_historical_receipt_bindings": true,
+  "current_native_credit_or_graph_completion_claimed": false,
+  "native_import_dependency_rebinding_and_final_graph_owned_by_root": true,
+  "canonical_module_staging": "realcheck.sh must build canonical source; never rename Statement.olean",
+  "compiler_or_replay_jobs_launched": false,
+  "official_lint_or_checker_pass_claimed": false,
+  "outputs": {
+    "submission/checker/final-bridge/Final.closed.canonical.draft.lean": {
+      "sha256": "28c3701d0961b430570221fa687b2294ecebd4fef934dfabd117cab9603e9228",
+      "bytes": 256995,
+      "support_input": "submission/checker/integration-preparation/current-closure/drafts/Support.closed.canonical.lean",
+      "support_sha256": "d5a9ecd24839b9268c4de54e02ab11d3247e4848e3ed0ec231699c55339a749c",
+      "imports": [
+        "OMAStatements.S_arxiv_2403_09103",
+        "Mathlib"
+      ],
+      "fragment_suffix_byte_exact": true,
+      "static_policy_pattern_scan_pass": true,
+      "main_only_under_type_of": true,
+      "exact_accepted_refutation_type_retained": true,
+      "kernel_checked": false,
+      "recursive_axioms_checked": false
+    },
+    "submission/checker/final-bridge/Final.closed.development.draft.lean": {
+      "sha256": "ddc8ecde1f2d6d8e352ed5cbcf3f83e27627d836c9f85359ee3f405b3bfd488c",
+      "bytes": 256972,
+      "support_input": "submission/checker/integration-preparation/current-closure/drafts/Support.closed.development.lean",
+      "support_sha256": "14af49f39728adc834af67b5bfc92426e44a64714e8c26bddc13c7929619cd27",
+      "imports": [
+        "Statement",
+        "Mathlib"
+      ],
+      "fragment_suffix_byte_exact": true,
+      "static_policy_pattern_scan_pass": true,
+      "main_only_under_type_of": true,
+      "exact_accepted_refutation_type_retained": true,
+      "kernel_checked": false,
+      "recursive_axioms_checked": false
+    }
+  }
+}

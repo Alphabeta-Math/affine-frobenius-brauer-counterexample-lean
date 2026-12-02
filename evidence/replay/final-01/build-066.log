@@ -1,0 +1,11 @@
+⚠ [2670/2671] Built BrauerCounterexample.ComplexS3GroupAlgebraData (839ms)
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Algebra.Group.End` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2671/2671] Ran BrauerCounterexample.ComplexS3GroupAlgebraData:irArts
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Algebra.Group.End` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BrauerCounterexample/ComplexS3GroupAlgebraData.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (2671 jobs).

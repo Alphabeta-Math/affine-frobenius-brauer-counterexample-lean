@@ -1,0 +1,131 @@
+Compiling BrauerCounterexample/DecoratedThroughStringWithZeroBubble through shared slot
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:26:5: warning: Variable name `plusHomogeneous` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _plusHomogeneous
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:27:5: warning: Variable name `minusHomogeneous` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _minusHomogeneous
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:121:6: warning: Variable name `marks` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _marks
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:127:6: warning: Variable name `withoutBubbles` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _withoutBubbles
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:205:5: warning: Variable name `partnerBottom` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _partnerBottom
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:205:33: warning: Variable name `partnerTop` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _partnerTop
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:230:2: warning: Try this: intro K A instField instRing instAlg F JPlus JMinus Eigenspace BPlus BMinus plusHomogeneous minusHomogeneous r
+  s Endpoint Matching StringOf component bottom top Move Tile inputWires outputWires beforeTile afterTile connects
+  bendOn crossingOf allowedTile NormalWord Label labelValue Mark Bubble isCup isCap InBand Representative Cut Fits
+  Decorations atCut withoutBubbles Diagram renderIn representative m partnerBottom partnerTop emptyWord bottomEq topEq
+  iOne iA evenZero marks bubble cut fits d H identity cup cap cross dot token stack tensor mark closure
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:393:23: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:393:25: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:501:2: warning: Try this: intro K A _ _ _ Boundary GeneratingArrow LinearOperation GluingOperation Operation shape Inputs SortOf Tree
+  inspect Raw make Operations identity cup cap cross dot token zero scale add odd stack tensor raw Equation Hom op
+  diagram rules descent valid surj checks hom
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:754:6: warning: Variable name `marks` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _marks
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:760:6: warning: Variable name `withoutBubbles` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _withoutBubbles
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:852:6: warning: Variable name `evaluate` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _evaluate
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:861:5: warning: Variable name `partnerBottom` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _partnerBottom
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:861:33: warning: Variable name `partnerTop` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _partnerTop
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:865:5: warning: Variable name `oneLabel` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _oneLabel
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:865:39: warning: Variable name `bubbleLabel` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _bubbleLabel
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:872:6: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:877:6: warning: Variable name `flat` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _flat
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean:885:2: warning: Try this: intro K A instField instRing instAlg F purelyEven JPlus JMinus Eigenspace BPlus BMinus plusHomogeneous
+  minusHomogeneous r s Endpoint Matching StringOf component bottom top Move Tile inputWires outputWires beforeTile
+  afterTile connects bendOn crossingOf allowedTile NormalWord Label labelValue Mark Bubble isCup isCap InBand
+  Representative Cut Fits Decorations atCut withoutBubbles Diagram renderIn P typeOf Hom identity cup cap cross dot
+  token stack tensor evaluate constructD givenRepresentative result representative m partnerBottom partnerTop emptyWord
+  bottomEq topEq a iOne iA evenZero oneLabel bubbleLabel marks bubble cut fits d mark closure flat R f
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+Export complete. Checking recursive axioms through a fresh import.
+'DecoratedThroughStringWithZeroBubble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThroughStringWitness.decorated_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThroughStringWitness.evaluate_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThroughStringWitness.completeThroughStringFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+4bcb604919781b8827567ce8bd93e095cc1e09bf70d328fe09f3852f22df3647  symbolic/BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean
+66ca96567b18eb346852e7c59fb2ff226e6b013b353ac12c0c5e4c7349777fad  symbolic/BrauerCounterexample/DecoratedThroughStringWithZeroBubble.olean
+62aa0fafb4cf35543ff2f65f878b7b54f631903488f6e8b5e8bb8d0e02463a41  symbolic-witness-closure.tar.gz

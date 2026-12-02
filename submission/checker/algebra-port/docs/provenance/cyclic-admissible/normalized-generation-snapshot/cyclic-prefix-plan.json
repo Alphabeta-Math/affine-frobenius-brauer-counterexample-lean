@@ -1,0 +1,10 @@
+{
+  "status": "PREPARED_NOT_COMPILED",
+  "source": "development/NormalizedRightCyclicResultImmediateAXGuardsPrefix.lean",
+  "source_sha256": "deda7791f9dd07ad04732e1db67c759b328c2af8fac728442b6311f7591aca3d",
+  "source_parent": "development/NormalizedRightCyclicAdmissibleResultImmediateAXGuards.lean",
+  "source_parent_sha256": "21ee3b5c10aadbe2167e82ef14f4a3d8825c466fc59cc01e061cacd8db1ad37d",
+  "contents": "Exact prefix through Right accepted type/value guards and full Cyclic declaration plus recursive Std3 gate; ends before Admissible. No included proof/body modifications from parent candidate.",
+  "intended_use": "Only after supervisor proof-constant/source audit confirms actual final site closure does not need Admissible; this preparation changes no current scope/credit.",
+  "compiler_ran": false
+}

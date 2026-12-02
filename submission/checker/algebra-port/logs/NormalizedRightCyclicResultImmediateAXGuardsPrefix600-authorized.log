@@ -1,0 +1,6 @@
+RCA_PHASE after_imports 47373346
+RCA_PHASE before_RightTokenClosure 47373356
+RCA_PHASE after_RightTokenClosure_declarations 47438441
+RCA_AXIOMS RightTokenClosure #[propext, Classical.choice, Quot.sound]
+RCA_PHASE after_RightTokenClosure_AX 47438854
+RCA_PHASE before_RightTokenClosure_accepted_connection 47438864

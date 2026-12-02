@@ -1,334 +1,107 @@
 {
-  "inputHash": "9c7c2af7d4eb0dd7e6bbfea5286c2ed5dc2f17897571e3c73231b8bff4f034b5",
-  "routingHash": "4ef706bc8993567e2516c78596975976e468802d0003764b99e8158afd783b05",
-  "routeInputs": {
-    "SymmetricInvolutiveFrobeniusData": "3b12b8f75d859e114828b0a571a8ef2a2fce0ad7d8afcf3e01a3537acac7ffed",
-    "ComplexS3GroupAlgebraData": "a6854e86b68cf49e656fb5066e322cca3fe79c90a024573b57abd44d8e1acdc2",
-    "FiniteGroupAlgebraIdentityTrace": "2f9942e07fa4663567ba39561637d2025432921b5b21218784a5b61f57476b40",
-    "AffineFrobeniusBrauerPresentation": "f682e5185e8b6a4868fb75b367baaecd7fcef3c914861f3fc042530043ca9513",
-    "RightTokenClosure": "d34c1bc801c0f9fef6b39e14aa1c0ef9ce25ffd3b604890ae4ea49b1af79ea64",
-    "DecoratedBrauerMatchingSet": "1a8459767f71e1d2cb4bd837a1c9040711a23030970269afa79f84205ef99238",
-    "CyclicTokenClosure": "6c7fa42e4621d3914f649d57a577f2dff402b0ae7135ca0375f024da9cb464c0",
-    "AllAlgebraAndBasisHypotheses": "10248265c4ba725fba22fe4cfb6929ea4cb4de5967e7e3c2202c3c664258526a",
-    "GroupBasisTraceDuality": "e3188ab9ef33a913b84bca049b25b1eb5881185d0e0419a8724452b0e07cff9c",
-    "InversionEigenspaceDescription": "ddb39097aa7bd584fed84081baa793c9fbd6c8905d080c134db3e0787610eb2c",
-    "RefutationOfThePrintedUniversalConjecture": "05dc19f69dfc74cb9436f0ce093ec143aad052d8bc6272d73183bf4b0077deca",
-    "AdmissibleUndottedBubbleVanishes": "b9fbb3f2ef254f4b0b8c676dd4b7c17f122ca650d2ec3d7afeb1a3b78989447d",
-    "DecoratedThroughStringWithZeroBubble": "8f59a1fa6d0494e36037146cdc733e7d2e99ebf8c8c529cf18026758531061fe",
-    "RegularInductionGroupDotAndInverseBend": "1f78446d722d72233fa1b3dc8693d61c1770c7c5260b318044e06ea0204371a6",
-    "TokenClosureFactorsThroughCommutatorQuotient": "7690ba909b85ea2d86e2cd759211afea3b7b980eedf7b35c9020761d5634cb87"
-  },
-  "verified": false,
+  "inputHash": "6fd43614770f7a181ad247cbc226d98d66f949e4cd0078034275215fb87732c2",
+  "verified": true,
   "graph": {
     "routes": [
-      {
-        "id": "DecoratedThroughStringWithZeroBubble",
-        "deps": [
-          "AllAlgebraAndBasisHypotheses",
-          "AdmissibleUndottedBubbleVanishes",
-          "DecoratedBrauerMatchingSet",
-          "RightTokenClosure",
-          "ComplexS3GroupAlgebraData",
-          "AffineFrobeniusBrauerPresentation"
-        ],
-        "available": [
-          {
-            "module": "WitnessPrefix",
-            "declaration": "ThroughStringWitness.decorated_vertical",
-            "revision": "sha256:04aca689c3fc6159c6c6b26c6aeecb445f0bc819a5c89785de40f6628d9d38b5",
-            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-main-cb1b637d-6657-4952-9727-4e8c2ca383b3/witness-handoff/lean/WitnessPrefix.lean#L968",
-            "use": "Compiled and recursively audited. Given the exact F, purelyEven proof, full eigenspace bases and homogeneity arguments, the two label indices and equalities and Even 0, it proves membership of tensor (token 1) (β₀(a)) for every representative argument to the actual D constructor. Its proof calls the checked nativeThroughMember range witness, which already connects the generic renderer to the native D projection."
-          },
-          {
-            "module": "Mathlib.Data.Set.Insert",
-            "declaration": "Set.mem_insert",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Set/Insert.lean#L53",
-            "use": "Provides membership at the relevant inserted entry of the explicit positive range, after basis 1 is identified with the algebra unit."
-          },
-          {
-            "module": "Mathlib.Data.Set.Insert",
-            "declaration": "Set.mem_insert_of_mem",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Set/Insert.lean#L56",
-            "use": "Lifts membership of a past the three earlier insertions in the exact reviewed positive range."
-          },
-          {
-            "module": "WitnessPrefix",
-            "declaration": "ThroughStringWitness.evaluate_vertical",
-            "revision": "sha256:04aca689c3fc6159c6c6b26c6aeecb445f0bc819a5c89785de40f6628d9d38b5",
-            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-main-cb1b637d-6657-4952-9727-4e8c2ca383b3/witness-handoff/lean/WitnessPrefix.lean#L1013",
-            "use": "Compiled and recursively audited. For the same K, A, F, purelyEven and a, given β₀(a) = the native Hom(0,0) zero, both the equality to the bare strand tensor and the equality to the native Hom(1,1) zero follow. Obtain its premise from the registered AdmissibleUndottedBubbleVanishes."
-          },
-          {
-            "module": "GenericRendererOnly",
-            "declaration": "genericSourceThroughRenderer",
-            "revision": "ff8d2a8894fd84dfb20c5e7eb387901a3252042f",
-            "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/ff8d2a8894fd84dfb20c5e7eb387901a3252042f/docs/research/prototypes/through-renderer/GenericRendererOnly.lean#L18",
-            "use": "Same Lean and mathlib pins. The exported and recursively audited symbolic evaluator has the exact source renderIn body and returns its five-stack term for an empty through word with one zero-dot strand mark and one zero-dot bubble. Hypotheses are the supplied matching, both partner equations, the empty word and singleton boundaries for its representative, indices and Even 0, and symbolic indexed Hom operations. It supplies no assertion about the native D renderer projection or membership."
-          },
-          {
-            "module": "BrauerCounterexample.DecoratedBrauerMatchingSet",
-            "declaration": "DecoratedBrauerMatchingSet",
-            "revision": "ff8d2a8894fd84dfb20c5e7eb387901a3252042f",
-            "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/ff8d2a8894fd84dfb20c5e7eb387901a3252042f/BrauerCounterexample/DecoratedBrauerMatchingSet.lean#L231-L251",
-            "use": "At (1,1), the input is the certified complete representative family. From the same result use cert.1 for render=d's exact source evaluation and cert.2.2.1 for the membership of the supplied typed atCut decoration. Both clauses are for the actual presentation."
-          },
-          {
-            "module": "BrauerCounterexample.AdmissibleUndottedBubbleVanishes",
-            "declaration": "AdmissibleUndottedBubbleVanishes",
-            "revision": "ff8d2a8894fd84dfb20c5e7eb387901a3252042f",
-            "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/ff8d2a8894fd84dfb20c5e7eb387901a3252042f/BrauerCounterexample/AdmissibleUndottedBubbleVanishes.lean#L18-L46",
-            "use": "For the specified complex S3 data and bases of the concrete star, obtains positive-label admissibility and β₀(a)=the exact native Hom(0,0) zero. Transport the bases using the equality of F.star with the concrete star before applying it."
-          },
-          {
-            "module": "Mathlib.Algebra.Module.Submodule.Equiv",
-            "declaration": "LinearEquiv.ofEq",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/Submodule/Equiv.lean#L32-L42",
-            "use": "Supplies the linear equivalence between equal eigenspace submodules obtained by rewriting the star equality."
-          },
-          {
-            "module": "Mathlib.Algebra.Module.Submodule.Equiv",
-            "declaration": "LinearEquiv.coe_ofEq_apply",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/Submodule/Equiv.lean#L42-L47",
-            "use": "The transported eigenspace vector has the same ambient group-algebra value, so both basis ranges and label equalities transfer."
-          },
-          {
-            "module": "Mathlib.LinearAlgebra.Basis.Defs",
-            "declaration": "Module.Basis.map_apply",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Basis/Defs.lean#L163-L174",
-            "use": "A basis transported by a linear equivalence evaluates as that equivalence on each original vector."
-          },
-          {
-            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
-            "declaration": "AffineFrobeniusBrauerPresentation.RuleProjection.tensor_zero",
-            "revision": "bfb2d54d9bc0027740adf9789777cfc352bdee62",
-            "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/bfb2d54d9bc0027740adf9789777cfc352bdee62/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean#L452-L459",
-            "use": "Requires the raw right tensor-zero family. At (1,1) tensor (0,0), gives zero after the bubble is rewritten to the actual quotient zero."
-          },
-          {
-            "module": "BrauerCounterexample.RightTokenClosure",
-            "declaration": "RightTokenClosure",
-            "revision": "sha256:29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f",
-            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/RightTokenClosure.lean#L645",
-            "use": "For the same F and purely-even proof, its certificate gives the right-leg closure with token below the dot power and the unit-token identity. The native compile and recursive axiom receipt and matching olean are now present. The closure certificate is an equality in the same presented quotient as the renderer."
-          }
-        ],
-        "approach": "Preserve the checked witnesses for Theorem 4.1 steps 2–3. The blockerArtifacts archive and the project copy of WitnessPrefix have matching source and olean hashes at the current pins. The coordinator imported this olean and reproduced the recursive standard-three audits for ThroughStringWitness.decorated_vertical, ThroughStringWitness.evaluate_vertical and ThroughStringWitness.completeThroughStringFamily. In this prefix nativeThroughMember already connects the audited generic evaluator to the actual D and uses D's range certificate at the empty-word singleton cut. Reuse it through decorated_vertical and keep the checked unit-token and tensor-zero proof in evaluate_vertical, conditional on the actual β₀(a)=0 premise. Preserve the public completeThroughStringFamily for the final item. The old renderer-specialization timeout and the canonical-family prototypes do not affect this route. The blocked CheckConcreteArguments file constructs the label arguments, transports the bases, applies AdmissibleUndottedBubbleVanishes and infers the concrete membership proof. Its timed-out check compares the resulting type to the reviewed membership goal. The ExactInstanceTail stage marker for goal assignment is unaudited endpoint work. The precise new connection is an application of the bundled witness at the original reviewed witnessStatement head, before splitting the concrete result. Use docs/research/prototypes/through-final-closure/GenericWitnessFactoryTail.lean as the focused candidate with its existing WitnessPrefix import. It implements the shared local predicate route from the previous update and the candidate binding matches the reviewed translation and the retained prefix. It is still source-level evidence at this snapshot. The next check is the bounded shared-slot tail alone. Keep the original proposition, introducing representativeFamilyType and witnessStatement before any concrete group-algebra lets. The local witnessFactory assembles under fresh K, A, explicit Field, Ring and Algebra parameters, F, the reviewed bases and grades, label witnesses, and the native zero-bubble premise. The return head is exactly the already-bound witnessStatement. Diagnose the generic assembly declaration, conversion into witnessFactory, and its concrete application as separate checks. If the duplicate assemble_witness return type still incurs the expensive comparison, move the assembly proof into witnessFactory itself, unfolding the shared predicate there only at the symbolic arguments. Instantiate decorated_vertical with the same homogeneity functions used by its constructD and the binder for that representative family. Apply evaluate_vertical to the same presented β₀ and the registered vanishing premise. At the final application use the exact five given arguments of the type of F as in the factory candidate, and the transported bases only when calling AdmissibleUndottedBubbleVanishes. Use the original bases of F for D. With the concrete goal still folded as witnessStatement, compare the predicate head and arguments before reducing D or its Hom carrier. If a diagnostic goal is a local let or an assigned metavariable, inspect that one binding first, keeping indexed carriers and the presentation folded. This avoids treating the approximate-depth measurement as evidence of a mathematical type mismatch. Once the symbolic and concrete checks close, integrate the checked source into the assigned native module and run the regular compile and recursive endpoint audit. Stage output alone does not establish export or audit. Avoid repeating the stalled full candidate, broad concrete zeta reduction, or a second run of the prototype in parallel with its supervisor check. Explain in the proof comments and provenance that symbolic packaging only keeps Lean from expanding the concrete presentation, while the checked singleton-cut range witness and its internal equalities are the original diagrammatic steps. The available helpers suffice for the route and the remaining check is local."
-      },
-      {
-        "id": "RefutationOfThePrintedUniversalConjecture",
-        "deps": [
-          "AllAlgebraAndBasisHypotheses",
-          "DecoratedThroughStringWithZeroBubble",
-          "DecoratedBrauerMatchingSet",
-          "ComplexS3GroupAlgebraData",
-          "AffineFrobeniusBrauerPresentation"
-        ],
-        "available": [
-          {
-            "module": "WitnessPrefix",
-            "declaration": "ThroughStringWitness.completeThroughStringFamily",
-            "revision": "sha256:04aca689c3fc6159c6c6b26c6aeecb445f0bc819a5c89785de40f6628d9d38b5",
-            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-main-cb1b637d-6657-4952-9727-4e8c2ca383b3/witness-handoff/lean/WitnessPrefix.lean#L296",
-            "use": "Constructs the actual complete (1,1) representative-family argument of the given-family D. It assigns the empty normal word to each matching and certifies its shared singleton boundary. Applies for the given F, full bases and both homogeneity functions. The archive olean imports with the current pins and the focused standard-three audit passed."
-          },
-          {
-            "module": "ZeroInDecoratedSet",
-            "declaration": "zeroInDecoratedSet",
-            "revision": "ff8d2a8894fd84dfb20c5e7eb387901a3252042f",
-            "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/ff8d2a8894fd84dfb20c5e7eb387901a3252042f/evidence/supervision/ZeroInDecoratedSet.lean#L4-L51",
-            "use": "Exact reviewed operations tuple and independence and basis predicates, over a Type-0 field and carrier. Given membership of the tuple's presented zero, proves both negations. The separately exported helper passed recursive standard-three audit. The zero-membership hypothesis is supplied by the actual native through-string theorem."
-          },
-          {
-            "module": "Mathlib.Algebra.Module.Submodule.Equiv",
-            "declaration": "LinearEquiv.ofEq",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/Submodule/Equiv.lean#L32-L42",
-            "use": "Supplies the linear equivalence between equal eigenspace submodules obtained by rewriting the star equality."
-          },
-          {
-            "module": "Mathlib.Algebra.Module.Submodule.Equiv",
-            "declaration": "LinearEquiv.coe_ofEq_apply",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/Submodule/Equiv.lean#L42-L47",
-            "use": "The transported eigenspace vector has the same ambient group-algebra value, so both basis ranges and label equalities transfer."
-          },
-          {
-            "module": "Mathlib.LinearAlgebra.Basis.Defs",
-            "declaration": "Module.Basis.map_apply",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Basis/Defs.lean#L163-L174",
-            "use": "A basis transported by a linear equivalence evaluates as that equivalence on each original vector."
-          },
-          {
-            "module": "BrauerCounterexample.AllAlgebraAndBasisHypotheses",
-            "declaration": "AllAlgebraAndBasisHypotheses",
-            "revision": "bfb2d54d9bc0027740adf9789777cfc352bdee62",
-            "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/bfb2d54d9bc0027740adf9789777cfc352bdee62/BrauerCounterexample/AllAlgebraAndBasisHypotheses.lean#L311-L351",
-            "use": "The compiled endpoint gives the permitted complex algebra, identifications of its trace, grading and star, and full bases with the exact required ranges. The returned bases use the concrete star, so transport to F's eigenspaces."
-          },
-          {
-            "module": "Mathlib.LinearAlgebra.LinearIndependent.Defs",
-            "declaration": "LinearIndepOn.ne_zero",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/LinearIndependent/Defs.lean#L149-L164",
-            "use": "Import Mathlib.LinearAlgebra.LinearIndependent.Defs. Direct. Given [Semiring R], [Nontrivial R], [AddCommMonoid M], [Module R M], a LinearIndepOn R v s hypothesis and i ∈ s imply v i ≠ 0. Specialize to R=ℂ, v=id and i=0 in the set of Hom morphisms. This application compiles without any Nontrivial hypothesis on M."
-          }
-        ],
-        "approach": "Dispatch this item after the native DecoratedThroughStringWithZeroBubble connection. Prepare the logical finish independently of that application using the audited zeroInDecoratedSet helper. Its operation tuple and independence/basis predicates match the exact reviewed local definitions. Its two negations require H.2.1 ∈ D. The imported prototype audit confirms only this implication. Reuse its source under the final proof's support and cite that audit and LinearIndepOn.ne_zero as the library implementation of Theorem 4.1 step 4. From AllAlgebraAndBasisHypotheses extract the actual complex S3 F, all its grade, identity-trace and star equations, and its two full concrete-star bases and their specified ranges. Transport those bases once along F.star = concrete star with LinearEquiv.ofEq and Module.Basis.map_apply and use the unchanged ambient values. Bind the same degree-zero homogeneity functions, exact class arguments, and (1,1) constructor application before asking the compiler to compare any Hom-dependent predicates. Use ThroughStringWitness.completeThroughStringFamily from the registered through-string source, or adopt its exact checked WitnessPrefix source if needed. The archived olean audit gives a persistent source-backed supplier for the family, whose binder matches the original constructor domain. Preserve the concrete existential family and all original representative quantifiers. The checked family gives an example for that binder, and the Through endpoint must hold for every supplied family. Apply the verified native Through declaration to the assembled F, its original-form range proofs, and the same representative family passed to choicesD. Use the admitted morphism and its equality to the presented zero to obtain the zero-membership premise of zeroInDecoratedSet. For the first check, align the two representative-family domains and the exact set/zero projection arguments at symbolic constructor parameters before the C[S3] application. Keep the local homOperations and decoratedSet lets as shared expressions. A small helper over H, D, f and the equalities assembles membership and both negative predicates without reopening the native diagram renderer. Use the actual D and H in its one concrete application. Then return the certified data with the family and the three required conclusions, and contradict smallUniverseInstance at precisely those field/algebra, bases, homogeneity, boundary and family arguments. Preserve the Type-0 description and the concrete exhibit that falsifies the universal mathematical claim. Record the provenance for the reused family, actual Through proof and logical helper. Ordinary scheduled dependence on Through suffices while its local connection is pending."
-      },
-      {
-        "id": "DecoratedBrauerMatchingSet",
-        "deps": [
-          "AffineFrobeniusBrauerPresentation"
-        ],
-        "available": [
-          {
-            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
-            "declaration": "AffineFrobeniusBrauerPresentation",
-            "revision": "bfb2d54d9bc0027740adf9789777cfc352bdee62",
-            "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/bfb2d54d9bc0027740adf9789777cfc352bdee62/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean#L713-L744",
-            "use": "Provides the actual Hom carriers and operations used by the reviewed renderer. Source digest matches the native proof hash in the input."
-          },
-          {
-            "module": "Mathlib.Data.Multiset.Basic",
-            "declaration": "Multiset.toList",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Multiset/Basic.lean#L27-L37",
-            "use": "Chooses one list for each multiset of labelled bubbles, as permitted by Definition 4.3."
-          },
-          {
-            "module": "Mathlib.Data.Multiset.Basic",
-            "declaration": "Multiset.coe_toList",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Multiset/Basic.lean#L32-L37",
-            "use": "Confirms that the chosen order retains all bubble labels and multiplicities."
-          },
-          {
-            "module": "Check",
-            "declaration": "DecoratedBrauerMatchingSet",
-            "revision": "sha256:0995c96eddc04bb6b7508a11bf62b364926af987c48f665a41a441089ffc15d7",
-            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/translator-56aa6439-486d-42e3-8e38-f6147d69a2ea/Check.lean#L6",
-            "use": "Exact reviewed definition and value checked against the compiled presentation. The independent reviewer-2 harness has identical bytes and the review reports only propext, Classical.choice and Quot.sound. Adopt the reviewed value under its assigned native module."
-          }
-        ],
-        "approach": "Preserve the accepted type and value and adopt the narrow imports from the translator Check.lean: Mathlib.LinearAlgebra.Eigenspace.Basic, Mathlib.Data.Multiset.Basic and BrauerCounterexample.AffineFrobeniusBrauerPresentation. The source first fixes a complete representative family. The definition takes givenRepresentative as a parameter, returns it, renders its decorated words in the actual quotient, and defines D as that renderer's range. Its five certificates give renderer agreement, exact range membership, membership for any certified atCut decoration, membership for empty chains, and equality of the returned and given families. Keep Fits as the pairwise height condition for a nonempty row, allowing either vertical order and with vacuous comparisons when one kind of bend is absent. GeometryCheck.lean separately exercises a lower cup and upper cap at (2,2). The exact Check.lean and identical reviewer-2 EndpointCheck.lean give declaration-level evidence, and the engine still owns native compilation and the axiom link. The accepted value closes directly by its range witnesses and rfl. The former global band-existence obligation is gone because the representative choice is now an input as on source pp. 20–21. Record the pairwise cut encoding and fixed multiset order in proof comments and provenance."
-      },
       {
         "id": "SymmetricInvolutiveFrobeniusData",
         "deps": [],
         "available": [
           {
-            "module": "Mathlib.Algebra.Algebra.Bilinear",
-            "declaration": "LinearMap.mul",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Algebra/Bilinear.lean#L30-L53",
-            "use": "Import Mathlib.Algebra.Algebra.Bilinear. Direct. With [CommSemiring R], [NonUnitalNonAssocSemiring A], [Module R A], [SMulCommClass R A A], [IsScalarTower R A A], multiplication is an R-bilinear map. Compose its values with the trace to obtain the actual Frobenius pairing."
-          },
-          {
-            "module": "Mathlib.LinearAlgebra.BilinearMap",
-            "declaration": "LinearMap.compr₂_apply",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/BilinearMap.lean#L375-L389",
-            "use": "After composing multiplication with the chosen linear trace, identifies the form evaluated at x,y with trace (x*y)."
-          },
-          {
             "module": "Mathlib.Algebra.DirectSum.Basic",
             "declaration": "DirectSum.IsInternal",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/DirectSum/Basic.lean#L435-L445",
-            "use": "Uses bijectivity of the canonical direct-sum map for the two submodules, supplying the grading decomposition."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/DirectSum/Basic.lean",
+            "use": "Defines the internal decomposition of the two homogeneous submodules."
           },
           {
             "module": "Mathlib.Algebra.GradedMonoid",
             "declaration": "SetLike.GradedMonoid",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/GradedMonoid.lean#L484-L522",
-            "use": "Supplies degree-zero membership of 1 and the multiplication-degree rule."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/GradedMonoid.lean",
+            "use": "States the multiplicativity of the submodule grading."
+          },
+          {
+            "module": "Mathlib.Algebra.Algebra.Bilinear",
+            "declaration": "LinearMap.mul",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Algebra/Bilinear.lean",
+            "use": "Provides the bilinear multiplication composed with the trace."
           },
           {
             "module": "Mathlib.LinearAlgebra.SesquilinearForm.Basic",
             "declaration": "LinearMap.Nondegenerate",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/SesquilinearForm/Basic.lean#L520-L547",
-            "use": "Requires separation in both inputs of the stated bilinear form."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/SesquilinearForm/Basic.lean",
+            "use": "States nondegeneracy of the resulting pairing."
           }
         ],
-        "approach": "Dispatch this root first to unlock the presentation. Adopt the reviewed type and the exact definition value and its narrow imports from the accepted Check.lean. The structure packages the hypotheses of source Definitions 2.1–2.2, with the odd trace equation, a linear degree-preserving anti-involution with the homogeneous signs, and trace preservation. Keep the characteristic-two exclusion, finite dimensionality, internal grading and graded multiplication. Record the packed dependent-sum encoding in provenance. The definition itself has no remaining mathematical obligation. Record any departures from the cited English proof or definition in proof comments and provenance."
+        "approach": "The compiled definition has the reviewed graded Frobenius data as its value. The field hypothesis appears as 2 ≠ 0. It retains finite dimensionality, the internal graded decomposition, the even symmetric trace with its sign, the nondegenerate trace pairing, and the degree-preserving, trace-preserving involution with the graded anti-multiplication law. The listed suppliers occur in the definition. This item is independent of any group algebra and diagram model. Native source and object hashes match the compile and axiom receipt, which records only propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/SymmetricInvolutiveFrobeniusData-compile.json",
+        "proofHash": "b39b1452fe5f58004dab073bb9d2923512b93bb78bda465391f4065706f457df"
       },
       {
         "id": "ComplexS3GroupAlgebraData",
         "deps": [],
         "available": [
           {
-            "module": "Mathlib.Algebra.MonoidAlgebra.Module",
-            "declaration": "MonoidAlgebra.basis",
+            "module": "Mathlib.Algebra.MonoidAlgebra.Defs",
+            "declaration": "MonoidAlgebra",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Module.lean#L186-L196",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.Module. Direct. For an arbitrary indexing type G and [Semiring k], the k-basis of MonoidAlgebra k G is indexed by G and sends g to single g 1. Finiteness is supplied separately when specializing to finite G or S3."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean",
+            "use": "The group algebra carrier over Complex."
+          },
+          {
+            "module": "Mathlib.Logic.Equiv.Basic",
+            "declaration": "Equiv.swap",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Logic/Equiv/Basic.lean",
+            "use": "Gives the actual transpositions used in the concrete data."
           },
           {
             "module": "Mathlib.Algebra.MonoidAlgebra.Module",
-            "declaration": "MonoidAlgebra.basis_apply",
+            "declaration": "MonoidAlgebra.basis",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Module.lean#L186-L196",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.Module. Direct. For an arbitrary indexing type G and [Semiring k], the k-basis of MonoidAlgebra k G is indexed by G and sends g to single g 1. Finiteness is supplied separately when specializing to finite G or S3."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Module.lean",
+            "use": "Supplies the standard permutation-indexed basis."
           },
           {
             "module": "Mathlib.Algebra.MonoidAlgebra.Module",
             "declaration": "MonoidAlgebra.coeffLinearEquiv",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Module.lean#L68-L74",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.Module. Direct. Under [Semiring R], [Semiring S], [Module R S], identifies MonoidAlgebra S G linearly with G →₀ S. Compose with identity-index evaluation for the trace and use the coordinates for the inversion eigenspaces and the owner regular-strand bridge."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Module.lean",
+            "use": "Identifies the group algebra with its finitely supported coefficients as a linear map."
           },
           {
             "module": "Mathlib.LinearAlgebra.Finsupp.Defs",
             "declaration": "Finsupp.lapply",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Finsupp/Defs.lean#L104-L113",
-            "use": "Import Mathlib.LinearAlgebra.Finsupp.Defs. Direct. For [Semiring R], [AddCommMonoid M], [Module R M], evaluates an arbitrary finitely supported vector at its specified index as an R-linear map. Apply at 1 in the group to define the trace."
-          },
-          {
-            "module": "Mathlib.Algebra.MonoidAlgebra.Module",
-            "declaration": "MonoidAlgebra.mapDomainLinearEquiv",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Module.lean#L96-L112",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.Module. Direct. For [Semiring R], [Semiring S], [Module R S] and e : M ≃ N, reindexes the monoid-algebra coefficient module. It sends single m s to single (e m) s. Use R=S=ℂ and the permutation of group elements given by inversion. Linearity is built in. Anti-multiplicativity is checked from inversion of group products rather than assuming the relabeling preserves products."
-          },
-          {
-            "module": "Mathlib.Algebra.MonoidAlgebra.Module",
-            "declaration": "MonoidAlgebra.mapDomainLinearEquiv_single",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Module.lean#L96-L112",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.Module. Direct. For [Semiring R], [Semiring S], [Module R S] and e : M ≃ N, reindexes the monoid-algebra coefficient module. It sends single m s to single (e m) s. Use R=S=ℂ and the permutation of group elements given by inversion. Linearity is built in. Anti-multiplicativity is checked from inversion of group products rather than assuming the relabeling preserves products."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Finsupp/Defs.lean",
+            "use": "Evaluates the coefficient function at the identity linearly."
           },
           {
             "module": "Mathlib.Algebra.Group.Equiv.Basic",
             "declaration": "Equiv.inv",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Group/Equiv/Basic.lean#L233-L248",
-            "use": "Import Mathlib.Algebra.Group.Equiv.Basic. Direct. On a type G with [InvolutiveInv G], inversion is a permutation equal to its inverse equivalence. Specialize to the noncommutative group S3 for coefficient relabeling."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Group/Equiv/Basic.lean",
+            "use": "Supplies the involutive permutation of the group indices."
           },
           {
-            "module": "Mathlib.Algebra.Group.Equiv.Basic",
-            "declaration": "Equiv.inv_symm",
+            "module": "Mathlib.Algebra.MonoidAlgebra.Module",
+            "declaration": "MonoidAlgebra.mapDomainLinearEquiv",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Group/Equiv/Basic.lean#L233-L248",
-            "use": "Import Mathlib.Algebra.Group.Equiv.Basic. Direct. On a type G with [InvolutiveInv G], inversion is a permutation equal to its inverse equivalence. Specialize to the noncommutative group S3 for coefficient relabeling."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Module.lean",
+            "use": "Lifts index inversion to the recorded linear equivalence."
           },
           {
             "module": "Mathlib.Data.Finsupp.Basic",
             "declaration": "Finsupp.equivMapDomain_apply",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Finsupp/Basic.lean#L144-L150",
-            "use": "Reindexed coefficient at g is the old coefficient at the inverse-equivalence index, here g⁻¹."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Finsupp/Basic.lean",
+            "use": "Computes the coefficient of the reindexed function at an arbitrary group element."
           }
         ],
-        "approach": "Adopt the reviewed checked value with the imports from its Check.lean. This is equation (5) of the manuscript. The swaps on Fin 3 use zero-based endpoints, h=t*u is right-to-left composition, a is the difference of the two standard basis terms, the trace is evaluation at 1, and linear inversion reindexes coefficients. The grading is top in degree 0 and bottom in degree 1. Record that indexing convention. The reviewed value already proves its three subtype certificates, with only the native compilation and axiom link remaining. Record any departures from the cited English proof or definition in proof comments and provenance."
+        "approach": "The compiled value uses the standard basis of the group algebra on permutations of Fin 3, the reviewed swaps and their product, and the prescribed difference of two basis vectors. The trace is evaluation at the identity. The linear involution is obtained by reindexing coefficients by group inversion. The checked grading puts the entire algebra in degree zero. The group algebra, linear reindexing and trace are used in the value, along with the coefficient law needed for the reviewed involution formula. The abstract Frobenius package is assembled separately. Native source and object hashes match the compile and axiom receipt, which records only propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/ComplexS3GroupAlgebraData-compile.json",
+        "proofHash": "5dc7447f49485c1be1d5746fda484d55953e1c1e8a95059201222c91835477bb"
       },
       {
         "id": "FiniteGroupAlgebraIdentityTrace",
@@ -338,88 +111,75 @@
             "module": "Mathlib.Algebra.MonoidAlgebra.Module",
             "declaration": "MonoidAlgebra.basis",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Module.lean#L186-L196",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.Module. Direct. For an arbitrary indexing type G and [Semiring k], the k-basis of MonoidAlgebra k G is indexed by G and sends g to single g 1. Finiteness is supplied separately when specializing to finite G or S3."
-          },
-          {
-            "module": "Mathlib.Algebra.MonoidAlgebra.Module",
-            "declaration": "MonoidAlgebra.basis_apply",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Module.lean#L186-L196",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.Module. Direct. For an arbitrary indexing type G and [Semiring k], the k-basis of MonoidAlgebra k G is indexed by G and sends g to single g 1. Finiteness is supplied separately when specializing to finite G or S3."
-          },
-          {
-            "module": "Mathlib.Algebra.MonoidAlgebra.Defs",
-            "declaration": "MonoidAlgebra.coeff_mul_single_apply",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean#L832-L837",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.Defs. Direct. For [Semiring R], [Group G], x : MonoidAlgebra R G, r : R and g,h : G, the coefficient at h of x * single g r is x.coeff (h * g⁻¹) * r. Put h=1, g equal to the inverse of the coefficient index, r=1. The symbolic connection compiled for an arbitrary group."
-          },
-          {
-            "module": "Mathlib.Algebra.MonoidAlgebra.Module",
-            "declaration": "MonoidAlgebra.coeffLinearEquiv",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Module.lean#L68-L74",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.Module. Direct. Under [Semiring R], [Semiring S], [Module R S], identifies MonoidAlgebra S G linearly with G →₀ S. Compose with identity-index evaluation for the trace and use the coordinates for the inversion eigenspaces and the owner regular-strand bridge."
-          },
-          {
-            "module": "Mathlib.LinearAlgebra.Finsupp.Defs",
-            "declaration": "Finsupp.lapply",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Finsupp/Defs.lean#L104-L113",
-            "use": "Import Mathlib.LinearAlgebra.Finsupp.Defs. Direct. For [Semiring R], [AddCommMonoid M], [Module R M], evaluates an arbitrary finitely supported vector at its specified index as an R-linear map. Apply at 1 in the group to define the trace."
-          },
-          {
-            "module": "Mathlib.Algebra.Algebra.Bilinear",
-            "declaration": "LinearMap.mul",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Algebra/Bilinear.lean#L30-L53",
-            "use": "Import Mathlib.Algebra.Algebra.Bilinear. Direct. With [CommSemiring R], [NonUnitalNonAssocSemiring A], [Module R A], [SMulCommClass R A A], [IsScalarTower R A A], multiplication is an R-bilinear map. Compose its values with the trace to obtain the actual Frobenius pairing."
-          },
-          {
-            "module": "Mathlib.LinearAlgebra.BilinearMap",
-            "declaration": "LinearMap.compr₂_apply",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/BilinearMap.lean#L375-L389",
-            "use": "After composing multiplication with the chosen linear trace, identifies the form evaluated at x,y with trace (x*y)."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Module.lean",
+            "use": "Supplies the group-indexed basis under the abstract group and field hypotheses."
           },
           {
             "module": "Mathlib.LinearAlgebra.FreeModule.Finite.Basic",
             "declaration": "Module.Finite.of_basis",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.lean#L35-L42",
-            "use": "A basis indexed by a finite type supplies Module.Finite even when the hypothesis is Finite G."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.lean",
+            "use": "Gets module finiteness from the finite group index type."
+          },
+          {
+            "module": "Mathlib.Algebra.MonoidAlgebra.Module",
+            "declaration": "MonoidAlgebra.coeffLinearEquiv",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Module.lean",
+            "use": "Provides the linear coordinates used to define the coefficient trace."
+          },
+          {
+            "module": "Mathlib.LinearAlgebra.Finsupp.Defs",
+            "declaration": "Finsupp.lapply",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Finsupp/Defs.lean",
+            "use": "The linear functional at index 1 defining the trace."
+          },
+          {
+            "module": "Mathlib.Algebra.Algebra.Bilinear",
+            "declaration": "LinearMap.mul",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Algebra/Bilinear.lean",
+            "use": "Forms the bilinear product in the trace pairing."
           },
           {
             "module": "Mathlib.Algebra.MonoidAlgebra.Defs",
-            "declaration": "MonoidAlgebra.coeff_mul_apply_left",
+            "declaration": "MonoidAlgebra.coeff_mul_single_apply",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean#L846-L850",
-            "use": "For a group over a semiring, expresses the coefficient at 1 using a sum over the left input with right input indexed by inverses."
-          },
-          {
-            "module": "Mathlib.Algebra.MonoidAlgebra.Defs",
-            "declaration": "MonoidAlgebra.coeff_mul_apply_right",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean#L853-L857",
-            "use": "For the reversed product, expresses its coefficient at 1 as a sum over the same input, now on the right. Commutativity of k identifies the summands."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean",
+            "use": "Tests one radical by a right singleton at the inverse index."
           },
           {
             "module": "Mathlib.Algebra.MonoidAlgebra.Defs",
             "declaration": "MonoidAlgebra.coeff_single_mul_apply",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean#L839-L844",
-            "use": "Recovers the opposite pairing coefficient by testing at single g⁻¹ 1 in the left input."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean",
+            "use": "Tests the other radical by a left singleton at the inverse index."
           },
           {
-            "module": "Mathlib.LinearAlgebra.SesquilinearForm.Basic",
-            "declaration": "LinearMap.Nondegenerate",
+            "module": "Mathlib.Algebra.MonoidAlgebra.Defs",
+            "declaration": "MonoidAlgebra.coeff_mul_apply_left",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/SesquilinearForm/Basic.lean#L520-L547",
-            "use": "Both coefficient-recovery directions give the two separating implications."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean",
+            "use": "Expands the identity coefficient as a sum over the left support."
+          },
+          {
+            "module": "Mathlib.Algebra.MonoidAlgebra.Defs",
+            "declaration": "MonoidAlgebra.coeff_mul_apply_right",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean",
+            "use": "Expands the same coefficient using right support to compare the reversed product."
+          },
+          {
+            "module": "Mathlib.Algebra.Group.Semigroup",
+            "declaration": "mul_assoc",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Group/Semigroup.lean",
+            "use": "Furnishes the associativity clause of the trace pairing."
           }
         ],
-        "approach": "Follow the Alphabeta Math proposition's inverse-pairing argument. Establish Module.Finite from Module.Finite.of_basis on the finite MonoidAlgebra basis, and reduce associativity to mul_assoc under the trace. The two Mathlib product-coefficient formulas at 1 give symmetry by one summand-wise commutation, implementing the same basis argument once linearly expanded. For nondegeneracy, evaluate each of the two separating hypotheses at single g⁻¹ 1 and use the corresponding inverse coefficient formula to make coefficient g vanish. Conclude by coefficient extensionality. Record that coefficient tests implement the inverse permutation-matrix argument directly. The proof works in arbitrary field characteristic and needs no S3 data; the exact trace expression agrees with its later complex specialization. Record any departures from the cited English proof or definition in proof comments and provenance."
+        "approach": "The compiled proof works over the reviewed field and arbitrary finite group. The identity coefficient gives the trace, and the standard finite basis proves module finiteness. Testing either radical on the inverse-index singleton recovers every coefficient. Symmetry follows by comparing the two symbolic coefficient sums at the identity, and associativity follows from associativity of convolution multiplication. This implements the coefficient argument over a symbolic finite group and is independent of the permutations of Fin 3. Native source and object hashes match the compile and axiom receipt, which records only propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/FiniteGroupAlgebraIdentityTrace-compile.json",
+        "proofHash": "748138469e564bfe34ab88e725e51404ffd6fe274fe89cebc96574b09ab7de45"
       },
       {
         "id": "AffineFrobeniusBrauerPresentation",
@@ -428,144 +188,78 @@
         ],
         "available": [
           {
-            "module": "Prerequisite",
-            "declaration": "AffineFrobeniusBrauerPresentation",
-            "revision": "b79466287cd5dae6cd03293ff11aa8d2b8848d19",
-            "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/b79466287cd5dae6cd03293ff11aa8d2b8848d19/evidence/checkpoints/owner-import-activation-20261202/worker-drafts/lean-agent-cFwVeu/Prerequisite.lean#L39",
-            "use": "Retained compiled prerequisite copy of the reviewed construction. Checked import and recursive axioms in the pinned environment. Reuse the reviewed value in the native module with the real Frobenius-data import."
+            "module": "BrauerCounterexample.SymmetricInvolutiveFrobeniusData",
+            "declaration": "SymmetricInvolutiveFrobeniusData",
+            "revision": "sha256:b39b1452fe5f58004dab073bb9d2923512b93bb78bda465391f4065706f457df",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean",
+            "use": "Signature and value use the reviewed grading, trace and nondegenerate pairing data."
           },
           {
             "module": "Mathlib.Data.W.Basic",
             "declaration": "WType.elim",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/W/Basic.lean#L77-L82",
-            "use": "Recursion on operation trees to check each child's boundary and recover the output boundary."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/W/Basic.lean",
+            "use": "Eliminates the well-typed operation trees to inspect and assemble diagram syntax."
           },
           {
             "module": "Mathlib.Algebra.DirectSum.Module",
             "declaration": "DirectSum.IsInternal.collectedBasis",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/DirectSum/Module.lean#L456-L472",
-            "use": "Assembles the finite homogeneous basis from the internally graded components."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/DirectSum/Module.lean",
+            "use": "Combines the homogeneous submodule bases into the algebra basis."
           },
           {
             "module": "Mathlib.Algebra.DirectSum.Module",
             "declaration": "DirectSum.IsInternal.collectedBasis_mem",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/DirectSum/Module.lean#L475-L477",
-            "use": "Each selected basis element lies in its labelled homogeneous component."
-          },
-          {
-            "module": "Mathlib.LinearAlgebra.BilinearForm.Properties",
-            "declaration": "LinearMap.BilinForm.toDual",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/BilinearForm/Properties.lean#L344-L354",
-            "use": "For a finite-dimensional nondegenerate bilinear form, its inverse sends each basis coordinate to the left trace-dual vector."
-          },
-          {
-            "module": "Mathlib.LinearAlgebra.BilinearForm.Properties",
-            "declaration": "LinearMap.BilinForm.apply_toDual_symm_apply",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/BilinearForm/Properties.lean#L356-L362",
-            "use": "Evaluates that left-dual vector against the original basis vector in the required order."
-          },
-          {
-            "module": "Init.Core",
-            "declaration": "Quotient.sound",
-            "revision": "v4.36.0-rc2",
-            "url": "file:///home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/src/lean/Init/Core.lean#L1972",
-            "use": "A proof in the constructed setoid projects to equality of the classes."
-          },
-          {
-            "module": "Init.Core",
-            "declaration": "Quotient.exact",
-            "revision": "v4.36.0-rc2",
-            "url": "file:///home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/src/lean/Init/Core.lean#L2201",
-            "use": "Equality of classes gives the relation for the constructed setoid."
-          },
-          {
-            "module": "Mathlib.Data.Quot",
-            "declaration": "Quotient.out_eq",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Quot.lean#L374-L383",
-            "use": "Choice of representative followed by projection is the identity. This supports both operation descent and surjectivity."
-          },
-          {
-            "module": "Mathlib.Algebra.Group.MinimalAxioms",
-            "declaration": "AddGroup.ofRightAxioms",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Group/MinimalAxioms.lean#L57-L73",
-            "use": "For the consumer helpers, use the quotient's right zero and right additive inverse, with negation defined using scale (-1)."
-          },
-          {
-            "module": "Mathlib.Algebra.Module.MinimalAxioms",
-            "declaration": "Module.ofMinimalAxioms",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/MinimalAxioms.lean#L22-L38",
-            "use": "Build a Module from the reviewed quotient's scalar operation and its scalar-action and distributivity relations, after constructing the additive group and adding the quotient commutativity law."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/DirectSum/Module.lean",
+            "use": "Certifies the degree of the combined basis vectors."
           },
           {
             "module": "Mathlib.LinearAlgebra.Basis.Defs",
             "declaration": "Module.Basis.coord",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Basis/Defs.lean#L656-L669",
-            "use": "Import Mathlib.LinearAlgebra.Basis.Defs. Direct. For b : Basis ι R M over [Semiring R] and an R-module with [AddCommMonoid M], b.coord i is the R-linear evaluation of the i-th basis coordinate."
-          }
-        ],
-        "approach": "Reuse the exact reviewed W-type value and narrow imports. The retained RightTokenClosure checkpoint has the compiled Prerequisite module containing this construction and a duplicate SymmetricInvolutiveFrobeniusData. The module's presentation axioms are propext, Classical.choice and Quot.sound. In native work import BrauerCounterexample.SymmetricInvolutiveFrobeniusData instead of importing that duplicate module. Follow the source relation inventory in Definitions 3.1 and 3.7, including the ordinary and left-leg bent teleporter expansions, the odd projection, and contextual linear/supermonoidal closure. The six reviewed certificates already witness operation descent, relation validity, the least compatible setoid equality criterion, representative surjectivity, homogeneity and trace left-duality. Record why the W-type and indexed quotient realize the source syntax. For consumers supply small named lemmas in this module over the actual indexed Hom operations: lift a chosen relation family from Raw to Hom using representative surjectivity, the defining-equation field and operation-on-projections, then extract separately the stack/tensor units, associativity, bilinearity, two snakes, odd-projection rules, superinterchange, cap slide, and token/affine rules. Build a named additive/linear structure with zero/add/scale agreement, used only where necessary; a symbolic boundary is enough. The workflow places support before the endpoint, so state reusable helpers over symbolic operation, equation and representative data and instantiate them against the reviewed P in the importing module. Do not reference the later root definition from its own leading support. Check one generic relation extraction (e.g. right tensor-zero) against the compiled presentation: apply the Raw relation with an arbitrary representative, then use operation descent to replace applications of the projected inputs, and transport along representative surjectivity. Repeat per family with small typed statements and fixed relation membership witnesses, without reducing the whole relation list in every consumer. Keep the raw relation list and the review-approved definition unchanged. The exact projection and equality proofs use the setoid quotient. Use Quotient.sound and Quotient.exact for the reviewed constructor/equality proofs. Record any departures from the cited English proof or definition in proof comments and provenance."
-      },
-      {
-        "id": "RightTokenClosure",
-        "deps": [
-          "AffineFrobeniusBrauerPresentation"
-        ],
-        "available": [
-          {
-            "module": "PresentedCore",
-            "declaration": "BrauerPrototype.cup_slide_of_cap_slide",
-            "revision": "b79466287cd5dae6cd03293ff11aa8d2b8848d19",
-            "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/b79466287cd5dae6cd03293ff11aa8d2b8848d19/docs/research/prototypes/PresentedCore.lean#L255-L270",
-            "use": "Checked mate proof for a self ExactPairing in a MonoidalCategory. From (b⊗1);cap=(1⊗a);cap it gives cup;(a⊗1)=cup;(1⊗b). The full quotient does not already supply these typeclasses."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Basis/Defs.lean",
+            "use": "Reads the coordinate functionals of the combined basis."
           },
           {
-            "module": "PresentedCore",
-            "declaration": "CategoryTheory.RawMonoidal.cup_slide",
-            "revision": "b79466287cd5dae6cd03293ff11aa8d2b8848d19",
-            "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/b79466287cd5dae6cd03293ff11aa8d2b8848d19/docs/research/prototypes/PresentedCore.lean#L289-L295",
-            "use": "Checked inside the core quotient with formal (label,Bool) tokens, two snakes and the cap relation. The 4.33.1 checker receipt also checks this statement at Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. This earlier-version receipt supplies source-level evidence only. Core equality would require a forward interpretation into the full reviewed quotient."
-          },
-          {
-            "module": "Mathlib.Algebra.DirectSum.Module",
-            "declaration": "DirectSum.IsInternal.submodule_iSup_eq_top",
+            "module": "Mathlib.LinearAlgebra.BilinearForm.Properties",
+            "declaration": "LinearMap.BilinForm.toDual",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/DirectSum/Module.lean#L497-L503",
-            "use": "Internal grading spans all of A, so with the degree-one component bottom and only two degrees the degree-zero component is top."
-          }
-        ],
-        "approach": "Reuse the accepted closure value and the exact RightTokenClosure_sourceRelations signature in its translator Check.lean. That successful check had sourceRelations as a parameter. The pre-activation draft only carries a checked copy of the presentation. Prove the parameter in this module as a named lemma against BrauerCounterexample.AffineFrobeniusBrauerPresentation. Extract token linearity/unit/multiplication and cap-slide (3.2), dot commutation (3.12), the two snakes (3.1) and the structural parity/interchange equations from the fixed quotient. In the purely even case first derive grading 0=top. The generator relations yield even token/cup/cap/dot/identity. Use the odd-part relations, zero/signed scalar laws and induction for powers/closures. For four even arrows, choose the four even parts in superinterchange, simplify odd projection to zero and sign to one. Derive cup-slide (3.4) locally by translating the checked mate proof into the reviewed stack/tensor operation language. Write chronological semicolon composition, B(f)=(f⊗1);(1⊗cap) on f:0→2, C(g)=cup;(g⊗1) on g:1→1. Using tensor units/associativity and interchange, C(B(f))=(f⊗cup);(1⊗cap⊗1)=f by the second snake, for the even arrows in this calculation. B(cup;(T(a)⊗1))=T(a) by interchange and the first snake. B(cup;(1⊗T(a*)))=T(a) by cap-slide on a*, involutivity and the first snake. Apply the left inverse to conclude. Check these three bending identities separately with abstract Hom and symbolic arrows before instantiating the native operation tuple. Document the adaptation from a typeclass mate proof to the quotient's concrete operations, and the now-discharged cap-slide and snake premises. The prototype and its earlier-version artifact establish the bending method in their scope. The local bending derivation has all its premises in the full presentation. Record any departures from the cited English proof or definition in proof comments and provenance."
-      },
-      {
-        "id": "InversionEigenspaceDescription",
-        "deps": [
-          "ComplexS3GroupAlgebraData"
-        ],
-        "available": [
-          {
-            "module": "S3Eigenspaces",
-            "declaration": "S3Eigenspaces.inversion_eigenspaces",
-            "revision": "b79466287cd5dae6cd03293ff11aa8d2b8848d19",
-            "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/b79466287cd5dae6cd03293ff11aa8d2b8848d19/docs/research/prototypes/s3-eigenspaces/S3Eigenspaces.lean#L141-L185",
-            "use": "Exact reviewed span equalities. The wrapper InversionEigenspaceDescription_checked and source/artifact hashes match the 4.36.0-rc2 receipt, and the recursive audit lists only the permitted axioms. Adopt the extracted support against the real data supplier."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/BilinearForm/Properties.lean",
+            "use": "Turns the finite nondegenerate Frobenius form into a linear duality."
           },
           {
-            "module": "S3Eigenspaces",
-            "declaration": "InversionEigenspaceDescription_checked",
-            "revision": "b79466287cd5dae6cd03293ff11aa8d2b8848d19",
-            "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/b79466287cd5dae6cd03293ff11aa8d2b8848d19/docs/research/prototypes/s3-eigenspaces/S3Eigenspaces.lean#L188-L202",
-            "use": "Checked wrapper explicitly binds the helper to the endpoint type using the byte-preserved data type/value modulo whitespace. Carries a duplicate data definition in the standalone harness."
+            "module": "Mathlib.LinearAlgebra.BilinearForm.Properties",
+            "declaration": "LinearMap.BilinForm.apply_toDual_symm_apply",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/BilinearForm/Properties.lean",
+            "use": "Computes pairing with the inverse-dual basis vector."
+          },
+          {
+            "module": "Init.Core",
+            "declaration": "Quotient.sound",
+            "revision": "leanprover/lean4:v4.36.0-rc2",
+            "url": "file:///home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/src/lean/Init/Core.lean",
+            "use": "Projects proved raw congruences to equalities of actual diagrams."
+          },
+          {
+            "module": "Init.Core",
+            "declaration": "Quotient.exact",
+            "revision": "leanprover/lean4:v4.36.0-rc2",
+            "url": "file:///home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/src/lean/Init/Core.lean",
+            "use": "Recovers the raw congruence needed when composing representatives."
+          },
+          {
+            "module": "Mathlib.Data.Quot",
+            "declaration": "Quotient.out_eq",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Quot.lean",
+            "use": "Proves the chosen representatives represent their original quotient classes."
           }
         ],
-        "approach": "Reuse the verified proof, including its finite enumeration and exact coefficient expansions. Import the native BrauerCounterexample.ComplexS3GroupAlgebraData and the specific modules listed in S3Eigenspaces.lean. Adopt support-snippet.lean.txt and use proof-expression.lean.txt with exact S3Eigenspaces.inversion_eigenspaces. The receipt binds the same accepted data type, value and endpoint, with zero mathematical hypotheses left over. Keep the standalone duplicate-root artifact out of native imports. Cite the checked wrapper and receipt in provenance, including the kernel finite check for the six named permutations. This replicates the whole-space coefficient reasoning in Proposition 3.1 step 3. The native compile/audit establishes the actual connection. Record any departures from the cited English proof or definition in proof comments and provenance."
+        "approach": "The Frobenius package is an input in the reviewed signature and its grading, trace and pairing data are used to implement the presentation. The compiled value constructs well-typed expression trees, the least congruence generated by the reviewed relations, and the actual diagram quotients on every boundary. It derives basis coordinates for the dual tensors and descends the generators and operations using congruence certificates. This implements the manuscript presentation with explicit syntax and quotient representatives and keeps the affine and teleporter relations. The earlier presentation checkpoint supplies no imported declaration in this closure. Native source and object hashes match the compile and axiom receipt, which records only propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/AffineFrobeniusBrauerPresentation-compile.json",
+        "proofHash": "6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c"
       },
       {
         "id": "GroupBasisTraceDuality",
@@ -575,56 +269,123 @@
         ],
         "available": [
           {
-            "module": "Mathlib.Algebra.MonoidAlgebra.Module",
-            "declaration": "MonoidAlgebra.basis",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Module.lean#L186-L196",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.Module. Direct. For an arbitrary indexing type G and [Semiring k], the k-basis of MonoidAlgebra k G is indexed by G and sends g to single g 1. Finiteness is supplied separately when specializing to finite G or S3."
+            "module": "BrauerCounterexample.ComplexS3GroupAlgebraData",
+            "declaration": "ComplexS3GroupAlgebraData",
+            "revision": "sha256:5dc7447f49485c1be1d5746fda484d55953e1c1e8a95059201222c91835477bb",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/ComplexS3GroupAlgebraData.lean",
+            "use": "Identifies the basis and trace in the statement and in the coefficient calculations."
           },
           {
-            "module": "Mathlib.Algebra.MonoidAlgebra.Module",
-            "declaration": "MonoidAlgebra.basis_apply",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Module.lean#L186-L196",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.Module. Direct. For an arbitrary indexing type G and [Semiring k], the k-basis of MonoidAlgebra k G is indexed by G and sends g to single g 1. Finiteness is supplied separately when specializing to finite G or S3."
-          },
-          {
-            "module": "Mathlib.Algebra.MonoidAlgebra.Defs",
-            "declaration": "MonoidAlgebra.single_mul_single",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean#L543-L550",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.Defs. Direct. Under [Semiring R] and [Mul M] the product of single m₁ r₁ and single m₂ r₂ is single (m₁ * m₂) (r₁ * r₂). Apply to actual permutations and to symbolic group basis vectors."
-          },
-          {
-            "module": "Mathlib.Algebra.MonoidAlgebra.Defs",
-            "declaration": "MonoidAlgebra.coeff_single",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean#L220-L226",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.Defs. Direct. For [Semiring R], the coefficient function of single m r is Finsupp.single m r. Combine with singleton evaluation to extract the Kronecker delta and certify that t-u is nonzero."
-          },
-          {
-            "module": "Mathlib.Algebra.MonoidAlgebra.Defs",
-            "declaration": "MonoidAlgebra.coeff_mul_single_apply",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean#L832-L837",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.Defs. Direct. For [Semiring R], [Group G], x : MonoidAlgebra R G, r : R and g,h : G, the coefficient at h of x * single g r is x.coeff (h * g⁻¹) * r. Put h=1, g equal to the inverse of the coefficient index, r=1. The symbolic connection compiled for an arbitrary group."
+            "module": "BrauerCounterexample.FiniteGroupAlgebraIdentityTrace",
+            "declaration": "FiniteGroupAlgebraIdentityTrace",
+            "revision": "sha256:748138469e564bfe34ab88e725e51404ffd6fe274fe89cebc96574b09ab7de45",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean",
+            "use": "Supplies nondegeneracy for the specified identity-coefficient pairing after specialization."
           },
           {
             "module": "Mathlib.Data.Fintype.Perm",
             "declaration": "Fintype.card_perm",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Fintype/Perm.lean#L153-L157",
-            "use": "Import Mathlib.Data.Fintype.Perm. Direct. For [DecidableEq α] and [Fintype α], Fintype.card (Equiv.Perm α) = (Fintype.card α).factorial. Applying it to Fin 3 gives six, so verifying six named pairwise distinct permutations gives exhaustiveness."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Fintype/Perm.lean",
+            "use": "Counts permutations of Fin 3."
           },
           {
             "module": "Mathlib.LinearAlgebra.Dimension.StrongRankCondition",
             "declaration": "Module.finrank_eq_card_basis",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean#L436-L440",
-            "use": "Import Mathlib.LinearAlgebra.Dimension.StrongRankCondition. Direct. For a semiring R with [StrongRankCondition R], an R-module M and b : Basis ι R M with [Fintype ι], finrank R M = Fintype.card ι. Use for the six-dimensional group algebra."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean",
+            "use": "Computes the dimension from the permutation-indexed basis."
+          },
+          {
+            "module": "Mathlib.Algebra.MonoidAlgebra.Module",
+            "declaration": "MonoidAlgebra.basis_apply",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Module.lean",
+            "use": "Identifies a group basis vector with its unit singleton."
+          },
+          {
+            "module": "Mathlib.Algebra.MonoidAlgebra.Defs",
+            "declaration": "MonoidAlgebra.single_mul_single",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean",
+            "use": "Computes the product with the inverse group basis vector."
+          },
+          {
+            "module": "Mathlib.Algebra.MonoidAlgebra.Defs",
+            "declaration": "MonoidAlgebra.coeff_single",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean",
+            "use": "Evaluates the product at the identity to obtain the delta."
+          },
+          {
+            "module": "Mathlib.Algebra.MonoidAlgebra.Defs",
+            "declaration": "MonoidAlgebra.coeff_mul_single_apply",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean",
+            "use": "Reads any chosen coefficient by right multiplication by the inverse singleton."
           }
         ],
-        "approach": "Follow Proposition 3.1 step 1 on the standard basis in ComplexS3GroupAlgebraData. Associativity and both unit laws are ring identities. Compute finrank using the basis and card_perm at Fin 3. The coefficient at 1 of single (g⁻¹*k) 1 gives the Kronecker delta using g⁻¹*k=1 iff g=k. For the final recovery assertion apply coeff_mul_single_apply at h=1 with the chosen inverse basis label and rewrite inverse inverses. Carry its nonzero coefficient hypothesis through the resulting equality. For the nondegenerate conjunct reuse FiniteGroupAlgebraIdentityTrace at Complex and Equiv.Perm (Fin 3), checking just the definitional coincidence of its trace with the reviewed data's trace. The generic endpoint supplies this conjunct, while the dimension and both exact coefficient formulas close the concrete endpoint. Record the specialization and the left-dual order in provenance. Record any departures from the cited English proof or definition in proof comments and provenance."
+        "approach": "The complex group algebra definition supplies the actual permutation basis in the statement and calculation. The proof counts the six permutations, computes the trace delta by multiplying on the left by the inverse basis vector, and recovers an arbitrary coefficient by multiplication on the right by the inverse-index basis vector. The last nondegeneracy clause uses the abstract finite-group trace proof specialized to Complex and Equiv.Perm (Fin 3). This follows Proposition 3.1 at the reviewed multiplication order. Native source and object hashes match the compile and axiom receipt, which records only propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/GroupBasisTraceDuality-compile.json",
+        "proofHash": "c36d8b2729b3158ba7090e1e6b0223e79c3884f53d820b5177693c66a55ada52"
+      },
+      {
+        "id": "InversionEigenspaceDescription",
+        "deps": [
+          "ComplexS3GroupAlgebraData"
+        ],
+        "available": [
+          {
+            "module": "BrauerCounterexample.ComplexS3GroupAlgebraData",
+            "declaration": "ComplexS3GroupAlgebraData",
+            "revision": "sha256:5dc7447f49485c1be1d5746fda484d55953e1c1e8a95059201222c91835477bb",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/ComplexS3GroupAlgebraData.lean",
+            "use": "Actual basis and inversion in the reviewed statement and the coordinate helper proofs."
+          },
+          {
+            "module": "Mathlib.LinearAlgebra.Eigenspace.Basic",
+            "declaration": "Module.End.mem_eigenspace_iff",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
+            "use": "Converts membership to the eigenvector equation at +1 or −1."
+          },
+          {
+            "module": "Mathlib.LinearAlgebra.Basis.Defs",
+            "declaration": "Module.Basis.sum_repr",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Basis/Defs.lean",
+            "use": "Reconstructs a vector from the coefficients in the group basis."
+          },
+          {
+            "module": "Mathlib.Algebra.BigOperators.Group.Finset.Defs",
+            "declaration": "Fintype.sum_equiv",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/BigOperators/Group/Finset/Defs.lean",
+            "use": "Reindexes the coefficient expansion along the six-term enumeration."
+          },
+          {
+            "module": "Mathlib.Data.Finsupp.Single",
+            "declaration": "Finsupp.single_apply",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Finsupp/Single.lean",
+            "use": "Computes basis coefficients at the six indices."
+          },
+          {
+            "module": "Mathlib.LinearAlgebra.Span.Defs",
+            "declaration": "Submodule.span_le",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Span/Defs.lean",
+            "use": "Proves inclusion of each generator span into its eigenspace."
+          },
+          {
+            "module": "Mathlib.LinearAlgebra.Span.Defs",
+            "declaration": "Submodule.subset_span",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Span/Defs.lean",
+            "use": "Embeds the listed generators in their stated spans."
+          }
+        ],
+        "approach": "The exact endpoint reduces to the native local S3Eigenspaces.inversion_eigenspaces. It adopts the checked coordinate argument at b79466287cd5dae6cd03293ff11aa8d2b8848d19, importing the registered complex data in place of the harness's duplicate definition. It enumerates the six indices, obtains the coefficient relation under inversion, and builds the plus and minus spans from fixed indices and the inverse pair. The negative coefficients at fixed indices vanish using 2 ≠ 0 over Complex. Both inclusions are checked in the native module. The harness receipt supports the provenance and the native receipt checks the adoption. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/s3-eigenspaces/receipt.json Native source and object hashes match the compile and axiom receipt, which records only propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/InversionEigenspaceDescription-compile.json",
+        "proofHash": "8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037"
       },
       {
         "id": "AllAlgebraAndBasisHypotheses",
@@ -637,70 +398,203 @@
         ],
         "available": [
           {
+            "module": "BrauerCounterexample.SymmetricInvolutiveFrobeniusData",
+            "declaration": "SymmetricInvolutiveFrobeniusData",
+            "revision": "sha256:b39b1452fe5f58004dab073bb9d2923512b93bb78bda465391f4065706f457df",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.lean",
+            "use": "The reviewed witness type, constructed using finite trace, grading and inversion proofs."
+          },
+          {
+            "module": "BrauerCounterexample.ComplexS3GroupAlgebraData",
+            "declaration": "ComplexS3GroupAlgebraData",
+            "revision": "sha256:5dc7447f49485c1be1d5746fda484d55953e1c1e8a95059201222c91835477bb",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/ComplexS3GroupAlgebraData.lean",
+            "use": "Fixes the exact trace, grading, inversion, algebra basis and label certified by the endpoint."
+          },
+          {
+            "module": "BrauerCounterexample.FiniteGroupAlgebraIdentityTrace",
+            "declaration": "FiniteGroupAlgebraIdentityTrace",
+            "revision": "sha256:748138469e564bfe34ab88e725e51404ffd6fe274fe89cebc96574b09ab7de45",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/FiniteGroupAlgebraIdentityTrace.lean",
+            "use": "Provides trace symmetry and associativity on the specialized group algebra."
+          },
+          {
+            "module": "BrauerCounterexample.GroupBasisTraceDuality",
+            "declaration": "GroupBasisTraceDuality",
+            "revision": "sha256:c36d8b2729b3158ba7090e1e6b0223e79c3884f53d820b5177693c66a55ada52",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/GroupBasisTraceDuality.lean",
+            "use": "Supplies the nondegenerate pairing used to construct the Frobenius witness."
+          },
+          {
+            "module": "BrauerCounterexample.InversionEigenspaceDescription",
+            "declaration": "InversionEigenspaceDescription",
+            "revision": "sha256:8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/InversionEigenspaceDescription.lean",
+            "use": "Supplies eigenspace span equalities used for label membership, including the minus span in the compiled term."
+          },
+          {
+            "module": "BrauerCounterexample.InversionEigenspaceDescription",
+            "declaration": "S3Eigenspaces.star_coeff",
+            "revision": "sha256:8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/InversionEigenspaceDescription.lean",
+            "use": "Reads coordinates of the involution and proves its involutivity and compatibility with the trace."
+          },
+          {
+            "module": "BrauerCounterexample.InversionEigenspaceDescription",
+            "declaration": "S3Eigenspaces.basis_coeff",
+            "revision": "sha256:8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/InversionEigenspaceDescription.lean",
+            "use": "Evaluates basis coordinates used in the finite coordinate checks and the basis maps."
+          },
+          {
+            "module": "BrauerCounterexample.InversionEigenspaceDescription",
+            "declaration": "S3Eigenspaces.star_basis",
+            "revision": "sha256:8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/InversionEigenspaceDescription.lean",
+            "use": "Evaluates inversion on the group basis when checking the anti-multiplication law."
+          },
+          {
+            "module": "BrauerCounterexample.InversionEigenspaceDescription",
+            "declaration": "S3Eigenspaces.enumerate",
+            "revision": "sha256:8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/InversionEigenspaceDescription.lean",
+            "use": "Supplies the six group elements for coefficient comparisons."
+          },
+          {
+            "module": "BrauerCounterexample.InversionEigenspaceDescription",
+            "declaration": "S3Eigenspaces.enumerateEquiv",
+            "revision": "sha256:8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/InversionEigenspaceDescription.lean",
+            "use": "Makes the finite coordinate comparisons exhaustive."
+          },
+          {
+            "module": "BrauerCounterexample.InversionEigenspaceDescription",
+            "declaration": "S3Eigenspaces.fixed_expansion",
+            "revision": "sha256:8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/InversionEigenspaceDescription.lean",
+            "use": "Supplies the explicit plus coordinate expansion."
+          },
+          {
+            "module": "BrauerCounterexample.InversionEigenspaceDescription",
+            "declaration": "S3Eigenspaces.neg_expansion",
+            "revision": "sha256:8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/InversionEigenspaceDescription.lean",
+            "use": "Supplies the explicit minus coordinate expansion."
+          },
+          {
             "module": "Mathlib.LinearAlgebra.Basis.Defs",
             "declaration": "Module.Basis.ofEquivFun",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Basis/Defs.lean#L268-L285",
-            "use": "Import Mathlib.LinearAlgebra.Basis.Defs. Direct. A linear equivalence M ≃ₗ[R] (ι → R), with [Semiring R], [AddCommMonoid M], [Module R M] and [Finite ι], gives a basis. With [DecidableEq ι] its i-th vector is the inverse image of Pi.single i 1. Build these coordinate equivalences on the full eigenspace submodules with ι = Fin 5 and Fin 1."
-          },
-          {
-            "module": "Mathlib.LinearAlgebra.Basis.Defs",
-            "declaration": "Module.Basis.coe_ofEquivFun",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Basis/Defs.lean#L268-L285",
-            "use": "Import Mathlib.LinearAlgebra.Basis.Defs. Direct. A linear equivalence M ≃ₗ[R] (ι → R), with [Semiring R], [AddCommMonoid M], [Module R M] and [Finite ι], gives a basis. With [DecidableEq ι] its i-th vector is the inverse image of Pi.single i 1. Build these coordinate equivalences on the full eigenspace submodules with ι = Fin 5 and Fin 1."
-          },
-          {
-            "module": "Mathlib.Algebra.MonoidAlgebra.Defs",
-            "declaration": "MonoidAlgebra.single_mul_single",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean#L543-L550",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.Defs. Direct. Under [Semiring R] and [Mul M] the product of single m₁ r₁ and single m₂ r₂ is single (m₁ * m₂) (r₁ * r₂). Apply to actual permutations and to symbolic group basis vectors."
-          },
-          {
-            "module": "Mathlib.Algebra.MonoidAlgebra.Defs",
-            "declaration": "MonoidAlgebra.coeff_single",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean#L220-L226",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.Defs. Direct. For [Semiring R], the coefficient function of single m r is Finsupp.single m r. Combine with singleton evaluation to extract the Kronecker delta and certify that t-u is nonzero."
-          },
-          {
-            "module": "Mathlib.Algebra.Group.End",
-            "declaration": "Equiv.mul_swap_eq_swap_mul",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Group/End.lean#L530-L540",
-            "use": "Import Mathlib.Algebra.Group.End. Direct. For [DecidableEq α], f : Equiv.Perm α and x,y : α, f * swap x y = swap (f x) (f y) * f. Evaluate the explicit three-cycle on the two endpoints to get h t h⁻¹ = u."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Basis/Defs.lean",
+            "use": "Builds the two concrete bases from verified inverse coordinate maps."
           },
           {
             "module": "Mathlib.Algebra.DirectSum.Module",
             "declaration": "DirectSum.isInternal_submodule_iff_isCompl",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/DirectSum/Module.lean#L523-L531",
-            "use": "For ZMod 2, apply with i=0,j=1 after proving they exhaust the index set. The grading's top/bottom components are complementary."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/DirectSum/Module.lean",
+            "use": "Builds the internal decomposition of the purely even grading."
           },
           {
-            "module": "Mathlib.Algebra.GradedMonoid",
-            "declaration": "SetLike.GradedMonoid",
+            "module": "Mathlib.Algebra.Group.End",
+            "declaration": "Equiv.mul_swap_eq_swap_mul",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/GradedMonoid.lean#L484-L522",
-            "use": "The degree-zero unit and product hold in top; if either degree is 1 the relevant input is zero."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Group/End.lean",
+            "use": "Proves a transposition conjugacy relation for the explicit group product checks."
           },
           {
-            "module": "Mathlib.LinearAlgebra.Basis.Defs",
-            "declaration": "Module.Basis.ext",
+            "module": "Mathlib.Algebra.MonoidAlgebra.Defs",
+            "declaration": "MonoidAlgebra.single_mul_single",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Basis/Defs.lean#L310-L318",
-            "use": "Equality of linear maps on all group basis vectors extends to arbitrary vectors. Use in both inputs of the proposed anti-multiplication law."
-          },
-          {
-            "module": "Mathlib.LinearAlgebra.Eigenspace.Basic",
-            "declaration": "Module.End.mem_eigenspace_iff",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Eigenspace/Basic.lean#L465-L470",
-            "use": "Turns both full eigenspace memberships into the corresponding evaluations of the inversion map."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/Defs.lean",
+            "use": "Computes group basis products, including those realizing the exact commutator."
           }
         ],
-        "approach": "Follow Proposition 3.1 steps 1–5. Pull nondegeneracy from GroupBasisTraceDuality and use FiniteGroupAlgebraIdentityTrace for finite dimensionality and symmetry, via the exact trace. Reuse the checked inversion eigenspace result. The homogeneous data are purely even, so discharge the super signs by cases on ZMod 2 and zero factors in odd degree. Construct the exact Frobenius tuple with the recorded grade, linear trace, and linear inversion. Show involutivity and trace invariance by coefficients, use S3Eigenspaces.star_basis from the adopted helper for basis inversion and extend the anti-product identity from basis pairs by two linear-map extensionality steps, using the group inverse reversal law on each pair. For full eigenspace bases use the verified spans/expansions and an explicit linear coordinate isomorphism. Use the ordered positive list (1,u,v,a,h+h⁻¹), with inverse coordinates (c₁,cᵤ+cₜ,cᵥ,cₜ,cₕ), and inverse negative coordinate cₕ for h−h⁻¹. Verify both compositions coefficientwise, with the six-element enumeration available in S3Eigenspaces.enumerateEquiv. Use Basis.ofEquivFun and give the exact ranges and degree-zero proofs. This implements t=a+u in the manuscript. Check a≠0 by the t coefficient and star a=a by linearity and the transposition inverse identities. For x=basis t*basis h⁻¹ and y=basis h, simplify xy by cancellation and yx by h*t*h⁻¹=u, using swap-conjugation at the two concrete endpoints or a small kernel permutation check. Then a=xy−yx. Prove symbolic linear/algebra facts before reducing concrete permutation equalities. Record coordinate and reindexing choices in provenance. Record any departures from the cited English proof or definition in proof comments and provenance."
+        "approach": "The compiled proof packages the concrete Frobenius structure from the identity trace, the group basis pairing, and inversion. It uses the native eigenspace span result for label membership and reuses the same module's exact coefficient expansions to construct bases with explicit inverse coordinate maps. In the plus coordinates the transposition difference replaces one generator by the checked change of basis. This gives the reviewed ranges, together with nonzero and fixedness checks and the explicit product commutator for a. The coefficient maps realize the manuscript's elementary basis change without expanding the entire nested endpoint. Native source and object hashes match the compile and axiom receipt, which records only propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/AllAlgebraAndBasisHypotheses-compile.json",
+        "proofHash": "4438624f51fb3e0844e33ad81f7b17c40b3546d31838d6e66154d3061917b3ad"
+      },
+      {
+        "id": "RightTokenClosure",
+        "deps": [
+          "AffineFrobeniusBrauerPresentation"
+        ],
+        "available": [
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "Supplies the actual quotient and its operations in the statement and the closure value."
+          },
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation.RuleProjection.snake_left",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "One of the two inverse-bend identities on the reviewed quotient."
+          },
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation.RuleProjection.snake_right",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "The other inverse-bend identity."
+          },
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation.RuleProjection.superinterchange",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "Used on even diagrams when moving stacks across tensor products."
+          },
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation.RuleProjection.token_cap",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "The cap slide from which the cup slide is derived."
+          },
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation.RuleProjection.dot_token",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "Commutes a label through a dot and supports the iteration through dot powers."
+          },
+          {
+            "module": "Mathlib.Algebra.DirectSum.Module",
+            "declaration": "DirectSum.IsInternal.submodule_iSup_eq_top",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/DirectSum/Module.lean",
+            "use": "Helps deduce from the grading and the zero odd part that arbitrary labels are even."
+          }
+        ],
+        "approach": "The reviewed signature depends on the actual affine presentation. Its value evaluates the right closure using that presentation's genuine cups, caps, token and powers of the dot. The compiled symbolic bends use both snake relations and even superinterchange. The cup slide follows from the cap slide applied to the involuted label. This follows the checked PresentedCore mate argument at b79466287cd5dae6cd03293ff11aa8d2b8848d19. The native proof spells out the bend identities because its reviewed presentation is the full quotient. The prototype's categorical mate lemma requires extra categorical premises, and its separate RawMonoidal quotient supplies no imported theorem here. The native module records this adaptation. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/presented-core-receipt.json Native source and object hashes match the compile and axiom receipt, which records only propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/RightTokenClosure-compile.json",
+        "proofHash": "29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f"
+      },
+      {
+        "id": "DecoratedBrauerMatchingSet",
+        "deps": [
+          "AffineFrobeniusBrauerPresentation"
+        ],
+        "available": [
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "Fixes the category and interpretation used by the reviewed set and its constructed value."
+          },
+          {
+            "module": "Mathlib.Data.Multiset.Basic",
+            "declaration": "Multiset.toList",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Multiset/Basic.lean",
+            "use": "Provides a list representative of the multiset of bubbles for the rendering program."
+          }
+        ],
+        "approach": "The reviewed construction takes the actual affine quotient as the target for rendering. The compiled value keeps the chosen representative, cut and decoration conditions, and constructs the image set with the reviewed rendering certificate. It follows the source band and mark conventions and turns the multiset of bubbles into an ordered list only to run the renderer. The support checkpoint for an earlier band formulation contributes no imported declaration. Right closure and its cyclicity remain independent of this set construction. Native source and object hashes match the compile and axiom receipt, which records only propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/DecoratedBrauerMatchingSet-compile.json",
+        "proofHash": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a"
       },
       {
         "id": "CyclicTokenClosure",
@@ -710,21 +604,221 @@
         ],
         "available": [
           {
+            "module": "BrauerCounterexample.RightTokenClosure",
+            "declaration": "RightTokenClosure",
+            "revision": "sha256:29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/RightTokenClosure.lean",
+            "use": "Defines β and supplies the verified right-closure relation package used in the rotation."
+          },
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "Fixes the target quotient and provides its rule package."
+          },
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation.DiagramOperations.addCommGroup",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "Supplies addition on the quotient used by the linear closure."
+          },
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation.DiagramOperations.module",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "Supplies the scalar module operations on the quotient."
+          },
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation.RuleProjection.stack_add",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "Distributes stacking over the addition in the linearity proof."
+          },
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation.RuleProjection.stack_scale",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "Moves a scalar through stacking in the linearity proof."
+          },
+          {
             "module": "Mathlib.LinearAlgebra.Span.Defs",
             "declaration": "Submodule.span_le",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Span/Defs.lean#L74-L82",
-            "use": "Import Mathlib.LinearAlgebra.Span.Defs. Direct. In an R-module with [Semiring R] and [AddCommMonoid M], span R s ≤ p iff s ⊆ p. Use for inclusion of the span of commutators in the kernel of the closure map."
-          },
-          {
-            "module": "PresentedCore",
-            "declaration": "CategoryTheory.RawMonoidal.bubble_cyclic",
-            "revision": "b79466287cd5dae6cd03293ff11aa8d2b8848d19",
-            "url": "https://github.com/Alphabeta-Math/affine-frobenius-brauer-counterexample-lean/blob/b79466287cd5dae6cd03293ff11aa8d2b8848d19/docs/research/prototypes/PresentedCore.lean#L296-L309",
-            "use": "Core proof of moving a formal token around the left leg, for arbitrary f. The source proof uses the right leg, actual token multiplication and any dot power, so adapt the cap/exchange/cup argument to the native operations."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Span/Defs.lean",
+            "use": "Extends annihilation of the generating commutators to their full linear span."
           }
         ],
-        "approach": "Replicate manuscript §2 steps 1–4. Extract the exact beta formula, cap/cup slides, token algebra equations and even interchange from RightTokenClosure. Take add, scale and stack/tensor laws from the presentation's named helpers. For symbolic n, use the dot commutation generator and induction to prove commutation with the dot power. For beta n (a*b), put T(a) above z^n T(b), slide only T(a) via the cap onto the left as T(a*), commute the two legs by even interchange, and slide the left token back through the cup. Simplify double star by F's involutivity. This ends at beta n (b*a) with all affine dots on the same leg throughout. Use the local exact module structure on Hom(0,0) to package beta n as K-linear, with operations agreeing by construction. Commutator generators map to zero by linearity and the just-proved cyclicity, so span_le with its kernel gives the final conjunct. Stage the two-leg calculation with abstract typed operations and p=z^n T(b) as a symbolic even arrow. Check that symbolic identity before specializing the quotient. Cite the English steps and the right-leg adaptation of the audited core; its module-quotient persistence result does not supply the arbitrary-dot calculation. Record any departures from the cited English proof or definition in proof comments and provenance."
+        "approach": "The statement names β from the native right closure and the actual affine quotient. The proof instantiates the native operation and rule packages and rotates the appropriate token across the two bends and past the symbolic power of the dot. Pure evenness selects the sign-free interchange. It verifies the linear laws using the descended operations and then applies span inclusion to the linear kernel after showing the generating commutators vanish. This implements the manuscript's cyclic-token and linearity calculation in the actual quotient. Native source and object hashes match the compile and axiom receipt, which records only propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/CyclicTokenClosure-compile.json",
+        "proofHash": "0fe26dc2382e099d6b9df45612bd12eee4cf4c87c5730d1a5ab3eb783d4a4d45"
+      },
+      {
+        "id": "RegularInductionGroupDotAndInverseBend",
+        "deps": [
+          "ComplexS3GroupAlgebraData"
+        ],
+        "available": [
+          {
+            "module": "BrauerCounterexample.ComplexS3GroupAlgebraData",
+            "declaration": "ComplexS3GroupAlgebraData",
+            "revision": "sha256:5dc7447f49485c1be1d5746fda484d55953e1c1e8a95059201222c91835477bb",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/ComplexS3GroupAlgebraData.lean",
+            "use": "Supplies a and star and the checked difference-of-singletons formula for a."
+          },
+          {
+            "module": "MackeyDiagrams.Embedding",
+            "declaration": "MackeyDiagrams.ConjEmbedding.ofConjugator",
+            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/Embedding.lean",
+            "use": "Builds the trivial-to-full-subgroup strand at conjugator 1."
+          },
+          {
+            "module": "MackeyDiagrams.Dot",
+            "declaration": "MackeyDiagrams.Dot",
+            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/Dot.lean",
+            "use": "Its intertwines field imposes the actual eligible-dot condition."
+          },
+          {
+            "module": "MackeyDiagrams.Dot",
+            "declaration": "MackeyDiagrams.Dot.ext",
+            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/Dot.lean",
+            "use": "Proves the left inverse of the dot index equivalence from the underlying group element."
+          },
+          {
+            "module": "MackeyDiagrams.Dot",
+            "declaration": "MackeyDiagrams.Dot.inverse",
+            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/Dot.lean",
+            "use": "Gives the actual owner inverse-bend map on eligible dots."
+          },
+          {
+            "module": "MackeyDiagrams.DotLabels",
+            "declaration": "MackeyDiagrams.DotLabel",
+            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/DotLabels.lean",
+            "use": "The actual finitely supported labels on eligible dots."
+          },
+          {
+            "module": "MackeyDiagrams.DotLabels",
+            "declaration": "MackeyDiagrams.DotLabel.upDrawing",
+            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/DotLabels.lean",
+            "use": "Forms the upward drawing of the transferred two-term label."
+          },
+          {
+            "module": "MackeyDiagrams.DrawingShape",
+            "declaration": "MackeyDiagrams.LabelledDrawing.interpret",
+            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/DrawingShape.lean",
+            "use": "Supplies the owner interpretation in the endpoint action."
+          },
+          {
+            "module": "MackeyDiagrams.ScopedCup",
+            "declaration": "MackeyDiagrams.ScopedDiagram.eval",
+            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/ScopedCup.lean",
+            "use": "Supplies evaluation of the interpreted drawing in the endpoint action."
+          },
+          {
+            "module": "MackeyDiagrams.DotLabels",
+            "declaration": "MackeyDiagrams.DotLabel.eval_upDrawing",
+            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/DotLabels.lean",
+            "use": "Reduces evaluation of the upward drawing to the linear upward dot."
+          },
+          {
+            "module": "MackeyDiagrams.LinearDotComposition",
+            "declaration": "MackeyDiagrams.Diagram.eval_linearUpDot_apply",
+            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/LinearDotComposition.lean",
+            "use": "Evaluates the linear upward dot as a finite linear lift."
+          },
+          {
+            "module": "MackeyDiagrams.Linear",
+            "declaration": "MackeyDiagrams.freeLift_single",
+            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/Linear.lean",
+            "use": "Reduces each summand of the transferred label to its singleton evaluation."
+          },
+          {
+            "module": "MackeyDiagrams.AlgebraDot",
+            "declaration": "MackeyDiagrams.AlgebraUpDot.eval_ofGroupDot",
+            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/AlgebraDot.lean",
+            "use": "Connects evaluation of the owner group dot to the algebra-dot evaluation."
+          },
+          {
+            "module": "MackeyDiagrams.AlgebraDot",
+            "declaration": "MackeyDiagrams.AlgebraUpDot.eval_apply",
+            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/AlgebraDot.lean",
+            "use": "Computes the latter by right multiplication by the corresponding singleton."
+          },
+          {
+            "module": "Mathlib.Algebra.Group.Subgroup.Lattice",
+            "declaration": "Subgroup.mem_bot",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+            "use": "Reduces the intertwining condition to the identity subgroup element."
+          },
+          {
+            "module": "Mathlib.Algebra.Group.Subgroup.Lattice",
+            "declaration": "Subgroup.topEquiv",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Group/Subgroup/Lattice.lean",
+            "use": "Identifies the target subgroup with the whole group."
+          },
+          {
+            "module": "Mathlib.Algebra.MonoidAlgebra.MapDomain",
+            "declaration": "MonoidAlgebra.mapDomainRingEquiv",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/MapDomain.lean",
+            "use": "Transports convolution along the top-subgroup group equivalence."
+          },
+          {
+            "module": "Mathlib.Algebra.MonoidAlgebra.MapDomain",
+            "declaration": "MonoidAlgebra.mapDomainRingEquiv_single",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/MapDomain.lean",
+            "use": "Transports each group algebra singleton through that reindexing."
+          },
+          {
+            "module": "Mathlib.LinearAlgebra.Finsupp.LSum",
+            "declaration": "Finsupp.domLCongr_single",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Finsupp/LSum.lean",
+            "use": "Computes the transported label on each eligible-dot singleton."
+          },
+          {
+            "module": "Mathlib.Data.Finsupp.Basic",
+            "declaration": "Finsupp.mapDomain_comp",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Finsupp/Basic.lean",
+            "use": "Compares the two reindexings after applying the inverse bend."
+          },
+          {
+            "module": "Mathlib.Data.Finsupp.Basic",
+            "declaration": "Finsupp.mapDomain_equiv_apply",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Finsupp/Basic.lean",
+            "use": "Computes the resulting coefficient at an index."
+          },
+          {
+            "module": "Mathlib.Data.Finsupp.Basic",
+            "declaration": "Finsupp.equivMapDomain_eq_mapDomain",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Finsupp/Basic.lean",
+            "use": "Identifies the linear-equivalence reindexing with the bend computation."
+          }
+        ],
+        "approach": "The only direct planned input is the reviewed concrete a and star, used in the signature and by the two-singleton calculation. On induction from the trivial subgroup to the full S₃, each group element satisfies the owner's intertwining condition. The proof evaluates the upward label a by linearity and the owner singleton group-dot theorem, obtaining right multiplication. The inverse bend is transport of the owner's Dot.inverse through the finite coefficient reindexing and equals the reviewed star. The pinned owner source and selected object hashes match the 64-module replay manifest. The replay checked the owner support. The native proof uses eval_upDrawing and eval_linearUpDot_apply, with no material dependency on upDrawing_basis or the companion CupCapDotSlides module. This endpoint is independent of the proposed Brauer basis. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/owner-reuse/replay.json Native source and object hashes match the compile and axiom receipt, which records only propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/RegularInductionGroupDotAndInverseBend-compile.json",
+        "proofHash": "3986dcc6f41b9d3cfbb4538124828a266cb03ffb0193412abc7ad1ce41c0548e"
       },
       {
         "id": "AdmissibleUndottedBubbleVanishes",
@@ -736,142 +830,64 @@
         ],
         "available": [
           {
+            "module": "BrauerCounterexample.RightTokenClosure",
+            "declaration": "RightTokenClosure",
+            "revision": "sha256:29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/RightTokenClosure.lean",
+            "use": "Determines β in the statement and the local span-vanishing helper."
+          },
+          {
+            "module": "BrauerCounterexample.ComplexS3GroupAlgebraData",
+            "declaration": "ComplexS3GroupAlgebraData",
+            "revision": "sha256:5dc7447f49485c1be1d5746fda484d55953e1c1e8a95059201222c91835477bb",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/ComplexS3GroupAlgebraData.lean",
+            "use": "Supplies the label, group basis and degree-one-zero certificate in the statement and specialization."
+          },
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "Fixes the actual quotient zero in the proposition via the planned right-closure import."
+          },
+          {
+            "module": "BrauerCounterexample.AllAlgebraAndBasisHypotheses",
+            "declaration": "AllAlgebraAndBasisHypotheses",
+            "revision": "sha256:4438624f51fb3e0844e33ad81f7b17c40b3546d31838d6e66154d3061917b3ad",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AllAlgebraAndBasisHypotheses.lean",
+            "use": "Supplies the explicit factors and their verified commutator equation for a."
+          },
+          {
+            "module": "BrauerCounterexample.CyclicTokenClosure",
+            "declaration": "CyclicTokenClosure",
+            "revision": "sha256:0fe26dc2382e099d6b9df45612bd12eee4cf4c87c5730d1a5ab3eb783d4a4d45",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/CyclicTokenClosure.lean",
+            "use": "Its span-annihilation clause at dot count zero proves the required vanishing."
+          },
+          {
             "module": "Mathlib.LinearAlgebra.Span.Defs",
             "declaration": "Submodule.subset_span",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Span/Defs.lean#L63-L72",
-            "use": "Insert x*y−y*x as a generator of the commutator span using the two concrete factors."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Span/Defs.lean",
+            "use": "Promotes the explicit commutator witness to a member of the span."
+          },
+          {
+            "module": "Mathlib.Data.Set.Insert",
+            "declaration": "Set.mem_insert",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Set/Insert.lean",
+            "use": "Locates a in the innermost insertion of its prescribed positive labels."
+          },
+          {
+            "module": "Mathlib.Data.Set.Insert",
+            "declaration": "Set.mem_insert_of_mem",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Set/Insert.lean",
+            "use": "Carries the label membership through the remaining insertions."
           }
         ],
-        "approach": "Follow §4 step 1 without repeating the cyclicity calculation. Apply AllAlgebraAndBasisHypotheses to obtain a=xy−yx for its specified x,y; use the given positive range equality to put a in the actual full positive basis and supply Even 0. Use hF.1 and the concrete grading certificate for exactly the purelyEven proof in the goal. Specialize the commutator-span conjunct of CyclicTokenClosure at K=Complex, that F and n=0, using the explicit generator witness x,y. This yields beta 0 a equal to the actual quotient zero. Preserve the reviewed generic bubbleVanishes predicate, which checked with recursive standard axioms after the historical type-elaboration memory failure. Prove a short helper on symbolic F, label and span membership first, then instantiate at S3 with the presentation hidden behind that lemma. The presentation supplies the carrier and zero through already imported modules. The commutator quotient factorization is an independent consequence and is unnecessary here. Record any departures from the cited English proof or definition in proof comments and provenance."
-      },
-      {
-        "id": "RegularInductionGroupDotAndInverseBend",
-        "deps": [
-          "ComplexS3GroupAlgebraData"
-        ],
-        "available": [
-          {
-            "module": "MackeyDiagrams.Embedding",
-            "declaration": "MackeyDiagrams.ConjEmbedding.ofConjugator",
-            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
-            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/Embedding.lean#L27-L41",
-            "use": "Use the actual embedding from bottom to top induced by 1."
-          },
-          {
-            "module": "MackeyDiagrams.Dot",
-            "declaration": "MackeyDiagrams.Dot.ext",
-            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
-            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/Dot.lean#L14-L28",
-            "use": "Equality of underlying top-subgroup elements gives equality of typed dots."
-          },
-          {
-            "module": "MackeyDiagrams.Dot",
-            "declaration": "MackeyDiagrams.Dot.inverse",
-            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
-            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/Dot.lean#L45-L58",
-            "use": "Reverses the strand pair and inverts the supported group element. On the diagonal regular strand the source and target dot types agree."
-          },
-          {
-            "module": "MackeyDiagrams.DotLabels",
-            "declaration": "MackeyDiagrams.DotLabel.eval_upDrawing",
-            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
-            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/DotLabels.lean#L41-L45",
-            "use": "Identifies the exact drawing evaluation in the endpoint with the owner's linear upward dot evaluation."
-          },
-          {
-            "module": "MackeyDiagrams.LinearDotComposition",
-            "declaration": "MackeyDiagrams.Diagram.eval_linearUpDot_apply",
-            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
-            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/LinearDotComposition.lean#L20-L38",
-            "use": "For a fixed input finitely supported vector, extends singleton dot actions linearly over the entire eligible label."
-          },
-          {
-            "module": "MackeyDiagrams.Linear",
-            "declaration": "MackeyDiagrams.freeLift_single",
-            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
-            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/Linear.lean#L19-L29",
-            "use": "The linear extension at a singleton label of weight r is r times that dot's evaluation."
-          },
-          {
-            "module": "MackeyDiagrams.AlgebraDot",
-            "declaration": "MackeyDiagrams.AlgebraUpDot.eval_ofGroupDot",
-            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
-            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/AlgebraDot.lean#L75-L89",
-            "use": "Connects the algebra dot with label single d.element 1 to the actual owner diagram group dot."
-          },
-          {
-            "module": "MackeyDiagrams.AlgebraDot",
-            "declaration": "MackeyDiagrams.AlgebraUpDot.eval_apply",
-            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
-            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/AlgebraDot.lean#L52-L73",
-            "use": "For an eligible algebra dot, its evaluated linear map multiplies by the label on the right in group-algebra coordinates."
-          },
-          {
-            "module": "MackeyDiagrams.DotLabels",
-            "declaration": "MackeyDiagrams.DotLabel.upDrawing_basis",
-            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
-            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/DotLabels.lean#L75-L79",
-            "use": "Equivalent basis-action route using a list of supported dots, with x*d.element in each term."
-          },
-          {
-            "module": "Proofs.CupCapDotSlides",
-            "declaration": "CupCapDotSlides",
-            "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
-            "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/CupCapDotSlides.lean#L469-L525",
-            "use": "Audited owner-side companion to the inverse-label equation. For the same conjugation strand and label it gives evaluated cap and ordinary cup slides, plus reverse-cup slides after two FiniteIndex hypotheses. The reviewed endpoint's final conjunct only asks for the inverse-label equation."
-          },
-          {
-            "module": "Mathlib.Algebra.Group.Subgroup.Lattice",
-            "declaration": "Subgroup.topEquiv",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Group/Subgroup/Lattice.lean#L119-L127",
-            "use": "Import Mathlib.Algebra.Group.Subgroup.Lattice. Direct. For [Group G] this is a multiplicative equivalence (⊤ : Subgroup G) ≃* G. Use it to transport the regular-strand group coordinates."
-          },
-          {
-            "module": "Mathlib.Algebra.MonoidAlgebra.MapDomain",
-            "declaration": "MonoidAlgebra.mapDomainRingEquiv",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/MapDomain.lean#L325-L348",
-            "use": "Import Mathlib.Algebra.MonoidAlgebra.MapDomain. Direct. For [Semiring R], [Monoid M], [Monoid N] and e : M ≃* N, this is a ring equivalence MonoidAlgebra R M ≃+* MonoidAlgebra R N. Apply to the top subgroup equivalence, so the owner multiplication formula is the formula on ℂ[S3] itself."
-          },
-          {
-            "module": "Mathlib.Algebra.MonoidAlgebra.MapDomain",
-            "declaration": "MonoidAlgebra.mapDomainRingEquiv_single",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/MonoidAlgebra/MapDomain.lean#L350-L354",
-            "use": "Subgroup top equivalence carries each group singleton basis term to the ambient one."
-          },
-          {
-            "module": "Mathlib.LinearAlgebra.Finsupp.LSum",
-            "declaration": "Finsupp.domLCongr_single",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Finsupp/LSum.lean#L181-L207",
-            "use": "Reindexes an eligible dot's singleton by the equivalence with ambient permutations, preserving its coefficient."
-          },
-          {
-            "module": "Mathlib.Data.Finsupp.Basic",
-            "declaration": "Finsupp.mapDomain_comp",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Finsupp/Basic.lean#L298-L310",
-            "use": "Identifies pushforwards when composition of their underlying index maps agrees."
-          },
-          {
-            "module": "Mathlib.Data.Finsupp.Basic",
-            "declaration": "Finsupp.mapDomain_equiv_apply",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Finsupp/Basic.lean#L325-L331",
-            "use": "Pushforward along an equivalence evaluates at the inverse index."
-          },
-          {
-            "module": "Mathlib.Algebra.Group.Subgroup.Lattice",
-            "declaration": "Subgroup.mem_bot",
-            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Group/Subgroup/Lattice.lean#L131-L141",
-            "use": "Every member of the source subgroup is 1, making all top-subgroup elements eligible."
-          }
-        ],
-        "approach": "Keep this §5 calculation independent of source-category equalities. The exact configured imports are MackeyDiagrams.DotLabels, MackeyDiagrams.AlgebraDot and Proofs.CupCapDotSlides. Use the already installed proof closure, with evidence/owner-reuse/replay.json and Audit.log. On H=⊥, K=⊤, strand=ofConjugator 1, give the inverse of index by taking the top-subgroup preimage under Subgroup.topEquiv. Its intertwining condition follows from h=1 and the dot extensionality gives inverse uniqueness. Define coords by domLCongr. Check that the reviewed label is single (index.symm t) 1 minus single (index.symm u) 1 via injectivity of coords. Use eval_upDrawing and the linear extension in the label. Evaluate its two singleton terms by eval_ofGroupDot and eval_apply, distribute right multiplication over subtraction and apply mapDomainRingEquiv_single to transport the two multipliers. Alternatively use the audited upDrawing_basis and linear extensionality in the input with the same coefficient transport. For arbitrary c, use the commuting square index(Dot.inverse d)=(index d)⁻¹ and the composition law for Finsupp pushforwards to identify the pushed-forward coefficient at g with the original coefficient at g⁻¹. Use the exact data's inversion coefficient certificate to finish. The audited owner CupCapDotSlides uses the same inverse label for all four bends; its reverse-cup premises, if instantiated for the provenance calculation, follow from Subgroup.finiteIndex_of_finite in the finite top subgroup. These extra evaluated equalities are outside the translated conjunction. Retain them as owner-side provenance and credit exact declarations used by the native proof after the audit. Record the transport of the certified action from the top subgroup to the actual complex group algebra. Record any departures from the cited English proof or definition in proof comments and provenance."
+        "approach": "The statement uses the exact right closure, complex data and affine zero on the (0,0) boundary reached through the right-closure module. Its proof uses the given positive-basis range to locate a and supplies Even 0. It projects the explicit commutator equation from the algebra package, inserts it into the span, and applies CyclicTokenClosure at zero dots with the purely even grading obtained from hF. The local symbolic lemma keeps the quotient carrier abstract while following the manuscript's linearity and cyclicity argument. Native source and object hashes match the compile and axiom receipt, which records only propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/AdmissibleUndottedBubbleVanishes-compile.json",
+        "proofHash": "b845ca0d73192514f6824978fc871a9f55d3124e75282e07d029e2d434b65340"
       },
       {
         "id": "TokenClosureFactorsThroughCommutatorQuotient",
@@ -882,36 +898,250 @@
         ],
         "available": [
           {
+            "module": "BrauerCounterexample.RightTokenClosure",
+            "declaration": "RightTokenClosure",
+            "revision": "sha256:29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/RightTokenClosure.lean",
+            "use": "Supplies the β named in the factorization statement and used by the descended map."
+          },
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "Supplies the actual target quotient and the operations checked on its representatives."
+          },
+          {
+            "module": "BrauerCounterexample.CyclicTokenClosure",
+            "declaration": "CyclicTokenClosure",
+            "revision": "sha256:0fe26dc2382e099d6b9df45612bd12eee4cf4c87c5730d1a5ab3eb783d4a4d45",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/CyclicTokenClosure.lean",
+            "use": "Supplies linearity and commutator span annihilation for the given dot count and purely even grading."
+          },
+          {
+            "module": "Mathlib.Algebra.Group.MinimalAxioms",
+            "declaration": "AddGroup.ofRightAxioms",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Group/MinimalAxioms.lean",
+            "use": "Builds the additive structure on the quotient from verified diagram laws."
+          },
+          {
+            "module": "Mathlib.Algebra.Module.MinimalAxioms",
+            "declaration": "Module.ofMinimalAxioms",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/MinimalAxioms.lean",
+            "use": "Builds the module structure refining those diagram operations."
+          },
+          {
+            "module": "Mathlib.LinearAlgebra.Quotient.Defs",
+            "declaration": "Submodule.mkQ",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Quotient/Defs.lean",
+            "use": "The canonical projection with the prescribed source commutator span."
+          },
+          {
             "module": "Mathlib.LinearAlgebra.Quotient.Basic",
             "declaration": "Submodule.liftQ",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Quotient/Basic.lean#L110-L126",
-            "use": "Import Mathlib.LinearAlgebra.Quotient.Basic. Direct. For modules with additive commutative groups over rings, the semilinear map f along τ₁₂ descends through M ⧸ J once J ≤ LinearMap.ker f, and its composite with J.mkQ equals f. Instantiate with the identity scalar hom for the presented Hom spaces and the vector-space commutator quotient. The necessary kernel inclusion is proved locally."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Quotient/Basic.lean",
+            "use": "Descends the linear closure using the established containment in its kernel."
           },
           {
             "module": "Mathlib.LinearAlgebra.Quotient.Basic",
             "declaration": "Submodule.liftQ_mkQ",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Quotient/Basic.lean#L110-L126",
-            "use": "Import Mathlib.LinearAlgebra.Quotient.Basic. Direct. For modules with additive commutative groups over rings, the semilinear map f along τ₁₂ descends through M ⧸ J once J ≤ LinearMap.ker f, and its composite with J.mkQ equals f. Instantiate with the identity scalar hom for the presented Hom spaces and the vector-space commutator quotient. The necessary kernel inclusion is proved locally."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Quotient/Basic.lean",
+            "use": "Computes the descended map on actual quotient representatives."
           },
           {
             "module": "Mathlib.LinearAlgebra.Quotient.Defs",
             "declaration": "Submodule.mkQ_surjective",
             "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Quotient/Defs.lean#L225-L237",
-            "use": "Every coset has an original representative, so the factorization law determines the function pointwise."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Quotient/Defs.lean",
+            "use": "Proves uniqueness of the factorization by equality on projected representatives."
           }
         ],
-        "approach": "Follow §6, using §2's cyclicity lemma. Obtain the exact linearity and commutator-span vanishing conjuncts from CyclicTokenClosure and use the presentation's module structure on Hom(0,0) whose zero/add/scale are the same as the endpoint operations. With symbolic K,A, EndUnit and n, package beta n as a linear map and prove commutators ≤ its kernel. Submodule.liftQ gives the descended linear map on the vector-space quotient, and liftQ_mkQ supplies the equation on representatives. Unpack linearity for the precise binary combination equation and use mkQ_surjective and funext for unique underlying function. Check the generic linear-map factorization first, then instantiate the actual operations. Document use of the quotient universal property to formalize the English factorization. This branch stands on its own and is unnecessary for the zero witness. Record any departures from the cited English proof or definition in proof comments and provenance."
+        "approach": "The statement uses the actual right closure β and the affine (0,0) quotient. The proof constructs the linear target with the presentation operations, proves that the commutator span lies in the kernel using the native cyclic closure, and descends via the submodule quotient universal property. Evaluation on mkQ gives the exact factorization, and surjectivity proves uniqueness. This is the linear cocenter consequence of the independent cyclicity argument and uses no concrete counterexample assumptions. Native source and object hashes match the compile and axiom receipt, which records only propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/TokenClosureFactorsThroughCommutatorQuotient-compile.json",
+        "proofHash": "c290cd203214dfe16b937c4dc00c413feb1bef83bde0c91322f9f3cbf41e66fa"
+      },
+      {
+        "id": "DecoratedThroughStringWithZeroBubble",
+        "deps": [
+          "AllAlgebraAndBasisHypotheses",
+          "DecoratedBrauerMatchingSet",
+          "RightTokenClosure",
+          "ComplexS3GroupAlgebraData",
+          "AffineFrobeniusBrauerPresentation",
+          "CyclicTokenClosure"
+        ],
+        "available": [
+          {
+            "module": "BrauerCounterexample.ComplexS3GroupAlgebraData",
+            "declaration": "ComplexS3GroupAlgebraData",
+            "revision": "sha256:5dc7447f49485c1be1d5746fda484d55953e1c1e8a95059201222c91835477bb",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/ComplexS3GroupAlgebraData.lean",
+            "use": "Supplies the concrete a, grading, trace and inversion in the statement and supplied proofs."
+          },
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "Fixes the actual target Hom and diagram operations used throughout the statement and renderer specialization."
+          },
+          {
+            "module": "BrauerCounterexample.DecoratedBrauerMatchingSet",
+            "declaration": "DecoratedBrauerMatchingSet",
+            "revision": "sha256:f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/DecoratedBrauerMatchingSet.lean",
+            "use": "Supplies the actual set and rendering certificate used to exhibit the witness in the reviewed set."
+          },
+          {
+            "module": "BrauerCounterexample.RightTokenClosure",
+            "declaration": "RightTokenClosure",
+            "revision": "sha256:29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/RightTokenClosure.lean",
+            "use": "Defines the actual β in the statement and the target of the native renderer evaluation."
+          },
+          {
+            "module": "BrauerCounterexample.AllAlgebraAndBasisHypotheses",
+            "declaration": "AllAlgebraAndBasisHypotheses",
+            "revision": "sha256:4438624f51fb3e0844e33ad81f7b17c40b3546d31838d6e66154d3061917b3ad",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AllAlgebraAndBasisHypotheses.lean",
+            "use": "Supplies the specific commutator identity in the proof body."
+          },
+          {
+            "module": "BrauerCounterexample.CyclicTokenClosure",
+            "declaration": "CyclicTokenClosure",
+            "revision": "sha256:0fe26dc2382e099d6b9df45612bd12eee4cf4c87c5730d1a5ab3eb783d4a4d45",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/CyclicTokenClosure.lean#L575",
+            "use": "Direct proof-body supplier. Its .2.2 projection at zero dots uses the same F, pure-even grade and commutator-span membership to give the required zero equality for the actual right closure."
+          },
+          {
+            "module": "Mathlib.LinearAlgebra.Span.Defs",
+            "declaration": "Submodule.subset_span",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Span/Defs.lean",
+            "use": "Turns the algebra identity into the tested span membership."
+          },
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation.RuleProjection.tensor_zero",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "Turns the interpreted composite with the vanished bubble into the actual zero diagram."
+          },
+          {
+            "module": "Mathlib.Data.Set.Insert",
+            "declaration": "Set.mem_insert",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Set/Insert.lean",
+            "use": "Locates the selected labels in the finite label sets."
+          },
+          {
+            "module": "Mathlib.Data.Set.Insert",
+            "declaration": "Set.mem_insert_of_mem",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Data/Set/Insert.lean",
+            "use": "Transports those memberships through the remaining insertions to the heads of the proofs of range membership."
+          }
+        ],
+        "approach": "Verified the repaired native proof and direct CyclicTokenClosure import. The affine presentation, right closure, decorated set and concrete data fix the statement and its interpreted diagram. In the proof, AllAlgebraAndBasisHypotheses supplies a's commutator, Submodule.subset_span puts it in the span, and the directly imported CyclicTokenClosure.2.2 at zero dots annihilates it in the actual (0,0) Hom. The symbolic factory applies that clause at the same F and pure-even certificate, then the checked decorated_vertical and evaluate_vertical yield actual membership, the unit-token equality and tensor-zero. The native proof retains the adopted genericSourceThroughRenderer and has discharged its geometric and interpretation premises on the reviewed singleton cut. The proof comments explain this symbolic implementation of Xiao's through-string argument. The new 227-declaration closure walk found the same suppliers as before the header repair. AdmissibleUndottedBubbleVanishes remains in the plan and the import header from the prior route. Its theorem and helpers are absent from the proof closure because the factory uses CyclicTokenClosure directly. The native source and object match the new compile receipt, and the engine and fresh Lean check both record only propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean#L1205 file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/DecoratedThroughStringWithZeroBubble-compile.json file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/through-renderer/generic-checked-receipt.json",
+        "proofHash": "99ca22fcfca2443b793b4317344acc2b69b7516752c033c2701e509f09524259"
+      },
+      {
+        "id": "RefutationOfThePrintedUniversalConjecture",
+        "deps": [
+          "AllAlgebraAndBasisHypotheses",
+          "DecoratedThroughStringWithZeroBubble",
+          "DecoratedBrauerMatchingSet",
+          "ComplexS3GroupAlgebraData",
+          "AffineFrobeniusBrauerPresentation"
+        ],
+        "available": [
+          {
+            "module": "BrauerCounterexample.ComplexS3GroupAlgebraData",
+            "declaration": "ComplexS3GroupAlgebraData",
+            "revision": "sha256:5dc7447f49485c1be1d5746fda484d55953e1c1e8a95059201222c91835477bb",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/ComplexS3GroupAlgebraData.lean",
+            "use": "Supplies the concrete data named in the reviewed statement and specialized in the proof."
+          },
+          {
+            "module": "BrauerCounterexample.AffineFrobeniusBrauerPresentation",
+            "declaration": "AffineFrobeniusBrauerPresentation",
+            "revision": "sha256:6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AffineFrobeniusBrauerPresentation.lean",
+            "use": "Supplies the actual Hom carrier and corresponding linear operations used in the universal proposition and its concrete specialization."
+          },
+          {
+            "module": "BrauerCounterexample.DecoratedBrauerMatchingSet",
+            "declaration": "DecoratedBrauerMatchingSet",
+            "revision": "sha256:f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/DecoratedBrauerMatchingSet.lean",
+            "use": "Defines the set to which the independence claim and zero-membership conclusion apply."
+          },
+          {
+            "module": "BrauerCounterexample.AllAlgebraAndBasisHypotheses",
+            "declaration": "AllAlgebraAndBasisHypotheses",
+            "revision": "sha256:4438624f51fb3e0844e33ad81f7b17c40b3546d31838d6e66154d3061917b3ad",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/AllAlgebraAndBasisHypotheses.lean",
+            "use": "Produces the permitted F and basis witnesses with their exact ranges."
+          },
+          {
+            "module": "BrauerCounterexample.DecoratedThroughStringWithZeroBubble",
+            "declaration": "DecoratedThroughStringWithZeroBubble",
+            "revision": "sha256:99ca22fcfca2443b793b4317344acc2b69b7516752c033c2701e509f09524259",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean#L1113",
+            "use": "The audited current native theorem gives actual decorated membership and the equality to zero at the permitted instance."
+          },
+          {
+            "module": "BrauerCounterexample.DecoratedThroughStringWithZeroBubble",
+            "declaration": "ThroughStringWitness.completeThroughStringFamily",
+            "revision": "sha256:99ca22fcfca2443b793b4317344acc2b69b7516752c033c2701e509f09524259",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean#L300",
+            "use": "The same audited module completes the exact source representative family needed by the witness theorem."
+          },
+          {
+            "module": "BrauerCounterexample.RightTokenClosure",
+            "declaration": "RightTokenClosure",
+            "revision": "sha256:29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f",
+            "url": "file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/RightTokenClosure.lean",
+            "use": "Appears in the elaborated type of the Through witness application through that planned supplier."
+          },
+          {
+            "module": "Mathlib.Algebra.Module.Submodule.Equiv",
+            "declaration": "LinearEquiv.ofEq",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/Submodule/Equiv.lean",
+            "use": "Transports bases along the eigenspace equalities induced by the involution equality."
+          },
+          {
+            "module": "Mathlib.Algebra.Module.Submodule.Equiv",
+            "declaration": "LinearEquiv.coe_ofEq_apply",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Algebra/Module/Submodule/Equiv.lean",
+            "use": "Reads the coerced transported vectors to retain the required basis ranges."
+          },
+          {
+            "module": "Mathlib.LinearAlgebra.LinearIndependent.Defs",
+            "declaration": "LinearIndepOn.ne_zero",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/LinearIndependent/Defs.lean",
+            "use": "Independence of the actual set forbids its verified zero member."
+          }
+        ],
+        "approach": "Verified the final theorem against the repaired Through object. The statement uses the actual affine Hom, decorated set and concrete group algebra. Its proof obtains the permitted Frobenius data and bases from AllAlgebraAndBasisHypotheses, transports those bases to F.star, and obtains the exact representative family from ThroughStringWitness.completeThroughStringFamily. The Through theorem gives the decorated witness with value zero. The proof transports membership using a symbolic carrier and applies LinearIndepOn.ne_zero under the reviewed Hom operations. This is the permitted-instance disproof of the printed claim, with the Type 0 instance explicit in the reviewed endpoint. RightTokenClosure supplies the type of the rendered witness through the Through application. The final proof uses no separate cyclicity or admissibility argument. Its source records the repaired Through hash, and the 213-declaration closure walk found the same suppliers as in the earlier proof. The source and object match the latest compile receipt, and the engine and fresh Lean check both record only propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/BrauerCounterexample/RefutationOfThePrintedUniversalConjecture.lean#L213 file:///home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/RefutationOfThePrintedUniversalConjecture-compile.json",
+        "proofHash": "6c72a085a5255e701d508bd229282244c9b60cd1992c3446c9bf2bfe04feac48"
       }
     ],
     "repairs": [],
     "holds": [],
     "artifacts": [
-      "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-coordinator-a47cf3a1-471b-4f0f-8f33-6570a73240ce/CheckedInterfaces.lean",
-      "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-coordinator-a47cf3a1-471b-4f0f-8f33-6570a73240ce/CheckedInterfaces.log",
-      "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-coordinator-a47cf3a1-471b-4f0f-8f33-6570a73240ce/proposal.json"
+      "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-coordinator-2e85caea-2f3c-4673-aa2c-d38e3cfff660/InspectRepaired.lean",
+      "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-coordinator-2e85caea-2f3c-4673-aa2c-d38e3cfff660/InspectRepaired.log",
+      "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-coordinator-2e85caea-2f3c-4673-aa2c-d38e3cfff660/RetainedFinalRefutation.lean",
+      "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-coordinator-2e85caea-2f3c-4673-aa2c-d38e3cfff660/proposal.json",
+      "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/evidence/agent-work/proof-coordinator-2e85caea-2f3c-4673-aa2c-d38e3cfff660/references-repaired.json"
     ]
   }
 }

@@ -1,0 +1,163 @@
+⚠ [2537/2903] Replayed MackeyDiagrams.Embedding
+warning: vendor/mackey-core/MackeyDiagrams/Embedding.lean: imports `Mathlib.GroupTheory.Subgroup.Centralizer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Embedding.lean: imports `Mathlib.Tactic.Group` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2538/2903] Ran MackeyDiagrams.Embedding:irArts
+warning: vendor/mackey-core/MackeyDiagrams/Embedding.lean: imports `Mathlib.GroupTheory.Subgroup.Centralizer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Embedding.lean: imports `Mathlib.Tactic.Group` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2543/2903] Replayed MackeyDiagrams.Linear
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.BilinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.Finsupp.LSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.Span.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2544/2903] Ran MackeyDiagrams.Linear:irArts
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.BilinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.Finsupp.LSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.Span.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2547/2903] Replayed MackeyDiagrams.Dot
+warning: vendor/mackey-core/MackeyDiagrams/Dot.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2548/2903] Ran MackeyDiagrams.Dot:irArts
+warning: vendor/mackey-core/MackeyDiagrams/Dot.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2551/2903] Replayed MackeyDiagrams.Trace
+warning: vendor/mackey-core/MackeyDiagrams/Trace.lean:27:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: vendor/mackey-core/MackeyDiagrams/Trace.lean:33:6: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [2677/2903] Replayed MackeyDiagrams.Transfer
+warning: vendor/mackey-core/MackeyDiagrams/Transfer.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Transfer.lean:136:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: vendor/mackey-core/MackeyDiagrams/Transfer.lean:137:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: vendor/mackey-core/MackeyDiagrams/Transfer.lean:139:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [2678/2903] Ran MackeyDiagrams.Transfer:irArts
+warning: vendor/mackey-core/MackeyDiagrams/Transfer.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2695/2903] Replayed MackeyDiagrams.CupCapIdentities
+warning: vendor/mackey-core/MackeyDiagrams/CupCapIdentities.lean: imports `Mathlib.Data.Set.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2696/2903] Ran MackeyDiagrams.CupCapIdentities:irArts
+warning: vendor/mackey-core/MackeyDiagrams/CupCapIdentities.lean: imports `Mathlib.Data.Set.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2707/2903] Replayed MackeyDiagrams.ScopedCupFinite
+warning: vendor/mackey-core/MackeyDiagrams/ScopedCupFinite.lean:26:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [2719/2903] Replayed MackeyDiagrams.DotSlideObstruction
+warning: vendor/mackey-core/MackeyDiagrams/DotSlideObstruction.lean: imports `Mathlib.GroupTheory.Perm.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/DotSlideObstruction.lean: imports `Mathlib.GroupTheory.GroupAction.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2720/2903] Ran MackeyDiagrams.DotSlideObstruction:irArts
+warning: vendor/mackey-core/MackeyDiagrams/DotSlideObstruction.lean: imports `Mathlib.GroupTheory.Perm.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/DotSlideObstruction.lean: imports `Mathlib.GroupTheory.GroupAction.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2725/2903] Replayed MackeyDiagrams.ProjectionFiber
+warning: vendor/mackey-core/MackeyDiagrams/ProjectionFiber.lean:45:2: Unused tactic linter: `change
+  (Diagram.mixedProjectionTail (R := R) a b l r d).eval.toLinearMap (Finsupp.single _ 1) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/mackey-core/MackeyDiagrams/ProjectionFiber.lean:61:2: Unused tactic linter: `change
+  (Diagram.mixedProjectionTail (R := R) a b l r d).eval.toLinearMap (Finsupp.single _ 1) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/mackey-core/MackeyDiagrams/ProjectionFiber.lean:149:2: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at hv
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [2733/2903] Replayed MackeyDiagrams.RightCurlLabels
+warning: vendor/mackey-core/MackeyDiagrams/RightCurlLabels.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2734/2903] Ran MackeyDiagrams.RightCurlLabels:irArts
+warning: vendor/mackey-core/MackeyDiagrams/RightCurlLabels.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2743/2903] Replayed MackeyDiagrams.ParallelComposition
+warning: vendor/mackey-core/MackeyDiagrams/ParallelComposition.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2744/2903] Ran MackeyDiagrams.ParallelComposition:irArts
+warning: vendor/mackey-core/MackeyDiagrams/ParallelComposition.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2749/2903] Replayed MackeyDiagrams.MackeyOrthogonality
+warning: vendor/mackey-core/MackeyDiagrams/MackeyOrthogonality.lean:104:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: vendor/mackey-core/MackeyDiagrams/MackeyOrthogonality.lean:111:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: vendor/mackey-core/MackeyDiagrams/MackeyOrthogonality.lean:118:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [2823/2903] Replayed MackeyDiagrams.MackeyDirectSum
+warning: vendor/mackey-core/MackeyDiagrams/MackeyDirectSum.lean: imports `Mathlib.LinearAlgebra.DFinsupp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2824/2903] Ran MackeyDiagrams.MackeyDirectSum:irArts
+warning: vendor/mackey-core/MackeyDiagrams/MackeyDirectSum.lean: imports `Mathlib.LinearAlgebra.DFinsupp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2833/2903] Replayed MackeyDiagrams.PointwiseIndexedDrawing
+warning: vendor/mackey-core/MackeyDiagrams/PointwiseIndexedDrawing.lean: imports `Mathlib.Algebra.BigOperators.Finprod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2834/2903] Ran MackeyDiagrams.PointwiseIndexedDrawing:irArts
+warning: vendor/mackey-core/MackeyDiagrams/PointwiseIndexedDrawing.lean: imports `Mathlib.Algebra.BigOperators.Finprod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2845/2903] Replayed MackeyDiagrams.DiagramVectorSpace
+warning: vendor/mackey-core/MackeyDiagrams/DiagramVectorSpace.lean: imports `Mathlib.LinearAlgebra.Isomorphisms` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2846/2903] Ran MackeyDiagrams.DiagramVectorSpace:irArts
+warning: vendor/mackey-core/MackeyDiagrams/DiagramVectorSpace.lean: imports `Mathlib.LinearAlgebra.Isomorphisms` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2877/2903] Replayed MackeyDiagrams.DiagramAlgebra
+warning: vendor/mackey-core/MackeyDiagrams/DiagramAlgebra.lean: imports `Mathlib.Algebra.Algebra.Subalgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/DiagramAlgebra.lean: imports `Mathlib.Algebra.Algebra.TransferInstance` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2878/2903] Ran MackeyDiagrams.DiagramAlgebra:irArts
+warning: vendor/mackey-core/MackeyDiagrams/DiagramAlgebra.lean: imports `Mathlib.Algebra.Algebra.Subalgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/DiagramAlgebra.lean: imports `Mathlib.Algebra.Algebra.TransferInstance` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2937/3303] Replayed MackeyDiagrams.BlockAlgebra
+warning: vendor/mackey-core/MackeyDiagrams/BlockAlgebra.lean: imports `Mathlib.Algebra.FreeAlgebra` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/BlockAlgebra.lean: imports `Mathlib.RingTheory.Congruence.Hom` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2938/3303] Ran MackeyDiagrams.BlockAlgebra:irArts
+warning: vendor/mackey-core/MackeyDiagrams/BlockAlgebra.lean: imports `Mathlib.Algebra.FreeAlgebra` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/BlockAlgebra.lean: imports `Mathlib.RingTheory.Congruence.Hom` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4264/4273] Replayed Proofs.ConjugationEmbeddingCentralizerCoset
+warning: vendor/mackey-core/Proofs/ConjugationEmbeddingCentralizerCoset.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/ConjugationEmbeddingCentralizerCoset.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/ConjugationEmbeddingCentralizerCoset.lean: imports `Mathlib.GroupTheory.Coset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4265/4273] Ran Proofs.ConjugationEmbeddingCentralizerCoset:irArts
+warning: vendor/mackey-core/Proofs/ConjugationEmbeddingCentralizerCoset.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/ConjugationEmbeddingCentralizerCoset.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/ConjugationEmbeddingCentralizerCoset.lean: imports `Mathlib.GroupTheory.Coset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4266/4273] Replayed Proofs.Bimodule
+warning: vendor/mackey-core/Proofs/Bimodule.lean: imports `Mathlib.Algebra.Module.Opposite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4267/4273] Ran Proofs.Bimodule:irArts
+warning: vendor/mackey-core/Proofs/Bimodule.lean: imports `Mathlib.Algebra.Module.Opposite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4270/4273] Replayed Proofs.InductionRestrictionBimoduleStrands
+warning: vendor/mackey-core/Proofs/InductionRestrictionBimoduleStrands.lean: imports `Mathlib.Algebra.Category.ModuleCat.ChangeOfRings` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/InductionRestrictionBimoduleStrands.lean: imports `Mathlib.RepresentationTheory.Induced` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/InductionRestrictionBimoduleStrands.lean: imports `Mathlib.RepresentationTheory.Rep.Iso` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4271/4273] Ran Proofs.InductionRestrictionBimoduleStrands:irArts
+warning: vendor/mackey-core/Proofs/InductionRestrictionBimoduleStrands.lean: imports `Mathlib.Algebra.Category.ModuleCat.ChangeOfRings` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/InductionRestrictionBimoduleStrands.lean: imports `Mathlib.RepresentationTheory.Induced` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/InductionRestrictionBimoduleStrands.lean: imports `Mathlib.RepresentationTheory.Rep.Iso` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4272/4273] Built Proofs.GroupElementDotCriterion (1.3s)
+warning: vendor/mackey-core/Proofs/GroupElementDotCriterion.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/GroupElementDotCriterion.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/GroupElementDotCriterion.lean: imports `Mathlib.GroupTheory.Coset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4273/4273] Ran Proofs.GroupElementDotCriterion:irArts
+warning: vendor/mackey-core/Proofs/GroupElementDotCriterion.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/GroupElementDotCriterion.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/Proofs/GroupElementDotCriterion.lean: imports `Mathlib.GroupTheory.Coset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (4273 jobs).

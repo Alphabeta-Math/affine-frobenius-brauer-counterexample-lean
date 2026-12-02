@@ -1,0 +1,63 @@
+{
+  "scope": "read-only Git-tracked symlink audit; proposal only",
+  "baseline_commit": "e659de4d7aa383b057e32f0cd98082e478849af7",
+  "tracked_symlink_count": 4,
+  "absolute_internal_count": 4,
+  "external_targets": 0,
+  "rows": [
+    {
+      "path": "submission/checker/decorated-set-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "tracked_symlink_blob": "b181357ca05c1267e49524d916d7167cfff6d799",
+      "current_target": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "current_target_is_absolute": true,
+      "target_scope": "internal project, tracked regular file",
+      "resolved_project_target": "submission/checker/algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "target_bytes": 17080544,
+      "target_sha256": "88883db63d24c436e3d806d0965ba1df5ecd62eecf9aff0c14b09d5f3bff157c",
+      "proposed_relative_target": "../../../algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "same_resolved_target_verified": true,
+      "target_bytes_read_only": true
+    },
+    {
+      "path": "submission/checker/decorated-set-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "tracked_symlink_blob": "c7f069b131c5e86b33f8b6ca74ee553acc4da529",
+      "current_target": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "current_target_is_absolute": true,
+      "target_scope": "internal project, tracked regular file",
+      "resolved_project_target": "submission/checker/algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "target_bytes": 66976,
+      "target_sha256": "84a467384e54a20a69511eb9d20e4c3268e12c50c665d65988729dc3b9166338",
+      "proposed_relative_target": "../../../algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "same_resolved_target_verified": true,
+      "target_bytes_read_only": true
+    },
+    {
+      "path": "submission/checker/syntax-normalization/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "tracked_symlink_blob": "b181357ca05c1267e49524d916d7167cfff6d799",
+      "current_target": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "current_target_is_absolute": true,
+      "target_scope": "internal project, tracked regular file",
+      "resolved_project_target": "submission/checker/algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "target_bytes": 17080544,
+      "target_sha256": "88883db63d24c436e3d806d0965ba1df5ecd62eecf9aff0c14b09d5f3bff157c",
+      "proposed_relative_target": "../../../algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean",
+      "same_resolved_target_verified": true,
+      "target_bytes_read_only": true
+    },
+    {
+      "path": "submission/checker/syntax-normalization/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "tracked_symlink_blob": "c7f069b131c5e86b33f8b6ca74ee553acc4da529",
+      "current_target": "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "current_target_is_absolute": true,
+      "target_scope": "internal project, tracked regular file",
+      "resolved_project_target": "submission/checker/algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "target_bytes": 66976,
+      "target_sha256": "84a467384e54a20a69511eb9d20e4c3268e12c50c665d65988729dc3b9166338",
+      "proposed_relative_target": "../../../algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean",
+      "same_resolved_target_verified": true,
+      "target_bytes_read_only": true
+    }
+  ],
+  "proof_artifact_state_or_symlink_mutations_performed": false,
+  "compiler_jobs_or_replay_runs_performed": false
+}

@@ -1,0 +1,36 @@
+diff --git a/submission/checker/decorated-set-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean b/submission/checker/decorated-set-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean
+index b181357ca05c1267e49524d916d7167cfff6d799..ce2790523e97281f1d9f038244580dc101700087 120000
+--- a/submission/checker/decorated-set-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean
++++ b/submission/checker/decorated-set-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean
+@@ -1 +1 @@
+-/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean
+\ No newline at end of file
++../../../algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean
+\ No newline at end of file
+diff --git a/submission/checker/decorated-set-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean b/submission/checker/decorated-set-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean
+index c7f069b131c5e86b33f8b6ca74ee553acc4da529..423b4e4a34dff89a9b1701b11a3c639bea9193c9 120000
+--- a/submission/checker/decorated-set-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean
++++ b/submission/checker/decorated-set-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean
+@@ -1 +1 @@
+-/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean
+\ No newline at end of file
++../../../algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean
+\ No newline at end of file
+diff --git a/submission/checker/syntax-normalization/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean b/submission/checker/syntax-normalization/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean
+index b181357ca05c1267e49524d916d7167cfff6d799..ce2790523e97281f1d9f038244580dc101700087 120000
+--- a/submission/checker/syntax-normalization/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean
++++ b/submission/checker/syntax-normalization/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean
+@@ -1 +1 @@
+-/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean
+\ No newline at end of file
++../../../algebra-port/out/BrauerCounterexample/AffineFrobeniusBrauerPresentation.olean
+\ No newline at end of file
+diff --git a/submission/checker/syntax-normalization/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean b/submission/checker/syntax-normalization/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean
+index c7f069b131c5e86b33f8b6ca74ee553acc4da529..423b4e4a34dff89a9b1701b11a3c639bea9193c9 120000
+--- a/submission/checker/syntax-normalization/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean
++++ b/submission/checker/syntax-normalization/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean
+@@ -1 +1 @@
+-/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/submission/checker/algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean
+\ No newline at end of file
++../../../algebra-port/out/BrauerCounterexample/SymmetricInvolutiveFrobeniusData.olean
+\ No newline at end of file

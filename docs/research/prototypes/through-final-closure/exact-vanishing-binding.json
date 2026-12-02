@@ -1,0 +1,14 @@
+{
+  "status": "UNCOMPILED exact-domain/carrier-inference candidate, no proof/performance credit",
+  "base_source_sha256": "28210b551733514d0c6e024cc860a82c4b27624250af4de416a1ab1e2201cebb",
+  "candidate_source_sha256": "7fb82abd80190980b962f1ac40e0661f72df42cbd5730bf93248dc5b0f250ab8",
+  "accepted_Admissible_type_sha256": "1b7d302fd5c2a2be0cb0eed6aa313e2756f635352542b0c33bb0777e47f12840",
+  "factory_premise_body_whitespace_equal_to_accepted_generic_bubbleVanishes_body": true,
+  "avoids_forcing_Hom_zero_carrier_in_the_concrete_factory_domain": true,
+  "mathematical_hypotheses_and_public_endpoint_type_unchanged": true,
+  "all_generic_assembly_and_actual_Admissible_supplier_proof_code_retained": true,
+  "native_probe_note": "InspectGoal already mirrors this predicate and progressed through allargument checks/targetconversion; this is distinct from owned28210b55 but not new native success",
+  "compiler_launched": false,
+  "axiom_or_stub_added": false,
+  "worker_or_native_state_changed": false
+}

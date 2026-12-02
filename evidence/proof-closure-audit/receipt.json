@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "checked_at_utc": "2026-12-02T03:17:22.744786+00:00",
+  "endpoint": "DecoratedThroughStringWithZeroBubble",
+  "native_credit_at_check": "79b700d31bae104f8a40e43c89084bbd7ef9e5c9ef1da43b1abed997251cc805",
+  "scope": "Recursively traverse types and proof/definition values of all reachable declarations in the endpoint actual imported module, using environment module identity and including opaque/theorem values. Other modules remain foreign suppliers. Source and native dependency order show their earlier declarations cannot refer to the later Admissible endpoint.",
+  "own_module_declarations_visited": 227,
+  "cyclic_supplier_present": true,
+  "algebra_supplier_present": true,
+  "admissible_endpoint_used": false,
+  "source_crosscheck": "Admissible appears only as an import/comment in current Through; its own module adds no instance/attribute. This supports omitting its unused proof from the final disproof closure, with native15 scope unchanged.",
+  "files_sha256": {
+    "evidence/proof-closure-audit/Through.lean": "d85d62f16948bd4e137a2823fe2be6cd71fee0106bca8c0867384e1719a42544",
+    "evidence/proof-closure-audit/Through.log": "0cc7e917e2a7b7297a67878f586a843786d9a96b4f6296bf90c44df06e28b641",
+    "BrauerCounterexample/DecoratedThroughStringWithZeroBubble.lean": "79b700d31bae104f8a40e43c89084bbd7ef9e5c9ef1da43b1abed997251cc805",
+    ".lake/build/lib/lean/BrauerCounterexample/DecoratedThroughStringWithZeroBubble.olean": "74bedab8535b619d989ddd7e84c3c07ea863f7012cb44a8909306558a14a2082"
+  },
+  "native_credit_changed": false,
+  "prior_attempt": "attempt-1 preserves failed development audit using value! with default allowOpaque=false; corrected using value? true and module identity."
+}

@@ -1,0 +1,5 @@
+import BrauerCounterexample.RefutationOfThePrintedUniversalConjecture
+
+#print axioms DecoratedThroughStringWithZeroBubble
+#print axioms ThroughStringWitness.completeThroughStringFamily
+#print axioms RefutationOfThePrintedUniversalConjecture

@@ -1,0 +1,23 @@
+let G := Equiv.Perm (Fin 3)
+let A := MonoidAlgebra Complex G
+let data := _root_.ComplexS3GroupAlgebraData
+let t : G := data.1.1
+let u : G := data.1.2.1
+let v : G := data.1.2.2.1
+let h : G := data.1.2.2.2
+let basis : Module.Basis G Complex A := data.2.1
+let a : A := data.2.2.1.1
+let trace : LinearMap (RingHom.id Complex) A Complex := data.2.2.2.1.1
+let star : Module.End Complex A := LinearEquiv.toLinearMap data.2.2.2.2.1.1
+let grading : ZMod 2 → Submodule Complex A := data.2.2.2.2.2.1
+let x : A := basis t * basis h⁻¹
+let y : A := basis h
+(∃ frobenius : _root_.SymmetricInvolutiveFrobeniusData Complex A,
+  frobenius.1 = grading ∧ frobenius.2.1 = trace ∧ frobenius.2.2.1 = star) ∧
+(∃ (positive : Module.Basis (Fin 5) Complex (Module.End.eigenspace star (1 : Complex)))
+   (negative : Module.Basis (Fin 1) Complex (Module.End.eigenspace star (-1 : Complex))),
+  Set.range (fun i => (positive i : A)) = {basis 1, basis u, basis v, a, basis h + basis h⁻¹} ∧
+  Set.range (fun i => (negative i : A)) = {basis h - basis h⁻¹} ∧
+  (∀ i, (positive i : A) ∈ grading 0) ∧
+  (∀ i, (negative i : A) ∈ grading 0)) ∧
+a ≠ 0 ∧ star a = a ∧ x * y = basis t ∧ y * x = basis u ∧ a = x * y - y * x

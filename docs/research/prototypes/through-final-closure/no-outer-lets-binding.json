@@ -1,0 +1,12 @@
+{
+  "status": "UNCOMPILED source hypothesis only; do not apply until leading-let cause is observed",
+  "base_source_sha256": "28210b551733514d0c6e024cc860a82c4b27624250af4de416a1ab1e2201cebb",
+  "variant_source_sha256": "2eca181ebe65033420989ecd40cc235ea8e8100b94985b0938300dbeaace768d",
+  "only_mathematical_telescope_change": "same vanishes premise written directly, removes five definitionally redundant outer lets; named witnessStatement codomain unchanged",
+  "generic_factory_intro_change": "remove five let names presentation/apply/zero/Hom/b; all logical/instance parameters retained",
+  "diagnostics": "isLet/isApp/isFVar/isMVar/getAppNumArgs and zetaDelta=false shape; no global delta/actualD expansion",
+  "compiler_launched": false,
+  "proof_or_axiom_credit": false,
+  "endpoint_statement_changed": false,
+  "worker_or_native_state_changed": false
+}

@@ -1,0 +1,9 @@
+{
+  "status": "diagnostic child sampled/terminated or debugger returned; NO proof credit",
+  "gdb_exit_code": 0,
+  "compiler_launched": true,
+  "gdb_log_sha256": "d884e32cd00bd337b7bbe11d1dcd80cde46b624faa637e61917856c30541d18f",
+  "source_sha256": "28210b551733514d0c6e024cc860a82c4b27624250af4de416a1ab1e2201cebb",
+  "child_source_unchanged": true,
+  "proof_credit": false
+}

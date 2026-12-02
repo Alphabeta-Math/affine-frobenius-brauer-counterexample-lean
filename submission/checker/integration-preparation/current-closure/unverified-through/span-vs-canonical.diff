@@ -1,0 +1,30 @@
+--- compiled_span4bcb
++++ canonical79b
+@@ -4,6 +4,7 @@
+ import BrauerCounterexample.RightTokenClosure
+ import BrauerCounterexample.ComplexS3GroupAlgebraData
+ import BrauerCounterexample.AffineFrobeniusBrauerPresentation
++
+ set_option maxHeartbeats 2000000
+ 
+ set_option Elab.async false
+@@ -1108,7 +1109,8 @@
+ 
+ end ThroughStringWitness
+ 
+-theorem DecoratedThroughStringWithZeroBubble : (let representativeFamilyType {I : Type} {Output : I → Type}
++theorem DecoratedThroughStringWithZeroBubble : (
++let representativeFamilyType {I : Type} {Output : I → Type}
+     (_constructor : (i : I) → Output i) : Type := I
+ let witnessStatement (K A : Type) [_root_.Field K] [_root_.Ring A] [_root_.Algebra K A]
+     (F : _root_.SymmetricInvolutiveFrobeniusData K A)
+@@ -1169,7 +1171,8 @@
+     _root_.Eq.trans (_root_.congrFun hF.1 (0 : _root_.ZMod 2)) data.2.2.2.2.2.2.1
+   let purelyEven : F.1 1 = ⊥ :=
+     _root_.Eq.trans (_root_.congrFun hF.1 (1 : _root_.ZMod 2)) data.2.2.2.2.2.2.2
+-  witnessStatement _root_.Complex A F degreeZero purelyEven positive negative a) :=
++  witnessStatement _root_.Complex A F degreeZero purelyEven positive negative a
++) :=
+ (by
+   -- Xiao, Theorem 4.1, steps 2–3. In Definition 4.3 of Samchuck–Schnarch,
+   -- arXiv:2403.09103v2, pp. 20–21, the positive label a = (12) − (23)

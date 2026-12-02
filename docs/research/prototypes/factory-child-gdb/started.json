@@ -1,0 +1,28 @@
+{
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--slice=leanworkflow-f8952ffa841e1be6.slice",
+    "/usr/bin/time",
+    "-v",
+    "flock",
+    "-w",
+    "600",
+    "-E",
+    "75",
+    "/run/user/1000/leanworkflow-f8952ffa841e1be6.compile.lock",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=5s",
+    "180s",
+    "python3",
+    "/home/lazyinspirit/Projects/affine-frobenius-brauer-counterexample-lean/docs/research/prototypes/factory-child-gdb/profile_inner.py"
+  ],
+  "purpose": "one childGDB root-cause sample, no proof retry/nativecredit",
+  "timeout_after_sharedlock_seconds": 180,
+  "wait_lock_seconds": 600,
+  "sample_after": "concrete assignment marker, or130s fallback",
+  "source_edits": false
+}

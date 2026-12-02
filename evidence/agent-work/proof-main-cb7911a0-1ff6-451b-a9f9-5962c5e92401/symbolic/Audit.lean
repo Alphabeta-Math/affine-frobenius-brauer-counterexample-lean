@@ -1,0 +1,6 @@
+import BrauerCounterexample.DecoratedThroughStringWithZeroBubble
+
+#print axioms DecoratedThroughStringWithZeroBubble
+#print axioms ThroughStringWitness.decorated_vertical
+#print axioms ThroughStringWitness.evaluate_vertical
+#print axioms ThroughStringWitness.completeThroughStringFamily

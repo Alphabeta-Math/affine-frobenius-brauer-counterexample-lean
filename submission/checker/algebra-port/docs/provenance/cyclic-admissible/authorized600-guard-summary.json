@@ -1,0 +1,26 @@
+{
+  "status": "TIMEOUT_IN_OPTIONAL_ACCEPTED_RIGHT_CONNECTION_DIAGNOSTICS",
+  "actual_compiler_exit": 124,
+  "receipt": "logs/NormalizedRightCyclicResultImmediateAXGuardsPrefix600-authorized.json",
+  "receipt_sha256": "53fb00c224f56de993739495fe5b6b846d761457fbe59360d0294bf6af40ff25",
+  "source": "development/NormalizedRightCyclicResultImmediateAXGuardsPrefix.lean",
+  "source_sha256": "deda7791f9dd07ad04732e1db67c759b328c2af8fac728442b6311f7591aca3d",
+  "source_preserved": true,
+  "log": "logs/NormalizedRightCyclicResultImmediateAXGuardsPrefix600-authorized.log",
+  "log_sha256": "35934240fdd44637fc40a6a902cb46c38c2a450d7502ff6923bf2878199f5594",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "total_wall_seconds_including_lock_wait": 600.4372248430009,
+  "right_declarations_seconds": 65.085,
+  "right_actual_recursive_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "last_flushed_phase": "before_RightTokenClosure_accepted_connection",
+  "cyclic_compilation_reached": false,
+  "accepted_connection_guards_passed": false,
+  "concrete_diagnostic": "No compiler API or logical error was printed. First and second guard phases were not split in this attempted source, so the log cannot identify which command consumed the remaining bound.",
+  "next_source_only_preparation": "docs/provenance/cyclic-admissible/normalized-generation-snapshot/staged-guards-and-no-guards-plan.json",
+  "no_native_credit_or_artifact": true
+}

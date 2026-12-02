@@ -1,0 +1,121 @@
+{
+  "status": "native import-and-comment-only re-registration bound to frozen exact proof code",
+  "all_current_native_credited_sources_match": [
+    {
+      "endpoint": "ComplexS3GroupAlgebraData",
+      "current_native_source_sha256": "5dc7447f49485c1be1d5746fda484d55953e1c1e8a95059201222c91835477bb"
+    },
+    {
+      "endpoint": "SymmetricInvolutiveFrobeniusData",
+      "current_native_source_sha256": "b39b1452fe5f58004dab073bb9d2923512b93bb78bda465391f4065706f457df"
+    },
+    {
+      "endpoint": "FiniteGroupAlgebraIdentityTrace",
+      "current_native_source_sha256": "748138469e564bfe34ab88e725e51404ffd6fe274fe89cebc96574b09ab7de45"
+    },
+    {
+      "endpoint": "InversionEigenspaceDescription",
+      "current_native_source_sha256": "8659b3ecfa59d9c014c5afc05be2c283d6af57878bb6007a985bd43997126037"
+    },
+    {
+      "endpoint": "GroupBasisTraceDuality",
+      "current_native_source_sha256": "c36d8b2729b3158ba7090e1e6b0223e79c3884f53d820b5177693c66a55ada52"
+    },
+    {
+      "endpoint": "RegularInductionGroupDotAndInverseBend",
+      "current_native_source_sha256": "3986dcc6f41b9d3cfbb4538124828a266cb03ffb0193412abc7ad1ce41c0548e"
+    },
+    {
+      "endpoint": "AllAlgebraAndBasisHypotheses",
+      "current_native_source_sha256": "4438624f51fb3e0844e33ad81f7b17c40b3546d31838d6e66154d3061917b3ad"
+    },
+    {
+      "endpoint": "AffineFrobeniusBrauerPresentation",
+      "current_native_source_sha256": "6b9f5aef9a343aa2f6ff92fbfeb36c357c8674f16f02bed037167a52d03e9c3c"
+    },
+    {
+      "endpoint": "RightTokenClosure",
+      "current_native_source_sha256": "29061495ebb12edd30382108c34902eabe66a113a99603bdde49c51b0ce6239f"
+    },
+    {
+      "endpoint": "DecoratedBrauerMatchingSet",
+      "current_native_source_sha256": "f076d243e06d6af65cf088fa7401f1d8656875593ace74718df61b9c56a3470a"
+    },
+    {
+      "endpoint": "CyclicTokenClosure",
+      "current_native_source_sha256": "0fe26dc2382e099d6b9df45612bd12eee4cf4c87c5730d1a5ab3eb783d4a4d45"
+    },
+    {
+      "endpoint": "AdmissibleUndottedBubbleVanishes",
+      "current_native_source_sha256": "b845ca0d73192514f6824978fc871a9f55d3124e75282e07d029e2d434b65340"
+    },
+    {
+      "endpoint": "TokenClosureFactorsThroughCommutatorQuotient",
+      "current_native_source_sha256": "c290cd203214dfe16b937c4dc00c413feb1bef83bde0c91322f9f3cbf41e66fa"
+    },
+    {
+      "endpoint": "DecoratedThroughStringWithZeroBubble",
+      "current_native_source_sha256": "99ca22fcfca2443b793b4317344acc2b69b7516752c033c2701e509f09524259"
+    },
+    {
+      "endpoint": "RefutationOfThePrintedUniversalConjecture",
+      "current_native_source_sha256": "6c72a085a5255e701d508bd229282244c9b60cd1992c3446c9bf2bfe04feac48"
+    }
+  ],
+  "native_graph_acceptance_claimed": false,
+  "initial_strict_import_only_attempt": "stopped before receipt because explanatory comments also changed",
+  "comparison": "official comment lexer, remove imports and blank/comment-only lines; retain all other code lines exactly",
+  "comment_lexer_path": "evidence/submission-policy/lint.py",
+  "comment_lexer_sha256": "5a5dc580e29a3cab0bca9094f77480545baa07dab2f3431c7a02370291b1814c",
+  "endpoints": [
+    {
+      "endpoint": "DecoratedThroughStringWithZeroBubble",
+      "earlier_verified_source_sha256": "79b700d31bae104f8a40e43c89084bbd7ef9e5c9ef1da43b1abed997251cc805",
+      "new_registered_source_sha256": "99ca22fcfca2443b793b4317344acc2b69b7516752c033c2701e509f09524259",
+      "strict_raw_body_identity_except_imports": false,
+      "proof_code_except_comments_and_imports_byte_identical": true,
+      "noncomment_code_lines_sha256": "8e552e57f7700a7cebd46033e9089a0e3f2ae2173b668486fe015ac8404c3e92",
+      "public_endpoint_statement_byte_identical": true,
+      "comment_only_changes_beyond_imports": true,
+      "new_registered_source_snapshot": "submission/checker/integration-preparation/current-closure/registration-snapshots/DecoratedThroughStringWithZeroBubble.99ca22fcfca2443b793b4317344acc2b69b7516752c033c2701e509f09524259.lean",
+      "accepted_type_sha256": "a35295b85e3c30fff806ad77a111076989225f72b4b9b0a7af174c4c9431164b",
+      "imports_added": [
+        "BrauerCounterexample.CyclicTokenClosure"
+      ],
+      "imports_removed": [],
+      "diff_path": "submission/checker/integration-preparation/current-closure/DecoratedThroughStringWithZeroBubble.native-import-and-comment-registration.diff",
+      "diff_sha256": "6c82abb51db3c5a36f4740d07129cbfb78565cdafcf34dc4a11b76098776d182"
+    },
+    {
+      "endpoint": "RefutationOfThePrintedUniversalConjecture",
+      "earlier_verified_source_sha256": "85c31e871b569d22ccc00bfaf5e8b72f3736452c159bfd5b8a18f6b96776d6a0",
+      "new_registered_source_sha256": "6c72a085a5255e701d508bd229282244c9b60cd1992c3446c9bf2bfe04feac48",
+      "strict_raw_body_identity_except_imports": false,
+      "proof_code_except_comments_and_imports_byte_identical": true,
+      "noncomment_code_lines_sha256": "6104d3cf01aeb3e19f3c18d60c287dcd0c3faf7f50a73c7e8d178bb1630ae5d9",
+      "public_endpoint_statement_byte_identical": true,
+      "comment_only_changes_beyond_imports": true,
+      "new_registered_source_snapshot": "submission/checker/integration-preparation/current-closure/registration-snapshots/RefutationOfThePrintedUniversalConjecture.6c72a085a5255e701d508bd229282244c9b60cd1992c3446c9bf2bfe04feac48.lean",
+      "accepted_type_sha256": "57280967120b487781b451e69ecf3013eab4f2e7bf919f45d281d7dee33a7c3d",
+      "imports_added": [],
+      "imports_removed": [],
+      "diff_path": "submission/checker/integration-preparation/current-closure/RefutationOfThePrintedUniversalConjecture.native-import-and-comment-registration.diff",
+      "diff_sha256": "8d0722478451037e060ad63a30b82d26d14f98c4da336319f1f48cba7b77b7b6"
+    }
+  ],
+  "frozen_checker_sources_rewritten": false,
+  "checker_version_pass_claimed": false,
+  "native_state_or_sources_changed": false,
+  "closed_support_outputs": {
+    "submission/checker/integration-preparation/current-closure/drafts/Support.closed.development.lean": {
+      "sha256": "14af49f39728adc834af67b5bfc92426e44a64714e8c26bddc13c7929619cd27",
+      "bytes": 252571,
+      "kernel_checked": false
+    },
+    "submission/checker/integration-preparation/current-closure/drafts/Support.closed.canonical.lean": {
+      "sha256": "d5a9ecd24839b9268c4de54e02ab11d3247e4848e3ed0ec231699c55339a749c",
+      "bytes": 252594,
+      "kernel_checked": false
+    }
+  }
+}

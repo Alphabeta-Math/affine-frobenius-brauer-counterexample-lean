@@ -1,11 +1,47 @@
 # Current source integration draft
 
+The latest source preparation is `build_closed_support.py`, producing
+`drafts/Support.closed.{canonical,development}.lean`. Current native credit now
+includes Through and Refutation. Their policy-clean ordinary-term drafts replace
+eight and two semantic metaprogram blocks respectively, retaining the exact
+endpoint statements and all helpers. These changes still require complete
+checker-version elaboration and recursive axiom validation.
+
+The closed draft uses the actual twelve-endpoint proof closure after omitting
+the unused Admissible theorem. The exact compiled native Through dependency
+audit in `evidence/proof-closure-audit/receipt.json` justifies that omission;
+the native plan and its fifteen accepted endpoints are unchanged. The actual
+decorated set, its representative family and every certificate are retained.
+`closed-support-source-receipt.json` binds all source hashes and native credits.
+This is source preparation, and neither output has been marked kernel checked.
+
+After the engine re-registered the direct Cyclic dependency, current native
+Through source is `99ca22fc…` and Refutation is `6c72a085…`.
+`native-import-and-comment-registration-rebinding.json` connects these to the
+earlier frozen proof sources. Through adds the Cyclic import and explanatory
+comments; Refutation changes explanatory comments only. The official comment
+lexer confirms every remaining nonblank code line is byte-identical, and both
+public endpoint statements and accepted types are unchanged. Full diffs and
+content-addressed current native snapshots are retained. The checker candidates
+and their historical source hashes are deliberately unchanged.
+
+The `unverified-through` directory name preserves its earlier history. Its
+complete-overlay combined check is an actual bounded checker4.33 source check;
+the first attempt failed only at import resolution before any declaration.
+The repaired run uses one complete checked-supplier package directory so Lean's
+package-prefix lookup cannot shadow another supplier directory. Optional raw
+accepted-type examples are separate diagnostic fragments; no result is claimed
+for those examples. The eventual closed `OMA.disproof` guard remains mandatory.
+
+The following describes the earlier preparation pipeline and its frozen input
+manifest, which predates the two final native credits.
+
 This additive subtree prepares the exact13-module disproof closure from current
 engine-credited native sources and the checker API ports. It does not edit native
 state, assign proof credit, create an unproved supplier, or emit `OMA.disproof`.
 `prepare_inputs.py` freezes each selected body in a content-addressed snapshot,
 binds native hashes and accepted types, and writes a parser-only normalization
-batch. Through/Ref sources remain absent until their actual native credit exists;
+batch. In that frozen manifest Through/Ref sources remain absent;
 there is no replacement assumption or stub.
 
 `build_support.py` fails closed until every available body has its actual parser

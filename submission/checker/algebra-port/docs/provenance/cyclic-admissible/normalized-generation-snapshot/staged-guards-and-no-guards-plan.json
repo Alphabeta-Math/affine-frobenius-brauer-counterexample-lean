@@ -1,0 +1,18 @@
+{
+  "status": "PREPARED_NOT_COMPILED",
+  "compiler_ran": false,
+  "parent_source": "development/NormalizedRightCyclicResultImmediateAXGuardsPrefix.lean",
+  "parent_sha256": "deda7791f9dd07ad04732e1db67c759b328c2af8fac728442b6311f7591aca3d",
+  "parent_actual_receipt": "logs/NormalizedRightCyclicResultImmediateAXGuardsPrefix600-authorized.json",
+  "parent_actual_exit": 124,
+  "parent_actual_scope": "Right declarations and recursive Std3 passed; timeout in raw extra accepted connection block; Cyclic not reached",
+  "sources": {
+    "development/NormalizedRightCyclicResultImmediateAXNoGuardsPrefix.lean": "4e48ef45a5ebf11685d99b2c1df66f1d95bac51fe80c4e90c9ea8b26f9d0a0e2",
+    "development/NormalizedRightAcceptedGuardDiagnosticsStaged.lean": "13b5d9186f56ef80df747a2bc3071b2b2dbeced9ef0e38a32189ac74d3ae5975",
+    "development/NormalizedRightAcceptedGuardDiagnosticsStagedProofCall.lean": "f6a7d245c6d442670801083aafcbecf5daea69850542f20905948a4b23d37d84"
+  },
+  "no_guard_change": "Remove only two optional anonymous accepted Right connection example commands and surrounding diagnostic phase commands. All Right/Cyclic proof declarations/types/values/imports and actual recursive Std3 gates remain byte-identical. No claim that omitted diagnostics passed.",
+  "guard_diagnostic_change": "Keep the exact raw accepted type guard; stage exact accepted show RHS as a private def with identical explicit accepted type/body, retaining rfl value guard against that transparent def. Add distinct flushed phases for the type guard, accepted value declaration and value equality guard. Omit all Cyclic declarations from these separate guard-only diagnostic sources.",
+  "optional_targeted_wrapper": "Second guard-only variant adds exactly one without_expected_type around sourceRelations proof call in staged accepted value declaration; preserves kernel expression.",
+  "next_action": "No compiler launch until root exact source/budget/native-priority release."
+}
