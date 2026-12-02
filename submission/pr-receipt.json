@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-12-02T05:00:31.970200+00:00",
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/179695",
+  "state": "OPEN",
+  "draft": true,
+  "repository": "lefttosolve2/open-math-agents",
+  "head_repository": "Alphabeta-Math/open-math-agents",
+  "branch": "affine-brauer-conjecture-44",
+  "head_sha": "c8635f81621cc17154b90197bc9e46bf6e4a9535",
+  "base": "main",
+  "files": [
+    "proofs/arxiv-2403.09103.lean",
+    "statements/arxiv-2403.09103.lean"
+  ],
+  "native_verification": "15 endpoints and standalone replay passed",
+  "combined_lean_4_33_verification": "pending, not claimed",
+  "checks_observed": [],
+  "project_branch": "main (sole branch; contribution branch is in the separate site fork)",
+  "submission_method": "authenticated gh CLI after connector integration returned HTTP 403"
+}

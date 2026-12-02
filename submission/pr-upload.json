@@ -1,0 +1,19 @@
+{
+  "base_commit": "82121ff661d24f6950739d535aaab856ebd3d646",
+  "base_tree": "348945b7cbba117f9c3365bd27a34cb3bf987347",
+  "branch": "affine-brauer-conjecture-44",
+  "entries": [
+    {
+      "path": "statements/arxiv-2403.09103.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e22c6da34d8d40ba1acc8db7edf9e7be0d9c0014"
+    },
+    {
+      "path": "proofs/arxiv-2403.09103.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91204d57723866ceb42c96666c776876c2dc1d31"
+    }
+  ]
+}
