@@ -1,0 +1,46 @@
+{
+  "recorded_at_utc": "2026-12-03T12:45:27.353385+00:00",
+  "change": "Add the owner’s GitHub citation to each post-abstract AI usage disclaimer. Replace the Kemp bibliography’s aiXiv URL with GitHub and remove its Scope and provenance paragraph.",
+  "citation_url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+  "mathematical_statements_and_proofs_changed": false,
+  "lean_sources_changed": false,
+  "prior_disclosure_revision": "publication/ai-usage-disclaimer/revision.json",
+  "papers": [
+    {
+      "source": "english/affine-frobenius-brauer-counterexample.tex",
+      "slug": "affine-frobenius-brauer-counterexample",
+      "scope": "native Steps 2–4; all 15 endpoints; separate submission compatibility proof remains outside this claim",
+      "before_commit": "b4f1044d1b5309b295c42f635c284dd62bf38fcf",
+      "before_source_sha256": "4ec3c94a125bc62d1dcf3381b055a3d8adeb106cb950917d711199aa3ba0bd5a",
+      "before_pdf_sha256": "84ae6ffca8e1a3a4fd4d8ac83e057efdb99e1b38d4596032401a050e47cfdc67",
+      "mathematical_body_sha256": "c11afcc6707fd819ff1b67169e8b4c656bb19176dd70d2e24ccf7ab79dbd2a93",
+      "source_sha256": "e1c223ce8a141de5a6178314234eaf8dcc39b3a53bf14c2faf8261a2794050d3",
+      "engine": "pdflatex",
+      "pdf_sha256": "7190db41c691873d557bec1eff5bc4b7a3d195a5790251774a8aafd74dd278ea",
+      "pdf_bytes": 295740,
+      "build_command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "affine-frobenius-brauer-counterexample.tex"
+      ],
+      "passes": 3,
+      "build_warnings": [],
+      "pages": 6,
+      "pdf_text_disclaimer_verified": true,
+      "pdf_tick_verified": true,
+      "build_log": "publication/ai-usage-disclaimer/affine-frobenius-brauer-counterexample-build.log.gz",
+      "build_log_sha256": "9bed310add00e5f17d38f134d18e4c8e60e3b6494dd36a2960f9005e7d5cc08a",
+      "citation_previous_commit": "b533fb167ca37d244e8165bf7cd191996e4445ec",
+      "citation_previous_source_sha256": "a60404a21384b34d2926bef57e58555d68a480a7368378ce08fbab3e89cacb82",
+      "citation_previous_pdf_sha256": "3814783ff66ac1bfd4d8c9e2f7a38ccabcba25775a34e68125e4044beeb5c752",
+      "citation_key": "Xiao",
+      "citation_url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+      "citation_build_log": "publication/ai-usage-disclaimer/affine-frobenius-brauer-counterexample-citation-build.log.gz",
+      "citation_build_log_sha256": "6408083dc19479fd88d9fbdbea748ed6666e86d953db731d420c4dd1a0aab7ba",
+      "mathematical_statements_and_proofs_sha256": "660c9008d0fe35999e43016494e767e4b66c44a960391a9707de786a73f8c06e",
+      "disclaimer_citation_verified": true,
+      "github_bibliography_link_verified": true
+    }
+  ]
+}
