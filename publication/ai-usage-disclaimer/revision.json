@@ -1,0 +1,41 @@
+{
+  "recorded_at_utc": "2026-12-03T12:04:58.659846+00:00",
+  "change": "Owner-requested AI usage disclaimer immediately after Abstract and tick before Lean verified.",
+  "disclaimer": "All proof ideas are generated with the assistance of Codex and GPT-6.1 Sol, using theories developed in Bimodule String Diagrams and the Generalized Mackey Decomposition.",
+  "editorial_revision_only": true,
+  "lean_sources_changed": false,
+  "tracked_lean_files": 496,
+  "tracked_lean_tree_sha256": "d50eafd12c4bf7bec0fff94f332c1ab443b7389277c8f317f920345a99ac09a5",
+  "mathematical_bodies_changed": false,
+  "proof_evidence": "Existing native or standalone compile, axiom and dependency checks; no new proof checks are claimed by rebuilding PDFs.",
+  "historical_hashes": "Earlier source-freeze, English review and publication receipts identify their recorded Git snapshots.",
+  "tex_build_environment": "TeX Live 2025, user-local data packages via TEXMFHOME; SOURCE_DATE_EPOCH=1796256000.",
+  "papers": [
+    {
+      "source": "english/affine-frobenius-brauer-counterexample.tex",
+      "slug": "affine-frobenius-brauer-counterexample",
+      "scope": "native Steps 2–4; all 15 endpoints; separate submission compatibility proof remains outside this claim",
+      "before_commit": "b4f1044d1b5309b295c42f635c284dd62bf38fcf",
+      "before_source_sha256": "4ec3c94a125bc62d1dcf3381b055a3d8adeb106cb950917d711199aa3ba0bd5a",
+      "before_pdf_sha256": "84ae6ffca8e1a3a4fd4d8ac83e057efdb99e1b38d4596032401a050e47cfdc67",
+      "mathematical_body_sha256": "c11afcc6707fd819ff1b67169e8b4c656bb19176dd70d2e24ccf7ab79dbd2a93",
+      "source_sha256": "a60404a21384b34d2926bef57e58555d68a480a7368378ce08fbab3e89cacb82",
+      "engine": "pdflatex",
+      "pdf_sha256": "3814783ff66ac1bfd4d8c9e2f7a38ccabcba25775a34e68125e4044beeb5c752",
+      "pdf_bytes": 295648,
+      "build_command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "affine-frobenius-brauer-counterexample.tex"
+      ],
+      "passes": 3,
+      "build_warnings": [],
+      "pages": 6,
+      "pdf_text_disclaimer_verified": true,
+      "pdf_tick_verified": true,
+      "build_log": "publication/ai-usage-disclaimer/affine-frobenius-brauer-counterexample-build.log.gz",
+      "build_log_sha256": "9bed310add00e5f17d38f134d18e4c8e60e3b6494dd36a2960f9005e7d5cc08a"
+    }
+  ]
+}
